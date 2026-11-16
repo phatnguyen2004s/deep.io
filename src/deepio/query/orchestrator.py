@@ -1,0 +1,250 @@
+from __future__ import annotations
+
+import datetime as dt
+import json
+import re
+import time
+import uuid
+from collections.abc import Callable
+from functools import lru_cache
+
+from ..models.registry import getEmbedder, getLlm, getReranker
+from ..schema import Answer, AnswerStatus, CheckResult, Computation, RetrievedItem, StageTiming, Trace
+from ..settings import loadSettings
+from ..store.db import Store
+from ..store.vector.qdrantStore import VectorStore
+from .analyze import analyze
+from .cite import attach
+from .context import Source, buildSources, renderContext
+from .draft import DraftTracker
+from .generate import generate
+from .retrieve.gate import passesGate
+from .retrieve.hybrid import hybridSearch
+from .retrieve.rerank import rerank
+from .verify.checks import checkLines, isRefusal, runChecks
+
+_BULLET = re.compile(r"^\s*(?:[-*•+]|\d+[.)])\s+", re.M)
+
+
+def _vn(x: float, nd: int = 2) -> str:
+    return f"{x:.{nd}f}".replace(".", ",")
+
+
+def _secs(ms: float) -> str:
+    return f"{max(1, round(ms / 1000))} giây"
+
+
+def _countPoints(answer: str) -> int:
+    n = len(_BULLET.findall(answer or ""))
+    return n or len([p for p in re.split(r"\n\s*\n", answer or "") if p.strip()])
+
+
+@lru_cache(maxsize=1)
+def _models():
+    s = loadSettings()
+    return getEmbedder(s), getReranker(s), getLlm(s)
+
+
+class Orchestrator:
+    def __init__(self):
+        self.s = loadSettings()
+        self.store = Store()
+        self.vs = VectorStore(self.s)
+        self.embedder, self.reranker, self.llm = _models()
+        self.lastSources: list[Source] = []
+        self.lastCandidates = []
+        self.lastRaw: dict | None = None
+        self.lastAttempts = 0
+        self.lastQuery = None
+
+    def ask(self, question: str, llmId: str | None = None,
+            onEvent: Callable[[dict], None] | None = None) -> tuple[Answer, Trace]:
+        emit = onEvent or (lambda ev: None)
+
+        def step(kind: str, text: str, **extra):
+            emit({"type": "step", "kind": kind, "text": text, **extra})
+
+        llm, maxTokens = self.llm, None
+        if llmId:
+            from ..models.registry import getLlmChoice
+
+            llm, opt = getLlmChoice(llmId, self.s)
+            maxTokens = opt.get("maxTokens")
+        self.lastLlm = llm.name
+        r = self.s.get("retrieval")
+        trace = Trace(traceId=uuid.uuid4().hex[:12], question=question, startedAt=dt.datetime.now(),
+                      profile=self.s.profile, models={"llm": llm.name, "embedder": self.embedder.name,
+                                                      "reranker": self.reranker.name})
+
+        def stage(name, t0, **info):
+            trace.stages.append(StageTiming(name=name, ms=round((time.perf_counter() - t0) * 1000, 1), info=info))
+
+        http = getattr(llm, "http", None)
+        if http is not None and hasattr(http, "isLoaded") and not http.isLoaded(llm.model):
+            t0 = time.perf_counter()
+            emit({"type": "load", "phase": "start", "text": f"Đang nạp mô hình trả lời {llm.model} vào bộ nhớ"})
+            http.load(llm.model)
+            stage("loadLlm", t0, model=llm.model)
+            emit({"type": "load", "phase": "done", "ms": trace.stages[-1].ms})
+
+        t0 = time.perf_counter()
+        q = analyze(question)
+        self.lastQuery = q
+        self.lastRaw, self.lastAttempts = None, 0
+        stage("analyze", t0, entities=q.entityKeys, periods=[p.label for p in q.periods])
+        hints = [k.split(":", 1)[-1] for k in q.entityKeys] + [p.label for p in q.periods]
+        step("analyze", "Phân tích câu hỏi",
+             detail=("Nhận ra: " + ", ".join(hints)) if hints else "Không có mã định danh hay mốc thời gian: tìm theo nội dung")
+
+        t0 = time.perf_counter()
+        st: dict = {}
+        cands = hybridSearch(q, self.embedder, self.vs, denseK=r["denseTopK"], sparseK=r["sparseTopK"],
+                              rrfK=r["rrfK"], stats=st)
+        stage("retrieve", t0, n=len(cands), **st)
+        parts = [f"Ngữ nghĩa {st.get('dense', 0)}", f"Từ khoá {st.get('sparse', 0)}"]
+        if q.entityKeys:
+            parts.append(f"Theo mã định danh {st.get('entity', 0)}")
+        if q.periods and st.get("periodMatch"):
+            parts.append(f"{st['periodMatch']} đoạn đúng mốc thời gian")
+        step("search", f"Tìm thấy {len(cands)} đoạn ứng viên", detail=" · ".join(parts) + " · gộp bằng RRF")
+
+        t0 = time.perf_counter()
+        chunkMap = self.store.getChunks([c.chunkId for c in cands[: r["rerankCandidates"]]])
+        top = rerank(q.text, cands, chunkMap, self.reranker, r["rerankCandidates"], r["finalTopK"])
+        stage("rerank", t0, top=[round(c.rerank or 0, 3) for c in top])
+        step("rerank", f"Xếp hạng lại {min(len(cands), r['rerankCandidates'])} đoạn, giữ {len(top)} đoạn phù hợp nhất",
+             detail=(f"Điểm cao nhất {_vn(top[0].rerank or 0)}, thấp nhất {_vn(top[-1].rerank or 0)}") if top else None)
+        self.lastCandidates = top
+        trace.retrieved = [RetrievedItem(chunkId=c.chunkId, elementIds=c.elementIds, rank=i + 1,
+                                         scoreDense=c.scoreDense, scoreSparse=c.scoreSparse, scoreRrf=c.rrf,
+                                         scoreRerank=c.rerank) for i, c in enumerate(top)]
+
+        if not passesGate(top, r.get("rerankThreshold")):
+            step("refuse", "Không đủ căn cứ trong tài liệu để trả lời")
+            ans = Answer(status=AnswerStatus.REFUSED, answer=Answer.REFUSAL_TEXT, traceId=trace.traceId,
+                         warnings=["Điểm truy hồi dưới ngưỡng: từ chối trước khi gọi LLM."])
+            self.lastSources = []
+            return self._finish(ans, trace)
+
+        thr = r.get("rerankThreshold")
+        step("gate", "Đủ căn cứ để trả lời",
+             detail=(f"Điểm cao nhất {_vn(top[0].rerank or 0)} ≥ ngưỡng {_vn(thr)}" if thr is not None
+                     else f"{len(top)} đoạn liên quan tới câu hỏi"))
+
+        t0 = time.perf_counter()
+        elIds = list({e for c in top for e in c.elementIds})
+        elements = self.store.getElements(elIds)
+        sources = buildSources(top, chunkMap, elements)
+        self.lastSources = sources
+        smap = {s.sid: s for s in sources}
+        context = renderContext(sources)
+        stage("context", t0, n_sources=len(sources), chars=len(context))
+        sids = f"{sources[0].sid}–{sources[-1].sid}" if len(sources) > 1 else (sources[0].sid if sources else "")
+        step("read", f"Đọc {len(sources)} nguồn ({sids})", items=list(dict.fromkeys(x.fileName for x in sources)),
+             detail=f"{len(context):,} ký tự ngữ cảnh gửi cho mô hình".replace(",", "."))
+
+        feedback, raw, checks = None, None, []
+        lastValid = None
+        for attempt in range(1 + self.s.get("generation.retries", 1)):
+            t0 = time.perf_counter()
+            if attempt:
+                step("retry", f"Soạn lại câu trả lời (lần {attempt + 1})",
+                     detail=(feedback or "").replace("\n", " ").strip("- ")[:240] or None)
+            live = {"think": None, "write": None}
+            tracker = DraftTracker()
+
+            def onThink(t, live=live):
+                if live["think"] is None:
+                    live["think"] = time.perf_counter()
+                    step("think", "Mô hình suy nghĩ" if not attempt else "Mô hình suy nghĩ lại")
+                emit({"type": "think", "text": t})
+
+            def onContent(piece, live=live, tracker=tracker, t0=t0):
+                if live["write"] is None and piece.strip():
+                    live["write"] = time.perf_counter()
+                    thought = (live["write"] - live["think"]) * 1000 if live["think"] else None
+                    step("generate", "Viết câu trả lời" if not attempt else f"Viết lại câu trả lời (lần {attempt + 1})",
+                         detail=f"Sau {_secs(thought)} suy nghĩ" if thought else None)
+                for ev in tracker.feed(piece):
+                    emit(ev)
+
+            raw, _ = generate(llm, q.text, context, feedback, maxTokens=maxTokens,
+                              onThinking=onThink if onEvent else None, onContent=onContent if onEvent else None)
+            self.lastRaw, self.lastAttempts = raw, attempt + 1
+            stage("generate", t0, attempt=attempt + 1)
+            if not raw.get("_error") and not isRefusal(raw):
+                cites, nums = raw.get("citations", []), [n for n in raw.get("numbers", []) if isinstance(n, dict)]
+                nSrc = len({c.get("sourceId") for c in cites})
+                summary = f"Bản nháp: {_countPoints(raw.get('answer', ''))} ý, {len(cites)} trích dẫn từ {nSrc} nguồn"
+                if nums:
+                    summary += f", {len(nums)} phép tính"
+                wrote = (time.perf_counter() - live["write"]) * 1000 if live["write"] else None
+                step("compose", summary, detail=f"Viết trong {_secs(wrote)}" if wrote else None)
+            if raw.get("_error"):
+                if lastValid:
+                    step("verify", "Lần sinh lại không hợp lệ, giữ câu trả lời trước", detail=raw["_error"])
+                    raw, checks = lastValid
+                    self.lastRaw = raw
+                    break
+                checks = [CheckResult(level="L1", passed=False, detail=raw["_error"])]
+                step("verify", "Đầu ra của mô hình không hợp lệ", detail=raw["_error"])
+                feedback = (f"- {raw['_error']} Viết \"answer\" ngắn gọn hơn, ít trích dẫn hơn và bảo đảm JSON "
+                            "đóng ngoặc đầy đủ.")
+                continue
+            if isRefusal(raw):
+                checks = []
+                break
+            t0 = time.perf_counter()
+            checks = runChecks(raw, smap, q.text)
+            lastValid = (raw, checks)
+            stage("verify", t0, passed=[c.level for c in checks if c.passed], failed=[c.level for c in checks if not c.passed])
+            nOk = sum(c.passed for c in checks)
+            step("verify", f"Kiểm chứng: {nOk}/{len(checks)} đạt",
+                 checks=checkLines(checks, [c.get("sourceId", "") for c in raw.get("citations", [])],
+                                    [n for n in raw.get("numbers", []) if isinstance(n, dict)]))
+            if all(c.passed for c in checks):
+                break
+            feedback = "\n".join(f"- {c.level}: {c.detail}" for c in checks if not c.passed)
+
+        if raw.get("_error"):
+            ans = Answer(status=AnswerStatus.REFUSED, traceId=trace.traceId,
+                         answer="Mô hình chưa tạo được câu trả lời hợp lệ (đầu ra bị cắt ngang hoặc sai định dạng). "
+                                "Hãy thử hỏi ngắn gọn hơn hoặc đổi mô hình.",
+                         warnings=[raw["_error"]])
+        elif isRefusal(raw):
+            ans = Answer(status=AnswerStatus.REFUSED, answer=Answer.REFUSAL_TEXT, traceId=trace.traceId)
+        else:
+            failed = [c for c in checks if not c.passed]
+            l1Failed = any(c.level == "L1" for c in failed)
+            numbers = []
+            for n in raw.get("numbers", []):
+                try:
+                    numbers.append(Computation(value=float(n["value"]), formula=str(n.get("formula", "")),
+                                               operands=n.get("operands", [])))
+                except (TypeError, ValueError, KeyError):
+                    continue
+            ans = Answer(
+                status=AnswerStatus.PARTIAL if failed else AnswerStatus.ANSWERED,
+                answer=raw.get("answer", ""), citations=attach(raw.get("citations", []), smap), numbers=numbers,
+                checks=checks, traceId=trace.traceId,
+                warnings=([f"{c.level}: {c.detail}" for c in failed] +
+                          (["Không có trích dẫn hợp lệ: không kiểm chứng được câu trả lời."] if l1Failed else []) +
+                          (["Có giá trị ước lượng từ biểu đồ."]
+                           if any(s.isEstimate for s in sources
+                                  if s.sid in {c.get("sourceId") for c in raw.get("citations", [])}) else [])),
+            )
+            if ans.citations:
+                files = list(dict.fromkeys(c.fileName for c in ans.citations))
+                step("cite", f"Gắn {len(ans.citations)} trích dẫn vào đúng vị trí trong {len(files)} tài liệu gốc",
+                     items=files)
+        return self._finish(ans, trace)
+
+    def _finish(self, ans: Answer, trace: Trace) -> tuple[Answer, Trace]:
+        trace.answer = ans
+        d = self.s.path("paths.tracesDir")
+        d.mkdir(parents=True, exist_ok=True)
+        (d / f"{trace.traceId}.json").write_text(json.dumps(trace.toJsonDict(), ensure_ascii=False, indent=1),
+                                                  encoding="utf-8")
+        return ans, trace
+
+

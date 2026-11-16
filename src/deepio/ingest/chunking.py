@@ -1,0 +1,126 @@
+from __future__ import annotations
+
+from ..schema import Chart, Chunk, ChunkPayload, Document, Entities, Figure, Heading, Table
+from .enrich.entities import entityKeys, extractEntities
+from .tables.build import cellLine, toMarkdown
+
+MAX_CHARS = 900
+ROWS_PER_CHUNK = 20
+
+
+def _prefix(doc: Document, headingPath: list[str], periods: str) -> str:
+    parts = [f"Tài liệu: {doc.title or doc.fileName} ({doc.fileName})"]
+    if headingPath:
+        parts.append("Mục: " + " > ".join(headingPath))
+    if periods:
+        parts.append("Kỳ: " + periods)
+    return " | ".join(parts)
+
+
+def _mergeEntities(items: list[Entities]) -> Entities:
+    out = Entities()
+    for e in items:
+        for f in type(e).model_fields:
+            cur = getattr(out, f)
+            for v in getattr(e, f):
+                if v not in cur:
+                    cur.append(v)
+    return out
+
+
+def _payload(doc: Document, el, ents: Entities, docPeriods, **extra) -> ChunkPayload:
+    periods = ents.periods or docPeriods
+    return ChunkPayload(
+        docId=doc.docId, fileName=doc.fileName, docType=doc.docType, elementType=el.elementType,
+        headingPath=el.headingPath, pageStart=el.provenance.pageStart, pageEnd=el.provenance.pageEnd,
+        periodStart=min(p.start for p in periods).isoformat() if periods else None,
+        periodEnd=max(p.end for p in periods).isoformat() if periods else None,
+        entityKeys=entityKeys(ents), **extra,
+    )
+
+
+def chunkDocument(doc: Document) -> list[Chunk]:
+    docEnts = extractEntities(f"{doc.title or ''} {doc.fileName.replace('_', ' ')}")
+    docPeriods = docEnts.periods
+    periodLabel = ", ".join(p.label for p in docPeriods)
+    chunks: list[Chunk] = []
+    counter = [0]
+
+    def newId() -> str:
+        counter[0] += 1
+        return f"{doc.docId}_c{counter[0]}"
+
+    buf: list = []
+
+    def flushText():
+        nonlocal buf
+        if not buf:
+            return
+        el0 = buf[0]
+        body = "\n".join(("- " if e.elementType.value == "listItem" else "") + e.text for e in buf)
+        head = " > ".join(el0.headingPath)
+        display = (f"{head}\n{body}" if head else body)
+        ents = _mergeEntities([e.entities for e in buf])
+        payload = _payload(doc, el0, ents, docPeriods)
+        payload.pageEnd = max((e.provenance.pageEnd or 0) for e in buf) or payload.pageEnd
+        chunks.append(Chunk(chunkId=newId(), elementIds=[e.elementId for e in buf],
+                            embedText=_prefix(doc, el0.headingPath, periodLabel) + "\n" + body,
+                            displayText=display, payload=payload, entities=ents))
+        buf = []
+
+    for el in doc.elements:
+        if isinstance(el, Heading):
+            flushText()
+            continue
+        if isinstance(el, (Table, Chart, Figure)):
+            flushText()
+        if isinstance(el, Table):
+            chunks.extend(_tableChunks(doc, el, newId, periodLabel, docPeriods))
+            continue
+        if isinstance(el, Chart):
+            ents = el.entities
+            body = (el.summaryText or "") + "\n" + el.text
+            chunks.append(Chunk(chunkId=newId(), elementIds=[el.elementId],
+                                embedText=_prefix(doc, el.headingPath, periodLabel) + "\n" + body,
+                                displayText=el.text, payload=_payload(doc, el, ents, docPeriods), entities=ents))
+            continue
+        if isinstance(el, Figure):
+            if el.caption:
+                chunks.append(Chunk(chunkId=newId(), elementIds=[el.elementId],
+                                    embedText=_prefix(doc, el.headingPath, periodLabel) + "\n" + el.caption,
+                                    displayText=el.caption, payload=_payload(doc, el, el.entities, docPeriods)))
+            continue
+        if buf and (buf[0].parentId != el.parentId or sum(len(e.text) for e in buf) + len(el.text) > MAX_CHARS):
+            flushText()
+        buf.append(el)
+    flushText()
+    return chunks
+
+
+def _tableChunks(doc: Document, t: Table, newId, periodLabel: str, docPeriods) -> list[Chunk]:
+    dataRows = sorted({c.row for c in t.cells if not c.isHeader})
+    groups = [dataRows[i : i + ROWS_PER_CHUNK] for i in range(0, len(dataRows), ROWS_PER_CHUNK)] or [[]]
+    headerCells = [c for c in t.cells if c.isHeader]
+    out = []
+    for gi, rows in enumerate(groups):
+        rowset = set(rows)
+        cells = headerCells + [c for c in t.cells if c.row in rowset]
+        remap = {r: i for i, r in enumerate(sorted({c.row for c in cells}))}
+        mdCells = [c.model_copy(update={"row": remap[c.row], "rowSpan": min(c.rowSpan, len(remap) - remap[c.row])})
+                    for c in cells]
+        md = toMarkdown(mdCells, len(remap), t.nCols)
+        part = f" (phần {gi + 1}/{len(groups)})" if len(groups) > 1 else ""
+        cap = (t.caption or "Bảng") + part
+        lines = "\n".join(cellLine(c) for c in cells if not c.isHeader and c.text and not (c.col < len(c.rowPath) and c.text in c.rowPath))
+        cols = " | ".join(dict.fromkeys(" / ".join(c.colPath) for c in t.cells if not c.isHeader and c.colPath))
+        embed = (f"{_prefix(doc, t.headingPath, periodLabel)}\n{cap}\nCột: {cols}\n"
+                 f"{t.summaryText or ''}\n{lines}")
+        ents = extractEntities(md + " " + cap)
+        payload = _payload(doc, t, ents, docPeriods, rowStart=rows[0] if rows else None,
+                           rowEnd=rows[-1] if rows else None)
+        pages = sorted({c.page for c in cells if c.page and not c.isHeader})
+        if pages:
+            payload.pageStart, payload.pageEnd = pages[0], pages[-1]
+        out.append(Chunk(chunkId=newId(), elementIds=[t.elementId], embedText=embed,
+                         displayText=f"{cap}\n{md}", payload=payload, entities=ents))
+    return out

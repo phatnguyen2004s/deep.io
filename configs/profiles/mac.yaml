@@ -1,0 +1,39 @@
+profile: mac
+ollama:
+  baseUrl: http://localhost:11434
+  keepAlive: 10m
+  numCtx: 16384
+models:
+  llm:
+    provider: ollama
+    model: qwen3.5:9b
+    think: false
+  llmChoices:
+    default: qwen3.5
+    options:
+    - id: deepseek-r1
+      label: DeepSeek R1
+      model: deepseek-r1:8b
+      think: null
+      maxTokens: 8192
+    - id: qwen3.5
+      label: Qwen 3.5
+      model: qwen3.5:9b
+      think: false
+      maxTokens: 8192
+  vlm:
+    provider: ollama
+    model: qwen3.5:9b
+    think: false
+    offlineOnly: true
+  embedder:
+    provider: flag
+    model: BAAI/bge-m3
+    device: mps
+  reranker:
+    provider: flag
+    model: BAAI/bge-reranker-v2-m3
+    device: mps
+qdrant:
+  mode: local
+  path: data/qdrant

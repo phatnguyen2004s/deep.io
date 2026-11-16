@@ -1,0 +1,27 @@
+paths:
+  dataDir: data
+  rawDir: data/raw
+  parsedDir: data/parsed
+  assetsDir: data/assets
+  cacheDir: data/cache
+  tracesDir: data/traces
+  dbPath: data/db/deepio.sqlite
+  promptsDir: configs/prompts
+ingest:
+  useVlm: true
+  renderDocx: true
+  llmTableSummary: false
+retrieval:
+  denseTopK: 50
+  sparseTopK: 50
+  rrfK: 60
+  rerankCandidates: 30
+  finalTopK: 8
+  rerankThreshold: null
+generation:
+  temperature: 0.0
+  maxTokens: 1024
+  retries: 1
+  answerPrompt: answer.v1.j2
+qdrant:
+  collection: deepioChunks

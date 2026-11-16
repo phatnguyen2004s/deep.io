@@ -1,0 +1,594 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>deep.io · Kiến trúc hệ thống</title>
+<link rel="icon" href="../src/deepio/web/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&display=swap">
+<style>
+:root {
+  color-scheme: light;
+  --bg: #FFFFFF;
+  --ink: #1E1D1D;
+  --red: #C83538;
+  --redSoft: rgba(200, 53, 56, .1);
+  --redGlow: rgba(200, 53, 56, .28);
+  --grey: #5D5C5C;
+  --soft: #8E8E8E;
+  --line: #E6E6E6;
+  --tint: #F6F6F6;
+  --tint2: #EDEDED;
+  --green: #23663F;
+  --font: "Gowun Batang", "Noto Serif", Georgia, "Times New Roman", serif;
+  --mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+  --radius: 14px;
+  --ease: cubic-bezier(.3, .7, .2, 1);
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 400 15.5px/1.6 var(--font); -webkit-font-smoothing: antialiased; font-synthesis: none; }
+main { max-width: 1240px; margin: 0 auto; padding: 36px 16px 72px; }
+code { font: 500 12.5px/1.4 var(--mono); }
+
+.hero { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 24px; align-items: end; }
+.mark { height: 52px; width: auto; display: block; margin-bottom: 18px; }
+.mark .ink { fill: none; stroke: var(--ink); stroke-width: 20; stroke-linecap: round; stroke-linejoin: round; }
+.mark .red { fill: var(--red); }
+.mark .face { fill: #FFFFFF; }
+.mark .rim { fill: none; stroke: var(--ink); stroke-width: 2; }
+.mark .idot { fill: var(--ink); }
+h1 { margin: 0; font-size: clamp(28px, 4vw, 40px); line-height: 1.15; font-weight: 700; letter-spacing: -.02em; }
+.sub { margin: 10px 0 0; max-width: 680px; color: var(--grey); font-size: 16.5px; }
+.pills { display: flex; flex-wrap: wrap; gap: 8px; justify-content: flex-end; }
+.pill { font-size: 13px; font-weight: 500; padding: 5px 12px; border-radius: 999px; background: var(--tint); color: var(--grey); white-space: nowrap; }
+.pill b { color: var(--ink); font-weight: 600; }
+.stats { margin-top: 28px; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
+.stat { border: 1px solid var(--line); border-radius: var(--radius); padding: 14px 16px; }
+.stat b { display: block; font-size: 26px; line-height: 1.1; font-weight: 700; letter-spacing: -.02em; }
+.stat span { font-size: 13.5px; color: var(--grey); }
+
+section { margin-top: 56px; }
+.secHead { display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: 12px 24px; margin-bottom: 18px; }
+h2 { margin: 0; font-size: 22px; font-weight: 700; letter-spacing: -.01em; }
+.secHead p { margin: 4px 0 0; color: var(--grey); max-width: 640px; }
+
+.diagram { border: 1px solid var(--line); border-radius: 18px; overflow: hidden; box-shadow: 0 1px 2px rgba(30, 29, 29, .04), 0 12px 32px -18px rgba(30, 29, 29, .18); }
+.toolbar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 16px; padding: 12px 14px; border-bottom: 1px solid var(--line); background: #FFFFFF; }
+.seg { display: inline-flex; padding: 3px; gap: 2px; border-radius: 11px; background: var(--tint); }
+.seg button { border: 0; background: transparent; font: 600 13.5px/1 var(--font); color: var(--grey); padding: 9px 14px; border-radius: 8px; cursor: pointer; transition: background-color .2s, color .2s, box-shadow .2s; }
+.seg button:hover { color: var(--ink); }
+.seg button[aria-pressed="true"] { background: #FFFFFF; color: var(--ink); box-shadow: 0 1px 3px rgba(30, 29, 29, .14); }
+.player { display: inline-flex; align-items: center; gap: 6px; }
+.ic { width: 36px; height: 36px; border-radius: 10px; border: 1px solid var(--line); background: #FFFFFF; color: var(--ink); display: grid; place-items: center; cursor: pointer; transition: background-color .2s, border-color .2s; }
+.ic:hover { background: var(--tint); }
+.ic:disabled { opacity: .35; cursor: default; }
+.ic svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.ic.play { background: var(--ink); border-color: var(--ink); color: #FFFFFF; }
+.ic.play:hover { background: var(--red); border-color: var(--red); }
+.ic.play svg { fill: currentColor; stroke: none; }
+.canvas { overflow-x: auto; background: #FFFFFF; }
+.canvas svg { display: block; width: 100%; min-width: 980px; height: auto; }
+.swipe { display: none; margin: 0; padding: 8px 14px 0; font-size: 12.5px; color: var(--soft); }
+
+.lane rect { fill: var(--tint); }
+.lane text { font: 600 12.5px var(--font); fill: var(--grey); letter-spacing: .02em; }
+.lane .tag { font-weight: 500; fill: var(--soft); }
+
+.edge { fill: none; stroke: #D4D4D4; stroke-width: 1.6; transition: stroke .35s, opacity .35s; }
+.edge.on { stroke: var(--ink); stroke-dasharray: 5 6; animation: flow 1s linear infinite; }
+.edge.on.q { stroke: var(--red); }
+.edge.retry { stroke-dasharray: 3 5; }
+.edge.retry.on { stroke: var(--green); }
+.edge.dim { opacity: .25; }
+.edgeLabel { font: 600 11px var(--font); fill: var(--green); opacity: 0; transition: opacity .35s; }
+.edgeLabel.on { opacity: 1; }
+@keyframes flow { to { stroke-dashoffset: -22; } }
+.rel { fill: none; stroke: var(--red); stroke-width: 1.4; stroke-dasharray: 2 5; opacity: 0; animation: flow 1.2s linear infinite, relIn .4s ease forwards; }
+@keyframes relIn { to { opacity: .55; } }
+
+.node { cursor: pointer; transition: opacity .35s; outline: none; }
+.node .box { fill: #FFFFFF; stroke: var(--line); stroke-width: 1.4; transition: stroke .3s, fill .3s; }
+.node .bar { transition: fill .3s; }
+.node.k-ingest .bar { fill: var(--ink); }
+.node.k-query .bar { fill: var(--red); }
+.node.k-store .box { stroke: #BDBDBD; stroke-dasharray: 4 4; }
+.node.k-store .bar, .node.k-model .bar { fill: none; }
+.node.k-model .box { fill: var(--tint2); stroke: var(--tint2); }
+.node .title { font: 600 14px var(--font); fill: var(--ink); }
+.node.k-model .title { font-size: 13px; }
+.node .subT { font: 500 10.5px var(--mono); fill: var(--soft); }
+.node.k-model .subT { font-size: 9.5px; }
+.node .halo { fill: none; stroke: var(--red); stroke-width: 2; opacity: 0; transition: opacity .3s; }
+.node .badge circle { fill: var(--ink); transition: fill .3s; }
+.node .badge text { font: 700 10.5px var(--font); fill: #FFFFFF; text-anchor: middle; dominant-baseline: central; }
+.node .badge { opacity: 0; transition: opacity .3s; }
+.node.inFlow .badge { opacity: 1; }
+.node.dim { opacity: .28; }
+.node:hover .box, .node:focus-visible .box { stroke: var(--ink); }
+.node.related .box { stroke: var(--red); stroke-dasharray: none; fill: #FFF8F8; }
+.node.active .box { stroke: var(--red); stroke-width: 2; fill: #FFF6F6; }
+.node.active .halo { opacity: 1; animation: halo 1.6s ease-out infinite; transform-box: fill-box; transform-origin: center; }
+.node.active .badge circle { fill: var(--red); }
+@keyframes halo { 0% { opacity: .9; transform: scale(1); } 100% { opacity: 0; transform: scale(1.12, 1.35); } }
+.packet { fill: var(--red); filter: drop-shadow(0 0 6px var(--redGlow)); opacity: 0; }
+.packet.ingest { fill: var(--ink); filter: drop-shadow(0 0 5px rgba(30, 29, 29, .3)); }
+
+.detail { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 0; border-top: 1px solid var(--line); }
+.dMain { padding: 20px 22px; min-height: 196px; }
+.dMain.swap { animation: rise .35s var(--ease) both; }
+@keyframes rise { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+.kicker { font-size: 12.5px; font-weight: 600; color: var(--red); letter-spacing: .02em; }
+.dMain h3 { margin: 4px 0 8px; font-size: 20px; font-weight: 700; letter-spacing: -.01em; }
+.dMain p { margin: 0; color: var(--grey); }
+.chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 12px; }
+.chip { font: 500 12px/1 var(--mono); padding: 6px 9px; border-radius: 7px; background: var(--tint); color: var(--ink); }
+.uses { margin-top: 10px; font-size: 13.5px; color: var(--grey); }
+.uses b { color: var(--red); font-weight: 600; }
+.steps { padding: 16px 18px; border-left: 1px solid var(--line); background: #FCFCFC; }
+.steps p { margin: 0 0 10px; font-size: 12.5px; font-weight: 600; color: var(--soft); letter-spacing: .02em; }
+.steps ol { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 4px 10px; }
+.steps li button { width: 100%; display: flex; align-items: center; gap: 8px; border: 0; background: transparent; font: 500 13.5px/1.3 var(--font); color: var(--grey); padding: 6px 8px; border-radius: 8px; cursor: pointer; text-align: left; transition: background-color .2s, color .2s; }
+.steps li button span { flex: none; width: 20px; height: 20px; border-radius: 50%; display: grid; place-items: center; font-size: 11px; font-weight: 700; background: var(--tint2); color: var(--grey); transition: background-color .2s, color .2s; }
+.steps li button:hover { background: var(--tint); color: var(--ink); }
+.steps li button.done span { background: var(--ink); color: #FFFFFF; }
+.steps li button.cur { background: var(--redSoft); color: var(--ink); font-weight: 600; }
+.steps li button.cur span { background: var(--red); color: #FFFFFF; }
+.progress { height: 3px; background: var(--tint2); border-radius: 3px; margin-top: 14px; overflow: hidden; }
+.progress i { display: block; height: 100%; width: 0; background: var(--red); border-radius: 3px; transition: width .5s var(--ease); }
+
+.layers { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 12px; }
+.layer { border: 1px solid var(--line); border-radius: var(--radius); padding: 18px 16px 16px; position: relative; overflow: hidden; transition: transform .3s var(--ease), box-shadow .3s, opacity .6s var(--ease); }
+.layer:hover { transform: translateY(-3px); box-shadow: 0 14px 28px -18px rgba(30, 29, 29, .35); }
+.layer::before { content: ""; position: absolute; inset: 0 0 auto; height: 3px; background: var(--c, var(--ink)); }
+.layer .num { font-size: 12.5px; font-weight: 700; color: var(--c, var(--ink)); }
+.layer h3 { margin: 6px 0 6px; font-size: 16.5px; font-weight: 700; }
+.layer p { margin: 0 0 10px; font-size: 14px; color: var(--grey); }
+.layer ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 4px; }
+.layer li code { color: var(--ink); font-size: 11.5px; }
+
+.profiles { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+.profile { border: 1px solid var(--line); border-radius: var(--radius); padding: 18px; }
+.profile h3 { margin: 0 0 12px; font-size: 16.5px; display: flex; align-items: center; gap: 10px; }
+.profile h3 code { font-size: 12px; padding: 3px 8px; border-radius: 6px; background: var(--tint); }
+.profile dl { margin: 0; display: grid; grid-template-columns: max-content minmax(0, 1fr); gap: 6px 18px; font-size: 14px; }
+.profile dt { color: var(--soft); }
+.profile dd { margin: 0; }
+
+.tableWrap { overflow-x: auto; border: 1px solid var(--line); border-radius: var(--radius); }
+table { width: 100%; border-collapse: collapse; font-size: 14.5px; }
+th { text-align: left; padding: 11px 16px; background: var(--tint); font-size: 13px; font-weight: 600; color: var(--grey); }
+td { padding: 11px 16px; border-top: 1px solid var(--line); vertical-align: top; }
+td:first-child { white-space: nowrap; }
+td:first-child code { color: var(--red); }
+tbody tr { transition: background-color .2s; }
+tbody tr:hover { background: #FCFCFC; }
+
+.rule { border-radius: var(--radius); padding: 20px 22px; background: var(--redSoft); display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 16px; }
+.rule .icon { width: 40px; height: 40px; border-radius: 12px; background: var(--red); display: grid; place-items: center; }
+.rule .icon svg { width: 20px; height: 20px; fill: none; stroke: #FFFFFF; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.rule h3 { margin: 0 0 6px; font-size: 16.5px; }
+.rule p { margin: 0; }
+.rule ol { margin: 8px 0 8px; padding-left: 20px; }
+
+.reveal { opacity: 0; transform: translateY(14px); transition: opacity .6s var(--ease), transform .6s var(--ease); }
+.reveal.shown { opacity: 1; transform: none; }
+footer { margin-top: 56px; padding-top: 18px; border-top: 1px solid var(--line); font-size: 13.5px; color: var(--soft); }
+
+@media (max-width: 1080px) { .layers { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 860px) {
+  .hero { grid-template-columns: minmax(0, 1fr); }
+  .pills { justify-content: flex-start; }
+  .stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .detail { grid-template-columns: minmax(0, 1fr); }
+  .steps { border-left: 0; border-top: 1px solid var(--line); }
+  .profiles { grid-template-columns: minmax(0, 1fr); }
+  .swipe { display: block; }
+}
+@media (max-width: 560px) {
+  .layers { grid-template-columns: minmax(0, 1fr); }
+  .steps ol { grid-template-columns: minmax(0, 1fr); }
+  .seg button { padding: 9px 10px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .edge.on, .rel, .node.active .halo { animation: none; }
+  .rel { opacity: .55; }
+  .reveal { opacity: 1; transform: none; transition: none; }
+  .layer, .dMain.swap { transition: none; animation: none; }
+}
+</style>
+</head>
+<body>
+<main>
+  <header class="hero">
+    <div>
+      <svg class="mark" viewBox="0 80 830 370" role="img" aria-label="deep.io">
+        <g class="ink"><circle cx="70" cy="250" r="50"/><line x1="120" y1="100" x2="120" y2="300"/><path d="M166 250 H266"/><path d="M266 250 A50 50 0 1 0 254.3 282.1"/><path d="M312 250 H412"/><path d="M412 250 A50 50 0 1 0 400.3 282.1"/><circle cx="508" cy="250" r="50"/><line x1="458" y1="200" x2="458" y2="430"/><line x1="663" y1="200" x2="663" y2="300"/></g>
+        <circle class="red" cx="610" cy="293" r="17"/><circle class="idot" cx="663" cy="150" r="14"/>
+        <circle class="face" cx="759" cy="250" r="60"/><path class="red" id="sphereRed" d="M 759 190 A 60 60 0 0 1 759 310 A 0.00 60 0 0 1 759 190 Z"/><circle class="rim" cx="759" cy="250" r="59"/>
+      </svg>
+      <h1>Kiến trúc hệ thống</h1>
+      <p class="sub">Kho tri thức hỏi đáp trên tài liệu PDF, DOCX, TXT. Mọi câu trả lời đều kèm trích dẫn tới đúng trang, vùng hoặc ô bảng trong tài liệu gốc.</p>
+    </div>
+    <div class="pills">
+      <span class="pill">Phiên bản kiến trúc <b>0.1.2</b></span>
+      <span class="pill">Cập nhật <b>16/11/2026</b></span>
+      <span class="pill">Gói <b>src/deepio</b></span>
+    </div>
+  </header>
+
+  <div class="stats">
+    <div class="stat reveal"><b>5</b><span>lớp hệ thống</span></div>
+    <div class="stat reveal"><b>2</b><span>luồng chính: nạp và hỏi đáp</span></div>
+    <div class="stat reveal"><b>4</b><span>mức kiểm chứng L1–L4</span></div>
+    <div class="stat reveal"><b>100%</b><span>mô hình chạy cục bộ</span></div>
+  </div>
+
+  <section aria-labelledby="flowTitle">
+    <div class="secHead">
+      <div><h2 id="flowTitle">Sơ đồ luồng</h2><p>Chọn một luồng để xem dữ liệu đi qua từng khối. Bấm vào khối bất kỳ để xem module và vai trò của nó.</p></div>
+    </div>
+    <div class="diagram">
+      <div class="toolbar">
+        <div class="seg" role="group" aria-label="Chế độ xem">
+          <button type="button" data-mode="query" aria-pressed="true">Hỏi đáp</button>
+          <button type="button" data-mode="ingest" aria-pressed="false">Nạp tài liệu</button>
+          <button type="button" data-mode="all" aria-pressed="false">Toàn cảnh</button>
+        </div>
+        <div class="player">
+          <button type="button" class="ic" id="prev" aria-label="Bước trước"><svg viewBox="0 0 16 16"><path d="M10 3L5 8l5 5"/></svg></button>
+          <button type="button" class="ic play" id="play" aria-label="Tạm dừng"><svg viewBox="0 0 16 16" id="playIcon"><rect x="4" y="3" width="3" height="10" rx="1"/><rect x="9" y="3" width="3" height="10" rx="1"/></svg></button>
+          <button type="button" class="ic" id="next" aria-label="Bước sau"><svg viewBox="0 0 16 16"><path d="M6 3l5 5-5 5"/></svg></button>
+        </div>
+      </div>
+      <p class="swipe">Vuốt ngang để xem toàn bộ sơ đồ.</p>
+      <div class="canvas"><svg id="map" viewBox="0 0 1200 700" role="img" aria-label="Sơ đồ kiến trúc deep.io"></svg></div>
+      <div class="detail">
+        <div class="dMain" id="dMain" aria-live="polite"></div>
+        <div class="steps"><p id="stepsTitle">Các bước</p><ol id="steps"></ol><div class="progress"><i id="bar"></i></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="layersTitle">
+    <div class="secHead"><div><h2 id="layersTitle">Năm lớp của hệ thống</h2><p>Mọi lớp dùng chung mô hình dữ liệu ở <code>schema/</code>: Document, Element, Cell, Chart, Chunk, Answer, Trace.</p></div></div>
+    <div class="layers">
+      <article class="layer reveal" style="--c: var(--ink)"><span class="num">01</span><h3>Nạp tài liệu</h3><p>Chạy offline: đọc, làm giàu, trích bảng và biểu đồ, chia đoạn, tạo vector.</p><ul><li><code>ingest/pipeline.py</code></li><li><code>ingest/parsers/</code></li><li><code>ingest/tables/ · charts/</code></li></ul></article>
+      <article class="layer reveal" style="--c: #8E8E8E"><span class="num">02</span><h3>Lưu trữ</h3><p>SQLite là nguồn sự thật; Qdrant giữ vector; ảnh trang, cache và trace nằm trong <code>data/</code>. <code>/deleteDocument</code> xoá sạch mọi thứ của một tài liệu.</p><ul><li><code>store/db.py</code></li><li><code>store/vector/qdrantStore.py</code></li><li><code>store/purge.py</code></li></ul></article>
+      <article class="layer reveal" style="--c: var(--red)"><span class="num">03</span><h3>Hỏi đáp</h3><p>Chạy online: truy hồi hybrid, xếp hạng lại, sinh có cấu trúc, kiểm chứng rồi gắn trích dẫn.</p><ul><li><code>query/orchestrator.py</code></li><li><code>query/retrieve/</code></li><li><code>query/verify/checks.py</code></li></ul></article>
+      <article class="layer reveal" style="--c: #5D5C5C"><span class="num">04</span><h3>Lớp mô hình</h3><p>Giao diện chung cho LLM, VLM, Embedder, Reranker; đổi mô hình bằng cấu hình.</p><ul><li><code>models/base.py</code></li><li><code>models/registry.py</code></li><li><code>configs/profiles/</code></li></ul></article>
+      <article class="layer reveal" style="--c: var(--red)"><span class="num">05</span><h3>Giao diện và API</h3><p>FastAPI stream NDJSON; giao diện web hiện suy luận, câu trả lời và khung dẫn chứng.</p><ul><li><code>api/app.py · view.py</code></li><li><code>web/app.js</code></li><li><code>cli.py</code></li></ul></article>
+    </div>
+  </section>
+
+  <section aria-labelledby="profTitle">
+    <div class="secHead"><div><h2 id="profTitle">Hai cấu hình chạy</h2><p>Chọn bằng <code>DEEPIO_PROFILE</code>; ghi đè từng khoá bằng <code>DEEPIO__khoá__khoáCon</code>.</p></div></div>
+    <div class="profiles">
+      <div class="profile reveal"><h3>MacBook Apple Silicon <code>mac</code></h3><dl><dt>LLM</dt><dd>Qwen 3.5 9B, DeepSeek R1 8B qua Ollama</dd><dt>VLM</dt><dd>Qwen 3.5, chỉ lúc nạp</dd><dt>Embedding</dt><dd>BGE-M3, bge-reranker-v2-m3 trên MPS</dd><dt>Vector</dt><dd>Qdrant nhúng tại <code>data/qdrant</code></dd></dl></div>
+      <div class="profile reveal"><h3>Máy chủ GPU <code>gpu</code></h3><dl><dt>LLM</dt><dd>Qwen 3.5 9B qua vLLM</dd><dt>VLM</dt><dd>Qwen 3.5 qua vLLM</dd><dt>Embedding</dt><dd>BGE-M3, bge-reranker-v2-m3 trên CUDA</dd><dt>Vector</dt><dd>Qdrant server, <code>docker/docker-compose.yml</code></dd></dl></div>
+    </div>
+  </section>
+
+  <section aria-labelledby="mapTitle">
+    <div class="secHead"><div><h2 id="mapTitle">Bản đồ module</h2></div></div>
+    <div class="tableWrap reveal"><table>
+      <thead><tr><th>Đường dẫn</th><th>Vai trò</th></tr></thead>
+      <tbody>
+        <tr><td><code>src/deepio/schema/</code></td><td>Mô hình dữ liệu chung. Chỉ được thêm trường; JSON và Python cùng dùng camelCase.</td></tr>
+        <tr><td><code>src/deepio/settings.py</code></td><td>Nạp <code>configs/base.yaml</code>, profile và biến môi trường <code>DEEPIO__*</code>.</td></tr>
+        <tr><td><code>src/deepio/ingest/</code></td><td>Router, parser, làm giàu, bảng, biểu đồ, tóm tắt, chunking, điều phối nạp. <code>layout/pdfText.py</code> sửa thứ tự chữ có dấu trong PDF dùng font dự phòng (chỉ đổi thứ tự, không thêm bớt ký tự).</td></tr>
+        <tr><td><code>src/deepio/store/</code></td><td>SQLite, Qdrant, ảnh trang. <code>purge.py</code> xoá hẳn một tài liệu: bản ghi SQLite, vector Qdrant, ảnh, bản phân tích, bản PDF dựng, tệp trong <code>data/raw</code>, cache VLM và tóm tắt bảng riêng của tài liệu (giữ lại cache dùng chung với tài liệu khác), trace có nhắc tới tài liệu. Không đụng tới tệp nằm ngoài <code>data/</code>.</td></tr>
+        <tr><td><code>src/deepio/query/</code></td><td>Điều phối hỏi đáp, truy hồi, ngữ cảnh, sinh, kiểm chứng, trích dẫn, câu xã giao.</td></tr>
+        <tr><td><code>src/deepio/models/</code></td><td>Protocol mô hình và triển khai Ollama, vLLM, FlagEmbedding.</td></tr>
+        <tr><td><code>src/deepio/api/</code></td><td>FastAPI: <code>/api/ask</code>, <code>/api/ask/stream</code>, <code>/api/documents</code>, <code>/api/jobs/{jobId}</code>, <code>/api/config</code>, <code>/api/warmup</code>, <code>/assets</code>, <code>/health</code>.</td></tr>
+        <tr><td><code>src/deepio/web/</code></td><td>Giao diện web tĩnh với logo deep.io động.</td></tr>
+        <tr><td><code>src/deepio/cli.py</code></td><td><code>deepio ingest | reindex | ask | serve | ui</code>.</td></tr>
+        <tr><td><code>configs/</code></td><td>Tham số chung, profile, prompt Jinja2 có phiên bản, từ điển bí danh thực thể, loại tài liệu, đơn vị.</td></tr>
+        <tr><td><code>tests/unit/</code></td><td>Kiểm thử số liệu, thực thể, bảng, TXT, chữ PDF, kiểm chứng, bản nháp, render, câu xã giao, xoá tài liệu.</td></tr>
+        <tr><td><code>documents/architecture.html</code></td><td>Tài liệu này, sơ đồ kiến trúc hiện tại.</td></tr>
+      </tbody>
+    </table></div>
+  </section>
+
+  <section aria-labelledby="ruleTitle">
+    <div class="rule reveal">
+      <div class="icon" aria-hidden="true"><svg viewBox="0 0 20 20"><path d="M4 10.5l3.5 3.5L16 5.5"/></svg></div>
+      <div>
+        <h3 id="ruleTitle">Sơ đồ này phải luôn khớp với mã nguồn</h3>
+        <p>Mỗi thay đổi về kiến trúc phải cập nhật tệp này trong cùng một lần thay đổi:</p>
+        <ol>
+          <li>thêm, xoá, đổi tên hoặc chuyển module, lớp, endpoint API;</li>
+          <li>đổi luồng nạp tài liệu hoặc hỏi đáp, đổi nơi lưu trữ;</li>
+          <li>đổi mô hình, profile hoặc khoá cấu hình ảnh hưởng tới luồng.</li>
+        </ol>
+        <p>Sau khi sửa, tăng phiên bản kiến trúc và ngày cập nhật ở đầu trang.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>deep.io · tài liệu kiến trúc duy nhất của dự án, tại <code>documents/architecture.html</code>.</footer>
+</main>
+<script>
+(function () {
+  const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const NS = "http://www.w3.org/2000/svg";
+  const W = 142, H = 76, MW = 96;
+  const col = i => 37 + (i - 1) * 164;
+  const ROW = { ingest: 72, store: 252, qa: 432, qb: 572 };
+
+  const nodes = [
+    { id: "doc", k: "ingest", x: col(1), y: ROW.ingest, t: "Tài liệu", s: "PDF · DOCX · TXT", code: ["POST /api/documents", "deepio ingest", "data/raw/"], d: "Tài liệu đi vào từ nút “+” trên giao diện, lệnh /addDocument hoặc dòng lệnh. Máy chủ lưu bản gốc rồi nạp ở luồng nền, báo từng bước qua /api/jobs/{jobId}." },
+    { id: "router", k: "ingest", x: col(2), y: ROW.ingest, t: "Router", s: "ingest/router.py", d: "Nhận diện định dạng bằng magic bytes thay vì đuôi tệp, lấy mã băm SHA-256 làm docId, phân loại tài liệu theo từ khoá trong configs/dictionaries/docTypes.yaml." },
+    { id: "parser", k: "ingest", x: col(3), y: ROW.ingest, t: "Parser", s: "ingest/parsers/", code: ["pdfParser.py", "docxParser.py", "txtParser.py", "layout/pdfText.py", "layout/docxRender.py", "layout/docxAlign.py"], d: "PDF: Docling phân tích bố cục, PyMuPDF lưu ảnh trang; layout/pdfText.py dựng lại chữ theo vị trí ký tự khi chữ có dấu bị vẽ bằng font dự phòng và nằm lệch thứ tự. DOCX: python-docx đọc đoạn, bảng, chart XML; LibreOffice dựng trang để định vị. TXT: dò bảng mã, bảng ASCII và CSV. Mỗi phần tử giữ headingPath, thứ tự và vị trí gốc.", uses: ["asset", "vlm"] },
+    { id: "enrich", k: "ingest", x: col(4), y: ROW.ingest, t: "Làm giàu", s: "ingest/enrich/", code: ["normalize.py", "numbers.py", "entities.py", "periods.py"], d: "Chuẩn hoá NFC, đọc số kiểu Việt Nam (1.234,5), tách CVE, IP, hash, URL, kỹ thuật MITRE, nhóm tấn công (áp bí danh) và kỳ báo cáo như “Quý III/2026”." },
+    { id: "tables", k: "ingest", x: col(5), y: ROW.ingest, t: "Bảng & biểu đồ", s: "tables/ · charts/", code: ["tables/build.py", "charts/docxXml.py", "charts/vlmReader.py", "charts/validate.py"], d: "Bảng: ô gộp, tiêu đề nhiều tầng, ghép bảng trải nhiều trang, HTML và records, kiểm tra hàng Tổng. Biểu đồ: chart XML (chính xác), nhãn số trong PDF, rồi VLM (ước lượng, cache theo mã băm).", uses: ["vlm", "cache"] },
+    { id: "chunk", k: "ingest", x: col(6), y: ROW.ingest, t: "Chunking", s: "ingest/chunking.py", code: ["chunking.py", "summarize.py"], d: "Tóm tắt bảng tất định, chia đoạn theo cấu trúc và gắn tiền tố ngữ cảnh (tài liệu, mục, kỳ). Bảng lớn chia nhóm 20 hàng, mỗi nhóm lặp lại tiêu đề." },
+    { id: "embed", k: "ingest", x: col(7), y: ROW.ingest, t: "Embedding", s: "BGE-M3", code: ["ingest/pipeline.py", "models/embedder/bgeM3.py"], d: "Mỗi đoạn được mã hoá thành vector ngữ nghĩa (dense) và vector từ khoá (sparse) trong một lần chạy BGE-M3.", uses: ["embedder"] },
+
+    { id: "llm", k: "model", x: 36, y: ROW.store, w: MW, t: "LLM", s: "Qwen · R1", code: ["models/llm/ollama.py", "models/llm/vllm.py"], d: "Sinh câu trả lời theo JSON schema. Chọn Qwen 3.5 hoặc DeepSeek R1 ngay trên giao diện; chạy qua Ollama (mac) hoặc vLLM (gpu)." },
+    { id: "vlm", k: "model", x: 140, y: ROW.store, w: MW, t: "VLM", s: "Qwen 3.5", code: ["models/vlm/ollama.py", "models/vlm/vllm.py"], d: "Chỉ chạy lúc nạp: đọc biểu đồ dạng ảnh thành JSON có ràng buộc." },
+    { id: "embedder", k: "model", x: 244, y: ROW.store, w: MW, t: "Embedder", s: "BGE-M3", code: ["models/embedder/bgeM3.py"], d: "FlagEmbedding, dense và sparse, dùng chung cho cả nạp tài liệu và hỏi đáp." },
+    { id: "reranker", k: "model", x: 348, y: ROW.store, w: MW, t: "Reranker", s: "bge-reranker", code: ["models/reranker/bgeReranker.py"], d: "Cross-encoder bge-reranker-v2-m3 chấm lại độ liên quan giữa câu hỏi và từng đoạn." },
+
+    { id: "asset", k: "store", x: 509, y: ROW.store, w: 150, t: "Ảnh trang", s: "data/assets", code: ["store/assets.py"], d: "Ảnh từng trang và ảnh crop biểu đồ, để khung dẫn chứng tô đúng vùng trên trang gốc." },
+    { id: "cache", k: "store", x: 673, y: ROW.store, w: 150, t: "Trace & cache", s: "data/traces · cache", d: "Mỗi câu hỏi ghi một trace: thời gian từng khâu, điểm truy hồi, câu trả lời. Cache VLM và tóm tắt bảng theo mã băm nội dung; mỗi tài liệu ghi lại các tệp cache của mình trong trường cacheFiles để xoá kèm." },
+    { id: "sqlite", k: "store", x: 837, y: ROW.store, w: 150, t: "SQLite", s: "store/db.py", code: ["store/db.py", "store/purge.py", "data/db/deepio.sqlite"], d: "Nguồn sự thật: Document, Element (kèm Cell) và Chunk, lưu JSON camelCase. Lệnh /deleteDocument gọi store/purge.py để xoá tài liệu ở mọi nơi lưu: SQLite, Qdrant, ảnh trang, bản phân tích, bản PDF dựng, tệp đã tải lên, cache riêng của tài liệu và trace của các câu hỏi đã dùng nó." },
+    { id: "qdrant", k: "store", x: 1001, y: ROW.store, w: 150, t: "Qdrant", s: "store/vector/", code: ["store/vector/qdrantStore.py", "data/qdrant"], d: "Vector dense và sparse trong cùng một collection; payload lọc theo docId, entityKeys và kỳ." },
+
+    { id: "ui", k: "query", x: col(1), y: ROW.qa, t: "Giao diện", s: "web/", code: ["web/index.html", "web/app.js", "web/app.css"], d: "Người dùng hỏi bằng tiếng Việt, xem suy luận theo thời gian thực, bấm trích dẫn để mở khung dẫn chứng; gõ “/” để thêm, xem, xoá tài liệu." },
+    { id: "api", k: "query", x: col(2), y: ROW.qa, t: "FastAPI", s: "api/app.py", code: ["POST /api/ask/stream", "GET /api/warmup", "/api/documents"], d: "Nhận câu hỏi và stream NDJSON: các bước, suy luận, bản nháp, kết quả. Lúc khởi động tự nạp sẵn kho tài liệu và mô hình." },
+    { id: "smalltalk", k: "query", x: col(3), y: ROW.qa, t: "Câu xã giao", s: "query/smalltalk.py", d: "Chào hỏi, cảm ơn hay hỏi “bạn là mô hình gì” được trả lời ngay, không truy hồi và không gọi LLM." },
+    { id: "analyze", k: "query", x: col(4), y: ROW.qa, t: "Phân tích", s: "query/analyze.py", d: "Chuẩn hoá câu hỏi, nhận ra mã định danh (CVE, IP, hash, MITRE, nhóm tấn công) để lọc chính xác và các mốc thời gian." },
+    { id: "hybrid", k: "query", x: col(5), y: ROW.qa, t: "Tìm hybrid", s: "retrieve/hybrid.py", d: "50 kết quả ngữ nghĩa, 50 kết quả từ khoá và một nhánh lọc theo thực thể, gộp bằng RRF (k = 60), cộng điểm khi khớp thực thể hoặc kỳ.", uses: ["qdrant", "embedder"] },
+    { id: "rerank", k: "query", x: col(6), y: ROW.qa, t: "Xếp hạng lại", s: "retrieve/rerank.py", d: "Chấm lại 30 ứng viên bằng cross-encoder, giữ 8 đoạn phù hợp nhất.", uses: ["reranker", "sqlite"] },
+    { id: "gate", k: "query", x: col(7), y: ROW.qa, t: "Ngưỡng", s: "retrieve/gate.py", d: "Không đủ căn cứ thì từ chối ngay, không gọi LLM: “Không tìm thấy thông tin trong tài liệu.”" },
+    { id: "context", k: "query", x: col(7), y: ROW.qb, t: "Ngữ cảnh", s: "query/context.py", d: "Đọc phần tử gốc từ SQLite và dựng các nguồn S1…Sn; bảng và biểu đồ viết dạng “hàng / cột = giá trị”.", uses: ["sqlite"] },
+    { id: "generate", k: "query", x: col(6), y: ROW.qb, t: "Sinh trả lời", s: "generate · draft", code: ["query/generate.py", "query/draft.py", "configs/prompts/answer.v1.j2"], d: "LLM viết JSON gồm answer, citations (quote nguyên văn) và numbers (công thức). Giao diện hiện suy nghĩ và bản nháp ngay khi mô hình đang viết.", uses: ["llm"] },
+    { id: "verify", k: "query", x: col(5), y: ROW.qb, t: "Kiểm chứng", s: "verify/checks.py", d: "L1 mã nguồn tồn tại · L2 quote khớp nguồn · L3 mọi con số có trong nguồn · L4 tính lại công thức. Không đạt thì sinh lại một lần kèm danh sách lỗi." },
+    { id: "cite", k: "query", x: col(4), y: ROW.qb, t: "Gắn trích dẫn", s: "query/cite.py", d: "Nối mỗi mã nguồn tới phần tử, trang, khung bao và đúng ô bảng được trích." },
+    { id: "view", k: "query", x: col(3), y: ROW.qb, t: "Dựng hiển thị", s: "view · render", code: ["api/view.py", "api/render.py"], d: "Markdown và LaTeX thành HTML/MathML an toàn, khung dẫn chứng (ảnh trang, vùng tô), kết quả kiểm chứng và thông tin debug.", uses: ["asset", "cache"] },
+  ];
+  const byId = Object.fromEntries(nodes.map(n => [n.id, n]));
+  nodes.forEach(n => { n.w = n.w || W; n.h = H; n.cx = n.x + n.w / 2; n.cy = n.y + H / 2; });
+
+  const flows = {
+    query: { label: "Hỏi đáp", seq: ["ui", "api", "smalltalk", "analyze", "hybrid", "rerank", "gate", "context", "generate", "verify", "cite", "view"], loop: true },
+    ingest: { label: "Nạp tài liệu", seq: ["doc", "router", "parser", "enrich", "tables", "chunk", "embed", "qdrant", "sqlite"], loop: false },
+  };
+  const lanes = [
+    { x: 20, y: 20, w: 1160, h: 150, label: "Nạp tài liệu", tag: "offline" },
+    { x: 20, y: 200, w: 440, h: 150, label: "Lớp mô hình", tag: "models/" },
+    { x: 480, y: 200, w: 700, h: 150, label: "Lưu trữ", tag: "store/ · data/" },
+    { x: 20, y: 380, w: 1160, h: 300, label: "Hỏi đáp", tag: "online" },
+  ];
+
+  function edgePath(a, b) {
+    if (a.y === b.y) return b.x > a.x ? `M${a.x + a.w} ${a.cy} H${b.x}` : `M${a.x} ${a.cy} H${b.x + b.w}`;
+    if (a.id === "view" && b.id === "ui") return `M${a.x} ${a.cy} H${b.cx} V${b.y + b.h}`;
+    const down = b.y > a.y, y0 = down ? a.y + a.h : a.y, y1 = down ? b.y : b.y + b.h, mid = (y0 + y1) / 2;
+    return Math.abs(a.cx - b.cx) < 2 ? `M${a.cx} ${y0} V${y1}` : `M${a.cx} ${y0} V${mid} H${b.cx} V${y1}`;
+  }
+  const edges = [];
+  Object.entries(flows).forEach(([f, fl]) => {
+    fl.seq.forEach((id, i) => {
+      const nxt = fl.seq[i + 1] || (fl.loop ? fl.seq[0] : null);
+      if (nxt) edges.push({ id: `${id}>${nxt}`, a: byId[id], b: byId[nxt], f });
+    });
+  });
+  const vr = byId.verify, gn = byId.generate;
+  edges.push({ id: "retry", a: vr, b: gn, f: "query", retry: true, d: `M${vr.cx + 26} ${vr.y + H} C${vr.cx + 26} ${vr.y + H + 34} ${gn.cx - 26} ${gn.y + H + 34} ${gn.cx - 26} ${gn.y + H}` });
+
+  const svg = document.getElementById("map");
+  const el = (tag, attrs, parent) => { const e = document.createElementNS(NS, tag); for (const k in attrs) e.setAttribute(k, attrs[k]); if (parent) parent.appendChild(e); return e; };
+  const defs = el("defs", {}, svg);
+  [["arrGrey", "#D4D4D4"], ["arrInk", "#1E1D1D"], ["arrRed", "#C83538"], ["arrGreen", "#23663F"]].forEach(([id, c]) => {
+    const m = el("marker", { id, viewBox: "0 0 10 10", refX: "8.5", refY: "5", markerWidth: "7", markerHeight: "7", orient: "auto-start-reverse" }, defs);
+    el("path", { d: "M1 1.5L8.5 5L1 8.5", fill: "none", stroke: c, "stroke-width": "1.6", "stroke-linecap": "round", "stroke-linejoin": "round" }, m);
+  });
+  const gLanes = el("g", {}, svg), gEdges = el("g", {}, svg), gRel = el("g", {}, svg), gNodes = el("g", {}, svg), gPkt = el("g", {}, svg);
+  lanes.forEach(l => {
+    const g = el("g", { class: "lane" }, gLanes);
+    el("rect", { x: l.x, y: l.y, width: l.w, height: l.h, rx: 14 }, g);
+    const t = el("text", { x: l.x + 18, y: l.y + 28 }, g);
+    t.textContent = l.label + "  ";
+    const s = el("tspan", { class: "tag" }, t); s.textContent = "· " + l.tag;
+  });
+  edges.forEach(e => {
+    e.el = el("path", { d: e.d || edgePath(e.a, e.b), class: "edge" + (e.retry ? " retry" : ""), "marker-end": "url(#arrGrey)" }, gEdges);
+    e.len = e.el.getTotalLength();
+  });
+  const retryLabel = el("text", { x: (vr.cx + gn.cx) / 2, y: vr.y + H + 42, "text-anchor": "middle", class: "edgeLabel" }, gEdges);
+  retryLabel.textContent = "chưa đạt: sinh lại 1 lần";
+  nodes.forEach(n => {
+    const g = el("g", { class: `node k-${n.k}`, transform: `translate(${n.x} ${n.y})`, tabindex: "0", role: "button", "aria-label": `${n.t}: ${n.s}` }, gNodes);
+    el("rect", { class: "halo", x: 0, y: 0, width: n.w, height: H, rx: 11 }, g);
+    el("rect", { class: "box", x: 0, y: 0, width: n.w, height: H, rx: 11 }, g);
+    el("rect", { class: "bar", x: 0, y: 14, width: 3, height: H - 28, rx: 1.5 }, g);
+    const t = el("text", { class: "title", x: n.k === "model" ? 12 : 16, y: 33 }, g); t.textContent = n.t;
+    const s = el("text", { class: "subT", x: n.k === "model" ? 12 : 16, y: 53 }, g); s.textContent = n.s;
+    const b = el("g", { class: "badge", transform: `translate(${n.w - 14} 14)` }, g);
+    el("circle", { r: 9 }, b); n.badgeText = el("text", { x: 0, y: 0.5 }, b);
+    n.el = g;
+    g.addEventListener("click", () => select(n.id, true));
+    g.addEventListener("keydown", ev => { if (ev.key === "Enter" || ev.key === " ") { ev.preventDefault(); select(n.id, true); } });
+  });
+  const packet = el("circle", { class: "packet", r: 6 }, gPkt);
+
+  let mode = "query", idx = 0, playing = !reduceMotion, timer = null, anim = null, guard = null, current = null, visible = true;
+  const DWELL = 2300, TRAVEL = 700;
+  const flowOf = m => flows[m];
+
+  function applyMode() {
+    const fl = flowOf(mode), inFlow = new Set(fl ? fl.seq : nodes.map(n => n.id));
+    nodes.forEach(n => {
+      const pos = fl ? fl.seq.indexOf(n.id) : -1;
+      n.el.classList.toggle("inFlow", pos >= 0);
+      if (pos >= 0) n.badgeText.textContent = pos + 1;
+      const support = fl && nodes.some(x => fl.seq.includes(x.id) && (x.uses || []).includes(n.id));
+      n.el.classList.toggle("dim", !!fl && !inFlow.has(n.id) && !support);
+    });
+    edges.forEach(e => {
+      const on = mode === "all" || e.f === mode;
+      e.el.classList.toggle("on", on);
+      e.el.classList.toggle("q", e.f === "query");
+      e.el.classList.toggle("dim", !on);
+      e.el.setAttribute("marker-end", `url(#${!on ? "arrGrey" : e.retry ? "arrGreen" : e.f === "query" ? "arrRed" : "arrInk"})`);
+    });
+    retryLabel.classList.toggle("on", mode !== "ingest");
+    packet.setAttribute("class", "packet" + (mode === "ingest" ? " ingest" : ""));
+    document.querySelectorAll(".seg button").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.mode === mode)));
+    renderSteps();
+  }
+
+  function renderSteps() {
+    const fl = flowOf(mode), ol = document.getElementById("steps");
+    document.getElementById("stepsTitle").textContent = fl ? `Các bước · ${fl.label}` : "Khối chính";
+    const list = fl ? fl.seq : ["doc", "parser", "ui", "hybrid", "generate", "verify", "sqlite", "qdrant"];
+    ol.innerHTML = list.map((id, i) => `<li><button type="button" data-id="${id}"><span>${fl ? i + 1 : "•"}</span>${byId[id].t}</button></li>`).join("");
+    ol.querySelectorAll("button").forEach(b => b.addEventListener("click", () => select(b.dataset.id, true)));
+    markSteps();
+  }
+  function markSteps() {
+    const fl = flowOf(mode), pos = fl && current ? fl.seq.indexOf(current) : -1;
+    document.querySelectorAll("#steps button").forEach((b, i) => {
+      b.classList.toggle("cur", b.dataset.id === current);
+      b.classList.toggle("done", fl ? pos >= 0 && i < pos : false);
+    });
+    document.getElementById("bar").style.width = fl && pos >= 0 ? `${(pos + 1) / fl.seq.length * 100}%` : (current ? "100%" : "0%");
+  }
+
+  function showDetail(n) {
+    const fl = flowOf(mode), pos = fl ? fl.seq.indexOf(n.id) : -1;
+    const lane = { ingest: "Nạp tài liệu", model: "Lớp mô hình", store: "Lưu trữ", query: "Hỏi đáp" }[n.k];
+    const kicker = pos >= 0 ? `Bước ${pos + 1}/${fl.seq.length} · ${fl.label}` : lane;
+    const codes = (n.code || [n.s]).map(c => `<span class="chip">${c}</span>`).join("");
+    const uses = (n.uses || []).map(u => byId[u].t);
+    const used = nodes.filter(x => (x.uses || []).includes(n.id)).map(x => x.t);
+    const box = document.getElementById("dMain");
+    box.innerHTML = `<div class="kicker">${kicker}</div><h3>${n.t}</h3><p>${n.d}</p><div class="chips">${codes}</div>` +
+      (uses.length ? `<div class="uses">Dùng tới: <b>${uses.join(" · ")}</b></div>` : "") +
+      (used.length ? `<div class="uses">Được dùng bởi: <b>${used.join(" · ")}</b></div>` : "");
+    if (!reduceMotion) { box.classList.remove("swap"); void box.offsetWidth; box.classList.add("swap"); }
+  }
+
+  function relatedOf(n) {
+    const out = [...(n.uses || [])];
+    if (n.k === "store" || n.k === "model") nodes.forEach(x => { if ((x.uses || []).includes(n.id)) out.push(x.id); });
+    return out;
+  }
+  function highlight(id) {
+    current = id;
+    const n = byId[id], rel = relatedOf(n);
+    nodes.forEach(x => {
+      x.el.classList.toggle("active", x.id === id);
+      x.el.classList.toggle("related", rel.includes(x.id));
+    });
+    gRel.innerHTML = "";
+    rel.forEach(r => { const t = byId[r]; el("path", { class: "rel", d: `M${n.cx} ${n.cy} L${t.cx} ${t.cy}` }, gRel); });
+    showDetail(n);
+    markSteps();
+  }
+
+  function travel(edge, done) {
+    if (!edge || reduceMotion || document.hidden) { done(); return; }
+    cancelAnimationFrame(anim); clearTimeout(guard);
+    const t0 = performance.now();
+    let finished = false;
+    const finish = () => { if (finished) return; finished = true; cancelAnimationFrame(anim); clearTimeout(guard); packet.style.opacity = 0; done(); };
+    guard = setTimeout(finish, TRAVEL + 200);
+    packet.style.opacity = 1;
+    const step = now => {
+      const k = Math.min(1, (now - t0) / TRAVEL), e = k < .5 ? 2 * k * k : 1 - Math.pow(-2 * k + 2, 2) / 2;
+      const p = edge.el.getPointAtLength(e * edge.len);
+      packet.setAttribute("cx", p.x); packet.setAttribute("cy", p.y);
+      if (k < 1) anim = requestAnimationFrame(step); else finish();
+    };
+    anim = requestAnimationFrame(step);
+  }
+
+  function schedule() {
+    clearTimeout(timer);
+    if (!playing || !visible || !flowOf(mode)) return;
+    timer = setTimeout(() => advance(1), DWELL);
+  }
+  function advance(dir) {
+    const fl = flowOf(mode);
+    if (!fl) return;
+    const from = fl.seq[idx];
+    idx = (idx + dir + fl.seq.length) % fl.seq.length;
+    const to = fl.seq[idx];
+    const edge = dir > 0 ? edges.find(e => e.id === `${from}>${to}`) : null;
+    clearTimeout(timer);
+    travel(edge, () => { highlight(to); schedule(); });
+  }
+  function select(id, user) {
+    const fl = flowOf(mode);
+    if (fl && fl.seq.includes(id)) idx = fl.seq.indexOf(id);
+    if (user) setPlaying(false);
+    cancelAnimationFrame(anim); clearTimeout(guard); packet.style.opacity = 0;
+    highlight(id);
+  }
+  function setPlaying(v) {
+    playing = v && !!flowOf(mode);
+    document.getElementById("play").setAttribute("aria-label", playing ? "Tạm dừng" : "Chạy");
+    document.getElementById("playIcon").innerHTML = playing
+      ? '<rect x="4" y="3" width="3" height="10" rx="1"/><rect x="9" y="3" width="3" height="10" rx="1"/>'
+      : '<path d="M5 3.2v9.6a.6.6 0 0 0 .9.5l7.4-4.8a.6.6 0 0 0 0-1L5.9 2.7a.6.6 0 0 0-.9.5z"/>';
+    ["play", "prev", "next"].forEach(b => { document.getElementById(b).disabled = !flowOf(mode); });
+    schedule();
+  }
+  function setMode(m) {
+    mode = m; idx = 0;
+    clearTimeout(timer); cancelAnimationFrame(anim); clearTimeout(guard); packet.style.opacity = 0;
+    applyMode();
+    const fl = flowOf(mode);
+    highlight(fl ? fl.seq[0] : "sqlite");
+    setPlaying(!reduceMotion && !!fl);
+  }
+  document.querySelectorAll(".seg button").forEach(b => b.addEventListener("click", () => setMode(b.dataset.mode)));
+  document.getElementById("play").addEventListener("click", () => { setPlaying(!playing); if (playing) advance(1); });
+  document.getElementById("next").addEventListener("click", () => { setPlaying(false); advance(1); });
+  document.getElementById("prev").addEventListener("click", () => { setPlaying(false); advance(-1); });
+
+  new IntersectionObserver(entries => entries.forEach(en => {
+    visible = en.isIntersecting;
+    if (visible) schedule(); else clearTimeout(timer);
+  }), { threshold: .2 }).observe(document.querySelector(".canvas"));
+
+  setMode("query");
+
+  const reveals = document.querySelectorAll(".reveal");
+  if (reduceMotion || !("IntersectionObserver" in window)) reveals.forEach(r => r.classList.add("shown"));
+  else {
+    const io = new IntersectionObserver(entries => entries.forEach(en => {
+      if (en.isIntersecting) { en.target.classList.add("shown"); io.unobserve(en.target); }
+    }), { threshold: .15 });
+    reveals.forEach((r, i) => { r.style.transitionDelay = `${(i % 5) * 60}ms`; io.observe(r); });
+  }
+
+  function sphereRedPath(cx, cy, r, thetaDeg) {
+    const t = ((thetaDeg % 360) + 540) % 360 - 180;
+    let lo, hi;
+    if (t > -90) { lo = Math.max(t - 90, 0); hi = Math.min(t + 90, 180); }
+    else { lo = Math.max(t + 270, 0); hi = Math.min(t + 450, 180); }
+    if (hi - lo < 0.01) return "";
+    const toRad = Math.PI / 180, a = Math.cos(hi * toRad), b = Math.cos(lo * toRad);
+    const top = cx + " " + (cy - r), bottom = cx + " " + (cy + r);
+    return "M " + top + " A " + (Math.abs(b) * r).toFixed(2) + " " + r + " 0 0 " + (b >= 0 ? 1 : 0) + " " + bottom +
+      " A " + (Math.abs(a) * r).toFixed(2) + " " + r + " 0 0 " + (a <= 0 ? 1 : 0) + " " + top + " Z";
+  }
+  const sphere = document.getElementById("sphereRed");
+  let theta = 0, last = null;
+  function spin(now) {
+    if (last !== null) theta = (theta + (now - last) / 1000 * 240) % 360;
+    last = now;
+    sphere.setAttribute("d", sphereRedPath(759, 250, 60, -theta));
+    requestAnimationFrame(spin);
+  }
+  if (!reduceMotion) requestAnimationFrame(spin);
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,19 @@
+scale:
+  nghìn: 1000.0
+  ngàn: 1000.0
+  triệu: 1000000.0
+  tỷ: 1000000000.0
+units:
+- '%'
+- cảnh báo
+- sự cố
+- máy
+- máy chủ
+- phút
+- giờ
+- ngày
+- GB
+- TB
+- MB
+- lần
+- chiến dịch

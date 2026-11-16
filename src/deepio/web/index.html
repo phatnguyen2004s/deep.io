@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>deep.io</title>
+<link rel="icon" href="/static/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&display=swap">
+<link rel="stylesheet" href="/static/app.css">
+</head>
+<body>
+<div class="app">
+  <section class="chat">
+    <header class="chatHead gutter"><div class="brand"><h1 aria-label="deep.io"><svg class="wordmark brandMark spin" viewBox="0 80 830 370" aria-hidden="true"><g class="wmInk"><circle cx="70" cy="250" r="50"/><line x1="120" y1="100" x2="120" y2="300"/><path d="M166 250 H266"/><path d="M266 250 A50 50 0 1 0 254.3 282.1"/><path d="M312 250 H412"/><path d="M412 250 A50 50 0 1 0 400.3 282.1"/><circle cx="508" cy="250" r="50"/><line x1="458" y1="200" x2="458" y2="430"/><line x1="663" y1="200" x2="663" y2="300"/></g><circle class="wmDot" cx="610" cy="293" r="17"/><circle class="wmIdot" cx="663" cy="150" r="14"/><circle class="orbFace" cx="759" cy="250" r="60"/><path class="orbRed" data-orb="759 250 60" d="M 759 190 A 60 60 0 0 1 759 310 A 0.00 60 0 0 1 759 190 Z"/><circle class="orbRim" cx="759" cy="250" r="59"/></svg></h1></div></header>
+    <div class="thread" id="thread" aria-live="polite"></div>
+    <div class="composerWrap gutter">
+      <ul class="cmdMenu" id="cmdMenu" role="listbox" aria-label="Lệnh" hidden></ul>
+      <form class="composer warming" id="composer">
+        <input type="file" id="fileInput" accept=".pdf,.docx,.txt" multiple hidden>
+        <input id="composerInput" autocomplete="off" aria-label="Câu hỏi" placeholder="Hỏi về tài liệu, hoặc gõ / để xem lệnh…" disabled>
+        <span class="composerStatus" id="composerStatus" role="status"><span>Đang nạp tài liệu…</span></span>
+        <button type="submit" class="send dot" aria-label="Gửi" title="Đang nạp tài liệu và mô hình" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path pathLength="1" d="M12 19V5M5.5 11.5L12 5l6.5 6.5"/></svg></button>
+      </form>
+      <div class="composerBar">
+        <p class="warmNote" id="warmNote" hidden></p>
+        <label class="modelPick" title="Mô hình trả lời (chạy cục bộ)">
+          <span class="visuallyHidden">Mô hình</span>
+          <select id="modelSelect" aria-label="Chọn mô hình trả lời"></select>
+        </label>
+      </div>
+    </div>
+  </section>
+  <aside class="panel" id="panel" aria-label="Dẫn chứng" inert>
+    <div class="panelInner">
+      <div class="panelHead gutter"><p class="panelTitle">Dẫn chứng</p><div class="srcTabs" id="srcTabs" role="tablist" aria-label="Các nguồn của câu trả lời"></div>
+        <div class="panelActions"><span class="srcCount" id="srcCount"></span>
+          <button class="icBtn" id="srcPrev" aria-label="Nguồn trước" title="Nguồn trước (←)"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M10 3L5 8l5 5"/></svg></button>
+          <button class="icBtn" id="srcNext" aria-label="Nguồn sau" title="Nguồn sau (→)"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M6 3l5 5-5 5"/></svg></button>
+          <button class="icBtn" id="panelClose" aria-label="Đóng dẫn chứng" title="Đóng (Esc)"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 3.5l9 9M12.5 3.5l-9 9"/></svg></button></div></div>
+      <div class="panelBody gutter" id="panelBody">
+        <div class="srcMeta" id="srcMeta"></div>
+        <div class="extract" id="extract"></div>
+        <div class="pageSec" id="pageSec">
+          <div class="secHead"><p class="exLabel">Vị trí trong tài liệu gốc</p>
+            <span class="secActs"><button class="linkBtn" id="colorBtn" aria-pressed="false">Màu gốc</button><a class="linkBtn" id="pageOpen" target="_blank" rel="noopener">Mở cỡ lớn ↗</a></span></div>
+          <div class="viewer mono" id="viewer"></div>
+        </div>
+        <details class="tech"><summary>Chi tiết kỹ thuật</summary><div id="techBody"></div></details>
+      </div>
+    </div>
+  </aside>
+</div>
+<div class="dropHint" aria-hidden="true">Thả tệp PDF, DOCX hoặc TXT để thêm vào kho</div>
+<script src="/static/app.js"></script>
+</body>
+</html>

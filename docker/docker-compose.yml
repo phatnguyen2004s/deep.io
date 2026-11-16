@@ -1,0 +1,15 @@
+services:
+  qdrant:
+    image: qdrant/qdrant:v1.12.4
+    ports: ["6333:6333", "6334:6334"]
+    volumes: ["../data/qdrantServer:/qdrant/storage"]
+
+  vllm:
+    profiles: ["gpu"]
+    image: vllm/vllm-openai:v0.11.0
+    command: ["--model", "Qwen/Qwen3.5-9B", "--max-model-len", "32768"]
+    ports: ["8000:8000"]
+    deploy:
+      resources:
+        reservations:
+          devices: [{driver: nvidia, count: 1, capabilities: [gpu]}]

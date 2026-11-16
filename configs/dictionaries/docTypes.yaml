@@ -1,0 +1,28 @@
+incidentReport:
+- bao cao su co
+- baocaosuco
+- su co
+- incident
+playbook:
+- playbook
+- ung pho
+procedure:
+- quy trinh
+- huong dan
+- procedure
+threatIntel:
+- threat
+- tinh bao
+- threatintel
+- apt
+- ioc
+alertStats:
+- thong ke
+- thongke
+- canh bao theo
+periodicReport:
+- bao cao
+- baocao
+- report
+- quy
+- thang
