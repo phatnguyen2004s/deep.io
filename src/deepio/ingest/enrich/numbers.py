@@ -19,8 +19,26 @@ def _units() -> dict:
     return yaml.safe_load((CONFIG_DIR / "dictionaries/units.yaml").read_text(encoding="utf-8"))
 
 
-def parseNumber(token: str) -> float | None:
+VI_HINT = re.compile(r"\d,\d{1,2}(?!\d)|\d{1,3}(?:\.\d{3})+,\d")
+EN_HINT = re.compile(r"(?<![\d.])\d+\.\d{1,2}(?![\d.])|\d{1,3}(?:,\d{3})+\.\d")
+
+
+def numberStyle(texts: list[str]) -> str | None:
+    vi = sum(1 for t in texts if VI_HINT.search(t or ""))
+    en = sum(1 for t in texts if EN_HINT.search(t or ""))
+    if vi and en:
+        return "mixed"
+    return "vi" if vi else ("en" if en else None)
+
+
+def parseNumber(token: str, style: str | None = None) -> float | None:
     t = token.strip().replace("−", "-").replace(" ", "")
+    if style == "en":
+        if re.fullmatch(r"-?\d{1,3}(,\d{3})+(\.\d+)?", t):
+            return float(t.replace(",", ""))
+        if re.fullmatch(r"-?\d+(\.\d+)?", t):
+            return float(t)
+        return None
     if re.fullmatch(r"-?\d{1,3}(\.\d{3})+(,\d+)?", t):
         return float(t.replace(".", "").replace(",", "."))
     if re.fullmatch(r"-?\d+,\d+", t):
@@ -32,12 +50,12 @@ def parseNumber(token: str) -> float | None:
     return None
 
 
-def parseQuantity(text: str) -> Quantity | None:
+def parseQuantity(text: str, style: str | None = None) -> Quantity | None:
     s = (text or "").strip()
     m = NUM_RE.fullmatch(s)
     if not m:
         return None
-    v = parseNumber(m.group("num"))
+    v = parseNumber(m.group("num"), "en" if style == "en" else None)
     if v is None:
         return None
     scale = _units()["scale"].get(m.group("scale") or "", 1.0)

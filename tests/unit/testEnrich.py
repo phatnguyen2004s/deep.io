@@ -33,3 +33,10 @@ def testPeriods():
     assert ps["Q3/2026"].start == dt.date(2026, 7, 1) and ps["Q3/2026"].end == dt.date(2026, 9, 30)
     assert ps["08/2026"].end == dt.date(2026, 8, 31)
     assert ps["H1/2026"].end == dt.date(2026, 6, 30)
+
+
+def testDefangedUrlWithBrokenBracketDoesNotCrash():
+    from deepio.ingest.enrich.entities import extractEntities
+
+    e = extractEntities("Website giả mạo https://www[.]giaohangtietkiem247[. ]com và https://a[b.com")
+    assert "www.giaohangtietkiem247.com" in e.domain

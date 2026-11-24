@@ -21,8 +21,8 @@ def attach(rawCitations: list[dict], sources: dict[str, Source]) -> list[Citatio
             continue
         el = src.elements[0]
         cit = Citation(sourceId=c["sourceId"], quote=c.get("quote", ""), elementId=el.elementId, docId=el.docId,
-                       fileName=el.provenance.fileName, page=el.provenance.pageStart,
-                       bbox=el.provenance.locations[0].bbox if el.provenance.locations else None)
+                       fileName=el.provenance.fileName, page=el.provenance.shownPageStart,
+                       bbox=el.provenance.shownBbox)
         if isinstance(el, Table) and "=" in cit.quote:
             for m in PAIR.finditer(cit.quote):
                 key = _n(m.group(1))
@@ -31,8 +31,8 @@ def attach(rawCitations: list[dict], sources: dict[str, Source]) -> list[Citatio
                     if lk == key or (key and lk.endswith(key)):
                         if cell.cellId not in cit.cellIds:
                             cit.cellIds.append(cell.cellId)
-                        if len(cit.cellIds) == 1:
-                            cit.page = cell.page or cit.page
+                        if len(cit.cellIds) == 1 and cell.page is not None:
+                            cit.page = cell.page
                             cit.bbox = cell.bbox or cit.bbox
                         break
         out.append(cit)

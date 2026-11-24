@@ -32,7 +32,7 @@ def _payload(doc: Document, el, ents: Entities, docPeriods, **extra) -> ChunkPay
     periods = ents.periods or docPeriods
     return ChunkPayload(
         docId=doc.docId, fileName=doc.fileName, docType=doc.docType, elementType=el.elementType,
-        headingPath=el.headingPath, pageStart=el.provenance.pageStart, pageEnd=el.provenance.pageEnd,
+        headingPath=el.headingPath, pageStart=el.provenance.shownPageStart, pageEnd=el.provenance.shownPageEnd,
         periodStart=min(p.start for p in periods).isoformat() if periods else None,
         periodEnd=max(p.end for p in periods).isoformat() if periods else None,
         entityKeys=entityKeys(ents), **extra,
@@ -62,7 +62,7 @@ def chunkDocument(doc: Document) -> list[Chunk]:
         display = (f"{head}\n{body}" if head else body)
         ents = _mergeEntities([e.entities for e in buf])
         payload = _payload(doc, el0, ents, docPeriods)
-        payload.pageEnd = max((e.provenance.pageEnd or 0) for e in buf) or payload.pageEnd
+        payload.pageEnd = max((e.provenance.shownPageEnd or 0) for e in buf) or payload.pageEnd
         chunks.append(Chunk(chunkId=newId(), elementIds=[e.elementId for e in buf],
                             embedText=_prefix(doc, el0.headingPath, periodLabel) + "\n" + body,
                             displayText=display, payload=payload, entities=ents))

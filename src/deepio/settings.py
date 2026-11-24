@@ -75,6 +75,21 @@ def _loadDotenv() -> None:
             os.environ.setdefault(k.strip(), v.strip())
 
 
+STORE_KEYS = ("rawDir", "parsedDir", "assetsDir", "tracesDir", "dbPath")
+
+
+def _useStore(data: dict, store: str) -> None:
+    root = f"data/stores/{store}"
+    paths = data.setdefault("paths", {})
+    for k in STORE_KEYS:
+        if k in paths and str(paths[k]).startswith("data/"):
+            paths[k] = root + "/" + str(paths[k])[len("data/"):]
+    q = data.setdefault("qdrant", {})
+    if q.get("path"):
+        q["path"] = root + "/qdrant"
+    data["store"] = store
+
+
 @lru_cache(maxsize=4)
 def loadSettings(profile: str | None = None) -> Settings:
     _loadDotenv()
@@ -85,5 +100,8 @@ def loadSettings(profile: str | None = None) -> Settings:
         raise FileNotFoundError(f"Không có profile '{profile}' ({profPath})")
     prof = yaml.safe_load(profPath.read_text(encoding="utf-8"))
     data = _deepMerge(_deepMerge(base, prof), _envOverrides())
+    store = os.environ.get("DEEPIO_STORE")
+    if store:
+        _useStore(data, store)
     data["profile"] = profile
     return Settings(data)

@@ -23,7 +23,7 @@ DOMAIN = re.compile(rf"\b(?:[a-z0-9](?:[a-z0-9-]{{0,61}}[a-z0-9])?\.)+(?:{TLDS})
 
 
 def refang(text: str) -> str:
-    t = re.sub(r"\[\.\]|\(\.\)|\{\.\}|\[dot\]", ".", text, flags=re.IGNORECASE)
+    t = re.sub(r"\[\s*\.\s*\]|\(\.\)|\{\.\}|\[dot\]", ".", text, flags=re.IGNORECASE)
     t = re.sub(r"\bhxxp(s?)", r"http\1", t, flags=re.IGNORECASE)
     return t.replace("[:]", ":").replace("[://]", "://")
 
@@ -47,6 +47,13 @@ def _uniq(xs) -> list[str]:
     return out
 
 
+def _host(url: str) -> str:
+    try:
+        return urlparse(url).hostname or ""
+    except ValueError:
+        return ""
+
+
 def extractEntities(text: str, *, withPeriods: bool = True) -> Entities:
     t = refang(text or "")
     sha256 = _uniq(m.lower() for m in SHA256.findall(t))
@@ -55,7 +62,7 @@ def extractEntities(text: str, *, withPeriods: bool = True) -> Entities:
     rest = SHA1.sub(" ", rest)
     md5 = _uniq(m.lower() for m in MD5.findall(rest))
     urls = _uniq(u.rstrip(".,;:") for u in URL.findall(t))
-    hosts = [urlparse(u).hostname or "" for u in urls]
+    hosts = [_host(u) for u in urls]
     domains = _uniq(d.lower() for d in [*hosts, *DOMAIN.findall(URL.sub(" ", t))] if d and not IPV4.fullmatch(d))
     actors = _uniq(canon for canon, rx in _aliases() if rx.search(t))
     return Entities(

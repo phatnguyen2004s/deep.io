@@ -10,6 +10,7 @@ from ...settings import CONFIG_DIR, loadSettings
 SCHEMA = {
     "type": "object",
     "properties": {
+        "isChart": {"type": "boolean"},
         "chartType": {"type": "string", "enum": ["bar", "line", "pie", "stackedBar", "other"]},
         "title": {"type": "string"},
         "xAxis": {"type": "string"},
@@ -23,19 +24,20 @@ SCHEMA = {
                     "name": {"type": "string"},
                     "points": {"type": "array", "items": {
                         "type": "object",
-                        "properties": {"category": {"type": "string"}, "value": {"type": "number"}},
-                        "required": ["category", "value"]}},
+                        "properties": {"category": {"type": "string"}, "value": {"type": "number"},
+                                       "fromLabel": {"type": "boolean"}},
+                        "required": ["category", "value", "fromLabel"]}},
                 },
                 "required": ["name", "points"],
             },
         },
     },
-    "required": ["chartType", "title", "series", "hasDataLabels"],
+    "required": ["isChart", "chartType", "title", "series", "hasDataLabels"],
 }
 
 
 def _prompt() -> str:
-    return (CONFIG_DIR / "prompts/chartVlm.v1.j2").read_text(encoding="utf-8")
+    return (CONFIG_DIR / "prompts/chartVlm.v2.j2").read_text(encoding="utf-8")
 
 
 def readChartImage(vlm: VlmClient, png: bytes, textHint: str = "") -> dict:

@@ -34,6 +34,66 @@ def ask(question: str, debug: bool = False):
         print(json.dumps(trace.toJsonDict(), ensure_ascii=False, indent=1)[:4000])
 
 
+bench = typer.Typer(no_args_is_help=True, help="Tạo corpus mẫu và đo đánh giá")
+app.add_typer(bench, name="bench")
+
+
+@bench.command("corpus")
+def benchCorpus(out: Path = Path("data/betaCorpus"), seed: int = 20261118):
+    from .bench.corpus import makeCorpus
+
+    print(json.dumps(makeCorpus(out, seed), ensure_ascii=False))
+
+
+@bench.command("tables")
+def benchTables(corpus: Path = Path("data/betaCorpus"), out: Path = Path("data/bench/beta"), mineru: Path | None = None):
+    from .bench.tables import runTables
+
+    s = runTables(corpus, out, mineru)
+    s["native"].pop("rows", None)
+    print(json.dumps(s, ensure_ascii=False, indent=1))
+
+
+@bench.command("charts")
+def benchCharts(corpus: Path = Path("data/betaCorpus"), parsed: Path | None = None, out: Path = Path("data/bench/beta")):
+    from .bench.charts import runCharts
+    from .settings import loadSettings
+
+    parsed = parsed or loadSettings().path("paths.parsedDir")
+
+    s = runCharts(corpus, parsed, out)
+    s["nonChartFigures"].pop("rows", None)
+    print(json.dumps(s, ensure_ascii=False, indent=1))
+
+
+@bench.command("qa")
+def benchQa(questions: Path = Path("data/betaCorpus/questionsV0.json"), out: Path = Path("data/bench/beta")):
+    from .bench.qa import runQa
+
+    def show(r):
+        print(f"{r['id']} {r['type']:<5} đúng={r['correct']} hạng={r.get('rank')} {r['seconds']:.1f}s", flush=True)
+
+    print(json.dumps(runQa(questions, out, show), ensure_ascii=False, indent=1))
+
+
+@bench.command("retrieval")
+def benchRetrieval(questions: Path = Path("data/betaCorpus/questionsV0.json"), out: Path = Path("data/bench/beta")):
+    from .bench.retrieval import runRetrieval
+
+    print(json.dumps(runRetrieval(questions, out), ensure_ascii=False, indent=1))
+
+
+@bench.command("export")
+def benchExport(parsed: Path | None = None, out: Path = Path("data/export/beta")):
+    from .bench.export import exportCorpus
+    from .settings import loadSettings
+
+    parsed = parsed or loadSettings().path("paths.parsedDir")
+
+    s = exportCorpus(parsed, out)
+    print(json.dumps({k: v for k, v in s.items() if k != "rows"}, ensure_ascii=False))
+
+
 @app.command()
 def serve(host: str = "127.0.0.1", port: int = 8000):
     import uvicorn

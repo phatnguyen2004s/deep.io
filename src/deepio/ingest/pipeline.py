@@ -105,6 +105,10 @@ def ingestPaths(paths: list[Path], reset: bool = False, onProgress=None, onStage
         except UnsupportedFormat as e:
             log.warning("Bỏ qua: %s", e)
             continue
+        except Exception:
+            log.exception("Không đọc được %s, bỏ qua tệp này", f.name)
+            stage("Lỗi khi đọc tệp, bỏ qua", kind="error")
+            continue
         tables = [e for e in doc.elements if isinstance(e, Table)]
         if tables:
             stage(f"Tóm tắt {len(tables)} bảng thành câu mô tả", "bằng LLM" if llm else "tất định, theo hàng / cột / giá trị",

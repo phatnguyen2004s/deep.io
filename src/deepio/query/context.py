@@ -31,8 +31,9 @@ class Source:
 
 def _loc(el: Element) -> str:
     p = el.provenance
-    if p.pageStart:
-        return f"tr. {p.pageStart}" + (f"–{p.pageEnd}" if p.pageEnd and p.pageEnd != p.pageStart else "")
+    if p.shownPageStart:
+        a, b = p.shownPageStart, p.shownPageEnd
+        return f"tr. {a}" + (f"–{b}" if b and b != a else "")
     loc = p.locations[0] if p.locations else None
     if loc and loc.lineStart:
         return f"dòng {loc.lineStart}–{loc.lineEnd}"

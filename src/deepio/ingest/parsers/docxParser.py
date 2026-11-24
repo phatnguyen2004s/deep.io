@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+import io
 from pathlib import Path
 
 from docx import Document as DocxDocument
@@ -8,7 +9,7 @@ from docx.oxml.ns import qn
 from ...schema import Document, Location, ValueSource
 from ...store.assets import saveAsset
 from ..charts.docxXml import parseChartXml
-from ..charts.make import addChart, seriesFromVlm, seriesFromXml
+from ..charts.make import addChart, isChartData, seriesFromVlm, seriesFromXml
 from ..enrich.normalize import normalizeText
 from ..tables.build import RawCell
 from .base import CAPTION_RE, ElementSink, headingLevelFromText
@@ -16,6 +17,16 @@ from .base import CAPTION_RE, ElementSink, headingLevelFromText
 NS_C = "http://schemas.openxmlformats.org/drawingml/2006/chart"
 NS_A = "http://schemas.openxmlformats.org/drawingml/2006/main"
 NS_R = "http://schemas.openxmlformats.org/officeDocument/2006/relationships"
+
+
+def _tooSmall(img: bytes) -> bool:
+    try:
+        from PIL import Image
+
+        w, h = Image.open(io.BytesIO(img)).size
+    except Exception:
+        return False
+    return w < 220 or h < 140
 
 
 def _pText(pEl) -> str:
@@ -97,7 +108,7 @@ class DocxParser:
                     data = parseChartXml(rel.target_part.blob)
                     addChart(sink, loc, chartType=data["chartType"], title=data["title"], caption=pendingCaption,
                               series=seriesFromXml(data), valueSource=ValueSource.CHART_XML,
-                              hasLabels=data["hasDataLabels"], imagePath=None)
+                              hasLabels=data["hasDataLabels"], imagePath=None, extraFlags=["branch:chartXml"])
                 pendingCaption = None
                 continue
             if blips:
@@ -117,7 +128,8 @@ class DocxParser:
                 sink.heading(text, lvl, loc)
             elif CAPTION_RE.match(text):
                 flushCaption()
-                pendingCaption = text
+                if not sink.attachCaption(text):
+                    pendingCaption = text
             elif style.startswith("List"):
                 flushCaption()
                 sink.listItem(text, loc)
@@ -129,7 +141,7 @@ class DocxParser:
 
     def _image(self, sink: ElementSink, loc, img: bytes, caption: str | None) -> None:
         imagePath = saveAsset(sink.doc.docId, f"img_{loc[0].blockIndex}.png", img)
-        if self.vlm is None:
+        if self.vlm is None or _tooSmall(img):
             sink.figure(loc, caption, imagePath)
             return
         from ..charts.vlmReader import readChartImage
@@ -141,6 +153,9 @@ class DocxParser:
             fig = sink.figure(loc, caption, imagePath)
             fig.text = (caption or "") + f" (không đọc được biểu đồ: {e.__class__.__name__})"
             return
+        if not isChartData(data):
+            sink.figure(loc, caption, imagePath)
+            return
         addChart(sink, loc, chartType=data.get("chartType", "other"), title=data.get("title"), caption=caption,
-                  series=seriesFromVlm(data, labelsUsed=False), valueSource=ValueSource.VLM,
-                  hasLabels=data.get("hasDataLabels"), imagePath=imagePath)
+                  series=seriesFromVlm(data), valueSource=ValueSource.VLM,
+                  hasLabels=data.get("hasDataLabels"), imagePath=imagePath, extraFlags=["branch:raster"])

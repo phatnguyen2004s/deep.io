@@ -1,0 +1,127 @@
+from __future__ import annotations
+
+import csv
+import json
+import re
+import statistics
+import time
+import unicodedata
+from pathlib import Path
+
+from ..schema import AnswerStatus
+from ..schema.answer import Answer
+
+
+def _norm(s: str | None) -> str:
+    return unicodedata.normalize("NFC", s or "").lower()
+
+
+def _refused(ans) -> bool:
+    return ans.status == AnswerStatus.REFUSED or Answer.REFUSAL_TEXT.lower() in _norm(ans.answer)
+
+
+def goldHit(payload, g: dict) -> bool:
+    get = payload.get if isinstance(payload, dict) else lambda k: getattr(payload, k)
+    if get("fileName") != g["file"]:
+        return False
+    pages = g.get("pages") or ([g["page"]] if g.get("page") else [])
+    if not pages:
+        return True
+    lo = get("pageStart")
+    hi = get("pageEnd") or lo
+    return lo is not None and any(lo <= p <= hi for p in pages)
+
+
+def _citeOk(c, g: dict) -> bool:
+    pages = g.get("pages") or ([g["page"]] if g.get("page") else [])
+    return c.fileName == g["file"] and (not pages or c.page in pages)
+
+
+def contains(text: str, value: str) -> bool:
+    v = _norm(value)
+    if re.fullmatch(r"[\d.,%/:-]+", v):
+        return re.search(rf"(?<![\d.,]){re.escape(v)}(?![\d]|[.,]\d)", text) is not None
+    return v in text
+
+
+def _rate(xs: list) -> float | None:
+    return round(sum(xs) / len(xs), 3) if xs else None
+
+
+def summarize(rows: list[dict]) -> dict:
+    ans = [r for r in rows if r["type"] != "none"]
+    secs = sorted(r["seconds"] for r in rows)
+
+    def cite(rs, key):
+        return round(sum(r[key] for r in rs) / max(1, sum(r["citeTotal"] for r in rs)), 3)
+
+    fileTypes = {"pdf": [r for r in ans if (r["goldFile"] or "").endswith(".pdf")],
+                 "docx": [r for r in ans if (r["goldFile"] or "").endswith(".docx")],
+                 "txt": [r for r in ans if (r["goldFile"] or "").endswith(".txt")]}
+    summary = {"questions": len(rows), "recallAt5": _rate([r["recall5"] for r in ans]),
+               "mrr": round(statistics.mean(r["rr"] for r in ans), 3) if ans else None,
+               "answerAccuracy": _rate([r["correct"] for r in ans]), "citationPrecision": cite(ans, "citeGood"),
+               "citationPrecisionDoc": cite(ans, "citeGoodDoc"), "citationsWithPage": cite(ans, "citePaged"),
+               "answersWithCitation": _rate([r["citeTotal"] > 0 for r in ans]),
+               "falseRefusal": _rate([r["falseRefusal"] for r in ans]),
+               "correctRefusal": _rate([r["correct"] for r in rows if r["type"] == "none"]),
+               "latencyP50": round(statistics.median(secs), 1) if secs else None,
+               "latencyP95": round(secs[max(0, round(0.95 * len(secs)) - 1)], 1) if secs else None,
+               "byType": {}, "byFormat": {}}
+    for t in ("text", "table", "chart"):
+        rs = [r for r in ans if r["type"] == t]
+        summary["byType"][t] = {"n": len(rs), "recallAt5": _rate([r["recall5"] for r in rs]),
+                                "answerAccuracy": _rate([r["correct"] for r in rs]), "citationPrecision": cite(rs, "citeGood")}
+    summary["byType"]["none"] = {"n": len(rows) - len(ans), "correctRefusal": summary["correctRefusal"]}
+    for f, rs in fileTypes.items():
+        summary["byFormat"][f] = {"n": len(rs), "recallAt5": _rate([r["recall5"] for r in rs]),
+                                  "answerAccuracy": _rate([r["correct"] for r in rs]),
+                                  "citationPrecision": cite(rs, "citeGood"), "citationsWithPage": cite(rs, "citePaged")}
+    return summary
+
+
+def runQa(questionsPath: Path, outDir: Path, onRow=None) -> dict:
+    from ..query.orchestrator import Orchestrator
+
+    gold = json.loads(questionsPath.read_text(encoding="utf-8"))
+    outDir.mkdir(parents=True, exist_ok=True)
+    orc = Orchestrator()
+    orc.ask("Khởi động")
+    rows = []
+    for g in gold:
+        t0 = time.perf_counter()
+        ans, trace = orc.ask(g["question"])
+        secs = time.perf_counter() - t0
+        chunks = orc.store.getChunks([r.chunkId for r in trace.retrieved])
+        ranked = [chunks[r.chunkId].payload for r in trace.retrieved if r.chunkId in chunks]
+        refused = _refused(ans)
+        rec = {"id": g["id"], "type": g["type"], "question": g["question"], "goldFile": g["file"], "goldPage": g["page"],
+               "status": str(ans.status), "answer": ans.answer, "seconds": round(secs, 2),
+               "citations": [{"file": c.fileName, "page": c.page, "quote": c.quote[:160]} for c in ans.citations],
+               "retrieved": [{"file": p.fileName, "pages": [p.pageStart, p.pageEnd], "type": str(p.elementType)}
+                             for p in ranked]}
+        if g["type"] == "none":
+            rec["correct"] = refused
+        else:
+            rank = next((i + 1 for i, p in enumerate(ranked) if goldHit(p, g)), None)
+            text = _norm(ans.answer)
+            rec.update(rank=rank, recall5=rank is not None and rank <= 5, rr=1 / rank if rank else 0.0,
+                       correct=(not refused) and all(any(contains(text, v) for v in grp) for grp in g["mustContain"]),
+                       falseRefusal=refused, citeTotal=len(ans.citations),
+                       citeGood=sum(1 for c in ans.citations if _citeOk(c, g)),
+                       citePaged=sum(1 for c in ans.citations if c.page is not None),
+                       citeGoodDoc=sum(1 for c in ans.citations if c.fileName == g["file"]))
+        rows.append(rec)
+        if onRow:
+            onRow(rec)
+    summary = summarize(rows)
+    (outDir / "qa.json").write_text(json.dumps({"summary": summary, "rows": rows}, ensure_ascii=False, indent=1),
+                                    encoding="utf-8")
+    with (outDir / "qa.csv").open("w", newline="", encoding="utf-8-sig") as f:
+        w = csv.writer(f)
+        w.writerow(["id", "loai", "cau_hoi", "tai_lieu_chuan", "trang_chuan", "hang_truy_hoi", "dung", "tu_choi",
+                    "so_trich_dan", "trich_dan_dung", "giay", "cau_tra_loi"])
+        for r in rows:
+            w.writerow([r["id"], r["type"], r["question"], r["goldFile"], r["goldPage"], r.get("rank"), r["correct"],
+                        r["status"] == "refused", r.get("citeTotal"), r.get("citeGood"), r["seconds"], r["answer"]])
+    return summary

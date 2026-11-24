@@ -7,9 +7,11 @@ from dataclasses import dataclass
 from ...schema import BBox, Cell, Location, Provenance, Table
 from ...utils.ids import cellId
 from ..enrich.normalize import normalizeText
-from ..enrich.numbers import fmtMachine, parseQuantity
+from ..enrich.numbers import fmtMachine, numberStyle, parseQuantity
 
-TOTAL_WORDS = ("tổng", "tổng cộng", "cộng", "total")
+TOTAL_RE = re.compile(r"^(tổng|cộng|total)\b", re.IGNORECASE)
+IP_RE = re.compile(r"\d{1,3}(?:\.\d{1,3}){3}")
+RATE_RE = re.compile(r"tỷ lệ|tỉ lệ|%|bình quân|\brate\b|\bavg\b", re.IGNORECASE)
 
 
 @dataclass
@@ -59,6 +61,7 @@ def buildTable(*, elementId: str, docId: str, cells: list[RawCell], provenance: 
         c.text = normalizeText(c.text)
     nRows, nCols, owner = _grid(cells)
     nHead = _guessHeaderRows(cells, nRows, nCols, owner)
+    style = numberStyle([c.text for c in cells if c.row >= nHead and c.col >= rowHeaderCols])
 
     def colPath(k: int) -> list[str]:
         out: list[str] = []
@@ -91,7 +94,7 @@ def buildTable(*, elementId: str, docId: str, cells: list[RawCell], provenance: 
     flags: list[str] = []
     for c in sorted(cells, key=lambda x: (x.row, x.col)):
         header = c.row < nHead
-        q = None if header else parseQuantity(c.text)
+        q = None if header else parseQuantity(c.text, style)
         outCells.append(Cell(
             cellId=cellId(elementId, c.row, c.col), row=c.row, col=c.col, rowSpan=c.rowspan, colSpan=c.colspan,
             isHeader=header, text=c.text, quantity=q,
@@ -107,11 +110,13 @@ def buildTable(*, elementId: str, docId: str, cells: list[RawCell], provenance: 
             if c is None:
                 continue
             key = " / ".join(colPath(k)) or f"Cột {k + 1}"
-            q = parseQuantity(c.text)
+            q = parseQuantity(c.text, style)
             rec[key] = q.value if (q and k >= rowHeaderCols) else c.text
         records.append(rec)
 
     flags += validateTotals(outCells, nHead, nRows, nCols, rowHeaderCols)
+    if style:
+        flags.append(f"numberFormat:{style}")
     pages = sorted({c.page for c in cells if c.page is not None})
     text = linearize(outCells, caption)
     return Table(
@@ -167,21 +172,58 @@ def linearize(cells: list[Cell], caption: str | None) -> str:
 
 
 def validateTotals(cells: list[Cell], nHead: int, nRows: int, nCols: int, rhc: int) -> list[str]:
-    flags = []
+    flags: list[str] = []
+    checked = 0
     by = {(c.row, c.col): c for c in cells}
+    paths: dict[int, list[str]] = {}
+    for c in cells:
+        if not c.isHeader and c.colPath and c.col not in paths:
+            paths[c.col] = c.colPath
+
+    def isRate(k: int) -> bool:
+        return bool(RATE_RE.search(" ".join(paths.get(k, []))))
+
+    def qv(r: int, k: int) -> float | None:
+        c = by.get((r, k))
+        return c.quantity.value if c is not None and c.quantity and c.quantity.unit != "%" else None
+
     totalRows = [r for r in range(nHead, nRows)
-                  if (c := by.get((r, 0))) and c.text.strip().lower() in TOTAL_WORDS]
-    for tr in totalRows:
+                 if any((c := by.get((r, k))) and TOTAL_RE.match(c.text.strip()) for k in range(rhc))]
+    for i, tr in enumerate(totalRows):
+        start = (totalRows[i - 1] + 1) if i else nHead
         for k in range(rhc, nCols):
-            tot = by.get((tr, k))
-            if not tot or not tot.quantity or tot.quantity.unit == "%":
+            tot = qv(tr, k)
+            if tot is None or isRate(k):
                 continue
-            vals = [by[(r, k)].quantity.value for r in range(nHead, tr) if (r, k) in by and by[(r, k)].quantity]
-            if vals and abs(sum(vals) - tot.quantity.value) > 0.5:
+            vals = [v for r in range(start, tr) if (v := qv(r, k)) is not None]
+            if not vals:
+                continue
+            checked += 1
+            if abs(sum(vals) - tot) > 0.5:
                 flags.append(f"totalMismatch:r{tr}c{k}")
+    for k in range(rhc, nCols):
+        path = paths.get(k, [])
+        if len(path) != 1 or not TOTAL_RE.match(path[0]):
+            continue
+        word = TOTAL_RE.sub("", path[0]).strip().lower()
+        others = [j for j in range(rhc, nCols) if j != k and not isRate(j) and paths.get(j)
+                  and not TOTAL_RE.match(paths[j][-1])]
+        members = [j for j in others if word and paths[j][-1].strip().lower() == word] or others
+        if not members:
+            continue
+        for r in range(nHead, nRows):
+            tot = qv(r, k)
+            vals = [qv(r, j) for j in members]
+            if tot is None or any(v is None for v in vals):
+                continue
+            checked += 1
+            if abs(sum(vals) - tot) > 0.5:
+                flags.append(f"totalColMismatch:r{r}c{k}")
     if any(not c.isHeader and c.col >= rhc and c.quantity is None and re.fullmatch(r"[\d.,\s%+-]*\d[\d.,\s%+-]*", c.text)
-           for c in cells):
+           and not IP_RE.fullmatch(c.text.strip()) for c in cells):
         flags.append("unparsedNumber")
+    if checked and not any(f.startswith("total") for f in flags):
+        flags.append("totalsOk")
     return flags
 
 

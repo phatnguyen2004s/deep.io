@@ -21,6 +21,7 @@ from ..enrich.entities import extractEntities
 from ..enrich.normalize import normalizeText
 from ..tables.build import RawCell, buildTable
 
+FIGURE_CAPTION_RE = re.compile(r"^\s*(Hình|Biểu đồ|Figure)\s*\d+", re.IGNORECASE)
 CAPTION_RE = re.compile(r"^\s*(Bảng|Hình|Biểu đồ|Table|Figure)\s*\d+(\s*\(tiếp theo\))?\s*[:.\-–]?", re.IGNORECASE)
 HEADING_NUM_RE = re.compile(r"^\s*((?:\d+\.)+\d*|[IVX]+\.)\s+\S")
 
@@ -111,6 +112,23 @@ class ElementSink:
         el = Chart(**self._common("chart", locs), **fields)
         el.entities = extractEntities(" ".join(filter(None, [el.title, el.caption, *el.headingPath])))
         return self._add(el)
+
+    def attachCaption(self, text: str) -> bool:
+        if not FIGURE_CAPTION_RE.match(text) or not self.doc.elements:
+            return False
+        last = self.doc.elements[-1]
+        if not isinstance(last, (Chart, Figure)) or last.caption:
+            return False
+        last.caption = normalizeText(text)
+        if isinstance(last, Chart):
+            from ..charts.validate import chartLines, chartSummary
+
+            last.summaryText = chartSummary(last)
+            last.text = chartLines(last)
+            last.entities = extractEntities(" ".join(filter(None, [last.title, last.caption, *last.headingPath])))
+        else:
+            last.text = last.caption
+        return True
 
     def figure(self, locs: list[Location], caption: str | None, imagePath: str | None) -> Figure:
         return self._add(Figure(**self._common("figure", locs), caption=caption, imagePath=imagePath,

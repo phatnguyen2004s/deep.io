@@ -5,7 +5,7 @@ import re
 from functools import lru_cache
 
 from ..schema import Answer, Chart, Element, Table, Trace
-from ..store.assets import resolve
+from ..store.assets import assetUrl, resolve
 from ..store.db import Store
 
 STATUS_LABEL = {"verified": "Đã kiểm chứng", "estimate": "Có giá trị ước lượng", "partial": "Kiểm chứng một phần",
@@ -243,7 +243,7 @@ def sourceView(src, citations, store: Store) -> dict:
         pdfPath = meta.get("renderedPdf") if rendered else meta.get("sourcePath")
         pg = next((p for p in doc.pages if p.number == vpage), None)
         if pg and pg.imagePath:
-            view["pageImage"] = "/" + str(pg.imagePath).replace("data/assets", "assets", 1)
+            view["pageImage"] = assetUrl(pg.imagePath)
             view["pageW"], view["pageH"] = pg.width, pg.height
         if rendered:
             bbox = loc0.renderBbox
@@ -271,7 +271,7 @@ def sourceView(src, citations, store: Store) -> dict:
                            "note": "Bảng ghép từ nhiều trang." if "multipage" in el.flags else ""}
     elif isinstance(el, Chart):
         tbl, est = _chartTable(el, quotes)
-        img = "/" + el.imagePath.replace("data/assets", "assets", 1) if el.imagePath and not view.get("pageImage") else None
+        img = assetUrl(el.imagePath) if el.imagePath and not view.get("pageImage") else None
         view["extract"] = {"kind": "chart", "label": el.caption or el.title or "Biểu đồ", "html": tbl,
                            "image": img, "note": _branch(el) + (" Giá trị có dấu ≈ là ước lượng." if est else "")}
     else:

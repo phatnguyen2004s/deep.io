@@ -15,7 +15,25 @@ def seriesFromXml(data: dict) -> list[Series]:
     return out
 
 
-def seriesFromVlm(data: dict, labelsUsed: bool) -> list[Series]:
+def seriesFromVector(data: dict) -> list[Series]:
+    out = []
+    for s in data["series"]:
+        pts = [DataPoint(category=normalizeText(str(p["category"])), value=round(p["value"], 4),
+                         isEstimate=not p["snapped"],
+                         valueSource=ValueSource.TEXT_LABEL if p["snapped"] else ValueSource.VECTOR)
+               for p in s["points"]]
+        out.append(Series(name=normalizeText(s["name"]), points=pts))
+    return out
+
+
+def isChartData(data: dict) -> bool:
+    if data.get("isChart") is False:
+        return False
+    pts = [p for s in data.get("series") or [] for p in s.get("points", []) if isinstance(p.get("value"), (int, float))]
+    return bool(pts) and data.get("chartType") in ("bar", "line", "pie", "stackedBar")
+
+
+def seriesFromVlm(data: dict) -> list[Series]:
     out = []
     raw = data.get("series", [])
     if data.get("chartType") == "pie" and len(raw) > 1 and all(len(s.get("points", [])) == 1 for s in raw):
@@ -25,9 +43,10 @@ def seriesFromVlm(data: dict, labelsUsed: bool) -> list[Series]:
         pts = []
         for p in s.get("points", []):
             snapped = bool(p.get("snapped"))
+            fromLabel = p.get("fromLabel", data.get("hasDataLabels")) is True
             pts.append(DataPoint(
                 category=normalizeText(str(p.get("category", ""))), value=p.get("value"),
-                isEstimate=not (snapped or (labelsUsed and data.get("hasDataLabels"))),
+                isEstimate=not (snapped or fromLabel),
                 valueSource=ValueSource.TEXT_LABEL if snapped else ValueSource.VLM,
             ))
         out.append(Series(name=normalizeText(s.get("name") or "Giá trị"), points=pts))

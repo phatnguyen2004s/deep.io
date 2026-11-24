@@ -6,6 +6,18 @@
       "runtimeExecutable": "uv",
       "runtimeArgs": ["run", "deepio", "serve", "--port", "8010"],
       "port": 8010
+    },
+    {
+      "name": "deepio-alpha",
+      "runtimeExecutable": "env",
+      "runtimeArgs": ["DEEPIO_STORE=alpha", "uv", "run", "deepio", "serve", "--port", "8011"],
+      "port": 8011
+    },
+    {
+      "name": "deepio-beta",
+      "runtimeExecutable": "env",
+      "runtimeArgs": ["DEEPIO_STORE=beta", "uv", "run", "deepio", "serve", "--port", "8012"],
+      "port": 8012
     }
   ]
 }

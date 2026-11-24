@@ -65,6 +65,25 @@ class Provenance(SchemaModel):
         pages = [loc.page for loc in self.locations if loc.page is not None]
         return max(pages) if pages else None
 
+    @property
+    def shownPageStart(self) -> int | None:
+        pages = [loc.page if loc.page is not None else loc.renderPage for loc in self.locations]
+        pages = [p for p in pages if p is not None]
+        return min(pages) if pages else None
+
+    @property
+    def shownPageEnd(self) -> int | None:
+        pages = [loc.page if loc.page is not None else loc.renderPage for loc in self.locations]
+        pages = [p for p in pages if p is not None]
+        return max(pages) if pages else None
+
+    @property
+    def shownBbox(self) -> BBox | None:
+        loc = self.locations[0] if self.locations else None
+        if loc is None:
+            return None
+        return loc.bbox if loc.page is not None else loc.renderBbox
+
 
 class Quantity(SchemaModel):
 

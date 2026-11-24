@@ -5,18 +5,20 @@ from pathlib import Path
 
 import pymupdf
 
-from ...schema import BBox, Document, Location, Page, Table, ValueSource
+from ...schema import BBox, Document, Location, Page, ValueSource
 from ...store.assets import saveAsset
 from ...utils.logging import getLogger
-from ..charts.make import addChart, seriesFromVlm
+from ..charts.make import addChart, isChartData, seriesFromVector, seriesFromVlm
 from ..enrich.normalize import normalizeText
 from ..enrich.numbers import parseNumber
 from ..layout.pdfText import PdfTextFixer
-from ..tables.build import RawCell, buildTable
+from ..tables.build import RawCell
+from ..tables.stitch import tryStitch
 from .base import CAPTION_RE, ElementSink, headingLevelFromText
 
 log = getLogger("pdf")
 SKIP_LABELS = {"page_header", "page_footer", "footnote"}
+MIN_CHART_W, MIN_CHART_H = 110, 70
 
 
 @lru_cache(maxsize=1)
@@ -43,16 +45,18 @@ def _fixSplitHeaders(cells: list[RawCell]) -> list[RawCell]:
         return cells
     out = list(cells)
     for top in [c for c in head if c.row == 0 and c.colspan == 1 and c.rowspan == 1]:
-        below = [c for c in head if c.col == top.col and c.colspan == 1 and 0 < c.row < nHead]
-        if below and len(below) == nHead - 1:
-            top.text = " ".join([top.text, *[b.text for b in sorted(below, key=lambda x: x.row)]]).strip()
-            top.rowspan = nHead
-            out = [c for c in out if c not in below]
+        below = [c for c in out if c.col == top.col and c.colspan == 1 and 0 < c.row < nHead]
+        spanning = [c for c in out if c.colspan > 1 and c.col <= top.col < c.col + c.colspan and 0 < c.row < nHead]
+        if spanning or any(b.rowspan > nHead - b.row for b in below):
+            continue
+        top.text = " ".join([top.text, *[b.text for b in sorted(below, key=lambda x: x.row)]]).strip()
+        top.rowspan = nHead
+        out = [c for c in out if c not in below]
     return out
 
 
 def _dataLabels(words) -> list[float]:
-    nums = [(w, v) for w in words if (v := parseNumber(w[4])) is not None]
+    nums = [(w, v) for w in words if (v := parseNumber(w[4].strip().rstrip("%"))) is not None]
     ticks: set[int] = set()
     for axis in (0, 1):
         groups: dict[int, list[int]] = {}
@@ -110,6 +114,7 @@ class PdfParser:
         pending: tuple[str, list[Location]] | None = None
         usedCaptions: set[str] = set()
         rawTables: dict[str, tuple[list[RawCell], str | None]] = {}
+        heights = {n: p.size.height for n, p in ddoc.pages.items()}
 
         def flush():
             nonlocal pending
@@ -138,7 +143,7 @@ class PdfParser:
                     continue
                 nRows = max(c.row + c.rowspan for c in cells)
                 nCols = max(c.col + c.colspan for c in cells)
-                if self._tryMerge(sink, rawTables, cells, pageNo, cap):
+                if tryStitch(sink, rawTables, cells, pageNo, cap, heights):
                     stage(f"Bảng trang {pageNo}: nối tiếp bảng ở trang trước", f"thêm {nRows} hàng", kind="table")
                     continue
                 stage(f"Bảng trang {pageNo}: {nRows} hàng × {nCols} cột", cap, kind="table")
@@ -175,7 +180,8 @@ class PdfParser:
                     continue
             if CAPTION_RE.match(text) and len(text) < 200:
                 flush()
-                pending = (text, locs)
+                if not sink.attachCaption(text):
+                    pending = (text, locs)
             elif label in ("section_header", "title"):
                 flush()
                 sink.heading(text, headingLevelFromText(text), locs)
@@ -213,73 +219,61 @@ class PdfParser:
             uniq.append(c)
         return _fixSplitHeaders(uniq)
 
-    @staticmethod
-    def _tryMerge(sink: ElementSink, rawTables: dict, cells: list[RawCell], pageNo, cap) -> bool:
-        if not sink.doc.elements or not isinstance(sink.doc.elements[-1], Table) or pageNo is None:
-            return False
-        prev: Table = sink.doc.elements[-1]
-        if prev.elementId not in rawTables or prev.provenance.pageEnd != pageNo - 1:
-            return False
-        nCols = max(c.col + c.colspan for c in cells)
-        if nCols != prev.nCols:
-            return False
-        if cap and "tiếp theo" not in cap.lower() and cap != prev.caption:
-            return False
-        prevCells, prevCap = rawTables[prev.elementId]
-        prevHead = [c.text for c in prevCells if c.row < prev.nHeaderRows]
-        headRows = max((c.row + c.rowspan for c in cells if c.isHeader), default=0)
-        newHead = [c.text for c in cells if c.row < headRows]
-        if headRows and newHead != prevHead:
-            return False
-        offset = prev.nRows - headRows
-        merged = list(prevCells)
-        first = headRows
-        firstCells = [c for c in cells if c.row == first]
-        if firstCells and not any(c.col == 0 and c.text.strip() for c in firstCells):
-            lastRow = prev.nRows - 1
-            for c in firstCells:
-                tgt = next((x for x in merged if x.row <= lastRow < x.row + x.rowspan and x.col == c.col), None)
-                if tgt is not None:
-                    tgt.text = (tgt.text + " " + c.text).strip()
-                else:
-                    c.row = lastRow
-                    merged.append(c)
-            cells = [c for c in cells if c.row != first or c in merged]
-            for c in cells:
-                if c.row > first:
-                    c.row -= 1
-        for c in cells:
-            if c.row < headRows or c in merged:
-                continue
-            c.row += offset
-            c.isHeader = None if not c.isHeader else c.isHeader
-            merged.append(c)
-        locs = prev.provenance.locations + [Location(page=pageNo, bbox=None)]
-        t = buildTable(elementId=prev.elementId, docId=prev.docId, cells=merged,
-                        provenance=prev.provenance.model_copy(update={"locations": locs}), caption=prevCap,
-                        headingPath=prev.headingPath, order=prev.order, parentId=prev.parentId)
-        t.entities = prev.entities
-        t.mergedFrom = [prev.elementId, f"{prev.elementId}+p{pageNo}"]
-        if "multipage" not in t.flags:
-            t.flags.append("multipage")
-        sink.doc.elements[-1] = t
-        rawTables[prev.elementId] = (merged, prevCap)
-        return True
+    def _namesFromVlm(self, sink: ElementSink, vec: dict, png: bytes) -> bool:
+        from ..charts.vlmReader import readChartImage
 
+        try:
+            data = readChartImage(self.vlm, png)
+            sink.doc.cacheFiles.append(data["_cacheFile"])
+        except Exception as e:
+            log.warning("VLM lỗi khi đọc nhãn trục %s: %s", sink.doc.fileName, e)
+            return False
+        vser = data.get("series") or []
+        if not vser:
+            return False
+        names = [str(p.get("category", "")) for p in vser[0].get("points", [])]
+        if any(len(s["points"]) != len(names) for s in vec["series"]):
+            return False
+        for s in vec["series"]:
+            for p, name in zip(s["points"], names):
+                p["category"] = name
+        if len(vser) == len(vec["series"]) and len(vec["series"]) > 1:
+            for s, v in zip(vec["series"], vser):
+                if s["name"].startswith("Chuỗi "):
+                    s["name"] = v.get("name") or s["name"]
+        return True
 
     def _picture(self, sink: ElementSink, pdf, locs: list[Location], caption: str | None) -> None:
         if not locs:
             return
+        from ..charts.vector import chartFrame, isVectorChart, readVectorChart
+
         loc = locs[0]
         page = pdf[loc.page - 1]
         b = loc.bbox
         rect = pymupdf.Rect(b.x0, b.y0, b.x1, b.y1)
-        png = page.get_pixmap(clip=rect, dpi=200).tobytes("png")
+        frame = chartFrame(page, rect)
+        png = page.get_pixmap(clip=frame, dpi=200).tobytes("png")
         imagePath = saveAsset(sink.doc.docId, f"crop_p{loc.page}_{int(b.y0)}.png", png)
-        wl = page.get_text("words", clip=rect)
+        if isVectorChart(page, frame):
+            vec = readVectorChart(page, rect)
+            if vec is not None:
+                extra = ["branch:vector"]
+                if vec.get("needsCategories") and self.vlm is not None:
+                    extra.append("categoriesFromVlm" if self._namesFromVlm(sink, vec, png) else "categoriesMissing")
+                elif vec.get("needsCategories"):
+                    extra.append("categoriesMissing")
+                loc.bbox = BBox(x0=round(frame.x0, 1), y0=round(frame.y0, 1), x1=round(frame.x1, 1), y1=round(frame.y1, 1))
+                exact = all(p["snapped"] for s in vec["series"] for p in s["points"])
+                addChart(sink, locs, chartType=vec["chartType"], title=vec["title"], caption=caption,
+                          series=seriesFromVector(vec), valueSource=ValueSource.TEXT_LABEL if exact else ValueSource.VECTOR,
+                          hasLabels=vec["hasDataLabels"], imagePath=imagePath, unit=vec["unit"],
+                          extraFlags=extra)
+                return
+        wl = page.get_text("words", clip=frame)
         words = [w[4] for w in wl]
         labels = _dataLabels(wl)
-        if self.vlm is None:
+        if self.vlm is None or frame.width < MIN_CHART_W or frame.height < MIN_CHART_H:
             sink.figure(locs, caption, imagePath)
             return
         from ..charts.vlmReader import readChartImage, snapToLabels
@@ -291,12 +285,11 @@ class PdfParser:
             log.warning("VLM lỗi trên %s tr.%s: %s", sink.doc.fileName, loc.page, e)
             sink.figure(locs, caption, imagePath)
             return
-        if not data.get("series"):
+        if not isChartData(data):
             sink.figure(locs, caption, imagePath)
             return
         series, snapped = snapToLabels(data["series"], labels) if labels else (data["series"], False)
         data["series"] = series
         addChart(sink, locs, chartType=data.get("chartType", "other"), title=data.get("title"), caption=caption,
-                  series=seriesFromVlm(data, labelsUsed=False),
-                  valueSource=ValueSource.TEXT_LABEL if snapped else ValueSource.VLM,
-                  hasLabels=data.get("hasDataLabels"), imagePath=imagePath)
+                  series=seriesFromVlm(data), valueSource=ValueSource.TEXT_LABEL if snapped else ValueSource.VLM,
+                  hasLabels=data.get("hasDataLabels"), imagePath=imagePath, extraFlags=["branch:raster"])

@@ -20,3 +20,11 @@ def saveAsset(docId: str, name: str, data: bytes) -> str:
 def resolve(relPath: str) -> Path:
     p = Path(relPath)
     return p if p.is_absolute() else loadSettings().path("paths.dataDir").parent / p
+
+
+def assetUrl(relPath: str) -> str:
+    base = loadSettings().path("paths.assetsDir").resolve()
+    try:
+        return "/assets/" + str(resolve(relPath).resolve().relative_to(base))
+    except ValueError:
+        return "/" + str(relPath).replace("data/assets", "assets", 1)
