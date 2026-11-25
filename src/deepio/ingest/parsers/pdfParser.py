@@ -139,6 +139,11 @@ class PdfParser:
                 if cap:
                     usedCaptions.add(cap)
                 cells = self._tableCells(item, pageNo, pageH, fixer)
+                ocrFlags: list[str] = []
+                if locs and not any(c.text.strip() for c in cells):
+                    cells, ocrFlags = self._ocrTable(pdf, locs[0])
+                    if cells:
+                        stage(f"Bảng ảnh trang {pageNo}: nhận dạng chữ (OCR)", ", ".join(ocrFlags), kind="table")
                 if not cells:
                     continue
                 nRows = max(c.row + c.rowspan for c in cells)
@@ -148,6 +153,9 @@ class PdfParser:
                     continue
                 stage(f"Bảng trang {pageNo}: {nRows} hàng × {nCols} cột", cap, kind="table")
                 t = sink.table(cells, locs, cap)
+                if ocrFlags:
+                    t.flags += ["imageTable", *ocrFlags]
+                    continue
                 rawTables[t.elementId] = (cells, cap)
                 continue
             if isinstance(item, PictureItem):
@@ -218,6 +226,21 @@ class PdfParser:
                     seen.add((r, k))
             uniq.append(c)
         return _fixSplitHeaders(uniq)
+
+    def _ocrTable(self, pdf, loc: Location) -> tuple[list[RawCell], list[str]]:
+        from ..tables.ocrTable import DPI, readImageTable
+
+        page = pdf[loc.page - 1]
+        b = loc.bbox
+        rect = pymupdf.Rect(b.x0, b.y0, b.x1, b.y1)
+        if page.get_text("words", clip=rect):
+            return [], []
+        png = page.get_pixmap(clip=rect, dpi=DPI).tobytes("png")
+        try:
+            return readImageTable(png, b, loc.page, self.vlm)
+        except Exception as e:
+            log.warning("OCR bảng ảnh lỗi tr.%s: %s", loc.page, e)
+            return [], []
 
     def _namesFromVlm(self, sink: ElementSink, vec: dict, png: bytes) -> bool:
         from ..charts.vlmReader import readChartImage

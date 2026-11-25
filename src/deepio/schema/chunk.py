@@ -21,6 +21,8 @@ class ChunkPayload(SchemaModel):
     entityKeys: list[str] = Field(default_factory=list)
     rowStart: int | None = None
     rowEnd: int | None = None
+    representation: str = "main"
+    parentChunkId: str | None = None
 
 
 class Chunk(SchemaModel):

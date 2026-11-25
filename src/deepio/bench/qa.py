@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+import ast
 import csv
 import json
 import re
@@ -8,8 +9,13 @@ import time
 import unicodedata
 from pathlib import Path
 
+from ..ingest.enrich.numbers import numbersInText
+from ..query.verify.checks import answerNumbersText, l3Number
 from ..schema import AnswerStatus
 from ..schema.answer import Answer
+
+
+COMPUTED = {"tableCalc", "chartCompare"}
 
 
 def _norm(s: str | None) -> str:
@@ -67,12 +73,26 @@ def summarize(rows: list[dict]) -> dict:
                "correctRefusal": _rate([r["correct"] for r in rows if r["type"] == "none"]),
                "latencyP50": round(statistics.median(secs), 1) if secs else None,
                "latencyP95": round(secs[max(0, round(0.95 * len(secs)) - 1)], 1) if secs else None,
-               "byType": {}, "byFormat": {}}
+               "jsonValidFirst": _rate([r.get("jsonErrors", 0) == 0 for r in rows]),
+               "jsonValidFinal": _rate([not r.get("jsonFailed") for r in rows]),
+               "unsupportedNumberRate": round(sum(r.get("numsBad", 0) for r in ans) /
+                                              max(1, sum(r.get("numsTotal", 0) for r in ans)), 3),
+               "numbersInAnswers": sum(r.get("numsTotal", 0) for r in ans),
+               "contextRecall": _rate([r["contextHasAnswer"] for r in ans if "contextHasAnswer" in r
+                                         and r.get("skill") not in COMPUTED]),
+               "recheckUsed": sum(1 for r in rows if r.get("rechecked")),
+               "calcUsed": sum(1 for r in rows if r.get("calc")),
+               "byType": {}, "byFormat": {}, "bySkill": {}}
     for t in ("text", "table", "chart"):
         rs = [r for r in ans if r["type"] == t]
         summary["byType"][t] = {"n": len(rs), "recallAt5": _rate([r["recall5"] for r in rs]),
                                 "answerAccuracy": _rate([r["correct"] for r in rs]), "citationPrecision": cite(rs, "citeGood")}
     summary["byType"]["none"] = {"n": len(rows) - len(ans), "correctRefusal": summary["correctRefusal"]}
+    for sk in dict.fromkeys(r.get("skill") for r in rows if r.get("skill")):
+        rs = [r for r in rows if r.get("skill") == sk]
+        summary["bySkill"][sk] = {"n": len(rs), "accuracy": _rate([r["correct"] for r in rs]),
+                                  "recallAt5": _rate([r["recall5"] for r in rs if "recall5" in r]),
+                                  "citationPrecision": cite(rs, "citeGood") if sk != "unanswerable" else None}
     for f, rs in fileTypes.items():
         summary["byFormat"][f] = {"n": len(rs), "recallAt5": _rate([r["recall5"] for r in rs]),
                                   "answerAccuracy": _rate([r["correct"] for r in rs]),
@@ -95,9 +115,19 @@ def runQa(questionsPath: Path, outDir: Path, onRow=None) -> dict:
         chunks = orc.store.getChunks([r.chunkId for r in trace.retrieved])
         ranked = [chunks[r.chunkId].payload for r in trace.retrieved if r.chunkId in chunks]
         refused = _refused(ans)
-        rec = {"id": g["id"], "type": g["type"], "question": g["question"], "goldFile": g["file"], "goldPage": g["page"],
+        srcs = orc.lastSources
+        ctx = "\n".join(_norm(x.text + "\n" + x.display) for x in srcs)
+        rec = {"id": g["id"], "type": g["type"], "skill": g.get("skill"), "split": g.get("split"),
+               "question": g["question"], "goldFile": g["file"], "goldPage": g["page"],
                "status": str(ans.status), "answer": ans.answer, "seconds": round(secs, 2),
-               "citations": [{"file": c.fileName, "page": c.page, "quote": c.quote[:160]} for c in ans.citations],
+               "jsonErrors": getattr(orc, "lastJsonErrors", 0), "jsonFailed": any("JSON" in w or "định dạng" in w
+                                                                               for w in ans.warnings) and refused,
+               "rechecked": getattr(orc, "lastRechecked", False),
+               "calc": {k: v for k, v in (orc.lastCalc or {}).items() if k != "operands"} if getattr(orc, "lastCalc", None) else None,
+               "checks": [[c.level, c.passed] for c in ans.checks],
+               "sources": [{"sid": x.sid, "file": x.fileName, "text": x.text[:2500]} for x in srcs],
+               "citations": [{"sid": c.sourceId, "file": c.fileName, "page": c.page, "elementId": c.elementId,
+                              "quote": c.quote[:160]} for c in ans.citations],
                "retrieved": [{"file": p.fileName, "pages": [p.pageStart, p.pageEnd], "type": str(p.elementType)}
                              for p in ranked]}
         if g["type"] == "none":
@@ -105,6 +135,15 @@ def runQa(questionsPath: Path, outDir: Path, onRow=None) -> dict:
         else:
             rank = next((i + 1 for i, p in enumerate(ranked) if goldHit(p, g)), None)
             text = _norm(ans.answer)
+            if not refused:
+                smap = {x.sid: x for x in srcs}
+                raw = {"answer": ans.answer, "citations": [{"sourceId": c.sourceId, "quote": c.quote} for c in ans.citations],
+                       "numbers": [{"value": n.value, "formula": n.formula} for n in ans.numbers]}
+                nums = numbersInText(answerNumbersText(ans.answer))
+                bad = l3Number(raw, smap, g["question"])
+                rec["numsTotal"] = len(nums)
+                rec["numsBad"] = len(ast.literal_eval(bad.detail.split(":", 1)[1].strip())) if not bad.passed else 0
+            rec["contextHasAnswer"] = all(any(contains(ctx, v) for v in grp) for grp in g["mustContain"])
             rec.update(rank=rank, recall5=rank is not None and rank <= 5, rr=1 / rank if rank else 0.0,
                        correct=(not refused) and all(any(contains(text, v) for v in grp) for grp in g["mustContain"]),
                        falseRefusal=refused, citeTotal=len(ans.citations),

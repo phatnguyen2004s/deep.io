@@ -51,7 +51,9 @@ class Store:
                 for t in ("documents", "elements", "chunks")}
 
     def chunkCounts(self) -> dict[str, int]:
-        return dict(self.conn.execute("SELECT doc_id, COUNT(*) FROM chunks GROUP BY doc_id").fetchall())
+        return dict(self.conn.execute(
+            "SELECT doc_id, COUNT(*) FROM chunks WHERE COALESCE(json_extract(json, '$.payload.representation'), 'main')"
+            " = 'main' GROUP BY doc_id").fetchall())
 
     def docIdsByFileName(self, fileName: str) -> list[str]:
         return [r[0] for r in self.conn.execute("SELECT doc_id FROM documents WHERE file_name = ?", (fileName,))]
@@ -107,6 +109,10 @@ class Store:
 
     def allChunks(self) -> list[Chunk]:
         return [Chunk.model_validate(json.loads(r[0])) for r in self.conn.execute("SELECT json FROM chunks")]
+
+    def payloads(self, ids: list[str]) -> dict[str, dict]:
+        return {cid: c.payload.toJsonDict() | {"chunkId": cid, "elementIds": c.elementIds}
+                for cid, c in self.getChunks(ids).items()}
 
     def getChunks(self, ids: list[str]) -> dict[str, Chunk]:
         if not ids:

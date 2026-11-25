@@ -10,22 +10,28 @@ from jinja2 import Template
 from ..models.base import LlmClient
 from ..settings import loadSettings
 
-ANSWER_SCHEMA = {
-    "type": "object",
-    "properties": {
-        "answer": {"type": "string"},
-        "citations": {"type": "array", "items": {
-            "type": "object",
-            "properties": {"sourceId": {"type": "string"}, "quote": {"type": "string"}},
-            "required": ["sourceId", "quote"]}},
-        "numbers": {"type": "array", "items": {
-            "type": "object",
-            "properties": {"value": {"type": "number"}, "formula": {"type": "string"},
-                           "operands": {"type": "array", "items": {"type": "string"}}},
-            "required": ["value", "formula", "operands"]}},
-    },
-    "required": ["answer", "citations", "numbers"],
-}
+def answerSchema(sids: list[str] | None = None) -> dict:
+    sid = {"type": "string", "enum": sids} if sids else {"type": "string"}
+    return {
+        "type": "object",
+        "properties": {
+            "answer": {"type": "string"},
+            "citations": {"type": "array", "items": {
+                "type": "object",
+                "properties": {"sourceId": sid, "quote": {"type": "string"}},
+                "required": ["sourceId", "quote"]}},
+            "numbers": {"type": "array", "items": {
+                "type": "object",
+                "properties": {"value": {"type": "number"}, "formula": {"type": "string"},
+                               "operands": {"type": "array", "items": sid}},
+                "required": ["value", "formula", "operands"]}},
+            "status": {"type": "string", "enum": ["answered", "refused"]},
+        },
+        "required": ["answer", "citations", "numbers", "status"],
+    }
+
+
+ANSWER_SCHEMA = answerSchema()
 
 
 def _template() -> Template:
@@ -49,12 +55,12 @@ def looksCut(answer: str) -> bool:
 
 def generate(llm: LlmClient, question: str, context: str, feedback: str | None = None,
              maxTokens: int | None = None, onThinking: Callable[[str], None] | None = None,
-             onContent: Callable[[str], None] | None = None) -> tuple[dict, float]:
+             onContent: Callable[[str], None] | None = None, sids: list[str] | None = None) -> tuple[dict, float]:
     prompt = _template().render(question=question, context=context, feedback=feedback)
     s = loadSettings()
     params = inspect.signature(llm.chat).parameters
     extra = {k: f for k, f in (("onThinking", onThinking), ("onContent", onContent)) if f and k in params}
-    resp = llm.chat([{"role": "user", "content": prompt}], jsonSchema=ANSWER_SCHEMA,
+    resp = llm.chat([{"role": "user", "content": prompt}], jsonSchema=answerSchema(sids),
                     temperature=s.get("generation.temperature", 0.0), maxTokens=maxTokens or s.get("generation.maxTokens", 1024),
                     **extra)
     text = re.sub(r"<think>.*?</think>", "", resp.text, flags=re.DOTALL).strip()

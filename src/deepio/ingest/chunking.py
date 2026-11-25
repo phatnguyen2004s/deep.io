@@ -80,9 +80,11 @@ def chunkDocument(doc: Document) -> list[Chunk]:
         if isinstance(el, Chart):
             ents = el.entities
             body = (el.summaryText or "") + "\n" + el.text
-            chunks.append(Chunk(chunkId=newId(), elementIds=[el.elementId],
-                                embedText=_prefix(doc, el.headingPath, periodLabel) + "\n" + body,
-                                displayText=el.text, payload=_payload(doc, el, ents, docPeriods), entities=ents))
+            main = Chunk(chunkId=newId(), elementIds=[el.elementId],
+                         embedText=_prefix(doc, el.headingPath, periodLabel) + "\n" + body,
+                         displayText=el.text, payload=_payload(doc, el, ents, docPeriods), entities=ents)
+            chunks.append(main)
+            chunks.extend(_chartReprs(doc, el, main, newId, periodLabel))
             continue
         if isinstance(el, Figure):
             if el.caption:
@@ -121,6 +123,56 @@ def _tableChunks(doc: Document, t: Table, newId, periodLabel: str, docPeriods) -
         pages = sorted({c.page for c in cells if c.page and not c.isHeader})
         if pages:
             payload.pageStart, payload.pageEnd = pages[0], pages[-1]
-        out.append(Chunk(chunkId=newId(), elementIds=[t.elementId], embedText=embed,
-                         displayText=f"{cap}\n{md}", payload=payload, entities=ents))
+        main = Chunk(chunkId=newId(), elementIds=[t.elementId], embedText=embed,
+                     displayText=f"{cap}\n{md}", payload=payload, entities=ents)
+        out.append(main)
+        out.extend(_rowReprs(doc, t, main, rows, newId, periodLabel))
+    if out:
+        head = (f"{_prefix(doc, t.headingPath, periodLabel)}\n{t.caption or 'Bảng'}\n"
+                f"Cột: {' | '.join(dict.fromkeys(' / '.join(c.colPath) for c in t.cells if not c.isHeader and c.colPath))}"
+                f"\nHàng: {', '.join(dict.fromkeys(' / '.join(c.rowPath) for c in t.cells if c.rowPath))[:600]}\n"
+                f"{t.summaryText or ''}")
+        out.append(_repr(out[0], newId(), "summary", head))
+    return out
+
+
+def _repr(parent: Chunk, chunkId: str, kind: str, text: str, **extra) -> Chunk:
+    payload = parent.payload.model_copy(update={"representation": kind, "parentChunkId": parent.chunkId, **extra})
+    return Chunk(chunkId=chunkId, elementIds=parent.elementIds, embedText=text, displayText=text, payload=payload,
+                 entities=extractEntities(text, withPeriods=False))
+
+
+def _rowReprs(doc: Document, t: Table, parent: Chunk, rows: list[int], newId, periodLabel: str) -> list[Chunk]:
+    if len(rows) < 2:
+        return []
+    out = []
+    cap = t.caption or "Bảng"
+    for r in rows:
+        cells = [c for c in t.cells if c.row == r and not c.isHeader and c.text]
+        if not cells:
+            continue
+        label = " / ".join(dict.fromkeys(x for c in cells for x in c.rowPath)) or f"hàng {r}"
+        vals = "; ".join(f"{' / '.join(c.colPath) or f'cột {c.col}'} = {c.text}" for c in cells
+                         if not (c.col < len(c.rowPath) and c.text in c.rowPath))
+        text = f"{_prefix(doc, t.headingPath, periodLabel)}\n{cap}\n{label}: {vals}"
+        page = next((c.page for c in cells if c.page), None)
+        extra = {"rowStart": r, "rowEnd": r}
+        if page:
+            extra |= {"pageStart": page, "pageEnd": page}
+        out.append(_repr(parent, newId(), "row", text, **extra))
+    return out
+
+
+def _chartReprs(doc: Document, ch: Chart, parent: Chunk, newId, periodLabel: str) -> list[Chunk]:
+    name = ch.caption or ch.title or "Biểu đồ"
+    pre = _prefix(doc, ch.headingPath, periodLabel)
+    out = [_repr(parent, newId(), "summary", f"{pre}\n{name}\n{ch.summaryText or ''}")]
+    cats: dict[str, list[str]] = {}
+    for s in ch.series:
+        for p in s.points:
+            if p.value is not None:
+                cats.setdefault(p.category, []).append(f"{s.name} = {p.value:g}")
+    if len(cats) > 1:
+        for cat, vals in cats.items():
+            out.append(_repr(parent, newId(), "row", f"{pre}\n{name}\n{cat}: " + "; ".join(vals)))
     return out

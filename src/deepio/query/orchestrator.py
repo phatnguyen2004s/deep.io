@@ -9,18 +9,19 @@ from collections.abc import Callable
 from functools import lru_cache
 
 from ..models.registry import getEmbedder, getLlm, getReranker
-from ..schema import Answer, AnswerStatus, CheckResult, Computation, RetrievedItem, StageTiming, Trace
+from ..schema import Answer, AnswerStatus, CheckResult, Computation, RetrievedItem, StageTiming, Table, Trace
 from ..settings import loadSettings
 from ..store.db import Store
 from ..store.vector.qdrantStore import VectorStore
 from .analyze import analyze
 from .cite import attach
+from .locate import QuoteLocator
 from .context import Source, buildSources, renderContext
 from .draft import DraftTracker
 from .generate import generate
 from .retrieve.gate import passesGate
-from .retrieve.hybrid import hybridSearch
-from .retrieve.rerank import rerank
+from .retrieve.hybrid import LISTS, hybridSearch
+from .retrieve.rerank import neededIds, rerank
 from .verify.checks import checkLines, isRefusal, runChecks
 
 _BULLET = re.compile(r"^\s*(?:[-*•+]|\d+[.)])\s+", re.M)
@@ -56,6 +57,14 @@ class Orchestrator:
         self.lastRaw: dict | None = None
         self.lastAttempts = 0
         self.lastQuery = None
+
+    def bm25(self):
+        r = self.s.get("retrieval")
+        if "bm25" not in r.get("lists", LISTS) and "entity" not in r.get("lists", LISTS):
+            return None
+        from .retrieve.bm25 import loadIndex
+
+        return loadIndex(self.store, r.get("bm25Mode", "word"), self.s.path("paths.dbPath").parent)
 
     def ask(self, question: str, llmId: str | None = None,
             onEvent: Callable[[dict], None] | None = None) -> tuple[Answer, Trace]:
@@ -99,17 +108,22 @@ class Orchestrator:
         t0 = time.perf_counter()
         st: dict = {}
         cands = hybridSearch(q, self.embedder, self.vs, denseK=r["denseTopK"], sparseK=r["sparseTopK"],
-                              rrfK=r["rrfK"], stats=st)
+                              rrfK=r["rrfK"], bm25=self.bm25(), bm25K=r.get("bm25TopK", 50),
+                              payloadOf=self.store.payloads, use=tuple(r.get("lists", LISTS)),
+                              multiRepr=r.get("multiRepr", True), stats=st)
         stage("retrieve", t0, n=len(cands), **st)
-        parts = [f"Ngữ nghĩa {st.get('dense', 0)}", f"Từ khoá {st.get('sparse', 0)}"]
+        parts = [f"Ngữ nghĩa {st.get('dense', 0)}", f"Từ khoá {st.get('sparse', 0)}",
+                 f"BM25 tiếng Việt {st.get('bm25', 0)}"]
         if q.entityKeys:
-            parts.append(f"Theo mã định danh {st.get('entity', 0)}")
+            parts.append(f"Khớp chính xác mã định danh {st.get('entity', 0)}")
+        if st.get("viaRepr"):
+            parts.append(f"{st['viaRepr']} đoạn tìm thấy qua tóm tắt hoặc dòng dữ liệu của bảng, biểu đồ")
         if q.periods and st.get("periodMatch"):
             parts.append(f"{st['periodMatch']} đoạn đúng mốc thời gian")
         step("search", f"Tìm thấy {len(cands)} đoạn ứng viên", detail=" · ".join(parts) + " · gộp bằng RRF")
 
         t0 = time.perf_counter()
-        chunkMap = self.store.getChunks([c.chunkId for c in cands[: r["rerankCandidates"]]])
+        chunkMap = self.store.getChunks(neededIds(cands, r["rerankCandidates"]))
         top = rerank(q.text, cands, chunkMap, self.reranker, r["rerankCandidates"], r["finalTopK"])
         stage("rerank", t0, top=[round(c.rerank or 0, 3) for c in top])
         step("rerank", f"Xếp hạng lại {min(len(cands), r['rerankCandidates'])} đoạn, giữ {len(top)} đoạn phù hợp nhất",
@@ -117,7 +131,8 @@ class Orchestrator:
         self.lastCandidates = top
         trace.retrieved = [RetrievedItem(chunkId=c.chunkId, elementIds=c.elementIds, rank=i + 1,
                                          scoreDense=c.scoreDense, scoreSparse=c.scoreSparse, scoreRrf=c.rrf,
-                                         scoreRerank=c.rerank) for i, c in enumerate(top)]
+                                         scoreBm25=c.scoreBm25, scoreRerank=c.rerank, via=c.extras.get("via", []))
+                           for i, c in enumerate(top)]
 
         if not passesGate(top, r.get("rerankThreshold")):
             step("refuse", "Không đủ căn cứ trong tài liệu để trả lời")
@@ -138,6 +153,30 @@ class Orchestrator:
         self.lastSources = sources
         smap = {s.sid: s for s in sources}
         context = renderContext(sources)
+        g = self.s.get("generation")
+        self.lastCalc = None
+        if g.get("pandasTool", True):
+            from .calc import contextNote, isCalcQuestion, planAndRun
+
+            if isCalcQuestion(q.text) and any(isinstance(x.elements[0], Table) for x in sources):
+                t1 = time.perf_counter()
+                res = planAndRun(llm, q.text, sources)
+                stage("calc", t1, ok=res is not None)
+                if res:
+                    self.lastCalc = res
+                    smap[res["sourceId"]].numbers += res["operands"] + [res["value"]]
+                    context += contextNote(res)
+                    step("calc", "Tính sẵn bằng pandas trên bảng " + res["sourceId"],
+                         detail=f"{res['desc']}: {res['formula'][:160]} = {_vn(res['value'])}")
+        bm = self.bm25()
+        missing = [k for k in q.entityKeys if k.split(":")[0] in ("cve", "ipv4", "ipv6", "md5", "sha1", "sha256")
+                   and bm is not None and not bm.mentions(k)]
+        if missing:
+            context += ("\n\nLƯU Ý: các mã sau KHÔNG xuất hiện trong bất kỳ tài liệu nào của kho: "
+                        + ", ".join(k.split(":", 1)[1].upper() for k in missing)
+                        + ". Không suy ra thông tin về mã này từ mã khác.")
+            step("analyze", "Mã định danh không có trong kho tài liệu",
+                 detail=", ".join(k.split(":", 1)[1] for k in missing))
         stage("context", t0, n_sources=len(sources), chars=len(context))
         sids = f"{sources[0].sid}–{sources[-1].sid}" if len(sources) > 1 else (sources[0].sid if sources else "")
         step("read", f"Đọc {len(sources)} nguồn ({sids})", items=list(dict.fromkeys(x.fileName for x in sources)),
@@ -145,7 +184,12 @@ class Orchestrator:
 
         feedback, raw, checks = None, None, []
         lastValid = None
-        for attempt in range(1 + self.s.get("generation.retries", 1)):
+        self.lastJsonErrors, self.lastRechecked = 0, False
+        recheck = g.get("refusalRecheck")
+        attempts = 1 + g.get("retries", 1)
+        attempt = -1
+        while attempt + 1 < attempts:
+            attempt += 1
             t0 = time.perf_counter()
             if attempt:
                 step("retry", f"Soạn lại câu trả lời (lần {attempt + 1})",
@@ -169,7 +213,8 @@ class Orchestrator:
                     emit(ev)
 
             raw, _ = generate(llm, q.text, context, feedback, maxTokens=maxTokens,
-                              onThinking=onThink if onEvent else None, onContent=onContent if onEvent else None)
+                              onThinking=onThink if onEvent else None, onContent=onContent if onEvent else None,
+                              sids=list(smap))
             self.lastRaw, self.lastAttempts = raw, attempt + 1
             stage("generate", t0, attempt=attempt + 1)
             if not raw.get("_error") and not isRefusal(raw):
@@ -181,6 +226,7 @@ class Orchestrator:
                 wrote = (time.perf_counter() - live["write"]) * 1000 if live["write"] else None
                 step("compose", summary, detail=f"Viết trong {_secs(wrote)}" if wrote else None)
             if raw.get("_error"):
+                self.lastJsonErrors += 1
                 if lastValid:
                     step("verify", "Lần sinh lại không hợp lệ, giữ câu trả lời trước", detail=raw["_error"])
                     raw, checks = lastValid
@@ -193,6 +239,17 @@ class Orchestrator:
                 continue
             if isRefusal(raw):
                 checks = []
+                strong = [x.sid for x in sources if (x.rerank or 0) >= (recheck or 2)][:3]
+                if recheck is not None and strong and not missing and not self.lastRechecked:
+                    self.lastRechecked = True
+                    attempts += 1
+                    feedback = (f"Bạn đã trả lời “Không tìm thấy thông tin”, nhưng nguồn {', '.join(strong)} có độ liên "
+                                "quan cao. Đọc lại kỹ từng dòng của các nguồn này, kể cả bảng, phụ lục, phần cuối văn "
+                                "bản (người ký, nơi nhận). Nếu nguồn chứa câu trả lời, trả lời kèm trích dẫn. Chỉ giữ "
+                                "từ chối nếu nguồn nói về đối tượng, thời gian hoặc mã khác với câu hỏi.")
+                    step("recheck", "Mô hình từ chối nhưng nguồn có độ liên quan cao: đọc lại một lần",
+                         detail=", ".join(strong))
+                    continue
                 break
             t0 = time.perf_counter()
             checks = runChecks(raw, smap, q.text)
@@ -225,7 +282,8 @@ class Orchestrator:
                     continue
             ans = Answer(
                 status=AnswerStatus.PARTIAL if failed else AnswerStatus.ANSWERED,
-                answer=raw.get("answer", ""), citations=attach(raw.get("citations", []), smap), numbers=numbers,
+                answer=raw.get("answer", ""), numbers=numbers,
+                citations=attach(raw.get("citations", []), smap, QuoteLocator(self.store)),
                 checks=checks, traceId=trace.traceId,
                 warnings=([f"{c.level}: {c.detail}" for c in failed] +
                           (["Không có trích dẫn hợp lệ: không kiểm chứng được câu trả lời."] if l1Failed else []) +

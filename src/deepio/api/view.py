@@ -226,12 +226,16 @@ def _location(el: Element) -> tuple[str, int | None]:
 
 
 def sourceView(src, citations, store: Store) -> dict:
-    el = src.elements[0]
+    cits = [c for c in citations if c.sourceId == src.sid]
+    el = next((e for e in src.elements if cits and e.elementId == cits[0].elementId), src.elements[0])
     doc = store.getDocument(el.docId)
     meta = doc.metadata if doc else {}
     quotes = [c.quote for c in citations if c.sourceId == src.sid]
     cellIds = {cid for c in citations if c.sourceId == src.sid for cid in c.cellIds}
     locLabel, page = _location(el)
+    p0, p1 = el.provenance.pageStart, el.provenance.pageEnd
+    if page and cits and cits[0].page and p0 and p1 and p0 <= cits[0].page <= p1:
+        page = cits[0].page
     etype = el.elementType.value
     view = {"sid": src.sid, "elementId": el.elementId, "type": etype, "typeLabel": TYPE_LABEL.get(etype, etype),
             "fileName": el.provenance.fileName, "location": locLabel, "page": page,

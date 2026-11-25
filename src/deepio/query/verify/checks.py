@@ -24,7 +24,7 @@ def _close(a: float, b: float) -> bool:
 
 
 def isRefusal(answer: dict) -> bool:
-    return REFUSAL in (answer.get("answer") or "").lower()
+    return answer.get("status") == "refused" or REFUSAL in (answer.get("answer") or "").lower()
 
 
 def l1Source(ans: dict, sources: dict[str, Source]) -> CheckResult:
@@ -66,10 +66,52 @@ def _quoteOk(quote: str, src: Source) -> bool:
     return sum(t in hayToks for t in toks) / len(toks) >= 0.85
 
 
+SNAP_MIN = 0.8
+
+
+def _spans(text: str, size: int) -> list[str]:
+    out = []
+    for line in text.splitlines():
+        words = line.split()
+        if len(words) <= size + 2:
+            out.append(line.strip())
+            continue
+        for i in range(0, len(words) - size + 1, max(1, size // 4)):
+            out.append(" ".join(words[i : i + size]))
+    return [x for x in out if x]
+
+
+def snapQuote(quote: str, src: Source) -> tuple[str, float] | None:
+    q = _n(quote)
+    if len(q) < 12 or "=" in quote:
+        return None
+    from difflib import SequenceMatcher
+
+    size = max(3, len(quote.split()))
+    best, score = None, 0.0
+    for span in _spans(src.body + "\n" + src.display, size):
+        sm = SequenceMatcher(None, q, _n(span), autojunk=False)
+        if sm.real_quick_ratio() < score:
+            continue
+        r = sm.ratio()
+        if r > score:
+            best, score = span, r
+    return (best, score) if best and score >= SNAP_MIN else None
+
+
 def l2Quote(ans: dict, sources: dict[str, Source]) -> CheckResult:
-    bad = [c["quote"][:80] for c in ans.get("citations", [])
-           if c["sourceId"] in sources and not _quoteOk(c.get("quote", ""), sources[c["sourceId"]])]
-    return CheckResult(level="L2", passed=not bad, detail=f"Quote không khớp nguồn: {bad}" if bad else "")
+    bad, snapped = [], 0
+    for c in ans.get("citations", []):
+        if c["sourceId"] not in sources or _quoteOk(c.get("quote", ""), sources[c["sourceId"]]):
+            continue
+        fix = snapQuote(c.get("quote", ""), sources[c["sourceId"]])
+        if fix:
+            c["quoteModel"], c["quote"] = c["quote"], fix[0]
+            snapped += 1
+            continue
+        bad.append(c["quote"][:80])
+    detail = f"Quote không khớp nguồn: {bad}" if bad else (f"Kéo {snapped} quote về đoạn nguyên văn gần nhất" if snapped else "")
+    return CheckResult(level="L2", passed=not bad, detail=detail)
 
 
 def _citedNumbers(ans: dict, sources: dict[str, Source]) -> list[float]:

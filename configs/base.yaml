@@ -15,6 +15,10 @@ retrieval:
   denseTopK: 50
   sparseTopK: 50
   rrfK: 60
+  bm25TopK: 50
+  bm25Mode: word
+  lists: [dense, sparse, bm25, entity]
+  multiRepr: true
   rerankCandidates: 30
   finalTopK: 8
   rerankThreshold: null
@@ -22,6 +26,8 @@ generation:
   temperature: 0.0
   maxTokens: 1024
   retries: 1
+  pandasTool: true
+  refusalRecheck: 0.9
   answerPrompt: answer.v1.j2
 qdrant:
   collection: deepioChunks

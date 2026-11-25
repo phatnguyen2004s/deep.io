@@ -22,7 +22,9 @@ class RetrievedItem(SchemaModel):
     scoreDense: float | None = None
     scoreSparse: float | None = None
     scoreRrf: float | None = None
+    scoreBm25: float | None = None
     scoreRerank: float | None = None
+    via: list[str] = Field(default_factory=list)
 
 
 class Trace(SchemaModel):

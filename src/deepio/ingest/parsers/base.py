@@ -15,6 +15,7 @@ from ...schema import (
     Paragraph,
     Provenance,
     SourceFormat,
+    Table,
 )
 from ...utils.ids import elementId
 from ..enrich.entities import extractEntities
@@ -117,8 +118,12 @@ class ElementSink:
         if not FIGURE_CAPTION_RE.match(text) or not self.doc.elements:
             return False
         last = self.doc.elements[-1]
-        if not isinstance(last, (Chart, Figure)) or last.caption:
+        ocrTable = isinstance(last, Table) and "imageTable" in last.flags
+        if not (isinstance(last, (Chart, Figure)) or ocrTable) or last.caption:
             return False
+        if ocrTable:
+            last.caption = normalizeText(text)
+            return True
         last.caption = normalizeText(text)
         if isinstance(last, Chart):
             from ..charts.validate import chartLines, chartSummary

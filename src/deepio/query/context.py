@@ -58,6 +58,9 @@ def buildSources(cands: list[Candidate], chunks: dict[str, Chunk], elements: dic
             rows = (ch.payload.rowStart, ch.payload.rowEnd)
             sel = [x for x in main.cells if not x.isHeader and x.text and
                    (rows[0] is None or rows[0] <= x.row <= rows[1])]
+            focus = c.extras.get("rows") or set()
+            if focus:
+                sel = sorted(sel, key=lambda x: (x.row not in focus, x.row, x.col))
             lines = [cellLine(x) for x in sel if not (x.col < len(x.rowPath) and x.text in x.rowPath)]
             cells = {cellLine(x): x for x in sel}
             body = "\n".join([main.caption or "Bảng"] + lines)

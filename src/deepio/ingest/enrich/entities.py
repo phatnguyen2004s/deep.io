@@ -10,7 +10,7 @@ from ...schema import Entities
 from ...settings import CONFIG_DIR
 from .periods import findPeriods
 
-CVE = re.compile(r"\bCVE-\d{4}-\d{4,7}\b", re.IGNORECASE)
+CVE = re.compile(r"\bCVE\s?-\s?\d{4}\s?-\s?\d{4,7}\b", re.IGNORECASE)
 IPV4 = re.compile(r"\b(?:(?:25[0-5]|2[0-4]\d|1?\d?\d)\.){3}(?:25[0-5]|2[0-4]\d|1?\d?\d)\b")
 IPV6 = re.compile(r"\b(?:[0-9a-f]{1,4}:){7}[0-9a-f]{1,4}\b", re.IGNORECASE)
 SHA256 = re.compile(r"\b[a-f0-9]{64}\b", re.IGNORECASE)
@@ -66,7 +66,7 @@ def extractEntities(text: str, *, withPeriods: bool = True) -> Entities:
     domains = _uniq(d.lower() for d in [*hosts, *DOMAIN.findall(URL.sub(" ", t))] if d and not IPV4.fullmatch(d))
     actors = _uniq(canon for canon, rx in _aliases() if rx.search(t))
     return Entities(
-        cve=_uniq(m.upper() for m in CVE.findall(t)), ipv4=_uniq(IPV4.findall(t)), ipv6=_uniq(IPV6.findall(t)),
+        cve=_uniq(re.sub(r"\s", "", m).upper() for m in CVE.findall(t)), ipv4=_uniq(IPV4.findall(t)), ipv6=_uniq(IPV6.findall(t)),
         domain=domains, url=urls, md5=md5, sha1=sha1, sha256=sha256, mitre=_uniq(MITRE.findall(t)),
         threatActor=actors, periods=findPeriods(text) if withPeriods else [],
     )

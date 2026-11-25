@@ -8,7 +8,7 @@ QUY TẮC
    - với văn bản: chép một cụm ngắn đúng từng chữ.
 4. Con số nào không có sẵn trong nguồn (tổng, hiệu, tỷ lệ, phần trăm thay đổi) phải được khai báo trong "numbers" với "formula" chỉ gồm các số chép từ nguồn và các phép + - * / ( ), và "operands" là mã nguồn của từng số. Ví dụ: {"value": 35, "formula": "155 - 120", "operands": ["S1", "S1"]}. Không có số tự tính thì để "numbers": [].
 5. Giá trị có ghi "(ước lượng)" thì trong câu trả lời nói rõ là "khoảng".
-6. Nếu các nguồn không có thông tin để trả lời, đặt "answer" đúng bằng "Không tìm thấy thông tin trong tài liệu." và để trống "citations", "numbers".
+6. "status" = "answered" khi trả lời được (toàn bộ hoặc một phần, nói rõ phần nào thiếu). Chỉ khi KHÔNG nguồn nào chứa thông tin cho câu hỏi (hoặc nguồn chỉ nói về đối tượng, thời gian, mã khác với câu hỏi) thì đặt "status" = "refused", "answer" đúng bằng "Không tìm thấy thông tin trong tài liệu." và để trống "citations", "numbers". Thông tin có thể nằm trong bảng, phụ lục hoặc phần cuối văn bản (người ký, nơi nhận).
 7. Trả lời ngắn gọn, đúng trọng tâm, CHỈ bằng tiếng Việt: không chen chữ Trung Quốc hay ngôn ngữ khác (trừ tên riêng, thuật ngữ có trong nguồn). Viết số như trong nguồn (không thêm dấu phân cách hàng nghìn), viết tên riêng đúng chính tả như trong nguồn.
 8. ĐỊNH DẠNG "answer" bằng Markdown khi giúp dễ đọc:
    - **in đậm** cho ý chính; danh sách "1." hoặc "-" khi liệt kê nhiều mục, mỗi mục một dòng;

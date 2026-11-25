@@ -102,6 +102,8 @@ class VectorStore:
             must.append(models.FieldCondition(key="entityKeys", match=models.MatchAny(any=flt["entityKeys"])))
         if flt.get("docIds"):
             must.append(models.FieldCondition(key="docId", match=models.MatchAny(any=flt["docIds"])))
+        if flt.get("mainOnly"):
+            must.append(models.FieldCondition(key="representation", match=models.MatchValue(value="main")))
         return models.Filter(must=must) if must else None
 
     def searchDense(self, vec: list[float], limit: int, flt: dict | None = None):

@@ -83,6 +83,35 @@ def benchRetrieval(questions: Path = Path("data/betaCorpus/questionsV0.json"), o
     print(json.dumps(runRetrieval(questions, out), ensure_ascii=False, indent=1))
 
 
+@bench.command("judge")
+def benchJudge(qa: Path = Path("data/bench/beta/qa.json"), model: str | None = None):
+    from .bench.judge import runJudge
+
+    print(json.dumps(runJudge(qa, model), ensure_ascii=False, indent=1))
+
+
+@bench.command("questions")
+def benchQuestions(corpus: Path = Path("data/betaCorpus")):
+    from .bench.questionsV1 import build
+
+    print(json.dumps(build(corpus, corpus / "questionsV1extra.json", corpus / "questionsV1.json"), ensure_ascii=False))
+
+
+@bench.command("exact")
+def benchExact(out: Path = Path("data/bench/beta")):
+    from .bench.retrieval import runExactMatch
+
+    print(json.dumps(runExactMatch(out), ensure_ascii=False, indent=1))
+
+
+@bench.command("citepages")
+def benchCitePages(qa: Path = Path("data/bench/alpha/qa.json"), questions: Path = Path("data/alphaCorpus/questions.json"),
+                   docs: Path = Path("data/alphaCorpus/docs"), out: Path = Path("data/bench/alpha")):
+    from .bench.citeDiag import runCiteDiag
+
+    print(json.dumps(runCiteDiag(qa, questions, docs, out), ensure_ascii=False, indent=1))
+
+
 @bench.command("export")
 def benchExport(parsed: Path | None = None, out: Path = Path("data/export/beta")):
     from .bench.export import exportCorpus
