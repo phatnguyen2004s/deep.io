@@ -4,7 +4,7 @@ import re
 
 from ..schema import Citation, Table
 from .context import Source
-from .locate import QuoteLocator
+from .locate import QuoteLocator, overlap
 
 _WS = re.compile(r"\s+")
 PAIR = re.compile(r"\s*([^=\n]+?)\s*=\s*(\S+)")
@@ -27,6 +27,17 @@ def _cellFor(key: str, cells: dict) -> object | None:
     return exact or suffix
 
 
+def _cellByText(quote: str, table: Table):
+    best, score = None, 0.0
+    for c in table.cells:
+        if c.isHeader or not c.text or len(c.text) < 4:
+            continue
+        sc = overlap(quote, c.text) if len(quote) <= len(c.text) * 1.5 else overlap(c.text, quote)
+        if sc > score:
+            best, score = c, sc
+    return best if score >= 0.6 else None
+
+
 def attach(rawCitations: list[dict], sources: dict[str, Source], locator: QuoteLocator | None = None) -> list[Citation]:
     locator = locator or QuoteLocator()
     out = []
@@ -40,6 +51,12 @@ def attach(rawCitations: list[dict], sources: dict[str, Source], locator: QuoteL
             (el.provenance.shownPageStart, el.provenance.shownBbox)
         cit = Citation(sourceId=c["sourceId"], quote=quote, elementId=el.elementId, docId=el.docId,
                        fileName=el.provenance.fileName, page=page, bbox=bbox)
+        if isinstance(el, Table) and "=" not in cit.quote:
+            cell = _cellByText(quote, el)
+            if cell is not None:
+                cit.cellIds = [cell.cellId]
+                cit.page = cell.page or cit.page
+                cit.bbox = cell.bbox or cit.bbox
         if isinstance(el, Table) and "=" in cit.quote:
             for m in PAIR.finditer(cit.quote):
                 cell = _cellFor(_n(m.group(1)), src.cells)

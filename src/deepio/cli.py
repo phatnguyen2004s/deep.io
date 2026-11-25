@@ -97,6 +97,13 @@ def benchQuestions(corpus: Path = Path("data/betaCorpus")):
     print(json.dumps(build(corpus, corpus / "questionsV1extra.json", corpus / "questionsV1.json"), ensure_ascii=False))
 
 
+@bench.command("citereplay")
+def benchCiteReplay(qa: Path = Path("data/bench/alpha/qa.json"), questions: Path = Path("data/alphaCorpus/questionsV1.json")):
+    from .bench.citeReplay import replayTableCitations
+
+    print(json.dumps(replayTableCitations(qa, questions), ensure_ascii=False, indent=1))
+
+
 @bench.command("exact")
 def benchExact(out: Path = Path("data/bench/beta")):
     from .bench.retrieval import runExactMatch

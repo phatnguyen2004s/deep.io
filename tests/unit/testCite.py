@@ -52,3 +52,11 @@ def testElementSpanningPagesUsesPdfText(tmp_path):
     page, _ = QuoteLocator(FakeStore()).place(el, "Thuong truc Ban Chi dao")
     assert page == 2
     assert overlap("Thường trực Ban Chỉ đạo", "… Thường trực Ban Chỉ đạo ứng cứu …") == 1.0
+
+
+def testTablePlainQuoteUsesCellPage():
+    t = Table(elementId="t", docId="d", provenance=_prov([Location(page=3), Location(page=5)]),
+              cells=[Cell(cellId="a", row=1, col=1, text="Thường xuyên phổ biến chính sách", page=3),
+                     Cell(cellId="b", row=9, col=1, text="Tối thiểu 1 năm/1 lần tổ chức diễn tập ứng cứu sự cố", page=5)])
+    cit = attach([{"sourceId": "S1", "quote": "Tối thiểu 1 năm/1 lần tổ chức diễn tập"}], {"S1": _src([t])})[0]
+    assert cit.page == 5 and cit.cellIds == ["b"]
