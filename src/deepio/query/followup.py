@@ -8,6 +8,8 @@ _SID = re.compile(r"\[S\d+\]")
 PROMPT = """Bạn viết lại câu hỏi tiếp nối trong một cuộc hội thoại thành MỘT câu hỏi độc lập, đầy đủ nghĩa.
 - Thay các từ chỉ trỏ như "đó", "này", "nhóm đó", "tháng đó", "còn ... thì sao" bằng đối tượng, thời gian, tài liệu cụ thể lấy từ hội thoại.
 - Giữ nguyên ý định và phạm vi của câu hỏi mới, không thêm thông tin khác, không trả lời.
+- Không chép lại nội dung câu trả lời trước vào câu hỏi; chỉ lấy tên đối tượng, thời gian hoặc tài liệu cần thay thế.
+- Ví dụ: hỏi trước "Địa chỉ IP nào được nhóm X dùng?", câu tiếp nối "Nhóm đó dùng kỹ thuật nào?" thì viết lại "Nhóm X dùng kỹ thuật nào?".
 - Chỉ trả về đúng một câu hỏi bằng tiếng Việt, không giải thích.
 
 HỘI THOẠI TRƯỚC

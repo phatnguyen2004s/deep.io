@@ -4,6 +4,7 @@ import re
 import unicodedata
 from dataclasses import dataclass, field
 
+from ..ingest.enrich.entities import joinSplitHex
 from ..ingest.enrich.numbers import numbersInText
 from ..ingest.imageQuality import LOWRES_NOTE, UNREADABLE_NOTE
 from ..ingest.tables.build import cellLine
@@ -111,7 +112,7 @@ def buildSources(cands: list[Candidate], chunks: dict[str, Chunk], elements: dic
             notes.append(LOWRES_NOTE)
         if "scan" in flags:
             notes.append(SCAN_NOTE)
-        body, removed = stripInjection(body)
+        body, removed = stripInjection(joinSplitHex(body))
         if removed:
             notes.append(INJECTION_NOTE)
         if notes:
@@ -135,7 +136,7 @@ def buildSources(cands: list[Candidate], chunks: dict[str, Chunk], elements: dic
                  (f" | Mục: {head}" if head else "")
         s = Source(sid=sid, elementIds=ch.elementIds, elements=els, chunkIds=[c.chunkId],
                    fileName=main.provenance.fileName, header=header, body=body,
-                   display=stripInjection(ch.displayText)[0], cells=cells, isEstimate=est, rerank=c.rerank,
+                   display=stripInjection(joinSplitHex(ch.displayText))[0], cells=cells, isEstimate=est, rerank=c.rerank,
                    injected=removed)
         sources.append(s)
         byKey[key] = s
