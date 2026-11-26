@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import re
+import unicodedata
 from dataclasses import dataclass, field
 
 from ..ingest.enrich.numbers import numbersInText
@@ -45,8 +46,27 @@ def _loc(el: Element) -> str:
     return ""
 
 
+_TITLE = re.compile(r"^Tài liệu: (.+?) \(")
+
+
+def _docTitle(ch: Chunk) -> str:
+    m = _TITLE.match(ch.embedText or "")
+    t = m.group(1).strip() if m else ""
+    return "" if not t or t == ch.payload.fileName else t
+
+
+def _fold(s: str) -> str:
+    s = unicodedata.normalize("NFD", s.lower().replace("đ", "d"))
+    return " ".join("".join(c for c in s if unicodedata.category(c) != "Mn").split())
+
+
+def _rowMatch(rowPath: list[str], q: str) -> int:
+    return sum(1 for p in rowPath if p and len(_fold(p)) > 1 and _fold(p) in q)
+
+
 def buildSources(cands: list[Candidate], chunks: dict[str, Chunk], elements: dict[str, Element],
-                  maxSources: int = 6, maxChars: int = 7000) -> list[Source]:
+                  maxSources: int = 6, maxChars: int = 7000, question: str = "") -> list[Source]:
+    fq = _fold(question)
     sources: list[Source] = []
     byKey: dict[str, Source] = {}
     used = 0
@@ -64,8 +84,9 @@ def buildSources(cands: list[Candidate], chunks: dict[str, Chunk], elements: dic
             sel = [x for x in main.cells if not x.isHeader and x.text and
                    (rows[0] is None or rows[0] <= x.row <= rows[1])]
             focus = c.extras.get("rows") or set()
-            if focus:
-                sel = sorted(sel, key=lambda x: (x.row not in focus, x.row, x.col))
+            hit = {x.row: _rowMatch(x.rowPath, fq) for x in sel} if fq else {}
+            if focus or any(hit.values()):
+                sel = sorted(sel, key=lambda x: (-hit.get(x.row, 0), x.row not in focus, x.row, x.col))
             lines = [cellLine(x) for x in sel if not (x.col < len(x.rowPath) and x.text in x.rowPath)]
             cells = {cellLine(x): x for x in sel}
             body = "\n".join([main.caption or "Bảng"] + lines)
@@ -108,7 +129,9 @@ def buildSources(cands: list[Candidate], chunks: dict[str, Chunk], elements: dic
             continue
         sid = f"S{len(sources) + 1}"
         head = " > ".join(main.headingPath)
-        header = f"[{sid}] {main.provenance.fileName}" + (f" | {_loc(main)}" if _loc(main) else "") + \
+        title = _docTitle(ch)
+        header = f"[{sid}] {main.provenance.fileName}" + (f" | Tài liệu: {title}" if title else "") + \
+                 (f" | {_loc(main)}" if _loc(main) else "") + \
                  (f" | Mục: {head}" if head else "")
         s = Source(sid=sid, elementIds=ch.elementIds, elements=els, chunkIds=[c.chunkId],
                    fileName=main.provenance.fileName, header=header, body=body,

@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+import re
 import unicodedata
 
 import pymupdf
@@ -34,6 +35,9 @@ def visualText(chars: list[tuple[float, float, float, float, str]]) -> str:
     return " ".join(out)
 
 
+_BREAK = re.compile(r"([A-Za-z0-9@/_.:-]+)-\n([A-Za-z0-9@/_.:-]+)")
+
+
 def _glyphKey(text: str) -> list[str]:
     return sorted(ch for ch in unicodedata.normalize("NFC", text) if not ch.isspace())
 
@@ -42,6 +46,20 @@ class PdfTextFixer:
     def __init__(self, pdf: pymupdf.Document):
         self.pdf = pdf
         self.pages: dict[int, list[tuple[float, float, float, float, str]]] = {}
+        self.breaks: dict[int, list[tuple[str, str]]] = {}
+
+    def keepHyphens(self, pageNo: int | None, text: str) -> str:
+        if not text or self.pdf is None or pageNo is None or pageNo < 1 or pageNo > len(self.pdf):
+            return text
+        if pageNo not in self.breaks:
+            self.breaks[pageNo] = _BREAK.findall(self.pdf[pageNo - 1].get_text())
+        for a, b in self.breaks[pageNo]:
+            tok = f"{a}-{b}"
+            if not (set(tok) & set(".@/") or any(ch.isdigit() for ch in tok)):
+                continue
+            if a + b in text and tok not in text:
+                text = text.replace(a + b, tok)
+        return text
 
     def _chars(self, pageNo: int) -> list[tuple[float, float, float, float, str]]:
         if pageNo not in self.pages:
@@ -57,6 +75,9 @@ class PdfTextFixer:
         return self.pages[pageNo]
 
     def repair(self, pageNo: int | None, bbox: BBox | None, text: str) -> str:
+        return self.keepHyphens(pageNo, self._repair(pageNo, bbox, text))
+
+    def _repair(self, pageNo: int | None, bbox: BBox | None, text: str) -> str:
         if not text or pageNo is None or bbox is None:
             return text
         pad = 2.0

@@ -162,7 +162,7 @@ class Orchestrator:
         t0 = time.perf_counter()
         elIds = list({e for c in top for e in c.elementIds})
         elements = self.store.getElements(elIds)
-        sources = buildSources(top, chunkMap, elements)
+        sources = buildSources(top, chunkMap, elements, question=q.text)
         self.lastSources = sources
         smap = {s.sid: s for s in sources}
         context = renderContext(sources)
