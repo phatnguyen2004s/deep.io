@@ -182,8 +182,9 @@ class Orchestrator:
                     step("calc", "Tính sẵn bằng pandas trên bảng " + res["sourceId"],
                          detail=f"{res['desc']}: {res['formula'][:160]} = {_vn(res['value'])}")
         bm = self.bm25()
+        flat = re.sub(r"\s+", "", " ".join(x.text for x in sources)).lower()
         missing = [k for k in q.entityKeys if k.split(":")[0] in ("cve", "ipv4", "ipv6", "md5", "sha1", "sha256")
-                   and bm is not None and not bm.mentions(k)]
+                   and bm is not None and not bm.mentions(k) and k.split(":", 1)[1].replace(" ", "") not in flat]
         if missing:
             context += ("\n\nLƯU Ý: các mã sau KHÔNG xuất hiện trong bất kỳ tài liệu nào của kho: "
                         + ", ".join(k.split(":", 1)[1].upper() for k in missing)

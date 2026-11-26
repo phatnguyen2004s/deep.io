@@ -4,6 +4,7 @@ import csv
 import json
 import statistics
 import time
+from functools import lru_cache
 from pathlib import Path
 
 from ..schema import Document, SourceFormat, Table
@@ -50,17 +51,25 @@ def _doc(path: Path, fmt: str) -> Document:
     return Document(docId="dbench" + path.stem[:20], fileName=path.name, fileHash="-", sourceFormat=SourceFormat(fmt))
 
 
+@lru_cache(maxsize=1)
+def _vlm():
+    from ..models.registry import getVlm
+    from ..settings import loadSettings
+
+    return getVlm(loadSettings()) if loadSettings().get("ingest.useVlm", True) else None
+
+
 def predDeepio(path: Path) -> list[dict]:
     fmt = path.suffix[1:].lower()
     doc = _doc(path, fmt)
     if fmt == "pdf":
         from ..ingest.parsers.pdfParser import PdfParser
 
-        PdfParser(vlm=None).parse(path, doc)
+        PdfParser(vlm=_vlm()).parse(path, doc)
     elif fmt == "docx":
         from ..ingest.parsers.docxParser import DocxParser
 
-        DocxParser(vlm=None).parse(path, doc)
+        DocxParser(vlm=_vlm()).parse(path, doc)
     else:
         from ..ingest.parsers.txtParser import TxtParser
 

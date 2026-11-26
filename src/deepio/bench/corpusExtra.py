@@ -398,7 +398,7 @@ class CorpusExtra:
 
     def unanswerableQuestions(self):
         for text in [
-            "Tháng 4/2026 trung tâm giám sát ghi nhận bao nhiêu cảnh báo?",
+            "Tháng 3/2027 trung tâm giám sát ghi nhận bao nhiêu cảnh báo?",
             "Danh mục lỗ hổng tháng 11/2026 có bao nhiêu lỗ hổng mức Nghiêm trọng?",
             "Tỷ lệ xác nhận cảnh báo của nguồn Proxy web trong quý 4/2026 là bao nhiêu?",
             "Ai là trưởng ca ngày ngày 16/12/2026?",

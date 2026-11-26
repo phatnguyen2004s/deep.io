@@ -68,7 +68,8 @@ def summarize(rows: list[dict]) -> dict:
     secs = sorted(r["seconds"] for r in rows)
 
     def cite(rs, key):
-        return round(sum(r[key] for r in rs) / max(1, sum(r["citeTotal"] for r in rs)), 3)
+        rs = [r for r in rs if r["type"] != "none"]
+        return round(sum(r.get(key, 0) for r in rs) / max(1, sum(r.get("citeTotal", 0) for r in rs)), 3)
 
     fileTypes = {"pdf": [r for r in ans if (r["goldFile"] or "").endswith(".pdf")],
                  "docx": [r for r in ans if (r["goldFile"] or "").endswith(".docx")],
@@ -121,6 +122,7 @@ def runQa(questionsPath: Path, outDir: Path, onRow=None) -> dict:
 
     gold = json.loads(questionsPath.read_text(encoding="utf-8"))
     outDir.mkdir(parents=True, exist_ok=True)
+    (outDir / "qaRows.jsonl").unlink(missing_ok=True)
     orc = Orchestrator()
     orc.ask("Khởi động")
     rows = []
@@ -188,6 +190,8 @@ def runQa(questionsPath: Path, outDir: Path, onRow=None) -> dict:
                        citePaged=sum(1 for c in ans.citations if c.page is not None),
                        citeGoodDoc=sum(1 for c in ans.citations if c.fileName == g["file"]))
         rows.append(rec)
+        with (outDir / "qaRows.jsonl").open("a", encoding="utf-8") as f:
+            f.write(json.dumps(rec, ensure_ascii=False) + "\n")
         if onRow:
             onRow(rec)
     summary = summarize(rows)

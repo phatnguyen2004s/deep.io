@@ -31,7 +31,22 @@ class OllamaHttp:
         self.timeout = timeout
         self.client = httpx.Client(timeout=timeout)
 
-    def chat(
+    RETRIES = 2
+
+    def chat(self, model: str, messages: list[Message], **kw) -> LlmResponse:
+        for attempt in range(self.RETRIES + 1):
+            try:
+                return self._chat(model, messages, **kw)
+            except httpx.HTTPStatusError as e:
+                if e.response.status_code < 500 or attempt == self.RETRIES:
+                    raise
+            except httpx.TransportError:
+                if attempt == self.RETRIES:
+                    raise
+            time.sleep(5 * (attempt + 1))
+        raise RuntimeError("Ollama không phản hồi")
+
+    def _chat(
         self,
         model: str,
         messages: list[Message],

@@ -56,8 +56,19 @@ def _host(url: str) -> str:
         return ""
 
 
+_HEXSPLIT = re.compile(r"\b([a-f0-9]{6,})\s+([a-f0-9]{4,})\b", re.IGNORECASE)
+
+
+def joinSplitHex(text: str) -> str:
+    def join(m):
+        a, b = m.group(1), m.group(2)
+        return a + b if len(a) + len(b) in (32, 40, 64) and len(a) not in (32, 40, 64) else m.group(0)
+
+    return _HEXSPLIT.sub(join, text)
+
+
 def extractEntities(text: str, *, withPeriods: bool = True) -> Entities:
-    t = refang(text or "")
+    t = joinSplitHex(refang(text or ""))
     sha256 = _uniq(m.lower() for m in SHA256.findall(t))
     rest = SHA256.sub(" ", t)
     sha1 = _uniq(m.lower() for m in SHA1.findall(rest))

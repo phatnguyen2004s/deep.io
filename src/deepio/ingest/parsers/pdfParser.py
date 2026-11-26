@@ -152,6 +152,10 @@ class PdfParser:
                         continue
                     if cells:
                         stage(f"Bảng ảnh trang {pageNo}: nhận dạng chữ (OCR)", ", ".join(ocrFlags), kind="table")
+                    elif not any(c.text.strip() for c in cells):
+                        stage(f"Vùng ảnh trang {pageNo} không phải bảng: lưu dạng hình", cap, kind="chart")
+                        self._picture(sink, pdf, locs, cap)
+                        continue
                 if not cells:
                     continue
                 nRows = max(c.row + c.rowspan for c in cells)
