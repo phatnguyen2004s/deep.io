@@ -6,7 +6,10 @@ import unicodedata
 
 from ..ingest.enrich.numbers import fmtMachine, parseNumber
 from ..schema import Table
+from ..utils.logging import getLogger
 from .context import Source
+
+log = getLogger("calc")
 
 CALC_Q = re.compile(r"tổng|cộng lại|chênh lệch|trung bình|nhiều nhất|ít nhất|cao nhất|thấp nhất|lớn nhất|nhỏ nhất|"
                     r"tăng bao nhiêu|giảm bao nhiêu|gấp bao nhiêu|nhiều hơn|ít hơn|cao hơn|thấp hơn|so với",
@@ -170,7 +173,8 @@ def planAndRun(llm, question: str, sources: list[Source]) -> dict | None:
                             temperature=0.0, maxTokens=400)
             spec = json.loads(re.sub(r"<think>.*?</think>", "", resp.text, flags=re.DOTALL).strip())
             break
-        except Exception:
+        except Exception as e:
+            log.warning("Lập phiếu tính lỗi: %s", e)
             continue
     if spec is None:
         return None

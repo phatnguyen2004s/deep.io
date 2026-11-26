@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import atexit
+import contextlib
 import threading
 import uuid
 
@@ -16,10 +17,8 @@ _LOCK = threading.RLock()
 @atexit.register
 def _closeAll() -> None:
     for c in _CLIENTS.values():
-        try:
+        with contextlib.suppress(Exception):
             c.close()
-        except Exception:
-            pass
     _CLIENTS.clear()
 
 

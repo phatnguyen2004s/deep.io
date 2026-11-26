@@ -139,7 +139,7 @@ def readImageTable(png: bytes, rect: BBox, pageNo: int, vlm=None) -> tuple[list[
         for i, row in enumerate(texts):
             for k, v in enumerate(row):
                 o = oTexts[i][k]
-                if _digits(o) and _digits(v) != _digits(o):
+                if _digits(o) and _digits(v) and _digits(v) != _digits(o):
                     row[k] = o
                     fixed += 1
         if fixed:

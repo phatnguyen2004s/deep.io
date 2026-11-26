@@ -28,6 +28,6 @@ generation:
   retries: 1
   pandasTool: true
   refusalRecheck: 0.9
-  answerPrompt: answer.v1.j2
+  answerPrompt: answer.v2.j2
 qdrant:
   collection: deepioChunks

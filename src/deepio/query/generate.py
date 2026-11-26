@@ -10,13 +10,14 @@ from jinja2 import Template
 from ..models.base import LlmClient
 from ..settings import loadSettings
 
+
 def answerSchema(sids: list[str] | None = None) -> dict:
     sid = {"type": "string", "enum": sids} if sids else {"type": "string"}
     return {
         "type": "object",
         "properties": {
             "answer": {"type": "string"},
-            "citations": {"type": "array", "items": {
+            "citations": {"type": "array", "maxItems": 6, "items": {
                 "type": "object",
                 "properties": {"sourceId": sid, "quote": {"type": "string"}},
                 "required": ["sourceId", "quote"]}},

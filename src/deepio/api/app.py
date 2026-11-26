@@ -55,6 +55,7 @@ def orchestrator():
 class AskRequest(BaseModel):
     question: str
     model: str | None = None
+    history: list[dict] | None = None
 
 
 @app.get("/health")
@@ -64,7 +65,7 @@ def health():
     return {"status": "ok", "profile": loadSettings().profile, "chunks": VectorStore().count()}
 
 
-def _checkAsk(req: AskRequest) -> tuple[str, str | None, list[dict]]:
+def _checkAsk(req: AskRequest) -> tuple[str, str | None, list[dict], list[dict]]:
     from ..models.registry import llmChoices
 
     q = req.question.strip()
@@ -74,7 +75,9 @@ def _checkAsk(req: AskRequest) -> tuple[str, str | None, list[dict]]:
     model = req.model or default
     if opts and model not in {o["id"] for o in opts}:
         raise HTTPException(400, f"Không có mô hình '{model}'")
-    return q, model, opts
+    history = [{"question": str(h.get("question", ""))[:500], "answer": str(h.get("answer", ""))[:800]}
+               for h in (req.history or [])[-3:] if isinstance(h, dict) and h.get("question")]
+    return q, model, opts, history
 
 
 _warm = False
@@ -97,9 +100,28 @@ def _warmUp(emit) -> None:
     emit({"type": "load", "phase": "done", "ms": round((time.perf_counter() - t0) * 1000)})
 
 
+WARM_PARTS = ("store", "search", "llm")
 _warmup: dict = {"status": "idle", "stage": None, "step": 0, "steps": 3, "model": None, "label": None,
-                 "error": None, "startedAt": None, "ms": None}
+                 "error": None, "startedAt": None, "ms": None, "parts": dict.fromkeys(WARM_PARTS, "idle")}
 _warmupGuard = threading.Lock()
+
+
+def _partText(part: str, state: str, name: str | None) -> str:
+    if part == "store":
+        return "kho tài liệu"
+    if part == "search":
+        return "mô hình tìm kiếm BGE-M3 và reranker"
+    return "máy chủ Ollama" if state == "starting" else f"mô hình trả lời {name or ''}".strip()
+
+
+def _syncStage() -> None:
+    parts = _warmup["parts"]
+    busy = [_partText(k, v, _warmup["label"]) for k, v in parts.items() if v in ("loading", "starting")]
+    ready = sum(v == "ready" for v in parts.values())
+    starting = "starting" in parts.values()
+    head = "Đang khởi động" if starting and len(busy) == 1 else "Đang nạp"
+    _warmup.update(step=min(len(WARM_PARTS), ready + 1),
+                   stage=f"{head} {' và '.join(busy)}" if busy else None)
 
 
 def _runWarmup(modelId: str | None) -> None:
@@ -108,24 +130,44 @@ def _runWarmup(modelId: str | None) -> None:
     opts, _ = llmChoices()
     label = next((o["label"] for o in opts if o["id"] == modelId), None)
     t0 = time.perf_counter()
+    parts = _warmup["parts"]
+    errors: list[Exception] = []
 
-    def stage(n: int, text: str) -> None:
-        _warmup.update(step=n, stage=text)
+    def setPart(part: str, state: str) -> None:
+        parts[part] = state
+        _syncStage()
+
+    def loadLlm() -> None:
+        try:
+            llm = getLlmChoice(modelId)[0] if modelId and opts else getLlm()
+            _warmup.update(label=label or llm.model)
+            http = getattr(llm, "http", None)
+            if http is not None and hasattr(http, "ensureServer") and not http.isUp():
+                setPart("llm", "starting")
+                http.ensureServer()
+            setPart("llm", "loading")
+            if http is not None and hasattr(http, "isLoaded") and not http.isLoaded(llm.model):
+                http.load(llm.model)
+            setPart("llm", "ready")
+        except Exception as e:
+            setPart("llm", "error")
+            errors.append(e)
 
     try:
         with _askLock:
+            llmThread = threading.Thread(target=loadLlm, daemon=True)
+            llmThread.start()
             if not _warm:
-                stage(1, "Đang nạp kho tài liệu")
+                setPart("store", "loading")
                 orchestrator()
-                stage(2, "Đang nạp mô hình tìm kiếm BGE-M3 và reranker")
+                setPart("store", "ready")
+                setPart("search", "loading")
                 _warmSearch()
-            llm = getLlmChoice(modelId)[0] if modelId and opts else getLlm()
-            name = label or llm.model
-            _warmup.update(label=name)
-            stage(3, f"Đang nạp mô hình trả lời {name}")
-            http = getattr(llm, "http", None)
-            if http is not None and hasattr(http, "isLoaded") and not http.isLoaded(llm.model):
-                http.load(llm.model)
+            setPart("store", "ready")
+            setPart("search", "ready")
+            llmThread.join()
+        if errors:
+            raise errors[0]
         _warmup.update(status="ready", stage=None, error=None, ms=round((time.perf_counter() - t0) * 1000))
     except Exception as e:
         _warmup.update(status="error", stage=None, error=f"{e.__class__.__name__}: {e}",
@@ -140,10 +182,12 @@ def startWarmup(modelId: str | None = None) -> dict:
     with _warmupGuard:
         if _warmup["status"] == "loading" or (_warmup["status"] == "ready" and _warmup["model"] == modelId):
             return dict(_warmup)
-        _warmup.update(status="loading", stage="Đang nạp kho tài liệu" if not _warm else "Đang nạp mô hình trả lời",
-                       step=1 if not _warm else 3, model=modelId,
+        _warmup.update(status="loading", model=modelId,
                        label=next((o["label"] for o in opts if o["id"] == modelId), None),
-                       error=None, startedAt=time.time(), ms=None)
+                       error=None, startedAt=time.time(), ms=None,
+                       parts={"store": "ready" if _warm else "loading", "search": "ready" if _warm else "loading",
+                              "llm": "loading"})
+        _syncStage()
         threading.Thread(target=_runWarmup, args=(modelId,), daemon=True).start()
         return dict(_warmup)
 
@@ -154,7 +198,7 @@ class WarmupRequest(BaseModel):
 
 @app.get("/api/warmup")
 def warmupStatus():
-    return {**_warmup, "serverNow": time.time()}
+    return {**_warmup, "parts": dict(_warmup["parts"]), "serverNow": time.time()}
 
 
 @app.post("/api/warmup")
@@ -164,10 +208,11 @@ def warmupModel(req: WarmupRequest):
     opts, _ = llmChoices()
     if req.model and opts and req.model not in {o["id"] for o in opts}:
         raise HTTPException(400, f"Không có mô hình '{req.model}'")
-    return {**startWarmup(req.model), "serverNow": time.time()}
+    st = startWarmup(req.model)
+    return {**st, "parts": dict(st["parts"]), "serverNow": time.time()}
 
 
-def _answer(q: str, model: str | None, opts: list[dict], onEvent=None) -> dict:
+def _answer(q: str, model: str | None, opts: list[dict], history: list[dict] | None = None, onEvent=None) -> dict:
     from ..query.smalltalk import detectSmalltalk
     from .view import answerHtml, buildAnswerView
 
@@ -179,7 +224,7 @@ def _answer(q: str, model: str | None, opts: list[dict], onEvent=None) -> dict:
     with _askLock:
         _warmUp(onEvent or (lambda ev: None))
         o = orchestrator()
-        ans, trace = o.ask(q, llmId=model if opts else None, onEvent=onEvent)
+        ans, trace = o.ask(q, llmId=model if opts else None, onEvent=onEvent, history=history)
         view = buildAnswerView(o, ans, trace)
         view["model"] = next((x["label"] for x in opts if x["id"] == model), trace.models.get("llm"))
         return view
@@ -192,14 +237,14 @@ def apiAsk(req: AskRequest):
 
 @app.post("/api/ask/stream")
 def apiAskStream(req: AskRequest):
-    q, model, opts = _checkAsk(req)
+    q, model, opts, history = _checkAsk(req)
     events: queue.Queue = queue.Queue()
 
     def work():
         if _askLock.locked():
             events.put({"type": "step", "kind": "wait", "text": "Đang chờ câu hỏi trước xử lý xong"})
         try:
-            events.put({"type": "done", "data": _answer(q, model, opts, onEvent=events.put)})
+            events.put({"type": "done", "data": _answer(q, model, opts, history, onEvent=events.put)})
         except Exception as e:
             events.put({"type": "error", "message": f"{e.__class__.__name__}: {e}"})
         events.put(None)

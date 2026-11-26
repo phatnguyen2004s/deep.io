@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 from functools import lru_cache
+from itertools import pairwise
 from pathlib import Path
 
 import pymupdf
@@ -11,7 +12,9 @@ from ...utils.logging import getLogger
 from ..charts.make import addChart, isChartData, seriesFromVector, seriesFromVlm
 from ..enrich.normalize import normalizeText
 from ..enrich.numbers import parseNumber
+from ..imageQuality import assess, embeddedDpi
 from ..layout.pdfText import PdfTextFixer
+from ..scanPage import isScanned, readScannedPage
 from ..tables.build import RawCell
 from ..tables.stitch import tryStitch
 from .base import CAPTION_RE, ElementSink, headingLevelFromText
@@ -67,7 +70,7 @@ def _dataLabels(words) -> list[float]:
             if len(idx) < 3:
                 continue
             vals = sorted(nums[i][1] for i in idx)
-            diffs = {round(b - a, 6) for a, b in zip(vals, vals[1:])}
+            diffs = {round(b - a, 6) for a, b in pairwise(vals)}
             if len(diffs) == 1:
                 ticks.update(idx)
     return [v for i, (_, v) in enumerate(nums) if i not in ticks]
@@ -123,6 +126,7 @@ class PdfParser:
                 pending = None
 
         stage("Đọc đoạn văn, bảng và biểu đồ theo thứ tự trang", kind="read")
+        scanned = [i + 1 for i, pg in enumerate(pdf) if isScanned(pg)]
         nPic = 0
         for item, _lvl in ddoc.iterate_items():
             label = str(getattr(item, "label", ""))
@@ -131,7 +135,7 @@ class PdfParser:
             pageNo = prov.page_no if prov else None
             pageH = ddoc.pages[pageNo].size.height if prov else 0
             locs = [Location(page=pageNo, bbox=_bbox(prov.bbox, pageH))] if prov else []
-            if label in SKIP_LABELS:
+            if label in SKIP_LABELS or pageNo in scanned:
                 continue
             if isinstance(item, TableItem):
                 cap = pending[0] if pending else (_captionText(item, ddoc, fixer) or None)
@@ -142,6 +146,10 @@ class PdfParser:
                 ocrFlags: list[str] = []
                 if locs and not any(c.text.strip() for c in cells):
                     cells, ocrFlags = self._ocrTable(pdf, locs[0])
+                    if "unreadable" in ocrFlags:
+                        stage(f"Bảng ảnh trang {pageNo}: ảnh quá mờ, không đọc số liệu", cap, kind="table")
+                        self._unreadable(sink, pdf, locs, cap)
+                        continue
                     if cells:
                         stage(f"Bảng ảnh trang {pageNo}: nhận dạng chữ (OCR)", ", ".join(ocrFlags), kind="table")
                 if not cells:
@@ -200,7 +208,45 @@ class PdfParser:
                 flush()
                 sink.paragraph(text, locs)
         flush()
+        for pageNo in scanned:
+            stage(f"Trang {pageNo} là bản scan: nhận dạng chữ toàn trang", kind="read")
+            self._scanned(sink, pdf, pageNo)
         return doc
+
+    def _scanned(self, sink: ElementSink, pdf, pageNo: int) -> None:
+        page = pdf[pageNo - 1]
+        blocks = readScannedPage(page, pageNo, self.vlm)
+        cap, capLocs = None, []
+        for b in blocks:
+            locs = [Location(page=pageNo, bbox=b["bbox"])] if b.get("bbox") else [Location(page=pageNo)]
+            if b["kind"] == "table":
+                t = sink.table(b["cells"], locs, cap)
+                t.flags += b["flags"]
+                cap = None
+                continue
+            if cap:
+                sink.paragraph(cap, capLocs)
+                cap = None
+            text = b["text"]
+            if CAPTION_RE.match(text) and len(text) < 200:
+                cap, capLocs = text, locs
+                continue
+            if text.isupper() and len(text) < 120:
+                el = sink.heading(text, 1, locs)
+            else:
+                el = sink.paragraph(text, locs)
+            if el is not None:
+                el.flags += b["flags"]
+        if cap:
+            sink.paragraph(cap, capLocs)
+
+    def _unreadable(self, sink: ElementSink, pdf, locs: list[Location], caption: str | None):
+        loc = locs[0]
+        b = loc.bbox
+        png = pdf[loc.page - 1].get_pixmap(clip=pymupdf.Rect(b.x0, b.y0, b.x1, b.y1), dpi=150).tobytes("png")
+        fig = sink.figure(locs, caption, saveAsset(sink.doc.docId, f"blur_p{loc.page}_{int(b.y0)}.png", png))
+        fig.flags += ["unreadable", "blur:severe"]
+        return fig
 
 
     @staticmethod
@@ -236,8 +282,12 @@ class PdfParser:
         if page.get_text("words", clip=rect):
             return [], []
         png = page.get_pixmap(clip=rect, dpi=DPI).tobytes("png")
+        quality = assess(embeddedDpi(page, rect), png)
+        if quality == "severe":
+            return [], ["unreadable"]
         try:
-            return readImageTable(png, b, loc.page, self.vlm)
+            cells, flags = readImageTable(png, b, loc.page, self.vlm)
+            return cells, flags + (["lowResolution"] if quality == "mild" and cells else [])
         except Exception as e:
             log.warning("OCR bảng ảnh lỗi tr.%s: %s", loc.page, e)
             return [], []
@@ -299,6 +349,11 @@ class PdfParser:
         if self.vlm is None or frame.width < MIN_CHART_W or frame.height < MIN_CHART_H:
             sink.figure(locs, caption, imagePath)
             return
+        quality = assess(embeddedDpi(page, frame), png)
+        if quality == "severe":
+            fig = sink.figure(locs, caption, imagePath)
+            fig.flags += ["unreadable", "blur:severe"]
+            return
         from ..charts.vlmReader import readChartImage, snapToLabels
 
         try:
@@ -315,4 +370,5 @@ class PdfParser:
         data["series"] = series
         addChart(sink, locs, chartType=data.get("chartType", "other"), title=data.get("title"), caption=caption,
                   series=seriesFromVlm(data), valueSource=ValueSource.TEXT_LABEL if snapped else ValueSource.VLM,
-                  hasLabels=data.get("hasDataLabels"), imagePath=imagePath, extraFlags=["branch:raster"])
+                  hasLabels=data.get("hasDataLabels"), imagePath=imagePath,
+                  extraFlags=["branch:raster"] + (["lowResolution"] if quality == "mild" else []))

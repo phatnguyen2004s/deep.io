@@ -68,9 +68,9 @@ class ElementSink:
 
     def _common(self, etype: str, locs: list[Location]) -> dict:
         self.order += 1
-        return dict(elementId=self._id(etype, locs[0] if locs else None), docId=self.doc.docId,
-                    headingPath=self.headingPath, parentId=self.parentId, order=self.order,
-                    provenance=self.prov(locs))
+        return {"elementId": self._id(etype, locs[0] if locs else None), "docId": self.doc.docId,
+                "headingPath": self.headingPath, "parentId": self.parentId, "order": self.order,
+                "provenance": self.prov(locs)}
 
     def _add(self, el: Element) -> Element:
         self.doc.elements.append(el)

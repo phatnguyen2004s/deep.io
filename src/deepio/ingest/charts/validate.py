@@ -11,9 +11,8 @@ def validateChart(ch: Chart) -> list[str]:
     if ch.chartType.value == "pie":
         vals = [p.value for p in ch.series[0].points if p.value is not None]
         tot = sum(vals)
-        if 95 <= tot <= 105 or (ch.unit == "%"):
-            if not 99 <= tot <= 101:
-                flags.append(f"pieSum{tot:.1f}")
+        if (95 <= tot <= 105 or ch.unit == "%") and not 99 <= tot <= 101:
+            flags.append(f"pieSum{tot:.1f}")
     if any(p.isEstimate for s in ch.series for p in s.points):
         flags.append("hasEstimates")
     return flags

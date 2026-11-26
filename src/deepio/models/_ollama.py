@@ -2,16 +2,22 @@ from __future__ import annotations
 
 import base64
 import json
+import os
 import queue
+import shutil
+import subprocess
 import threading
 import time
 from collections.abc import Callable
 from pathlib import Path
 from typing import Any
+from urllib.parse import urlparse
 
 import httpx
 
 from .base import LlmResponse, Message
+
+LOCAL_HOSTS = ("localhost", "127.0.0.1", "::1")
 
 
 class OllamaHttp:
@@ -122,6 +128,30 @@ class OllamaHttp:
         return any(m.get("name") in (model, want) or m.get("model") in (model, want)
                    for m in r.json().get("models", [])
                    if m.get("context_length") in (None, self.numCtx))
+
+    def isUp(self) -> bool:
+        try:
+            self.client.get(f"{self.baseUrl}/api/version", timeout=2).raise_for_status()
+        except httpx.HTTPError:
+            return False
+        return True
+
+    def ensureServer(self, waitS: float = 30.0) -> bool:
+        if self.isUp():
+            return False
+        url = urlparse(self.baseUrl)
+        exe = shutil.which("ollama")
+        if url.hostname not in LOCAL_HOSTS or exe is None:
+            raise RuntimeError(f"Không kết nối được Ollama tại {self.baseUrl}")
+        env = {**os.environ, "OLLAMA_HOST": f"{url.hostname}:{url.port or 11434}"}
+        subprocess.Popen([exe, "serve"], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL,
+                         stdin=subprocess.DEVNULL, start_new_session=True, env=env)
+        deadline = time.monotonic() + waitS
+        while time.monotonic() < deadline:
+            if self.isUp():
+                return True
+            time.sleep(0.25)
+        raise TimeoutError(f"Ollama chưa sẵn sàng sau {waitS:.0f} giây")
 
     def load(self, model: str) -> None:
         r = self.client.post(f"{self.baseUrl}/api/chat", json={

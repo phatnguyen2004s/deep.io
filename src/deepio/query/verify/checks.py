@@ -147,7 +147,7 @@ def _formulaOperands(ans: dict) -> list[float]:
     for n in ans.get("numbers", []):
         try:
             out += safeEval(str(n.get("formula", "")))[1]
-        except Exception:
+        except (ValueError, SyntaxError, TypeError, ZeroDivisionError, KeyError):
             continue
     return out
 
@@ -216,7 +216,7 @@ def latexResults(answer: str, allowed: list[float]) -> list[float]:
             continue
         try:
             value, ops = safeEval(texToExpr(parts[0]))
-        except Exception:
+        except (ValueError, SyntaxError, TypeError, ZeroDivisionError, KeyError):
             continue
         if not ops or not all(o == 100 or any(_close(o, a) for a in allowed) for o in ops):
             continue
@@ -274,9 +274,9 @@ def l4Formula(ans: dict, sources: dict[str, Source]) -> CheckResult:
             errors.append(f"không tính được công thức '{n.get('formula')}'")
             continue
         val = n.get("value")
-        if not isinstance(val, (int, float)) or not _close(float(val), got):
-            if not (isinstance(val, (int, float)) and _close(float(val), got * 100)):
-                errors.append(f"'{n.get('formula')}' = {got:g}, không phải {val}")
+        if (not isinstance(val, (int, float)) or not _close(float(val), got)) and not (
+                isinstance(val, (int, float)) and _close(float(val), got * 100)):
+            errors.append(f"'{n.get('formula')}' = {got:g}, không phải {val}")
         pct = _PCT_MUL.search(str(n.get("formula", "")))
         miss = [o for o in ops if not any(_close(o, p) for p in pool) and not (pct and o == 100)]
         if miss:
@@ -290,6 +290,7 @@ def checkLines(checks: list[CheckResult], citedIds: list[str], numbers: list[dic
         "L1": f"Mã trích dẫn {', '.join(ids)} có trong ngữ cảnh." if ids else "Có mã trích dẫn.",
         "L2": "Đoạn trích (quote) khớp với nguồn; với bảng, khớp theo khóa hàng / cột và giá trị.",
         "L3": "Mọi con số trong câu trả lời đều có trong nguồn được trích, sau khi chuẩn hóa định dạng số.",
+        "L5": "Không làm theo câu lệnh chèn trong tài liệu.",
     }
     out: list[list[str]] = []
     for c in checks:

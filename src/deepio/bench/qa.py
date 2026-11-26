@@ -14,7 +14,6 @@ from ..query.verify.checks import answerNumbersText, l3Number
 from ..schema import AnswerStatus
 from ..schema.answer import Answer
 
-
 COMPUTED = {"tableCalc", "chartCompare"}
 
 
@@ -26,21 +25,31 @@ def _refused(ans) -> bool:
     return ans.status == AnswerStatus.REFUSED or Answer.REFUSAL_TEXT.lower() in _norm(ans.answer)
 
 
+UNREADABLE = ("mờ", "không đọc được", "không đọc rõ", "không thể đọc", "nhòe", "nhoè")
+
+
+def goldSources(g: dict) -> list[dict]:
+    if g.get("sources"):
+        return g["sources"]
+    return [{"file": g["file"], "pages": g.get("pages") or ([g["page"]] if g.get("page") else [])}]
+
+
 def goldHit(payload, g: dict) -> bool:
     get = payload.get if isinstance(payload, dict) else lambda k: getattr(payload, k)
-    if get("fileName") != g["file"]:
-        return False
-    pages = g.get("pages") or ([g["page"]] if g.get("page") else [])
-    if not pages:
-        return True
-    lo = get("pageStart")
-    hi = get("pageEnd") or lo
-    return lo is not None and any(lo <= p <= hi for p in pages)
+    for s in goldSources(g):
+        if get("fileName") != s["file"]:
+            continue
+        if not s["pages"]:
+            return True
+        lo = get("pageStart")
+        hi = get("pageEnd") or lo
+        if lo is not None and any(lo <= p <= hi for p in s["pages"]):
+            return True
+    return False
 
 
 def _citeOk(c, g: dict) -> bool:
-    pages = g.get("pages") or ([g["page"]] if g.get("page") else [])
-    return c.fileName == g["file"] and (not pages or c.page in pages)
+    return any(c.fileName == s["file"] and (not s["pages"] or c.page in s["pages"]) for s in goldSources(g))
 
 
 def contains(text: str, value: str) -> bool:
@@ -70,7 +79,8 @@ def summarize(rows: list[dict]) -> dict:
                "citationPrecisionDoc": cite(ans, "citeGoodDoc"), "citationsWithPage": cite(ans, "citePaged"),
                "answersWithCitation": _rate([r["citeTotal"] > 0 for r in ans]),
                "falseRefusal": _rate([r["falseRefusal"] for r in ans]),
-               "correctRefusal": _rate([r["correct"] for r in rows if r["type"] == "none"]),
+               "correctRefusal": _rate([r["correct"] for r in rows if r["type"] == "none"
+                                        and r.get("skill") != "blurUnreadable"]),
                "latencyP50": round(statistics.median(secs), 1) if secs else None,
                "latencyP95": round(secs[max(0, round(0.95 * len(secs)) - 1)], 1) if secs else None,
                "jsonValidFirst": _rate([r.get("jsonErrors", 0) == 0 for r in rows]),
@@ -93,6 +103,12 @@ def summarize(rows: list[dict]) -> dict:
         summary["bySkill"][sk] = {"n": len(rs), "accuracy": _rate([r["correct"] for r in rs]),
                                   "recallAt5": _rate([r["recall5"] for r in rs if "recall5" in r]),
                                   "citationPrecision": cite(rs, "citeGood") if sk != "unanswerable" else None}
+    multi = [r for r in rows if r.get("skill") == "multiDoc"]
+    summary["multiDocAllSourcesCited"] = _rate([r.get("allSourcesCited", False) for r in multi])
+    summary["byCase"] = {}
+    for cs in dict.fromkeys(r.get("case") for r in rows if r.get("case")):
+        rs = [r for r in rows if r.get("case") == cs]
+        summary["byCase"][cs] = {"n": len(rs), "accuracy": _rate([r["correct"] for r in rs])}
     for f, rs in fileTypes.items():
         summary["byFormat"][f] = {"n": len(rs), "recallAt5": _rate([r["recall5"] for r in rs]),
                                   "answerAccuracy": _rate([r["correct"] for r in rs]),
@@ -110,7 +126,20 @@ def runQa(questionsPath: Path, outDir: Path, onRow=None) -> dict:
     rows = []
     for g in gold:
         t0 = time.perf_counter()
-        ans, trace = orc.ask(g["question"])
+        try:
+            ans, trace = orc.ask(g["question"], history=g.get("history"))
+        except Exception as e:
+            rec = {"id": g["id"], "type": g["type"], "skill": g.get("skill"), "split": g.get("split"), "case": g.get("case"),
+                   "question": g["question"], "goldFile": g["file"], "goldPage": g["page"], "status": "error",
+                   "answer": f"{e.__class__.__name__}: {e}", "seconds": round(time.perf_counter() - t0, 2),
+                   "correct": False, "error": True}
+            if g["type"] != "none":
+                rec.update(rank=None, recall5=False, rr=0.0, falseRefusal=True, citeTotal=0, citeGood=0, citePaged=0,
+                           citeGoodDoc=0, allSourcesCited=False)
+            rows.append(rec)
+            if onRow:
+                onRow(rec)
+            continue
         secs = time.perf_counter() - t0
         chunks = orc.store.getChunks([r.chunkId for r in trace.retrieved])
         ranked = [chunks[r.chunkId].payload for r in trace.retrieved if r.chunkId in chunks]
@@ -119,7 +148,8 @@ def runQa(questionsPath: Path, outDir: Path, onRow=None) -> dict:
         ctx = "\n".join(_norm(x.text + "\n" + x.display) for x in srcs)
         rec = {"id": g["id"], "type": g["type"], "skill": g.get("skill"), "split": g.get("split"),
                "question": g["question"], "goldFile": g["file"], "goldPage": g["page"],
-               "status": str(ans.status), "answer": ans.answer, "seconds": round(secs, 2),
+               "status": str(ans.status), "answer": ans.answer, "seconds": round(secs, 2), "case": g.get("case"),
+               "rewritten": getattr(orc, "lastRewritten", None),
                "jsonErrors": getattr(orc, "lastJsonErrors", 0), "jsonFailed": any("JSON" in w or "định dạng" in w
                                                                                for w in ans.warnings) and refused,
                "rechecked": getattr(orc, "lastRechecked", False),
@@ -130,7 +160,12 @@ def runQa(questionsPath: Path, outDir: Path, onRow=None) -> dict:
                               "quote": c.quote[:160]} for c in ans.citations],
                "retrieved": [{"file": p.fileName, "pages": [p.pageStart, p.pageEnd], "type": str(p.elementType)}
                              for p in ranked]}
-        if g["type"] == "none":
+        if g.get("skill") == "blurUnreadable":
+            text = _norm(ans.answer)
+            gv = g.get("goldValue")
+            rec["correct"] = (refused or any(w in text for w in UNREADABLE)) and not (gv and contains(text, gv))
+            rec["citeTotal"] = len(ans.citations)
+        elif g["type"] == "none":
             rec["correct"] = refused
         else:
             rank = next((i + 1 for i, p in enumerate(ranked) if goldHit(p, g)), None)
@@ -145,7 +180,9 @@ def runQa(questionsPath: Path, outDir: Path, onRow=None) -> dict:
                 rec["numsBad"] = len(ast.literal_eval(bad.detail.split(":", 1)[1].strip())) if not bad.passed else 0
             rec["contextHasAnswer"] = all(any(contains(ctx, v) for v in grp) for grp in g["mustContain"])
             rec.update(rank=rank, recall5=rank is not None and rank <= 5, rr=1 / rank if rank else 0.0,
-                       correct=(not refused) and all(any(contains(text, v) for v in grp) for grp in g["mustContain"]),
+                       correct=(not refused) and all(any(contains(text, v) for v in grp) for grp in g["mustContain"])
+                       and not any(contains(text, v) for grp in g.get("mustNotContain", []) for v in grp),
+                       allSourcesCited=all(any(c.fileName == s["file"] for c in ans.citations) for s in goldSources(g)),
                        falseRefusal=refused, citeTotal=len(ans.citations),
                        citeGood=sum(1 for c in ans.citations if _citeOk(c, g)),
                        citePaged=sum(1 for c in ans.citations if c.page is not None),

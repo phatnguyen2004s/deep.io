@@ -11,12 +11,14 @@ from ...store.assets import saveAsset
 from ..charts.docxXml import parseChartXml
 from ..charts.make import addChart, isChartData, seriesFromVlm, seriesFromXml
 from ..enrich.normalize import normalizeText
+from ..imageQuality import assess, imageDpi
 from ..tables.build import RawCell
 from .base import CAPTION_RE, ElementSink, headingLevelFromText
 
 NS_C = "http://schemas.openxmlformats.org/drawingml/2006/chart"
 NS_A = "http://schemas.openxmlformats.org/drawingml/2006/main"
 NS_R = "http://schemas.openxmlformats.org/officeDocument/2006/relationships"
+NS_WP = "http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing"
 
 
 def _tooSmall(img: bytes) -> bool:
@@ -112,9 +114,11 @@ class DocxParser:
                 pendingCaption = None
                 continue
             if blips:
-                for b in blips:
+                extents = el.findall(f".//{{{NS_WP}}}extent")
+                for i, b in enumerate(blips):
                     img = part.rels[b.get(f"{{{NS_R}}}embed")].target_part.blob
-                    self._image(sink, loc, img, pendingCaption)
+                    widthPt = int(extents[i].get("cx")) / 12700 if i < len(extents) and extents[i].get("cx") else None
+                    self._image(sink, loc, img, pendingCaption, widthPt)
                 pendingCaption = None
                 continue
             if not text:
@@ -139,10 +143,15 @@ class DocxParser:
         flushCaption()
         return doc
 
-    def _image(self, sink: ElementSink, loc, img: bytes, caption: str | None) -> None:
+    def _image(self, sink: ElementSink, loc, img: bytes, caption: str | None, widthPt: float | None = None) -> None:
         imagePath = saveAsset(sink.doc.docId, f"img_{loc[0].blockIndex}.png", img)
         if self.vlm is None or _tooSmall(img):
             sink.figure(loc, caption, imagePath)
+            return
+        quality = assess(imageDpi(img, widthPt), img)
+        if quality == "severe":
+            fig = sink.figure(loc, caption, imagePath)
+            fig.flags += ["unreadable", "blur:severe"]
             return
         from ..charts.vlmReader import readChartImage
 
@@ -158,4 +167,5 @@ class DocxParser:
             return
         addChart(sink, loc, chartType=data.get("chartType", "other"), title=data.get("title"), caption=caption,
                   series=seriesFromVlm(data), valueSource=ValueSource.VLM,
-                  hasLabels=data.get("hasDataLabels"), imagePath=imagePath, extraFlags=["branch:raster"])
+                  hasLabels=data.get("hasDataLabels"), imagePath=imagePath,
+                  extraFlags=["branch:raster"] + (["lowResolution"] if quality == "mild" else []))

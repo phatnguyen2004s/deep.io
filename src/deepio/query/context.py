@@ -4,9 +4,13 @@ import re
 from dataclasses import dataclass, field
 
 from ..ingest.enrich.numbers import numbersInText
+from ..ingest.imageQuality import LOWRES_NOTE, UNREADABLE_NOTE
 from ..ingest.tables.build import cellLine
-from ..schema import Cell, Chart, Chunk, Element, Table
+from ..schema import Cell, Chart, Chunk, Element, Figure, Table
+from .guard import INJECTION_NOTE, stripInjection
 from .retrieve.hybrid import Candidate
+
+SCAN_NOTE = "Văn bản nhận dạng từ trang scan (OCR), có thể sai chính tả."
 
 
 @dataclass
@@ -23,6 +27,7 @@ class Source:
     numbers: list[float] = field(default_factory=list)
     isEstimate: bool = False
     rerank: float | None = None
+    injected: list[str] = field(default_factory=list)
 
     @property
     def text(self) -> str:
@@ -73,8 +78,23 @@ def buildSources(cands: list[Candidate], chunks: dict[str, Chunk], elements: dic
             src = "đọc từ dữ liệu gốc của biểu đồ" if main.valueSource and main.valueSource.value == "chartXml" else \
                 "trích từ ảnh biểu đồ" + (", có giá trị ước lượng" if est else "")
             body += f"\n(Nguồn số liệu: {src}.)"
+        elif isinstance(main, Figure):
+            body, cells, est = main.caption or main.text or "Hình", {}, False
         else:
             body, cells, est = "\n".join(e.text for e in els), {}, False
+        flags = {f for e in els for f in getattr(e, "flags", [])}
+        notes = []
+        if "unreadable" in flags:
+            notes.append(UNREADABLE_NOTE)
+        if "lowResolution" in flags:
+            notes.append(LOWRES_NOTE)
+        if "scan" in flags:
+            notes.append(SCAN_NOTE)
+        body, removed = stripInjection(body)
+        if removed:
+            notes.append(INJECTION_NOTE)
+        if notes:
+            body += "\n(" + " ".join(notes) + ")"
         if key in byKey:
             s = byKey[key]
             if isinstance(main, Table) and body not in s.body:
@@ -91,8 +111,9 @@ def buildSources(cands: list[Candidate], chunks: dict[str, Chunk], elements: dic
         header = f"[{sid}] {main.provenance.fileName}" + (f" | {_loc(main)}" if _loc(main) else "") + \
                  (f" | Mục: {head}" if head else "")
         s = Source(sid=sid, elementIds=ch.elementIds, elements=els, chunkIds=[c.chunkId],
-                   fileName=main.provenance.fileName, header=header, body=body, display=ch.displayText,
-                   cells=cells, isEstimate=est, rerank=c.rerank)
+                   fileName=main.provenance.fileName, header=header, body=body,
+                   display=stripInjection(ch.displayText)[0], cells=cells, isEstimate=est, rerank=c.rerank,
+                   injected=removed)
         sources.append(s)
         byKey[key] = s
         used += len(body)

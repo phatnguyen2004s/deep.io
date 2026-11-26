@@ -19,12 +19,27 @@ from docx.opc.part import Part
 from docx.oxml import parse_xml
 from docx.oxml.ns import nsdecls, qn
 from docx.shared import Cm, Emu, Pt
+from PIL import Image, ImageFilter
 
 from ..ingest.layout.docxRender import sofficeBin
 
 CHART_CT = "application/vnd.openxmlformats-officedocument.drawingml.chart+xml"
 XLSX_CT = "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
 PALETTE = ["#2E548A", "#C83538", "#4890BD", "#D2AE6D", "#5CC6D0", "#35426E"]
+DEGRADE = {"mild": (0.62, 0.8, 45), "severe": (0.2, 2.8, 10)}
+
+
+def degradePng(data: bytes, level: str | None) -> bytes:
+    if not level:
+        return data
+    scale, blur, quality = DEGRADE[level]
+    im = Image.open(io.BytesIO(data)).convert("RGB")
+    w, h = im.size
+    im = im.resize((max(1, int(w * scale)), max(1, int(h * scale))), Image.LANCZOS)
+    im = im.filter(ImageFilter.GaussianBlur(blur))
+    out = io.BytesIO()
+    im.save(out, "JPEG", quality=quality)
+    return out.getvalue()
 
 
 def vn(v: float, decimals: int = 0) -> str:
@@ -185,7 +200,7 @@ class DocBuilder:
 
     def imageChart(self, caption: str, kind: str, categories: list[str], series: list[tuple[str, list[float]]],
                    title: str, labels: bool = True, unit: str | None = None, widthCm: float = 14.0,
-                   decimals: int = 0):
+                   decimals: int = 0, degrade: str | None = None):
         fig, ax = plt.subplots(figsize=(6.4, 3.8), dpi=170)
         fmt = (lambda v: vn(v, decimals) + ("%" if unit == "%" else ""))
         if kind == "pie":
@@ -230,12 +245,14 @@ class DocBuilder:
         buf = io.BytesIO()
         fig.savefig(buf, format="png")
         plt.close(fig)
-        buf.seek(0)
-        self.doc.add_picture(buf, width=Cm(widthCm))
+        self.doc.add_picture(io.BytesIO(degradePng(buf.getvalue(), degrade)), width=Cm(widthCm))
         self.doc.add_paragraph(caption)
-        self.charts.append(self._chartGold(caption, kind, categories, series, title, labels, unit, "image"))
+        gold = self._chartGold(caption, kind, categories, series, title, labels, unit, "image")
+        if degrade:
+            gold["degrade"] = degrade
+        self.charts.append(gold)
 
-    def imageFigure(self, caption: str, drawer):
+    def imageFigure(self, caption: str, drawer, degrade: str | None = None):
         fig, ax = plt.subplots(figsize=(6.0, 3.2), dpi=150)
         drawer(ax)
         ax.set_axis_off()
@@ -243,8 +260,7 @@ class DocBuilder:
         buf = io.BytesIO()
         fig.savefig(buf, format="png")
         plt.close(fig)
-        buf.seek(0)
-        self.doc.add_picture(buf, width=Cm(13))
+        self.doc.add_picture(io.BytesIO(degradePng(buf.getvalue(), degrade)), width=Cm(13))
         self.doc.add_paragraph(caption)
         self.figures.append({"caption": caption, "isChart": False})
 

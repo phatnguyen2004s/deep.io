@@ -20,7 +20,7 @@ class QueryInfo:
 def analyze(question: str, refDate: dt.date | None = None) -> QueryInfo:
     text = normalizeText(question)
     ents = extractEntities(text)
-    keys = [k for k in entityKeys(ents) if k.split(":")[0] in ("cve", "ipv4", "ipv6", "md5", "sha1", "sha256",
+    keys = [k for k in entityKeys(ents) if k.split(":")[0] in ("cve", "ipv4", "ipv6", "domain", "md5", "sha1", "sha256",
                                                                "mitre", "threatActor")]
     return QueryInfo(text=text, entities=ents, entityKeys=keys, periods=ents.periods,
                      refDate=refDate or dt.date.today())

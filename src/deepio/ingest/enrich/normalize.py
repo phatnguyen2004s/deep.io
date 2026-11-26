@@ -3,7 +3,7 @@ from __future__ import annotations
 import re
 import unicodedata
 
-_CTRL = re.compile(r"[\u0000-\u0008\u000b\u000c\u000e-\u001f​‌‍﻿]")
+_CTRL = re.compile(r"[\u0000-\u0008\u000b\u000c\u000e-\u001f\u200b‌‍﻿]")
 _SPACES = re.compile(r"[ \t   ]+")
 
 

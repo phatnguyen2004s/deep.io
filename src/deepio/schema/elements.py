@@ -18,6 +18,7 @@ class ElementBase(SchemaModel):
     text: str = ""
     provenance: Provenance
     entities: Entities = Field(default_factory=Entities)
+    flags: list[str] = Field(default_factory=list)
 
 
 class Heading(ElementBase):

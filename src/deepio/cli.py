@@ -45,6 +45,20 @@ def benchCorpus(out: Path = Path("data/betaCorpus"), seed: int = 20261118):
     print(json.dumps(makeCorpus(out, seed), ensure_ascii=False))
 
 
+@bench.command("corpusExtra")
+def benchCorpusExtra(corpus: Path = Path("data/betaCorpus"), seed: int = 20261126):
+    from .bench.corpusExtra import extendCorpus
+
+    print(json.dumps(extendCorpus(corpus, seed), ensure_ascii=False))
+
+
+@bench.command("alphaExtra")
+def benchAlphaExtra(corpus: Path = Path("data/alphaCorpus")):
+    from .bench.alphaExtra import extendAlpha
+
+    print(json.dumps(extendAlpha(corpus), ensure_ascii=False))
+
+
 @bench.command("tables")
 def benchTables(corpus: Path = Path("data/betaCorpus"), out: Path = Path("data/bench/beta"), mineru: Path | None = None):
     from .bench.tables import runTables

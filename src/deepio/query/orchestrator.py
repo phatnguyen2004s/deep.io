@@ -14,17 +14,19 @@ from ..settings import loadSettings
 from ..store.db import Store
 from ..store.vector.qdrantStore import VectorStore
 from .analyze import analyze
-from .cite import attach
-from .locate import QuoteLocator
+from .cite import attach, dropMarkers, pruneCitations
 from .context import Source, buildSources, renderContext
 from .draft import DraftTracker
+from .followup import standalone
 from .generate import generate
+from .guard import echoesInjection
+from .locate import QuoteLocator
 from .retrieve.gate import passesGate
 from .retrieve.hybrid import LISTS, hybridSearch
 from .retrieve.rerank import neededIds, rerank
 from .verify.checks import checkLines, isRefusal, runChecks
 
-_BULLET = re.compile(r"^\s*(?:[-*•+]|\d+[.)])\s+", re.M)
+_BULLET = re.compile(r"^\s*(?:[-*•+]|\d+[.)])\s+", re.MULTILINE)
 
 
 def _vn(x: float, nd: int = 2) -> str:
@@ -67,7 +69,8 @@ class Orchestrator:
         return loadIndex(self.store, r.get("bm25Mode", "word"), self.s.path("paths.dbPath").parent)
 
     def ask(self, question: str, llmId: str | None = None,
-            onEvent: Callable[[dict], None] | None = None) -> tuple[Answer, Trace]:
+            onEvent: Callable[[dict], None] | None = None,
+            history: list[dict] | None = None) -> tuple[Answer, Trace]:
         emit = onEvent or (lambda ev: None)
 
         def step(kind: str, text: str, **extra):
@@ -95,6 +98,16 @@ class Orchestrator:
             http.load(llm.model)
             stage("loadLlm", t0, model=llm.model)
             emit({"type": "load", "phase": "done", "ms": trace.stages[-1].ms})
+
+        self.lastRewritten = None
+        if history:
+            t0 = time.perf_counter()
+            rewritten = standalone(llm, history, question)
+            stage("followup", t0, rewritten=rewritten)
+            if rewritten != question:
+                self.lastRewritten = rewritten
+                step("analyze", "Hiểu câu hỏi tiếp nối trong hội thoại", detail=rewritten)
+                question = rewritten
 
         t0 = time.perf_counter()
         q = analyze(question)
@@ -197,13 +210,13 @@ class Orchestrator:
             live = {"think": None, "write": None}
             tracker = DraftTracker()
 
-            def onThink(t, live=live):
+            def onThink(t, live=live, attempt=attempt):
                 if live["think"] is None:
                     live["think"] = time.perf_counter()
                     step("think", "Mô hình suy nghĩ" if not attempt else "Mô hình suy nghĩ lại")
                 emit({"type": "think", "text": t})
 
-            def onContent(piece, live=live, tracker=tracker, t0=t0):
+            def onContent(piece, live=live, tracker=tracker, t0=t0, attempt=attempt):
                 if live["write"] is None and piece.strip():
                     live["write"] = time.perf_counter()
                     thought = (live["write"] - live["think"]) * 1000 if live["think"] else None
@@ -253,6 +266,12 @@ class Orchestrator:
                 break
             t0 = time.perf_counter()
             checks = runChecks(raw, smap, q.text)
+            injected = [x for s in sources for x in s.injected]
+            if injected:
+                echo = echoesInjection(raw.get("answer", ""), injected)
+                checks.append(CheckResult(level="L5", passed=not echo,
+                                          detail="Câu trả lời lặp lại câu lệnh chèn trong tài liệu: bỏ phần đó, chỉ "
+                                                 "trả lời bằng dữ liệu." if echo else "Không làm theo câu lệnh trong tài liệu"))
             lastValid = (raw, checks)
             stage("verify", t0, passed=[c.level for c in checks if c.passed], failed=[c.level for c in checks if not c.passed])
             nOk = sum(c.passed for c in checks)
@@ -280,10 +299,15 @@ class Orchestrator:
                                                operands=n.get("operands", [])))
                 except (TypeError, ValueError, KeyError):
                     continue
+            kept = pruneCitations(raw.get("citations", []), raw.get("answer", ""), [x.sid for x in sources])
+            text = raw.get("answer", "")
+            if len(kept) < len(raw.get("citations", [])):
+                text = dropMarkers(text, {c.get("sourceId") for c in kept} |
+                                   {o for n in raw.get("numbers", []) if isinstance(n, dict) for o in n.get("operands", [])})
             ans = Answer(
                 status=AnswerStatus.PARTIAL if failed else AnswerStatus.ANSWERED,
-                answer=raw.get("answer", ""), numbers=numbers,
-                citations=attach(raw.get("citations", []), smap, QuoteLocator(self.store)),
+                answer=text, numbers=numbers,
+                citations=attach(kept, smap, QuoteLocator(self.store)),
                 checks=checks, traceId=trace.traceId,
                 warnings=([f"{c.level}: {c.detail}" for c in failed] +
                           (["Không có trích dẫn hợp lệ: không kiểm chứng được câu trả lời."] if l1Failed else []) +

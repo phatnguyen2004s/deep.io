@@ -30,6 +30,6 @@ def testCp1258AndAsciiTable(tmp_path):
     doc = Document(docId="d", fileName="a.txt", fileHash="x", sourceFormat="txt")
     TxtParser().parse(p, doc)
     assert doc.title == "BÁO CÁO"
-    t = [e for e in doc.elements if e.elementType.value == "table"][0]
+    t = next(e for e in doc.elements if e.elementType.value == "table")
     assert t.caption == "Bảng 1: Theo đơn vị" and "Khối A / Số = 12" in t.text
     assert doc.elements[0].elementType.value == "heading"

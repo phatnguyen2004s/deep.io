@@ -52,6 +52,19 @@
   </aside>
 </div>
 <div class="dropHint" aria-hidden="true">Thả tệp PDF, DOCX hoặc TXT để thêm vào kho</div>
+<div class="boot" id="boot" role="status" aria-label="deep.io đang khởi động">
+  <canvas class="bootSky" aria-hidden="true"></canvas>
+  <div class="bootVeil" aria-hidden="true"></div>
+  <div class="bootStatus">
+    <p class="bootLine"><span class="bootStage" id="bootStage">Đang khởi động deep.io…</span><span class="bootPct" id="bootPct">0%</span></p>
+    <ul class="bootParts">
+      <li data-part="store" data-state="idle"><i></i>Kho tài liệu</li>
+      <li data-part="search" data-state="idle"><i></i>Mô hình tìm kiếm</li>
+      <li data-part="llm" data-state="idle"><i></i><span><span id="bootLlm">Mô hình trả lời</span> (Ollama)</span></li>
+    </ul>
+  </div>
+</div>
 <script src="/static/app.js"></script>
+<script src="/static/boot.js"></script>
 </body>
 </html>

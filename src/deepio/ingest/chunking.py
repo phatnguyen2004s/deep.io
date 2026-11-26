@@ -2,6 +2,7 @@ from __future__ import annotations
 
 from ..schema import Chart, Chunk, ChunkPayload, Document, Entities, Figure, Heading, Table
 from .enrich.entities import entityKeys, extractEntities
+from .imageQuality import UNREADABLE_NOTE
 from .tables.build import cellLine, toMarkdown
 
 MAX_CHARS = 900
@@ -88,9 +89,10 @@ def chunkDocument(doc: Document) -> list[Chunk]:
             continue
         if isinstance(el, Figure):
             if el.caption:
+                shown = el.caption + ("\n(" + UNREADABLE_NOTE + ")" if "unreadable" in el.flags else "")
                 chunks.append(Chunk(chunkId=newId(), elementIds=[el.elementId],
-                                    embedText=_prefix(doc, el.headingPath, periodLabel) + "\n" + el.caption,
-                                    displayText=el.caption, payload=_payload(doc, el, el.entities, docPeriods)))
+                                    embedText=_prefix(doc, el.headingPath, periodLabel) + "\n" + shown,
+                                    displayText=shown, payload=_payload(doc, el, el.entities, docPeriods)))
             continue
         if buf and (buf[0].parentId != el.parentId or sum(len(e.text) for e in buf) + len(el.text) > MAX_CHARS):
             flushText()

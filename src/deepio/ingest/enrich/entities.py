@@ -18,12 +18,14 @@ SHA1 = re.compile(r"\b[a-f0-9]{40}\b", re.IGNORECASE)
 MD5 = re.compile(r"\b[a-f0-9]{32}\b", re.IGNORECASE)
 MITRE = re.compile(r"\bT\d{4}(?:\.\d{3})?\b")
 URL = re.compile(r"\bhttps?://[^\s<>\"')\]]+", re.IGNORECASE)
-TLDS = "com|net|org|vn|io|info|biz|ru|cn|xyz|top|online|site|club|co|me|cc|tk"
+TLDS = ("com|net|org|vn|io|info|biz|ru|cn|xyz|top|online|site|club|co|me|cc|tk|shop|store|lol|app|dev|live|link|"
+        "today|space|website|tech|cloud|kr|jp|uk|de|fr|us|cf|ga|ml|gq|pw|ws|ir|su|ua|by|kz")
 DOMAIN = re.compile(rf"\b(?:[a-z0-9](?:[a-z0-9-]{{0,61}}[a-z0-9])?\.)+(?:{TLDS})\b", re.IGNORECASE)
 
 
 def refang(text: str) -> str:
-    t = re.sub(r"\[\s*\.\s*\]|\(\.\)|\{\.\}|\[dot\]", ".", text, flags=re.IGNORECASE)
+    t = re.sub(r"(?:\[\s*\.\s*\]|\(\.\)|\{\.\}|\[dot\])\s?(?=[a-z0-9])", ".", text, flags=re.IGNORECASE)
+    t = re.sub(r"\[\s*\.\s*\]|\(\.\)|\{\.\}|\[dot\]", ".", t, flags=re.IGNORECASE)
     t = re.sub(r"\bhxxp(s?)", r"http\1", t, flags=re.IGNORECASE)
     return t.replace("[:]", ":").replace("[://]", "://")
 

@@ -761,8 +761,20 @@ function flashSettle(idx) {
   const dt = msgNode(idx)?.querySelector("details.reason");
   if (dt && !reduceMotion) { dt.classList.add("settle"); setTimeout(() => dt.classList.remove("settle"), 400); }
 }
+function chatHistory(limit = 3) {
+  const out = [];
+  for (let i = 0; i < messages.length - 1; i++) {
+    const u = messages[i], b = messages[i + 1];
+    if (u.role !== "user" || b.role !== "bot" || !b.data || b.cmd || b.data.status === "outofscope") continue;
+    const d = document.createElement("div");
+    d.innerHTML = b.data.answerHtml || "";
+    out.push({ question: u.text, answer: d.textContent.trim().slice(0, 600) });
+  }
+  return out.slice(-limit);
+}
 async function send(text) {
   if (busy || !text) return;
+  const history = chatHistory();
   messages.push({ role: "user", text });
   const bot = { role: "bot", typing: true };
   messages.push(bot);
@@ -771,7 +783,7 @@ async function send(text) {
   bot.reason = { t0: Date.now(), items: [] };
   const live = liveReason(idx);
   try {
-    const r = await fetch("/api/ask/stream", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ question: text, model: $("modelSelect").value || null }) });
+    const r = await fetch("/api/ask/stream", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ question: text, model: $("modelSelect").value || null, history }) });
     if (!r.ok) throw new Error((await r.json().catch(() => ({}))).detail || `Lỗi máy chủ (${r.status})`);
     const reader = r.body.getReader(), dec = new TextDecoder();
     let buf = "";
