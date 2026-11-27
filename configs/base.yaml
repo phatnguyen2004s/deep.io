@@ -22,7 +22,7 @@ retrieval:
   rerankCandidates: 30
   finalTopK: 8
   rerankThreshold: null
-  decompose: false
+  decompose: true
 generation:
   temperature: 0.0
   maxTokens: 1024
