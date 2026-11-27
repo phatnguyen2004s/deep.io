@@ -22,6 +22,10 @@ retrieval:
   rerankCandidates: 30
   finalTopK: 8
   rerankThreshold: null
+  rerankMaxChars: 1800
+  rerankMaxLength: 512
+  rerankDocContext: false
+  rerankEntityBoost: 0.0
   decompose: false
 generation:
   temperature: 0.0

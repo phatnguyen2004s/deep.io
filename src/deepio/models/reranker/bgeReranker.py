@@ -12,9 +12,9 @@ class BgeReranker:
         self.model = FlagReranker(model, use_fp16=device != "cpu", devices=device)
         self.name = f"flag:{model}"
 
-    def score(self, query: str, passages: list[str]) -> list[float]:
+    def score(self, query: str, passages: list[str], maxLength: int = 512) -> list[float]:
         if not passages:
             return []
         with _LOCK:
-            scores = self.model.compute_score([[query, p] for p in passages], normalize=True)
+            scores = self.model.compute_score([[query, p] for p in passages], normalize=True, max_length=maxLength)
         return [float(s) for s in (scores if isinstance(scores, list) else [scores])]
