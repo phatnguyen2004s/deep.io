@@ -4,14 +4,13 @@ import html
 import re
 from functools import lru_cache
 
+from ..query.trail import TYPE_LABEL
 from ..schema import Answer, Chart, Element, Table, Trace
 from ..store.assets import assetUrl, resolve
 from ..store.db import Store
 
 STATUS_LABEL = {"verified": "Đã kiểm chứng", "estimate": "Có giá trị ước lượng", "partial": "Kiểm chứng một phần",
                 "refused": "Từ chối trả lời"}
-TYPE_LABEL = {"table": "bảng", "chart": "biểu đồ", "paragraph": "đoạn văn", "listItem": "danh sách",
-              "heading": "tiêu đề", "figure": "hình"}
 PAIR = re.compile(r"\s*([^=\n]+?)\s*(?:=|≈)\s*([^\s]+)")
 _WS = re.compile(r"\s+")
 
@@ -169,12 +168,7 @@ def _tableHtml(t: Table, hitIds: set[str]) -> str:
     return "".join(parts)
 
 
-def _chartTable(ch: Chart, quotes: list[str]) -> tuple[str, bool]:
-    cats: list[str] = []
-    for s in ch.series:
-        for p in s.points:
-            if p.category not in cats:
-                cats.append(p.category)
+def _chartHits(ch: Chart, quotes: list[str]) -> set[tuple[str, int]]:
     hits = set()
     for q in quotes:
         for m in PAIR.finditer(q):
@@ -184,6 +178,26 @@ def _chartTable(ch: Chart, quotes: list[str]) -> tuple[str, bool]:
                     k = _n(f"{s.name} / {p.category}")
                     if key == k or key.endswith(_n(p.category)) and _n(s.name) in key:
                         hits.add((p.category, si))
+    return hits
+
+
+def _chartData(ch: Chart, hits: set[tuple[str, int]]) -> dict | None:
+    series = [{"name": s.name, "points": [{"c": p.category, "v": p.value, "est": p.isEstimate, "hit": (p.category, si) in hits}
+                                          for p in s.points if p.value is not None]}
+              for si, s in enumerate(ch.series)]
+    series = [s for s in series if s["points"]]
+    if not series:
+        return None
+    return {"type": ch.chartType.value, "unit": ch.unit or "", "xAxis": ch.xAxis or "", "yAxis": ch.yAxis or "", "series": series}
+
+
+def _chartTable(ch: Chart, quotes: list[str]) -> tuple[str, bool]:
+    cats: list[str] = []
+    for s in ch.series:
+        for p in s.points:
+            if p.category not in cats:
+                cats.append(p.category)
+    hits = _chartHits(ch, quotes)
     anyEst = False
     head = "".join(f"<th>{html.escape(s.name)}</th>" for s in ch.series)
     rows = []
@@ -277,7 +291,7 @@ def sourceView(src, citations, store: Store) -> dict:
         tbl, est = _chartTable(el, quotes)
         img = assetUrl(el.imagePath) if el.imagePath and not view.get("pageImage") else None
         view["extract"] = {"kind": "chart", "label": el.caption or el.title or "Biểu đồ", "html": tbl,
-                           "image": img, "note": _branch(el) + (" Giá trị có dấu ≈ là ước lượng." if est else "")}
+                           "chart": _chartData(el, _chartHits(el, quotes)), "image": img, "note": _branch(el) + (" Giá trị có dấu ≈ là ước lượng." if est else "")}
     else:
         text = "\n".join(e.text for e in src.elements)
         marked = html.escape(text)

@@ -18,7 +18,7 @@
       <ul class="cmdMenu" id="cmdMenu" role="listbox" aria-label="Lệnh" hidden></ul>
       <form class="composer warming" id="composer">
         <input type="file" id="fileInput" accept=".pdf,.docx,.txt" multiple hidden>
-        <input id="composerInput" autocomplete="off" aria-label="Câu hỏi" placeholder="Hỏi về tài liệu, hoặc gõ / để xem lệnh…" disabled>
+        <div id="composerInput" class="cInput" role="textbox" aria-multiline="true" aria-label="Câu hỏi" data-placeholder="Hỏi về tài liệu, hoặc gõ / để xem lệnh…" contenteditable="false" spellcheck="false"></div>
         <span class="composerStatus" id="composerStatus" role="status"><span>Đang nạp tài liệu…</span></span>
         <button type="submit" class="send dot" aria-label="Gửi" title="Đang nạp tài liệu và mô hình" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path pathLength="1" d="M12 19V5M5.5 11.5L12 5l6.5 6.5"/></svg></button>
       </form>

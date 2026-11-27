@@ -86,7 +86,7 @@ function morph(a, b) {
 const msgNode = i => $("thread").querySelector(`:scope > .msg[data-key="${i}"]`);
 function msgHtml(m, i, empty) {
   if (m.role === "welcome") return empty ? welcomeHtml() : "";
-  if (m.role === "user") return `<div class="msg user"><p>${esc(m.text)}</p></div>`;
+  if (m.role === "user") return `<div class="msg user"><div class="uBody">${userHtml(m.md || m.text)}</div></div>`;
   return botHtml(m, i);
 }
 
@@ -123,6 +123,113 @@ function checkSummary(checks) {
   if (n("warn")) parts.push(`${n("warn")} cảnh báo`);
   if (n("bad")) parts.push(`${n("bad")} không đạt`);
   return parts.join(" · ");
+}
+const SERIES_COLORS = ["#2E4A7A", "#C83538", "#B88A2E", "#8A8A8A", "#5E3A6E"];
+const numVi = v => (Math.round(v * 100) / 100).toLocaleString("vi-VN", { maximumFractionDigits: 2 });
+const withUnit = (v, u) => numVi(v) + (u ? (u === "%" ? "%" : ` ${u}`) : "");
+function chartLegend(series) {
+  if (series.length < 2) return "";
+  return `<ul class="chLegend">${series.map((x, k) => `<li><i style="background:${SERIES_COLORS[k]}"></i>${esc(x.name)}</li>`).join("")}</ul>`;
+}
+function chartCats(series) {
+  const cats = [];
+  series.forEach(x => x.points.forEach(p => { if (!cats.includes(p.c)) cats.push(p.c); }));
+  return cats;
+}
+function barChart(ch, stacked) {
+  const series = ch.series.slice(0, SERIES_COLORS.length), cats = chartCats(series), one = series.length === 1;
+  const val = (x, c) => x.points.find(p => p.c === c);
+  const totals = cats.map(c => series.reduce((a, x) => a + Math.max(0, val(x, c)?.v || 0), 0));
+  const max = Math.max(...(stacked ? totals : series.flatMap(x => x.points.map(p => p.v))), 0) || 1;
+  const rows = cats.map((c, ci) => {
+    let bars;
+    if (stacked) {
+      bars = `<span class="chTrack"><span class="chStack" style="width:${totals[ci] / max * 100}%">${series.map((x, k) => {
+        const p = val(x, c); if (!p || p.v <= 0) return "";
+        return `<span class="chSeg" style="flex:${p.v};background:${SERIES_COLORS[k]}" title="${esc(x.name)} · ${esc(c)}: ${esc((p.est ? "≈ " : "") + withUnit(p.v, ch.unit))}"></span>`;
+      }).join("")}</span></span><span class="chVal">${esc(withUnit(totals[ci], ch.unit))}</span>`;
+    } else {
+      bars = series.map((x, k) => {
+        const p = val(x, c);
+        if (!p) return `<span class="chTrack"></span><span class="chVal"></span>`;
+        const color = one ? (p.hit ? "var(--red)" : "var(--chInk)") : SERIES_COLORS[k];
+        const w = Math.max(0, p.v) / max * 100;
+        return `<span class="chTrack"><span class="chBar${p.est ? " est" : ""}" style="width:${w}%;background:${color}" title="${esc(one ? c : `${x.name} · ${c}`)}: ${esc((p.est ? "≈ " : "") + withUnit(p.v, ch.unit))}"></span></span><span class="chVal${p.hit ? " hit" : ""}">${esc((p.est ? "≈ " : "") + withUnit(p.v, ch.unit))}</span>`;
+      }).join("");
+    }
+    return `<div class="chRow${stacked || one ? "" : " multi"}" style="--n:${stacked ? 1 : series.length}"><span class="chCat" title="${esc(c)}">${esc(c)}</span><span class="chBars">${bars}</span></div>`;
+  }).join("");
+  const labels = stacked ? totals.map(t => withUnit(t, ch.unit)) : series.flatMap(x => x.points.map(p => (p.est ? "≈ " : "") + withUnit(p.v, ch.unit)));
+  const valW = Math.max(2, ...labels.map(t => t.length)) + 0.5;
+  return `<div class="chBarsWrap" style="--valW:${valW}ch">${rows}</div>${chartLegend(series)}`;
+}
+function lineChart(ch) {
+  const series = ch.series.slice(0, SERIES_COLORS.length), cats = chartCats(series);
+  const all = series.flatMap(x => x.points.map(p => p.v));
+  let lo = Math.min(...all, 0), hi = Math.max(...all);
+  if (hi === lo) hi = lo + 1;
+  const W = 520, H = 230, L = 44, R = 16, T = 14, B = 34;
+  const x = i => L + (cats.length < 2 ? (W - L - R) / 2 : i * (W - L - R) / (cats.length - 1));
+  const y = v => T + (1 - (v - lo) / (hi - lo)) * (H - T - B);
+  const ticks = [0, .5, 1].map(f => lo + f * (hi - lo));
+  const grid = ticks.map(t => `<line class="chGrid" x1="${L}" x2="${W - R}" y1="${y(t)}" y2="${y(t)}"/><text class="chAx" x="${L - 8}" y="${y(t) + 4}" text-anchor="end">${esc(numVi(t))}</text>`).join("");
+  const step = Math.ceil(cats.length / 8);
+  const xl = cats.map((c, i) => i % step ? "" : `<text class="chAx" x="${x(i)}" y="${H - 12}" text-anchor="middle">${esc(c.length > 12 ? c.slice(0, 11) + "…" : c)}</text>`).join("");
+  const lines = series.map((s, k) => {
+    const pts = cats.map((c, i) => { const p = s.points.find(q => q.c === c); return p ? [x(i), y(p.v), p, c] : null; }).filter(Boolean);
+    const col = series.length === 1 ? "var(--chInk)" : SERIES_COLORS[k];
+    return `<polyline class="chLine" points="${pts.map(q => `${q[0]},${q[1]}`).join(" ")}" style="stroke:${col}"/>` +
+      pts.map(q => `<circle class="chPt${q[2].hit ? " hit" : ""}" cx="${q[0]}" cy="${q[1]}" r="${q[2].hit ? 6 : 4.5}" style="fill:${q[2].hit ? "var(--red)" : col}"><title>${esc((series.length > 1 ? s.name + " · " : "") + q[3])}: ${esc((q[2].est ? "≈ " : "") + withUnit(q[2].v, ch.unit))}</title></circle>` + (q[2].hit ? `<text class="chHitLbl" x="${q[0]}" y="${q[1] - 12}" text-anchor="middle">${esc((q[2].est ? "≈ " : "") + withUnit(q[2].v, ch.unit))}</text>` : "")).join("");
+  }).join("");
+  return `<svg class="chSvg" viewBox="0 0 ${W} ${H}" role="img" aria-label="Biểu đồ đường">${grid}${xl}${lines}</svg>${chartLegend(series)}`;
+}
+function pieChart(ch) {
+  const pts = ch.series[0].points.filter(p => p.v > 0);
+  if (pts.length > SERIES_COLORS.length) return barChart({ ...ch, series: [ch.series[0]] }, false);
+  const tot = pts.reduce((a, p) => a + p.v, 0) || 1, R = 70, r = 44, C = 80;
+  if (!ch.unit && Math.abs(tot - 100) <= 1.5) ch = { ...ch, unit: "%" };
+  let a0 = -Math.PI / 2;
+  const arcs = pts.map((p, k) => {
+    const a1 = a0 + p.v / tot * Math.PI * 2, big = a1 - a0 > Math.PI ? 1 : 0;
+    const pt = (rad, a) => `${C + rad * Math.cos(a)},${C + rad * Math.sin(a)}`;
+    const d = pts.length === 1 ? `M${C - R},${C}a${R},${R} 0 1,0 ${R * 2},0a${R},${R} 0 1,0 ${-R * 2},0M${C - r},${C}a${r},${r} 0 1,1 ${r * 2},0a${r},${r} 0 1,1 ${-r * 2},0`
+      : `M${pt(R, a0)}A${R},${R} 0 ${big} 1 ${pt(R, a1)}L${pt(r, a1)}A${r},${r} 0 ${big} 0 ${pt(r, a0)}Z`;
+    a0 = a1;
+    return `<path class="chArc" d="${d}" style="fill:${SERIES_COLORS[k]}"><title>${esc(p.c)}: ${esc((p.est ? "≈ " : "") + withUnit(p.v, ch.unit))}</title></path>`;
+  }).join("");
+  const legend = `<ul class="chPieLegend">${pts.map((p, k) => `<li${p.hit ? ' class="hit"' : ""}><i style="background:${SERIES_COLORS[k]}"></i><span>${esc(p.c)}</span><b>${esc((p.est ? "≈ " : "") + withUnit(p.v, ch.unit))}</b></li>`).join("")}</ul>`;
+  return `<div class="chPie"><svg viewBox="0 0 160 160" role="img" aria-label="Biểu đồ tròn">${arcs}</svg>${legend}</div>`;
+}
+function chartHtml(ch, label) {
+  if (!ch || !ch.series?.length) return "";
+  let body;
+  try {
+    body = ch.type === "line" && chartCats(ch.series).length > 1 ? lineChart(ch)
+      : ch.type === "pie" ? pieChart(ch)
+      : barChart(ch, ch.type === "stackedBar" && ch.series.length > 1);
+  } catch (e) { return ""; }
+  const axis = [ch.yAxis, ch.unit && ch.unit !== "%" ? ch.unit : ""].filter(Boolean).join(" · ");
+  return `<figure class="chFig">${label ? `<figcaption>${label}</figcaption>` : ""}${body}${axis ? `<p class="chNote">${esc(axis)}</p>` : ""}</figure>`;
+}
+function answerChart(d) {
+  if (d.status === "refused" || d.status === "outofscope") return "";
+  const used = new Set([...(d.answerHtml || "").matchAll(/\[(S\d+)\]/g)].map(m => m[1]));
+  const src = d.sources.find(x => x.extract?.chart && (!used.size || used.has(x.sid)));
+  if (!src) return "";
+  return chartHtml(src.extract.chart, `<span>Biểu đồ dựng lại từ <b>${esc(src.sid)}</b></span><span class="chSub">${esc(src.extract.label)}</span>`);
+}
+function srcCardHtml(x, i) {
+  const on = panelOpen && active && active.msg === i && active.sid === x.sid;
+  const loc = (x.location || "").replace(/\s*\(bản dựng từ DOCX\)/, "") || (x.headingPath || []).slice(-1)[0] || "";
+  const m = (x.fileName || "").match(/^(.*?)(?:\.([A-Za-z0-9]{2,5}))?$/);
+  const name = m[1] || x.fileName, ext = (m[2] || "").toUpperCase();
+  const quote = (x.quotes || []).find(q => q && q.trim()) || "";
+  const title = [x.fileName, x.location, x.typeLabel].filter(Boolean).join(" · ");
+  return `<button class="srcCard" data-msg="${i}" data-sid="${x.sid}" aria-pressed="${on}" title="${esc(title)}">
+    <span class="scHead"><b class="scSid">${esc(x.sid)}</b><span class="scType">${esc(x.typeLabel)}</span>${loc ? `<span class="scLoc">${esc(loc)}</span>` : ""}</span>
+    <span class="scFile">${ext ? `<span class="scExt">${esc(ext)}</span>` : ""}<span class="scName">${esc(name)}</span></span>
+    ${quote ? `<span class="scQuote">${esc(quote.replace(/\s+/g, " ").trim())}</span>` : ""}
+  </button>`;
 }
 function welcomeHtml() {
   return `<div class="msg bot welcome"><div class="botBody">
@@ -166,7 +273,7 @@ const stepIc = {
 };
 
 Object.assign(stepIc, { summary: stepIc.generate, entity: stepIc.analyze, prepare: stepIc.load, done: stepIc.verify, fail: stepIc.refuse,
-  save: stepIc.index, replace: stepIc.retry, purge: stepIc.refuse });
+  save: stepIc.index, replace: stepIc.retry, purge: stepIc.refuse, select: stepIc.chunk, decompose: stepIc.classify, merge: stepIc.found });
 
 const thoughtParas = t => t.split(/\n\s*\n/).map(s => s.trim()).filter(Boolean);
 
@@ -205,9 +312,18 @@ function stepHtml(it) {
 
   const checks = (it.checks || []).length ? `<ul class="rChecks">${it.checks.map(([k, t]) =>
     `<li class="rck-${esc(k)}"><span class="rCk" aria-hidden="true">${icon[k] || "·"}</span><span>${esc(t)}</span></li>`).join("")}</ul>` : "";
-  return `<li class="rStep rs-${esc(it.kind)}"><span class="rIc" aria-hidden="true">${stepIc[it.kind] || stepIc.wait}</span><span class="rTx">${esc(it.text)}${it.detail ? `<span class="rDetail">${esc(it.detail)}</span>` : ""}${chips}${checks}</span></li>`;
+  return `<li class="rStep rs-${esc(it.kind)}"><span class="rIc" aria-hidden="true">${stepIc[it.kind] || stepIc.wait}</span><span class="rTx">${esc(it.text)}${it.detail ? `<span class="rDetail">${esc(it.detail)}</span>` : ""}${chips}${rowsHtml(it)}${checks}</span></li>`;
 }
 
+function rowHtml(r) {
+  if (r.q !== undefined) return `<li class="rRow quote"><b class="rrSid">${esc(r.t)}</b><span class="rrQ">${esc(r.q)}</span></li>`;
+  const bar = r.s ? `<span class="rrS">${r.w != null ? `<span class="rrBar"><i style="width:${Math.round(Math.max(0, Math.min(1, r.w)) * 100)}%"></i></span>` : ""}<b>${esc(r.s)}</b></span>` : "";
+  return `<li class="rRow${r.st ? " " + esc(r.st) : ""}"><span class="rrMain"><span class="rrT">${esc(r.t)}</span>${r.m ? `<span class="rrM">${esc(r.m)}</span>` : ""}</span>${bar}</li>`;
+}
+function rowsHtml(it) {
+  if (!(it.rows || []).length) return "";
+  return `${it.rowsNote ? `<span class="rRowsNote">${esc(it.rowsNote)}</span>` : ""}<ol class="rRows">${it.rows.map(rowHtml).join("")}</ol>`;
+}
 const draftPlain = t => t.replace(/\*\*|__/g, "").replace(/^\s*[-*+]\s+/gm, "• ");
 const citeDraftInner = it => `${it.sid ? `<b>${esc(it.sid)}</b> ` : ""}“${esc(it.quote)}”`;
 function draftHtml(it, k) {
@@ -241,17 +357,14 @@ function botHtml(m, i) {
   if (m.cmd === "show") return showHtml(m);
   if (m.cmd === "unknown") return `<div class="msg bot"><div class="botBody"><p class="status st-refused">Lệnh không hợp lệ</p><p>Không có lệnh <b>${esc(m.text)}</b>. Các lệnh hiện có: ${COMMANDS.map(c => `<b>${esc(c.name)}</b> (${esc(c.desc)})`).join(", ")}.</p></div></div>`;
   const d = m.data;
-  const srcCards = d.sources.map(x => {
-    const on = panelOpen && active && active.msg === i && active.sid === x.sid;
-    const where = x.location || x.headingPath.slice(-1)[0] || x.fileName;
-    return `<button class="srcCard" data-msg="${i}" data-sid="${x.sid}" aria-pressed="${on}"><b>${x.sid}</b><span>${esc(where)} · ${esc(x.typeLabel)}</span></button>`;
-  }).join("");
+  const srcCards = d.sources.map(x => srcCardHtml(x, i)).join("");
   const warns = (d.warnings || []).length ? `<div class="warnList">${d.warnings.map(w => `<p>${esc(w)}</p>`).join("")}</div>` : "";
   return `<div class="msg bot${m.streaming ? " streaming" : ""}">
     ${reasonHtml(m, i, false)}
     <div class="botBody">
       ${d.statusLabel ? `<p class="status st-${d.status}">${esc(d.statusLabel)}</p>` : ""}
       <div class="ansBody">${citeHtml(d.answerHtml, i)}</div>
+      ${answerChart(d)}
       ${srcCards ? `<div class="srcCards">${srcCards}</div>` : ""}
       ${warns}
       ${d.status === "outofscope" ? "" : `<p class="muted small ansMeta">${(d.elapsedMs / 1000).toFixed(1)} giây${d.model ? " · " + esc(d.model) : ""}${m.loadMs ? ` · chưa tính ${fmtSecs(m.loadMs)} nạp mô hình lần đầu` : ""}</p>`}
@@ -313,9 +426,10 @@ function renderPanel() {
 
   const ex = src.extract;
   const exLabel = ex.kind === "chart" ? "Dữ liệu trích từ biểu đồ" : ex.kind === "table" ? "Bảng được trích" : "Đoạn được trích";
+  const rebuilt = ex.kind === "chart" ? chartHtml(ex.chart, "Dựng lại từ dữ liệu trích") : "";
   const pic = ex.image ? `<div class="chartImg"><img src="${ex.image}" alt="${esc(ex.label)}"></div>` : "";
   const flags = (ex.flags || []).length ? `<p class="muted small">Cờ kiểm tra: ${ex.flags.map(esc).join(", ")}</p>` : "";
-  $("extract").innerHTML = `<p class="exLabel">${exLabel}</p>${ex.kind !== "text" ? `<p class="small"><b>${esc(ex.label)}</b></p>` : ""}${pic}
+  $("extract").innerHTML = `<p class="exLabel">${exLabel}</p>${ex.kind !== "text" ? `<p class="small"><b>${esc(ex.label)}</b></p>` : ""}${pic}${rebuilt}
     ${ex.kind === "text" ? `<blockquote>${ex.html}</blockquote>` : ex.html}
     ${ex.note ? `<p class="muted small">${esc(ex.note)}</p>` : ""}${flags}`;
 
@@ -398,7 +512,7 @@ document.addEventListener("keydown", e => {
   if (!panelOpen) return;
   if (e.key === "Escape") { closePanel(); return; }
 
-  if (e.target.matches?.("select, textarea") || (e.target.matches?.("input") && e.target.value) || e.metaKey || e.ctrlKey || e.altKey) return;
+  if (e.target.matches?.("select, textarea") || (e.target.matches?.("input") && e.target.value) || (e.target.isContentEditable && e.target.textContent) || e.metaKey || e.ctrlKey || e.altKey) return;
   if (e.key === "ArrowRight") stepSource(1); else if (e.key === "ArrowLeft") stepSource(-1);
 });
 
@@ -499,7 +613,7 @@ function syncComposer() {
   c.classList.toggle("warming", warming);
   b.classList.toggle("dot", dot); b.disabled = dot;
   b.title = warming ? "Đang nạp tài liệu và mô hình" : busy ? "deep.io đang xử lý" : "Gửi";
-  $("composerInput").disabled = warming;
+  $("composerInput").contentEditable = warming ? "false" : "true";
   $("modelSelect").disabled = dot;
 }
 function setBusy(v) { busy = v; syncComposer(); }
@@ -578,16 +692,18 @@ $("modelSelect").addEventListener("change", e => {
   try { localStorage.setItem(MODEL_KEY, e.target.value); } catch (err) {  }
   ensureWarm();
 });
-const TYPING = { think: "Đang suy nghĩ", generate: "Đang viết câu trả lời", compose: "Đang kiểm chứng",
+const TYPING = { analyze: "Đang tìm dẫn chứng", decompose: "Đang tìm dẫn chứng cho từng ý", merge: "Đang dựng ngữ cảnh", search: "Đang xếp hạng lại dẫn chứng", rerank: "Đang chọn nguồn", gate: "Đang dựng ngữ cảnh",
+  select: "Đang gửi ngữ cảnh cho mô hình", read: "Mô hình đang đọc dẫn chứng", calc: "Đang tính toán",
+  think: "Đang suy nghĩ", generate: "Đang viết câu trả lời", compose: "Đang kiểm chứng",
   verify: "Đang kiểm chứng", retry: "Đang soạn lại câu trả lời", cite: "Đang gắn trích dẫn" };
 
-const TYPE_MIN_CPS = 30, TYPE_DRAIN_S = 0.6;
+const STEP_MS = 420, ROW_MS = 170, CHAR_MS = 1000 / 80, RUSH_MS = 1200;
 const isMark = c => /[\p{M}\uDC00-\uDFFF‍️]/u.test(c);
 function liveReason(idx) {
   const m = messages[idx];
   let loadT0 = 0, loadText = "";
   const q = [];
-  let qChars = 0, pump = 0, pLast = 0, pBudget = 0, drainWait = null, inRate = 0, inLast = 0;
+  let pump = 0, pLast = 0, pBudget = 0, speed = 1, drainWait = null;
   const box = () => msgNode(idx)?.querySelector(".rList");
   const boxFollow = smoothFollow(box, 30, 12);
   const scroll = () => { boxFollow.kick(); threadFollow.kick(); };
@@ -643,50 +759,73 @@ function liveReason(idx) {
     }
   };
 
-  const release = n => {
+  function handle(ev, full) {
+    if (ev.type === "draftNum") { m.reason.items.push({ draft: "num", formula: ev.formula, value: ev.value }); redraw(); return; }
+    const rows = ev.rows || [];
+    m.reason.items.push({ kind: ev.kind, text: ev.text, detail: ev.detail, items: ev.items, checks: ev.checks,
+      rowsNote: ev.rowsNote, rows: full ? rows.slice() : [] });
+    if (!full && rows.length) q.unshift({ rows, j: 0, k: m.reason.items.length - 1 });
+    m.typingText = TYPING[ev.kind] || null;
+    redraw();
+  }
+  const segCost = sg => sg.ev ? STEP_MS + (sg.ev.rows?.length || 0) * ROW_MS
+    : sg.rows ? (sg.rows.length - sg.j) * ROW_MS : (sg.text.length - sg.i) * CHAR_MS;
+
+  const release = budget => {
     const touched = new Map();
-    while (q.length && (n > 0 || q[0].ev)) {
+    const flush = () => { touched.forEach((kind, k) => paint(kind, k)); if (touched.size) scroll(); touched.clear(); };
+    let rowsMoved = false;
+    while (q.length) {
       const seg = q[0];
       if (seg.ev) {
-        if (touched.size) break;
-        q.shift(); handle(seg.ev); continue;
+        if (budget < STEP_MS) break;
+        budget -= STEP_MS; q.shift(); flush(); rowsMoved = false; handle(seg.ev, false);
+        continue;
       }
-      let end = seg.i;
-      for (let c = 0; c < n && end < seg.text.length; c++) {
-        end++;
+      if (seg.rows) {
+        if (budget < ROW_MS) break;
+        budget -= ROW_MS;
+        m.reason.items[seg.k].rows.push(seg.rows[seg.j++]); rowsMoved = true;
+        if (seg.j >= seg.rows.length) q.shift();
+        continue;
+      }
+      const n = Math.floor(budget / CHAR_MS);
+      if (n < 1) break;
+      let end = seg.i, c = 0;
+      while (c < n && end < seg.text.length) {
+        end++; c++;
         while (end < seg.text.length && isMark(seg.text[end])) end++;
       }
       const piece = seg.text.slice(seg.i, end);
-      n -= Math.max(1, Array.from(piece).length); qChars -= piece.length; seg.i = end;
+      budget -= c * CHAR_MS; seg.i = end;
       const k = append(seg.kind, piece, seg);
       if (k != null) touched.set(k, seg.kind);
       if (seg.i >= seg.text.length) q.shift();
     }
-    touched.forEach((kind, k) => paint(kind, k));
-    if (touched.size) scroll();
+    flush();
+    if (rowsMoved) redraw();
+    return budget;
   };
   const tickPump = now => {
     pump = 0;
-    const dt = Math.min(100, now - pLast); pLast = now;
-    pBudget += dt / 1000 * (Math.max(TYPE_MIN_CPS, inRate) + qChars / TYPE_DRAIN_S);
-    const n = Math.floor(pBudget);
-    if (n >= 1 || q[0]?.ev) { pBudget -= n; release(n); }
+    const dt = Math.min(1000, now - pLast); pLast = now;
+    pBudget = release(pBudget + dt * speed);
     if (q.length) pump = requestAnimationFrame(tickPump);
     else { pBudget = 0; if (drainWait) { drainWait(); drainWait = null; } }
   };
-  const start = () => { if (!pump) { pLast = performance.now(); pump = requestAnimationFrame(tickPump); } };
+  const start = () => {
+    if (pump) return;
+    pBudget = Math.max(pBudget, q[0]?.ev ? STEP_MS : q[0]?.rows ? ROW_MS : CHAR_MS);
+    pLast = performance.now(); pump = requestAnimationFrame(tickPump);
+  };
 
   const enqueue = (kind, text, meta = {}) => {
     if (!text) return;
     if (reduceMotion) { const k = append(kind, text, meta); if (k != null) { paint(kind, k); scroll(); } return; }
-
-    const now = performance.now(), gap = (now - inLast) / 1000; inLast = now;
-    if (gap > 1.5) inRate = 0;
-    else inRate = inRate * 0.7 + text.length / Math.max(0.03, gap) * 0.3;
     const tail = q[q.length - 1];
     if (tail && tail.kind === kind && tail.ci === meta.ci) { tail.text += text; if (meta.sid) tail.sid = meta.sid; }
     else q.push({ kind, text, i: 0, ci: meta.ci, sid: meta.sid });
-    qChars += text.length; start();
+    start();
   };
   const drainNow = () => {
     cancelAnimationFrame(pump); pump = 0;
@@ -703,18 +842,13 @@ function liveReason(idx) {
     if (k >= 0 && !m.reason.items[k].sid) { m.reason.items[k].sid = ev.sid; paint("cite", k); }
   };
 
-  function handle(ev) {
-    if (ev.type === "draftNum") { m.reason.items.push({ draft: "num", formula: ev.formula, value: ev.value }); redraw(); return; }
-    m.reason.items.push({ kind: ev.kind, text: ev.text, detail: ev.detail, items: ev.items, checks: ev.checks });
-    m.typingText = TYPING[ev.kind] || null;
-    redraw();
-  }
   const timer = setInterval(() => { const h = msgNode(idx)?.querySelector(".rHead"); if (h) h.textContent = reasonHead(m.reason, true); }, 1000);
   return {
     push(ev) {
       if (ev.type === "think" || ev.type === "draft") { enqueue(ev.type, ev.text); return; }
       if (ev.type === "draftCite") { citePiece(ev); return; }
-      if (q.length) { q.push({ ev }); start(); } else handle(ev);
+      if (reduceMotion) { handle(ev, true); return; }
+      q.push({ ev }); start();
     },
 
     load(ev) {
@@ -727,10 +861,15 @@ function liveReason(idx) {
       m.loading = false; m.typingText = null; redraw();
     },
 
+    rush() {
+      const left = q.reduce((a, sg) => a + segCost(sg), 0) - pBudget;
+      speed = Math.max(1, left / RUSH_MS);
+    },
+
     settle() {
       if (!q.length) return Promise.resolve();
       return new Promise(res => {
-        const t = setTimeout(() => { drainWait = null; res(); }, 1000);
+        const t = setTimeout(() => { drainWait = null; drainNow(); res(); }, RUSH_MS + 1500);
         drainWait = () => { clearTimeout(t); res(); };
       });
     },
@@ -772,10 +911,10 @@ function chatHistory(limit = 3) {
   }
   return out.slice(-limit);
 }
-async function send(text) {
+async function send(text, md) {
   if (busy || !text) return;
   const history = chatHistory();
-  messages.push({ role: "user", text });
+  messages.push({ role: "user", text, md });
   const bot = { role: "bot", typing: true };
   messages.push(bot);
   const idx = messages.length - 1;
@@ -796,7 +935,7 @@ async function send(text) {
         const line = buf.slice(0, nl).trim(); buf = buf.slice(nl + 1);
         if (!line) continue;
         const ev = JSON.parse(line);
-        if (ev.type === "done") bot.data = ev.data;
+        if (ev.type === "done") { bot.data = ev.data; live.rush(); }
         else if (ev.type === "error") throw new Error(ev.message);
         else if (ev.type === "load") live.load(ev);
         else live.push(ev);
@@ -1148,9 +1287,154 @@ function runCommand(text) {
   renderThread(true);
 }
 
+const cIn = () => $("composerInput");
+const URL_RE = /\b(?:https?:\/\/|www\.)[^\s<>"'`]+[^\s<>"'`.,;:!?)\]}]/gi;
+const LIST_RE = /^(\s*)(?:[-*+•]|\d{1,3}[.)])\s+/;
+const hrefOf = u => /^www\./i.test(u) ? `https://${u}` : u;
+const safeHref = u => /^https?:\/\//i.test(u) ? u : null;
+function isBoldEl(el) {
+  const w = el.style?.fontWeight;
+  if (w) return w === "bold" || w === "bolder" || +w >= 600;
+  return el.tagName === "B" || el.tagName === "STRONG";
+}
+function serialize(root, md) {
+  let out = "";
+  const nl = () => { if (out && !out.endsWith("\n")) out += "\n"; };
+  const walk = (n, bold) => {
+    if (n.nodeType === 3) { out += n.nodeValue.replace(/ /g, " ").replace(/​/g, ""); return; }
+    if (n.nodeType !== 1 && n.nodeType !== 11) return;
+    const tag = n.tagName || "";
+    if (tag === "BR") { out += "\n"; return; }
+    const block = /^(DIV|P|LI|H[1-6]|TR|UL|OL|BLOCKQUOTE)$/.test(tag);
+    if (block) nl();
+    if (tag === "A" && safeHref(n.getAttribute("href") || "")) {
+      const href = n.getAttribute("href"), t = n.textContent.replace(/ /g, " ");
+      out += md ? (t.trim() && t !== href ? `[${t}](${href})` : href) : (t.trim() && t !== href ? `${t} (${href})` : href);
+      return;
+    }
+    const b = md && n.nodeType === 1 && !bold && isBoldEl(n);
+    const mark = out.length;
+    n.childNodes.forEach(c => walk(c, bold || b));
+    if (b) {
+      const inner = out.slice(mark), lead = inner.match(/^\s*/)[0], trail = inner.match(/\s*$/)[0], core = inner.trim();
+      if (core) out = out.slice(0, mark) + lead + core.split("\n").map(x => x.trim() ? `**${x.trim()}**` : x).join("\n") + trail;
+    }
+    if (block) nl();
+  };
+  walk(root, false);
+  return out.replace(/\n+$/, "");
+}
+const composerText = () => serialize(cIn(), false);
+const composerMd = () => serialize(cIn(), true);
+function textBeforeCaret() {
+  const sel = getSelection();
+  if (!sel.rangeCount || !cIn().contains(sel.anchorNode)) return null;
+  const r = document.createRange();
+  r.selectNodeContents(cIn()); r.setEnd(sel.anchorNode, sel.anchorOffset);
+  const frag = r.cloneContents();
+  return serialize(frag, false).replace(/^[\s\S]*\n/, "");
+}
+function caretToEnd() {
+  const r = document.createRange(), sel = getSelection();
+  r.selectNodeContents(cIn()); r.collapse(false);
+  sel.removeAllRanges(); sel.addRange(r);
+}
+function setComposer(text) { cIn().textContent = text; syncComposerShape(); }
+function syncComposerShape() {
+  const el = cIn();
+  if (!el.textContent.replace(/​/g, "").trim() && !el.querySelector("a")) {
+    if (el.innerHTML && !/\n/.test(serialize(el, false))) el.innerHTML = "";
+  }
+  $("composer").classList.toggle("multi", el.offsetHeight > 48);
+}
+function inlineHtml(t) {
+  const keep = [];
+  const stash = h => `\u0000${keep.push(h) - 1}\u0000`;
+  let h = esc(t).replace(/\[([^\]\n]+)\]\((https?:\/\/[^\s)]+)\)/g, (m, label, url) => stash(`<a href="${url}" target="_blank" rel="noopener noreferrer">${label}</a>`));
+  h = h.replace(URL_RE, u => stash(`<a href="${hrefOf(u)}" target="_blank" rel="noopener noreferrer">${u}</a>`));
+  h = h.replace(/\*\*(?=\S)([^*\n]*?\S)\*\*/g, "<b>$1</b>");
+  return h.replace(/\u0000(\d+)\u0000/g, (m, k) => keep[+k]);
+}
+function userHtml(md) {
+  let html = "", inList = false, first = true;
+  for (const raw of md.split("\n")) {
+    const li = raw.match(LIST_RE);
+    if (li) {
+      if (!inList) { html += "<ul>"; inList = true; }
+      html += `<li>${inlineHtml(raw.slice(li[0].length))}</li>`;
+    } else {
+      if (inList) { html += "</ul>"; inList = false; first = true; }
+      html += (first ? "" : "\n") + inlineHtml(raw);
+      first = false;
+    }
+  }
+  if (inList) html += "</ul>";
+  return html;
+}
+function pastedTextHtml(text) {
+  return text.replace(/\r\n?/g, "\n").split("\n").map(line => {
+    const li = line.match(LIST_RE);
+    const body = li ? "• " + line.slice(li[0].length) : line;
+    const keep = [];
+    const h = esc(body).replace(URL_RE, u => `\u0000${keep.push(`<a href="${hrefOf(u)}">${u}</a>`) - 1}\u0000`);
+    return h.replace(/\u0000(\d+)\u0000/g, (m, k) => keep[+k]);
+  }).join("<br>");
+}
+function pastedRichHtml(htmlData) {
+  const doc = new DOMParser().parseFromString(htmlData, "text/html");
+  let out = "";
+  const nl = () => { if (out && !out.endsWith("<br>")) out += "<br>"; };
+  const walk = (n, bold) => {
+    if (n.nodeType === 3) {
+      const t = n.nodeValue.replace(/\s+/g, " ");
+      if (!t.trim() && (!out || out.endsWith("<br>"))) return;
+      const keep = [];
+      out += esc(t).replace(URL_RE, u => `\u0000${keep.push(`<a href="${hrefOf(u)}">${u}</a>`) - 1}\u0000`).replace(/\u0000(\d+)\u0000/g, (m, k) => keep[+k]);
+      return;
+    }
+    if (n.nodeType !== 1) return;
+    const tag = n.tagName;
+    if (/^(SCRIPT|STYLE|META|LINK|TITLE|HEAD|svg|IMG)$/i.test(tag)) return;
+    if (tag === "BR") { out += "<br>"; return; }
+    const block = /^(DIV|P|LI|H[1-6]|TR|UL|OL|BLOCKQUOTE|PRE|SECTION|ARTICLE|TABLE)$/.test(tag);
+    if (block) nl();
+    if (tag === "LI") out += "• ";
+    const href = tag === "A" ? safeHref(n.getAttribute("href") || "") : null;
+    if (href) { out += `<a href="${esc(href)}">${esc(n.textContent.replace(/\s+/g, " ").trim() || href)}</a>`; return; }
+    const b = !bold && isBoldEl(n);
+    if (b) out += "<b>";
+    n.childNodes.forEach(c => walk(c, bold || b));
+    if (b) out += "</b>";
+    if (block) nl();
+  };
+  walk(doc.body, false);
+  return out.replace(/(<br>)+$/, "").replace(/<b>(\s*)<\/b>/g, "$1");
+}
+function convertListMarker() {
+  const before = textBeforeCaret();
+  if (before === null) return;
+  const m = before.match(/^(\s*)([-*+]|\d{1,3}[.)])\s$/);
+  if (!m) return;
+  const sel = getSelection();
+  for (let k = 0; k < m[2].length + 1; k++) sel.modify("extend", "backward", "character");
+  document.execCommand("insertText", false, "• ");
+}
+function lineBreak() {
+  const before = textBeforeCaret() || "";
+  if (/^\s*•\s*$/.test(before)) {
+    const sel = getSelection();
+    for (let k = 0; k < before.length; k++) sel.modify("extend", "backward", "character");
+    document.execCommand("delete");
+    return;
+  }
+  document.execCommand("insertLineBreak");
+  const li = before.match(/^(\s*)•\s/);
+  if (li) document.execCommand("insertText", false, `${li[1]}• `);
+}
+
 let cmdSel = 0;
 function cmdMatches() {
-  const v = $("composerInput").value;
+  const v = composerText();
   if (!v.startsWith("/") || /\s/.test(v)) return [];
   return COMMANDS.filter(c => c.name.toLowerCase().startsWith(v.toLowerCase()));
 }
@@ -1162,22 +1446,55 @@ function renderCmdMenu() {
   menu.innerHTML = list.map((c, k) => `<li role="option" data-cmd="${esc(c.name)}" aria-selected="${k === cmdSel}"><b>${esc(c.name)}</b><span>${esc(c.desc)}</span></li>`).join("");
   menu.querySelectorAll("li").forEach(li => li.addEventListener("mousedown", e => { e.preventDefault(); pickCmd(li.dataset.cmd); }));
 }
-function pickCmd(name) { $("composerInput").value = name; $("cmdMenu").hidden = true; $("composerInput").focus(); }
-$("composerInput").addEventListener("input", () => { cmdSel = 0; renderCmdMenu(); });
-$("composerInput").addEventListener("blur", () => { $("cmdMenu").hidden = true; });
-$("composerInput").addEventListener("keydown", e => {
+function pickCmd(name) { setComposer(name); $("cmdMenu").hidden = true; cIn().focus(); caretToEnd(); }
+try { document.execCommand("styleWithCSS", false, false); } catch (e) {  }
+cIn().addEventListener("input", e => {
+  if (e.inputType === "insertText" && e.data === " ") convertListMarker();
+  syncComposerShape(); cmdSel = 0; renderCmdMenu();
+});
+cIn().addEventListener("blur", () => { $("cmdMenu").hidden = true; });
+cIn().addEventListener("keydown", e => {
+  if (e.isComposing || e.keyCode === 229) return;
   const list = $("cmdMenu").hidden ? [] : cmdMatches();
-  if (!list.length) return;
-  if (e.key === "ArrowDown" || e.key === "ArrowUp") { e.preventDefault(); cmdSel = (cmdSel + (e.key === "ArrowDown" ? 1 : list.length - 1)) % list.length; renderCmdMenu(); }
-  else if (e.key === "Tab" || (e.key === "Enter" && $("composerInput").value !== list[cmdSel].name)) { e.preventDefault(); pickCmd(list[cmdSel].name); }
-  else if (e.key === "Escape") $("cmdMenu").hidden = true;
+  if (list.length) {
+    if (e.key === "ArrowDown" || e.key === "ArrowUp") { e.preventDefault(); cmdSel = (cmdSel + (e.key === "ArrowDown" ? 1 : list.length - 1)) % list.length; renderCmdMenu(); return; }
+    if (e.key === "Tab" || (e.key === "Enter" && !e.shiftKey && composerText() !== list[cmdSel].name)) { e.preventDefault(); pickCmd(list[cmdSel].name); return; }
+    if (e.key === "Escape") { $("cmdMenu").hidden = true; return; }
+  }
+  if ((e.metaKey || e.ctrlKey) && !e.altKey && !e.shiftKey && (e.code === "KeyB" || e.key.toLowerCase() === "b")) { e.preventDefault(); document.execCommand("bold"); return; }
+  if ((e.metaKey || e.ctrlKey) && (e.code === "KeyI" || e.code === "KeyU")) { e.preventDefault(); return; }
+  if (e.key !== "Enter") return;
+  e.preventDefault();
+  if (e.shiftKey) { lineBreak(); syncComposerShape(); return; }
+  $("composer").requestSubmit();
+});
+cIn().addEventListener("paste", e => {
+  e.preventDefault();
+  const dt = e.clipboardData, text = dt.getData("text/plain") || "", htmlData = dt.getData("text/html");
+  const one = text.trim(), sel = getSelection();
+  const single = !/\s/.test(one) && one.match(URL_RE)?.[0] === one;
+  if (single && sel.rangeCount && !sel.isCollapsed && cIn().contains(sel.anchorNode)) {
+    document.execCommand("createLink", false, hrefOf(one));
+  } else if (single) {
+    document.execCommand("insertHTML", false, `<a href="${esc(hrefOf(one))}">${esc(one)}</a> `);
+  } else {
+    const html = htmlData ? pastedRichHtml(htmlData) : pastedTextHtml(text);
+    if (html) document.execCommand("insertHTML", false, html);
+  }
+  syncComposerShape(); cmdSel = 0; renderCmdMenu();
+});
+cIn().addEventListener("drop", e => { if (!e.dataTransfer?.files?.length) e.preventDefault(); });
+cIn().addEventListener("click", e => { if (e.target.closest("a")) e.preventDefault(); });
+$("composer").addEventListener("mousedown", e => {
+  if (e.target === $("composer") && cIn().isContentEditable) { e.preventDefault(); cIn().focus(); caretToEnd(); }
 });
 
 $("composer").addEventListener("submit", e => {
   e.preventDefault();
-  const v = $("composerInput").value.trim(); if (!v || busy) return;
-  $("composerInput").value = ""; $("cmdMenu").hidden = true;
-  if (v.startsWith("/")) runCommand(v); else send(v);
+  const v = composerText().trim(), md = composerMd().trim();
+  if (!v || busy) return;
+  setComposer(""); $("cmdMenu").hidden = true;
+  if (v.startsWith("/")) runCommand(v); else send(v, md);
 });
 
 async function stageFiles(files) {

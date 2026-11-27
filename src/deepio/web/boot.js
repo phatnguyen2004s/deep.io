@@ -174,7 +174,8 @@ void main() {
   } else {
     a = exp(-r2 * 4.2);
   }
-  gl_FragColor = vec4(vCol.rgb * vCol.a * a, 1.0);
+  float A = clamp(vCol.a * a, 0.0, 1.0);
+  gl_FragColor = vec4(vCol.rgb * A, A);
 }`;
 
   function buildParticles(small) {
@@ -187,8 +188,8 @@ void main() {
     };
     const out = [];
     const push = (a, b, c, d) => out.push(...a, ...b, ...c, ...d);
-    const nRing = small ? 9000 : 24000, nSpark = small ? 50 : 110, nStar = small ? 500 : 900, nHaze = small ? 70 : 130;
-    const palette = [[0.84, 0.89, 1.0], [0.84, 0.89, 1.0], [0.84, 0.89, 1.0], [0.72, 0.8, 1.0], [0.95, 0.93, 1.0], [1.0, 0.92, 0.86]];
+    const nRing = small ? 9000 : 24000, nSpark = small ? 16 : 36, nStar = small ? 500 : 900, nHaze = small ? 70 : 130;
+    const palette = [[0.12, 0.11, 0.11], [0.12, 0.11, 0.11], [0.12, 0.11, 0.11], [0.2, 0.22, 0.3], [0.36, 0.36, 0.38], [0.78, 0.21, 0.22]];
     for (let i = 0; i < nRing; i++) {
       const wide = rand() < 0.26;
       const r = Math.max(0.42, 1 + gauss() * 0.075 + (wide ? gauss() * 0.22 : 0));
@@ -196,7 +197,7 @@ void main() {
       const z = gauss() * (0.05 + Math.abs(r - 1) * 0.25);
       const size = 1.0 + Math.pow(rand(), 4) * 3.2;
       const near = Math.exp(-Math.pow((r - 1) / 0.16, 2));
-      const alpha = (0.35 + rand() * 0.65) * (0.35 + 0.65 * near);
+      const alpha = (0.35 + rand() * 0.65) * (0.35 + 0.65 * near) * 0.8;
       const col = palette[Math.floor(rand() * palette.length)];
       push([r, th, z, rand()], [size, rand() * 6.283, 0.8 + rand() * 2.6, 0],
         [2.6 + rand() * 3.4, -2.2 - rand() * 1.8, -5 + rand() * 4, rand() * 650 + Math.abs(r - 1) * 600], [...col, alpha]);
@@ -204,17 +205,17 @@ void main() {
     for (let i = 0; i < nSpark; i++) {
       const r = 1 + gauss() * 0.11;
       push([r, rand() * Math.PI * 2, gauss() * 0.05, rand()], [9 + rand() * 13, rand() * 6.283, 0.5 + rand() * 1.4, 3],
-        [3 + rand() * 3, -2.6 - rand() * 1.5, -5 + rand() * 4, 500 + rand() * 900], [0.92, 0.95, 1.0, 0.55 + rand() * 0.45]);
+        [3 + rand() * 3, -2.6 - rand() * 1.5, -5 + rand() * 4, 500 + rand() * 900], [0.78, 0.21, 0.22, 0.35 + rand() * 0.35]);
     }
     for (let i = 0; i < nStar; i++) {
       push([(rand() * 2 - 1) * 5.5, (rand() * 2 - 1) * 4, -3.2 + rand() * 2.6, rand()], [0.7 + Math.pow(rand(), 2) * 2.2, rand() * 6.283, 0.5 + rand() * 2.2, 1],
-        [0, 0, 0, rand() * 1400], [0.86, 0.9, 1.0, 0.25 + rand() * 0.65]);
+        [0, 0, 0, rand() * 1400], [0.45, 0.45, 0.48, 0.12 + rand() * 0.3]);
     }
-    const hazeCols = [[0.2, 0.27, 0.66], [0.13, 0.2, 0.52], [0.32, 0.25, 0.62], [0.18, 0.34, 0.7]];
+    const hazeCols = [[0.2, 0.22, 0.3], [0.36, 0.36, 0.38]];
     for (let i = 0; i < nHaze; i++) {
       const r = Math.max(0.3, 1 + gauss() * 0.2);
       push([r, rand() * Math.PI * 2, gauss() * 0.1, rand()], [150 + rand() * 190, rand() * 6.283, 0.2 + rand() * 0.4, 2],
-        [1.6 + rand(), -1.2 - rand(), -2 + rand(), 500 + rand() * 900], [...hazeCols[Math.floor(rand() * hazeCols.length)], 0.03 + rand() * 0.035]);
+        [1.6 + rand(), -1.2 - rand(), -2 + rand(), 500 + rand() * 900], [...hazeCols[Math.floor(rand() * hazeCols.length)], 0.004 + rand() * 0.005]);
     }
     return { data: new Float32Array(out), count: nRing + nSpark + nStar + nHaze };
   }
@@ -250,8 +251,8 @@ void main() {
       .map(n => [n, gl.getUniformLocation(prog, n)]));
     gl.disable(gl.DEPTH_TEST);
     gl.enable(gl.BLEND);
-    gl.blendFunc(gl.ONE, gl.ONE);
-    gl.clearColor(0.012, 0.016, 0.036, 1);
+    gl.blendFunc(gl.ONE, gl.ONE_MINUS_SRC_ALPHA);
+    gl.clearColor(1, 1, 1, 1);
     let w = 0, h = 0, dpr = 1;
     const size = () => {
       dpr = Math.min(window.devicePixelRatio || 1, 2);
