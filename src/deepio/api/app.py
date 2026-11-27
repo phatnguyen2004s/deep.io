@@ -54,7 +54,6 @@ def orchestrator():
 
 class AskRequest(BaseModel):
     question: str
-    model: str | None = None
     history: list[dict] | None = None
 
 
@@ -65,19 +64,13 @@ def health():
     return {"status": "ok", "profile": loadSettings().profile, "chunks": VectorStore().count()}
 
 
-def _checkAsk(req: AskRequest) -> tuple[str, str | None, list[dict], list[dict]]:
-    from ..models.registry import llmChoices
-
+def _checkAsk(req: AskRequest) -> tuple[str, list[dict]]:
     q = req.question.strip()
     if not q:
         raise HTTPException(400, "Câu hỏi rỗng")
-    opts, default = llmChoices()
-    model = req.model or default
-    if opts and model not in {o["id"] for o in opts}:
-        raise HTTPException(400, f"Không có mô hình '{model}'")
     history = [{"question": str(h.get("question", ""))[:500], "answer": str(h.get("answer", ""))[:800]}
                for h in (req.history or [])[-3:] if isinstance(h, dict) and h.get("question")]
-    return q, model, opts, history
+    return q, history
 
 
 _warm = False
@@ -101,7 +94,7 @@ def _warmUp(emit) -> None:
 
 
 WARM_PARTS = ("store", "search", "llm")
-_warmup: dict = {"status": "idle", "stage": None, "step": 0, "steps": 3, "model": None, "label": None,
+_warmup: dict = {"status": "idle", "stage": None, "step": 0, "steps": 3, "label": None,
                  "error": None, "startedAt": None, "ms": None, "parts": dict.fromkeys(WARM_PARTS, "idle")}
 _warmupGuard = threading.Lock()
 
@@ -124,11 +117,9 @@ def _syncStage() -> None:
                    stage=f"{head} {' và '.join(busy)}" if busy else None)
 
 
-def _runWarmup(modelId: str | None) -> None:
-    from ..models.registry import getLlm, getLlmChoice, llmChoices
+def _runWarmup() -> None:
+    from ..models.registry import getLlm
 
-    opts, _ = llmChoices()
-    label = next((o["label"] for o in opts if o["id"] == modelId), None)
     t0 = time.perf_counter()
     parts = _warmup["parts"]
     errors: list[Exception] = []
@@ -139,8 +130,7 @@ def _runWarmup(modelId: str | None) -> None:
 
     def loadLlm() -> None:
         try:
-            llm = getLlmChoice(modelId)[0] if modelId and opts else getLlm()
-            _warmup.update(label=label or llm.model)
+            llm = getLlm()
             http = getattr(llm, "http", None)
             if http is not None and hasattr(http, "ensureServer") and not http.isUp():
                 setPart("llm", "starting")
@@ -174,26 +164,18 @@ def _runWarmup(modelId: str | None) -> None:
                        ms=round((time.perf_counter() - t0) * 1000))
 
 
-def startWarmup(modelId: str | None = None) -> dict:
-    from ..models.registry import llmChoices
+def startWarmup() -> dict:
+    from ..models.registry import llmLabel
 
-    opts, default = llmChoices()
-    modelId = modelId or default
     with _warmupGuard:
-        if _warmup["status"] == "loading" or (_warmup["status"] == "ready" and _warmup["model"] == modelId):
+        if _warmup["status"] in ("loading", "ready"):
             return dict(_warmup)
-        _warmup.update(status="loading", model=modelId,
-                       label=next((o["label"] for o in opts if o["id"] == modelId), None),
-                       error=None, startedAt=time.time(), ms=None,
+        _warmup.update(status="loading", label=llmLabel(), error=None, startedAt=time.time(), ms=None,
                        parts={"store": "ready" if _warm else "loading", "search": "ready" if _warm else "loading",
                               "llm": "loading"})
         _syncStage()
-        threading.Thread(target=_runWarmup, args=(modelId,), daemon=True).start()
+        threading.Thread(target=_runWarmup, daemon=True).start()
         return dict(_warmup)
-
-
-class WarmupRequest(BaseModel):
-    model: str | None = None
 
 
 @app.get("/api/warmup")
@@ -202,21 +184,17 @@ def warmupStatus():
 
 
 @app.post("/api/warmup")
-def warmupModel(req: WarmupRequest):
-    from ..models.registry import llmChoices
-
-    opts, _ = llmChoices()
-    if req.model and opts and req.model not in {o["id"] for o in opts}:
-        raise HTTPException(400, f"Không có mô hình '{req.model}'")
-    st = startWarmup(req.model)
+def warmupModel():
+    st = startWarmup()
     return {**st, "parts": dict(st["parts"]), "serverNow": time.time()}
 
 
-def _answer(q: str, model: str | None, opts: list[dict], history: list[dict] | None = None, onEvent=None) -> dict:
+def _answer(q: str, history: list[dict] | None = None, onEvent=None) -> dict:
+    from ..models.registry import llmLabel
     from ..query.smalltalk import detectSmalltalk
     from .view import answerHtml, buildAnswerView
 
-    label = next((x["label"] for x in opts if x["id"] == model), None)
+    label = llmLabel()
     if (reply := detectSmalltalk(q, label)) is not None:
         return {"status": "outofscope", "statusLabel": "Ngoài phạm vi", "answerHtml": answerHtml(reply), "sources": [], "checks": [],
                 "warnings": [], "numbers": [], "debug": {}, "elapsedMs": 0, "model": None}
@@ -224,9 +202,9 @@ def _answer(q: str, model: str | None, opts: list[dict], history: list[dict] | N
     with _askLock:
         _warmUp(onEvent or (lambda ev: None))
         o = orchestrator()
-        ans, trace = o.ask(q, llmId=model if opts else None, onEvent=onEvent, history=history)
+        ans, trace = o.ask(q, onEvent=onEvent, history=history)
         view = buildAnswerView(o, ans, trace)
-        view["model"] = next((x["label"] for x in opts if x["id"] == model), trace.models.get("llm"))
+        view["model"] = label
         return view
 
 
@@ -237,14 +215,14 @@ def apiAsk(req: AskRequest):
 
 @app.post("/api/ask/stream")
 def apiAskStream(req: AskRequest):
-    q, model, opts, history = _checkAsk(req)
+    q, history = _checkAsk(req)
     events: queue.Queue = queue.Queue()
 
     def work():
         if _askLock.locked():
             events.put({"type": "step", "kind": "wait", "text": "Đang chờ câu hỏi trước xử lý xong"})
         try:
-            events.put({"type": "done", "data": _answer(q, model, opts, history, onEvent=events.put)})
+            events.put({"type": "done", "data": _answer(q, history, onEvent=events.put)})
         except Exception as e:
             events.put({"type": "error", "message": f"{e.__class__.__name__}: {e}"})
         events.put(None)
@@ -262,12 +240,8 @@ def apiAskStream(req: AskRequest):
 @app.get("/api/config")
 def uiConfig():
     f = CONFIG_DIR / "ui.yaml"
-    from ..models.registry import llmChoices
-
     data = yaml.safe_load(f.read_text(encoding="utf-8")) if f.exists() else {}
-    opts, default = llmChoices()
-    return {"welcome": data.get("welcome", ""), "models": [{"id": o["id"], "label": o["label"]} for o in opts],
-            "defaultModel": default}
+    return {"welcome": data.get("welcome", "")}
 
 
 def _runIngest(jobId: str, paths: list[Path]) -> None:

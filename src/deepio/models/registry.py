@@ -32,25 +32,10 @@ def getLlm(s: Settings | None = None, model: str | None = None) -> LlmClient:
     raise ValueError(f"LLM provider không hỗ trợ: {cfg['provider']}")
 
 
-def llmChoices(s: Settings | None = None) -> tuple[list[dict], str | None]:
+def llmLabel(s: Settings | None = None) -> str:
     s = s or loadSettings()
-    cfg = s.get("models.llmChoices") or {}
-    return cfg.get("options", []), cfg.get("default")
-
-
-def getLlmChoice(choiceId: str, s: Settings | None = None) -> tuple[LlmClient, dict]:
-    s = s or loadSettings()
-    opts, _ = llmChoices(s)
-    opt = next((o for o in opts if o["id"] == choiceId), None)
-    if opt is None:
-        raise ValueError(f"Không có mô hình '{choiceId}'")
-
-    def make():
-        from .llm.ollama import OllamaLlm
-
-        return OllamaLlm(_http(s), opt["model"], think=opt.get("think", False))
-
-    return _cached(("llm", opt["model"]), make), opt
+    cfg = s.get("models.llm")
+    return cfg.get("label") or cfg["model"]
 
 
 def getVlm(s: Settings | None = None, model: str | None = None) -> VlmClient:

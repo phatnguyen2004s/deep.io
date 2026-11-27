@@ -335,11 +335,6 @@ details.reason[open]::details-content { height: auto; opacity: 1; }
 
 .composerBar { max-width: var(--colW); margin: 6px auto 0; display: flex; justify-content: flex-end; align-items: baseline; gap: 12px; }
 .warmNote { margin: 0 auto 0 0; font-size: 13.5px; color: var(--red); min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-.modelPick { position: relative; display: inline-flex; align-items: center; }
-.modelPick select { appearance: none; -webkit-appearance: none; border: 0; background: transparent; font: 400 14px/1.4 var(--font); color: var(--ink); padding: 2px 14px 2px 6px; cursor: pointer; }
-.modelPick select:hover, .modelPick select:focus-visible { color: var(--red); }
-.modelPick::after { content: ""; position: absolute; right: 0; top: 50%; margin-top: -2px; border-left: 4px solid transparent; border-right: 4px solid transparent; border-top: 5px solid currentColor; pointer-events: none; }
-.modelPick select[disabled] { opacity: .5; cursor: progress; }
 
 .cmdMenu { position: absolute; left: 0; right: 0; bottom: calc(100% - 2px); max-width: var(--colW); margin: 0 auto; list-style: none; padding: 6px 0; background: var(--sheet); border: 1.5px solid var(--soft); border-radius: 20px; overflow: hidden; z-index: 3; }
 .cmdMenu li { display: flex; gap: 12px; align-items: baseline; padding: 8px 24.5px; cursor: pointer; }

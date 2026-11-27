@@ -71,7 +71,7 @@ class Orchestrator:
 
         return loadIndex(self.store, r.get("bm25Mode", "word"), self.s.path("paths.dbPath").parent)
 
-    def ask(self, question: str, llmId: str | None = None,
+    def ask(self, question: str,
             onEvent: Callable[[dict], None] | None = None,
             history: list[dict] | None = None) -> tuple[Answer, Trace]:
         emit = onEvent or (lambda ev: None)
@@ -80,11 +80,6 @@ class Orchestrator:
             emit({"type": "step", "kind": kind, "text": text, **extra})
 
         llm, maxTokens = self.llm, None
-        if llmId:
-            from ..models.registry import getLlmChoice
-
-            llm, opt = getLlmChoice(llmId, self.s)
-            maxTokens = opt.get("maxTokens")
         self.lastLlm = llm.name
         r = self.s.get("retrieval")
         trace = Trace(traceId=uuid.uuid4().hex[:12], question=question, startedAt=dt.datetime.now(),

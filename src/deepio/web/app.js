@@ -60,7 +60,7 @@ function orbFrame(now) {
 if (!reduceMotion) requestAnimationFrame(orbFrame);
 
 const messages = [{ role: "welcome" }];
-let config = { welcome: "", models: [], defaultModel: null };
+let config = { welcome: "" };
 let active = null;
 let panelOpen = false;
 let busy = false;
@@ -614,7 +614,6 @@ function syncComposer() {
   b.classList.toggle("dot", dot); b.disabled = dot;
   b.title = warming ? "Đang nạp tài liệu và mô hình" : busy ? "deep.io đang xử lý" : "Gửi";
   $("composerInput").contentEditable = warming ? "false" : "true";
-  $("modelSelect").disabled = dot;
 }
 function setBusy(v) { busy = v; syncComposer(); }
 function setWarmText(t) {
@@ -623,7 +622,7 @@ function setWarmText(t) {
 }
 function setWarming(v) {
   if (warming === v) return;
-  const hadFocus = document.activeElement === document.body || document.activeElement === $("modelSelect");
+  const hadFocus = document.activeElement === document.body;
   warming = v; syncComposer();
   if (v) return;
   const c = $("composer");
@@ -635,11 +634,10 @@ let warmSeq = 0;
 const sleep = ms => new Promise(res => setTimeout(res, ms));
 async function ensureWarm() {
   const seq = ++warmSeq;
-  let asked = null, down = 0;
+  let asked = false, down = 0;
   $("warmNote").hidden = true;
   setWarmText("Đang nạp tài liệu…"); setWarming(true);
   for (;;) {
-    const want = $("modelSelect").value || null;
     let st;
     try {
       const r = await fetch("/api/warmup");
@@ -656,29 +654,18 @@ async function ensureWarm() {
       setWarmText(`${st.stage || "Đang nạp tài liệu"}… (${st.step}/${st.steps})`);
       await sleep(350); continue;
     }
-    const same = !want || st.model === want;
-    if (st.status === "ready" && same) break;
-    if (st.status === "error" && same && asked === want) {
+    if (st.status === "ready") break;
+    if (st.status === "error" && asked) {
       $("warmNote").textContent = `Chưa nạp sẵn được mô hình (${st.error}). deep.io sẽ thử nạp lại khi bạn hỏi.`;
       $("warmNote").title = st.error; $("warmNote").hidden = false;
       break;
     }
-    asked = want;
-    try { await fetch("/api/warmup", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ model: want }) }); }
+    asked = true;
+    try { await fetch("/api/warmup", { method: "POST" }); }
     catch (e) {  }
     await sleep(250);
   }
   if (seq === warmSeq) setWarming(false);
-}
-const MODEL_KEY = "deepio.model";
-function renderModels() {
-  const sel = $("modelSelect");
-  let saved = null;
-  try { saved = localStorage.getItem(MODEL_KEY); } catch (e) {  }
-  const ids = config.models.map(m => m.id);
-  const current = ids.includes(saved) ? saved : (config.defaultModel || ids[0]);
-  sel.innerHTML = config.models.map(m => `<option value="${esc(m.id)}"${m.id === current ? " selected" : ""}>${esc(m.label)}</option>`).join("");
-  sel.closest(".composerBar").hidden = !config.models.length;
 }
 $("thread").addEventListener("click", e => {
   const b = e.target.closest(".reason.live .rToggle");
@@ -687,10 +674,6 @@ $("thread").addEventListener("click", e => {
   m.liveShut = !m.liveShut;
   box.classList.toggle("shut", m.liveShut); b.setAttribute("aria-expanded", String(!m.liveShut));
   if (!m.liveShut) { const l = box.querySelector(".rList"); l.scrollTop = l.scrollHeight; }
-});
-$("modelSelect").addEventListener("change", e => {
-  try { localStorage.setItem(MODEL_KEY, e.target.value); } catch (err) {  }
-  ensureWarm();
 });
 const TYPING = { analyze: "Đang tìm dẫn chứng", decompose: "Đang tìm dẫn chứng cho từng ý", merge: "Đang dựng ngữ cảnh", search: "Đang xếp hạng lại dẫn chứng", rerank: "Đang chọn nguồn", gate: "Đang dựng ngữ cảnh",
   select: "Đang gửi ngữ cảnh cho mô hình", read: "Mô hình đang đọc dẫn chứng", calc: "Đang tính toán",
@@ -922,7 +905,7 @@ async function send(text, md) {
   bot.reason = { t0: Date.now(), items: [] };
   const live = liveReason(idx);
   try {
-    const r = await fetch("/api/ask/stream", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ question: text, model: $("modelSelect").value || null, history }) });
+    const r = await fetch("/api/ask/stream", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ question: text, history }) });
     if (!r.ok) throw new Error((await r.json().catch(() => ({}))).detail || `Lỗi máy chủ (${r.status})`);
     const reader = r.body.getReader(), dec = new TextDecoder();
     let buf = "";
@@ -1571,4 +1554,4 @@ window.addEventListener("dragover", e => e.preventDefault());
 window.addEventListener("drop", e => { e.preventDefault(); dragDepth = 0; document.body.classList.remove("dragging"); stageFiles(e.dataTransfer.files); });
 
 syncComposer(); renderThread(false);
-fetch("/api/config").then(r => r.json()).then(c => { config = { ...config, ...c }; renderModels(); }).catch(() => {}).finally(ensureWarm);
+fetch("/api/config").then(r => r.json()).then(c => { config = { ...config, ...c }; }).catch(() => {}).finally(ensureWarm);

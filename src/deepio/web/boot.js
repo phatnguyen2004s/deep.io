@@ -17,20 +17,15 @@
   const CAM = 2.8;
   const WEIGHTS = { store: 0.2, search: 0.35, llm: 0.45 };
   const TAU = { store: 2500, search: 6000, llm: 9000 };
-  const MODEL_KEY = "deepio.model";
 
   const clamp = (v, a = 0, b = 1) => Math.min(b, Math.max(a, v));
   const smooth = v => { v = clamp(v); return v * v * (3 - 2 * v); };
   const easeOut = v => 1 - Math.pow(1 - clamp(v), 4);
 
-  let st = null, fails = 0, readySeenAt = null, errorAt = null;
+  let st = null, fails = 0, errorAt = null;
   let t0 = null, lastNow = null, prog = 0, exitAt = null, done = false;
   const seen = {};
   let stageText = "", stageAt = 0;
-
-  function wantedModel() {
-    try { return localStorage.getItem(MODEL_KEY); } catch (e) { return null; }
-  }
 
   async function poll() {
     if (done || exitAt !== null) return;
@@ -45,11 +40,8 @@
     setTimeout(poll, 300);
   }
 
-  function isReady(now) {
-    if (!st || st.status !== "ready") { readySeenAt = null; return false; }
-    readySeenAt ??= now;
-    const want = wantedModel();
-    return !want || st.model === want || now - readySeenAt > 2500;
+  function isReady() {
+    return !!st && st.status === "ready";
   }
 
   function target(now) {
@@ -295,7 +287,7 @@ void main() {
     document.dispatchEvent(new CustomEvent("deepio:booted"));
   }
 
-  const skip = () => { if (exitAt === null && lastNow !== null && isReady(lastNow) && lastNow - t0 > 1200) startExit(lastNow); };
+  const skip = () => { if (exitAt === null && lastNow !== null && isReady() && lastNow - t0 > 1200) startExit(lastNow); };
   boot.addEventListener("click", skip);
   window.addEventListener("keydown", e => { if (!done && (e.key === "Enter" || e.key === "Escape" || e.key === " ")) skip(); });
 
@@ -310,7 +302,7 @@ void main() {
     const T = now - t0;
     const dt = lastNow === null ? 16 : Math.min(250, now - lastNow);
     lastNow = now;
-    const ready = isReady(now);
+    const ready = isReady();
     if (st?.status === "error") errorAt ??= now;
     const goal = exitAt !== null || ready ? 1 : Math.max(prog, target(now));
     prog += (goal - prog) * (1 - Math.exp(-dt / (exitAt !== null ? 110 : 420)));
