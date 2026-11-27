@@ -16,6 +16,7 @@ from ..store.vector.qdrantStore import VectorStore
 from .analyze import analyze
 from .cite import attach, dropMarkers, pruneCitations
 from .context import Source, buildSources, renderContext
+from .decompose import decompose, mergePeriods
 from .draft import DraftTracker
 from .followup import standalone
 from .generate import generate
@@ -24,6 +25,7 @@ from .locate import QuoteLocator
 from .retrieve.gate import passesGate
 from .retrieve.hybrid import LISTS, hybridSearch
 from .retrieve.rerank import neededIds, rerank
+from .trail import candidateRows, interleave, mergeRows, readRows, rerankRows, sourceRows
 from .verify.checks import checkLines, isRefusal, runChecks
 
 _BULLET = re.compile(r"^\s*(?:[-*•+]|\d+[.)])\s+", re.MULTILINE)
@@ -59,6 +61,7 @@ class Orchestrator:
         self.lastRaw: dict | None = None
         self.lastAttempts = 0
         self.lastQuery = None
+        self.lastPlan = None
 
     def bm25(self):
         r = self.s.get("retrieval")
@@ -118,29 +121,26 @@ class Orchestrator:
         step("analyze", "Phân tích câu hỏi",
              detail=("Nhận ra: " + ", ".join(hints)) if hints else "Không có mã định danh hay mốc thời gian: tìm theo nội dung")
 
-        t0 = time.perf_counter()
-        st: dict = {}
-        cands = hybridSearch(q, self.embedder, self.vs, denseK=r["denseTopK"], sparseK=r["sparseTopK"],
-                              rrfK=r["rrfK"], bm25=self.bm25(), bm25K=r.get("bm25TopK", 50),
-                              payloadOf=self.store.payloads, use=tuple(r.get("lists", LISTS)),
-                              multiRepr=r.get("multiRepr", True), stats=st)
-        stage("retrieve", t0, n=len(cands), **st)
-        parts = [f"Ngữ nghĩa {st.get('dense', 0)}", f"Từ khoá {st.get('sparse', 0)}",
-                 f"BM25 tiếng Việt {st.get('bm25', 0)}"]
-        if q.entityKeys:
-            parts.append(f"Khớp chính xác mã định danh {st.get('entity', 0)}")
-        if st.get("viaRepr"):
-            parts.append(f"{st['viaRepr']} đoạn tìm thấy qua tóm tắt hoặc dòng dữ liệu của bảng, biểu đồ")
-        if q.periods and st.get("periodMatch"):
-            parts.append(f"{st['periodMatch']} đoạn đúng mốc thời gian")
-        step("search", f"Tìm thấy {len(cands)} đoạn ứng viên", detail=" · ".join(parts) + " · gộp bằng RRF")
-
-        t0 = time.perf_counter()
-        chunkMap = self.store.getChunks(neededIds(cands, r["rerankCandidates"]))
-        top = rerank(q.text, cands, chunkMap, self.reranker, r["rerankCandidates"], r["finalTopK"])
-        stage("rerank", t0, top=[round(c.rerank or 0, 3) for c in top])
-        step("rerank", f"Xếp hạng lại {min(len(cands), r['rerankCandidates'])} đoạn, giữ {len(top)} đoạn phù hợp nhất",
-             detail=(f"Điểm cao nhất {_vn(top[0].rerank or 0)}, thấp nhất {_vn(top[-1].rerank or 0)}") if top else None)
+        plan = decompose(q) if r.get("decompose", False) else None
+        self.lastPlan = plan
+        if plan:
+            q = mergePeriods(q, plan)
+            self.lastQuery = q
+            step("decompose", f"Phân rã câu hỏi thành {len(plan.parts)} ý", detail=plan.reason + " · tìm riêng từng ý",
+                 rows=[{"t": f"Ý {i + 1}", "q": p.text} for i, p in enumerate(plan.parts)])
+        jobs = ([(f"Ý {i + 1}", p) for i, p in enumerate(plan.parts)] + [("Cả câu", q)]) if plan else [("", q)]
+        chunkMap: dict = {}
+        lists = []
+        for label, qi in jobs:
+            got, cm = self._retrieve(qi, r, stage, step, label)
+            chunkMap.update(cm)
+            lists.append((label, got))
+        if plan:
+            top, origin = interleave(lists, r["finalTopK"])
+            step("merge", f"Ghép {len(top)} đoạn từ {len(jobs)} lượt tìm",
+                 detail="Lần lượt lấy đoạn tốt nhất của từng ý rồi tới cả câu, bỏ đoạn trùng", rows=mergeRows(top, origin))
+        else:
+            top = lists[0][1]
         self.lastCandidates = top
         trace.retrieved = [RetrievedItem(chunkId=c.chunkId, elementIds=c.elementIds, rank=i + 1,
                                          scoreDense=c.scoreDense, scoreSparse=c.scoreSparse, scoreRrf=c.rrf,
@@ -166,6 +166,11 @@ class Orchestrator:
         self.lastSources = sources
         smap = {s.sid: s for s in sources}
         context = renderContext(sources)
+        merged = len(top) - len(sources)
+        step("select", f"Dựng {len(sources)} nguồn từ {len(top)} đoạn",
+             detail=(f"Gộp {merged} đoạn cùng phần tử hoặc liền kề" if merged > 0 else "Mỗi đoạn là một nguồn") +
+                    (" · đánh số S1…Sn theo thứ tự ghép" if plan else " · đánh số S1…Sn theo điểm xếp hạng"),
+             rows=sourceRows(sources))
         g = self.s.get("generation")
         self.lastCalc = None
         if g.get("pandasTool", True):
@@ -191,10 +196,14 @@ class Orchestrator:
                         + ". Không suy ra thông tin về mã này từ mã khác.")
             step("analyze", "Mã định danh không có trong kho tài liệu",
                  detail=", ".join(k.split(":", 1)[1] for k in missing))
+        if plan:
+            context += ("\n\nCÂU HỎI GỒM CÁC Ý:\n" + "\n".join(f"- {p.text}" for p in plan.parts) +
+                        "\nTrả lời đủ từng ý. Mỗi ý chỉ dùng nguồn đúng mốc thời gian hoặc mã của ý đó; ý nào không có "
+                        "nguồn thì nói rõ ý đó không có thông tin trong tài liệu.")
         stage("context", t0, n_sources=len(sources), chars=len(context))
         sids = f"{sources[0].sid}–{sources[-1].sid}" if len(sources) > 1 else (sources[0].sid if sources else "")
-        step("read", f"Đọc {len(sources)} nguồn ({sids})", items=list(dict.fromkeys(x.fileName for x in sources)),
-             detail=f"{len(context):,} ký tự ngữ cảnh gửi cho mô hình".replace(",", "."))
+        step("read", f"Mô hình đọc {len(sources)} nguồn ({sids})", items=list(dict.fromkeys(x.fileName for x in sources)),
+             detail=f"{len(context):,} ký tự ngữ cảnh gửi cho {getattr(llm, 'model', llm.name)}".replace(",", "."), rows=readRows(sources))
 
         feedback, raw, checks = None, None, []
         lastValid = None
@@ -321,6 +330,38 @@ class Orchestrator:
                 step("cite", f"Gắn {len(ans.citations)} trích dẫn vào đúng vị trí trong {len(files)} tài liệu gốc",
                      items=files)
         return self._finish(ans, trace)
+
+    def _retrieve(self, q, r, stage, step, label: str = ""):
+        lead = f"{label}: " if label else ""
+        short = bool(label)
+        t0 = time.perf_counter()
+        st: dict = {}
+        cands = hybridSearch(q, self.embedder, self.vs, denseK=r["denseTopK"], sparseK=r["sparseTopK"],
+                             rrfK=r["rrfK"], bm25=self.bm25(), bm25K=r.get("bm25TopK", 50),
+                             payloadOf=self.store.payloads, use=tuple(r.get("lists", LISTS)),
+                             multiRepr=r.get("multiRepr", True), stats=st)
+        stage("retrieve", t0, n=len(cands), part=label or None, **st)
+        parts = [f"Ngữ nghĩa {st.get('dense', 0)}", f"Từ khoá {st.get('sparse', 0)}",
+                 f"BM25 tiếng Việt {st.get('bm25', 0)}"]
+        if q.entityKeys:
+            parts.append(f"Khớp chính xác mã định danh {st.get('entity', 0)}")
+        if st.get("viaRepr"):
+            parts.append(f"{st['viaRepr']} đoạn tìm thấy qua tóm tắt hoặc dòng dữ liệu của bảng, biểu đồ")
+        if q.periods and st.get("periodMatch"):
+            parts.append(f"{st['periodMatch']} đoạn đúng mốc thời gian")
+        nRows = 4 if short else 8
+        step("search", f"{lead}Tìm thấy {len(cands)} đoạn ứng viên", detail=" · ".join(parts) + " · gộp bằng RRF",
+             rows=candidateRows(cands, nRows), rowsNote=f"{min(nRows, len(cands))} đoạn đứng đầu sau khi gộp")
+        t0 = time.perf_counter()
+        chunkMap = self.store.getChunks(neededIds(cands, r["rerankCandidates"]))
+        top = rerank(q.text, cands, chunkMap, self.reranker, r["rerankCandidates"], r["finalTopK"])
+        stage("rerank", t0, part=label or None, top=[round(c.rerank or 0, 3) for c in top])
+        step("rerank", f"{lead}Xếp hạng lại {min(len(cands), r['rerankCandidates'])} đoạn, giữ {len(top)} đoạn phù hợp nhất",
+             detail=(f"bge-reranker chấm lại từng cặp câu hỏi và đoạn · điểm cao nhất {_vn(top[0].rerank or 0)}, "
+                     f"thấp nhất được giữ {_vn(top[-1].rerank or 0)}") if top else None,
+             rows=rerankRows(cands, top, extra=2 if short else 4, keep=4 if short else None),
+             rowsNote=f"Giữ {len(top)} đoạn điểm cao nhất, các dòng mờ bị loại")
+        return top, chunkMap
 
     def _finish(self, ans: Answer, trace: Trace) -> tuple[Answer, Trace]:
         trace.answer = ans
