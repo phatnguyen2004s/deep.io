@@ -24,7 +24,7 @@ from .guard import echoesInjection
 from .locate import QuoteLocator
 from .retrieve.gate import passesGate
 from .retrieve.hybrid import LISTS, hybridSearch
-from .retrieve.rerank import neededIds, rerank
+from .retrieve.rerank import DocContext, RerankOptions, neededIds, rerank
 from .trail import candidateRows, interleave, mergeRows, readRows, rerankRows, sourceRows
 from .verify.checks import checkLines, isRefusal, runChecks
 
@@ -56,6 +56,7 @@ class Orchestrator:
         self.store = Store()
         self.vs = VectorStore(self.s)
         self.embedder, self.reranker, self.llm = _models()
+        self.docContext = DocContext(self.store.getChunks)
         self.lastSources: list[Source] = []
         self.lastCandidates = []
         self.lastRaw: dict | None = None
@@ -349,10 +350,14 @@ class Orchestrator:
              rows=candidateRows(cands, nRows), rowsNote=f"{min(nRows, len(cands))} đoạn đứng đầu sau khi gộp")
         t0 = time.perf_counter()
         chunkMap = self.store.getChunks(neededIds(cands, r["rerankCandidates"]))
-        top = rerank(q.text, cands, chunkMap, self.reranker, r["rerankCandidates"], r["finalTopK"])
+        opts = RerankOptions.fromConfig(r, q.entityKeys)
+        top = rerank(q.text, cands, chunkMap, self.reranker, r["rerankCandidates"], r["finalTopK"], opts, self.docContext)
         stage("rerank", t0, part=label or None, top=[round(c.rerank or 0, 3) for c in top])
+        how = [x for x, on in (("kèm nội dung chính của tài liệu", opts.docContext),
+                               (f"đọc tối đa {opts.maxLength} token", opts.maxLength != 512),
+                               ("cộng điểm khi khớp đúng mã", bool(opts.entityBoost and opts.entityKeys))) if on]
         step("rerank", f"{lead}Xếp hạng lại {min(len(cands), r['rerankCandidates'])} đoạn, giữ {len(top)} đoạn phù hợp nhất",
-             detail=(f"bge-reranker chấm lại từng cặp câu hỏi và đoạn · điểm cao nhất {_vn(top[0].rerank or 0)}, "
+             detail=(f"bge-reranker chấm lại từng cặp câu hỏi và đoạn{''.join(' · ' + x for x in how)} · điểm cao nhất {_vn(top[0].rerank or 0)}, "
                      f"thấp nhất được giữ {_vn(top[-1].rerank or 0)}") if top else None,
              rows=rerankRows(cands, top, extra=2 if short else 4, keep=4 if short else None),
              rowsNote=f"Giữ {len(top)} đoạn điểm cao nhất, các dòng mờ bị loại")
