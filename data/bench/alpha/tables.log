@@ -1,0 +1,196 @@
+22:35:26 INFO docling.datamodel.document: detected formats: [<InputFormat.PDF: 'pdf'>]
+22:35:26 INFO docling.document_converter: Going to convert document batch...
+22:35:26 INFO docling.document_converter: Initializing pipeline for StandardPdfPipeline with options hash ad5d293ba0ae5d80673b9c3b5d077e71
+22:35:26 INFO docling.models.factories.base_factory: Loading plugin 'docling_defaults'
+22:35:26 INFO docling.models.factories: Registered picture descriptions: ['picture_description_vlm_engine', 'vlm', 'api']
+22:35:26 INFO docling.models.factories.base_factory: Loading plugin 'docling_defaults'
+22:35:26 INFO docling.models.factories: Registered ocr engines: ['auto', 'easyocr', 'kserve_v2_ocr', 'nemotron-ocr', 'ocrmac', 'rapidocr', 'tesserocr', 'tesseract']
+22:35:26 INFO docling.models.factories.base_factory: Loading plugin 'docling_defaults'
+22:35:26 INFO docling.models.factories: Registered layout engines: ['layout_object_detection', 'docling_layout_default', 'docling_experimental_table_crops_layout']
+22:35:27 INFO docling.models.inference_engines.object_detection.transformers_engine: Initializing Transformers object-detection engine
+22:35:27 INFO docling.models.inference_engines.common.hf_vision_base: Downloading object-detection model from HuggingFace: docling-project/docling-layout-heron@main
+22:35:27 INFO docling.models.utils.hf_model_download: Fetching model docling-project/docling-layout-heron (revision: main)...
+22:35:27 INFO httpx: HTTP Request: GET https://huggingface.co/api/models/docling-project/docling-layout-heron/revision/main "HTTP/1.1 200 OK"
+22:35:27 INFO docling.models.utils.hf_model_download: Model docling-project/docling-layout-heron already cached at /Users/macintosh/.cache/huggingface/hub/models--docling-project--docling-layout-heron/snapshots/8f39ad3c0b4c58e9c2d2c84a38465abf757272d8
+22:35:27 INFO docling.utils.accelerator_utils: Accelerator device: 'mps'
+W1118 22:35:28.125000 28651 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+Loading weights:   0%|          | 0/770 [00:00<?, ?it/s]Loading weights: 100%|██████████| 770/770 [00:00<00:00, 13848.46it/s]
+22:35:28 INFO docling.models.inference_engines.object_detection.transformers_engine: Transformers engine ready (device=mps, dtype=torch.float32)
+22:35:28 INFO docling.models.factories.base_factory: Loading plugin 'docling_defaults'
+22:35:29 INFO docling.models.factories: Registered table structure engines: ['docling_tableformer', 'docling_tableformer_v2', 'granite_vision_table']
+22:35:29 INFO docling.models.utils.hf_model_download: Fetching model docling-project/docling-models (revision: v2.3.0)...
+22:35:29 INFO httpx: HTTP Request: GET https://huggingface.co/api/models/docling-project/docling-models/revision/v2.3.0 "HTTP/1.1 200 OK"
+22:35:29 INFO docling.models.utils.hf_model_download: Model docling-project/docling-models already cached at /Users/macintosh/.cache/huggingface/hub/models--docling-project--docling-models/snapshots/fc0f2d45e2218ea24bce5045f58a389aed16dc23
+22:35:29 INFO docling.utils.accelerator_utils: Accelerator device: 'mps'
+22:35:29 INFO docling.pipeline.base_pipeline: Processing document BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf
+22:35:57 INFO docling.document_converter: Finished converting document BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf in 31.23 sec.
+22:35:57 INFO docling.datamodel.document: detected formats: [<InputFormat.PDF: 'pdf'>]
+22:35:57 INFO docling.document_converter: Going to convert document batch...
+22:35:57 INFO docling.pipeline.base_pipeline: Processing document BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf
+22:36:36 INFO docling.document_converter: Finished converting document BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf in 39.00 sec.
+22:37:38 INFO docling.datamodel.document: detected formats: [<InputFormat.PDF: 'pdf'>]
+22:37:38 INFO docling.document_converter: Going to convert document batch...
+22:37:38 INFO docling.pipeline.base_pipeline: Processing document DongNai_SCT_BC08_2024.pdf
+22:37:52 INFO docling.document_converter: Finished converting document DongNai_SCT_BC08_2024.pdf in 13.66 sec.
+22:37:52 INFO docling.datamodel.document: detected formats: [<InputFormat.PDF: 'pdf'>]
+22:37:52 INFO docling.document_converter: Going to convert document batch...
+22:37:52 INFO docling.pipeline.base_pipeline: Processing document DongNai_SCT_BC08_2024.pdf
+22:38:05 INFO docling.document_converter: Finished converting document DongNai_SCT_BC08_2024.pdf in 13.35 sec.
+{
+ "nGold": 5,
+ "nPdfView": 5,
+ "tools": {
+  "docling": {
+   "all": {
+    "n": 5,
+    "teds": 0.5633,
+    "tedsStruct": 0.5633,
+    "adjF1": 0.6933,
+    "contentF1": 0.6968,
+    "shapeOk": 1,
+    "found": 5
+   },
+   "multiPage": {
+    "n": 4,
+    "teds": 0.4541,
+    "tedsStruct": 0.4541,
+    "adjF1": 0.6166,
+    "contentF1": 0.621,
+    "shapeOk": 0,
+    "found": 4
+   },
+   "singlePage": {
+    "n": 1,
+    "teds": 1.0,
+    "tedsStruct": 1.0,
+    "adjF1": 1.0,
+    "contentF1": 1.0,
+    "shapeOk": 1,
+    "found": 1
+   },
+   "mergedCells": {
+    "n": 0
+   },
+   "stitchRate": {
+    "ok": 0,
+    "n": 4,
+    "rate": 0.0
+   }
+  },
+  "deepio": {
+   "all": {
+    "n": 5,
+    "teds": 1.0,
+    "tedsStruct": 1.0,
+    "adjF1": 1.0,
+    "contentF1": 1.0,
+    "shapeOk": 5,
+    "found": 5
+   },
+   "multiPage": {
+    "n": 4,
+    "teds": 1.0,
+    "tedsStruct": 1.0,
+    "adjF1": 1.0,
+    "contentF1": 1.0,
+    "shapeOk": 4,
+    "found": 4
+   },
+   "singlePage": {
+    "n": 1,
+    "teds": 1.0,
+    "tedsStruct": 1.0,
+    "adjF1": 1.0,
+    "contentF1": 1.0,
+    "shapeOk": 1,
+    "found": 1
+   },
+   "mergedCells": {
+    "n": 0
+   },
+   "stitchRate": {
+    "ok": 4,
+    "n": 4,
+    "rate": 1.0
+   }
+  },
+  "mineru": {
+   "all": {
+    "n": 5,
+    "teds": 0.5633,
+    "tedsStruct": 0.5633,
+    "adjF1": 0.6933,
+    "contentF1": 0.6968,
+    "shapeOk": 1,
+    "found": 5
+   },
+   "multiPage": {
+    "n": 4,
+    "teds": 0.4541,
+    "tedsStruct": 0.4541,
+    "adjF1": 0.6166,
+    "contentF1": 0.621,
+    "shapeOk": 0,
+    "found": 4
+   },
+   "singlePage": {
+    "n": 1,
+    "teds": 1.0,
+    "tedsStruct": 1.0,
+    "adjF1": 1.0,
+    "contentF1": 1.0,
+    "shapeOk": 1,
+    "found": 1
+   },
+   "mergedCells": {
+    "n": 0
+   },
+   "stitchRate": {
+    "ok": 0,
+    "n": 4,
+    "rate": 0.0
+   }
+  }
+ },
+ "native": {
+  "n": 0
+ },
+ "nativeByFormat": {
+  "docx": {
+   "n": 0
+  },
+  "txt": {
+   "n": 0
+  }
+ },
+ "seconds": {
+  "docling": 46.6,
+  "deepio": 54.5,
+  "mineru": 0.0
+ },
+ "deepioChecks": {
+  "totalsOk": 0,
+  "totalMismatch": 0,
+  "withTotals": 0,
+  "numberFormatVi": 0,
+  "numberFormatMixed": 0,
+  "unparsedNumber": 0,
+  "rowSequenceGap": 0
+ },
+ "expectFlags": {
+  "n": 0,
+  "ok": 0,
+  "rows": []
+ },
+ "imageTables": {
+  "docling": {
+   "n": 0
+  },
+  "deepio": {
+   "n": 0
+  },
+  "mineru": {
+   "n": 0
+  }
+ }
+}

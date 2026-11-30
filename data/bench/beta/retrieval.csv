@@ -1,0 +1,114 @@
+id,type,file,question,dense,denseMultiRepr,sparseBgeM3,bm25Syllable,bm25Word,bm25WordMultiRepr,hybridMvp,hybridBm25,hybridBm25Entity,hybridMultiRepr,hybridFull,hybridMvp+rerank,hybridBm25Entity+rerank,hybridFull+rerank,seconds
+q001,text,BaoCao_SuCo_T05_2026.pdf,Tháng 5/2026 trung tâm giám sát ghi nhận bao nhiêu cảnh báo?,1,1,1,8,1,1,1,1,1,1,1,1,1,1,11.14
+q002,table,BaoCao_SuCo_T05_2026.pdf,Trong tháng 5/2026 có bao nhiêu vụ khai thác lỗ hổng web mức Cao được phát hiện?,1,1,1,1,1,1,1,1,1,1,1,2,2,1,8.43
+q003,chart,BaoCao_SuCo_T05_2026.pdf,"Theo biểu đồ tháng 5/2026, loại sự cố nào được phát hiện nhiều nhất?",1,1,1,4,1,1,1,1,1,1,1,1,1,1,7.62
+q004,chart,BaoCao_SuCo_T05_2026.pdf,"Tháng 5/2026, SIEM phát hiện bao nhiêu phần trăm số sự cố?",1,1,1,7,1,1,1,1,1,1,1,1,1,1,8.34
+q005,text,BaoCao_SuCo_T06_2026.docx,Tháng 6/2026 trung tâm giám sát ghi nhận bao nhiêu cảnh báo?,1,1,1,,1,1,1,1,1,1,1,1,1,1,8.83
+q006,table,BaoCao_SuCo_T06_2026.docx,Trong tháng 6/2026 có bao nhiêu vụ truy cập trái phép mức Cao được phát hiện?,2,1,1,7,1,1,2,1,1,1,1,2,2,1,7.59
+q007,chart,BaoCao_SuCo_T06_2026.docx,"Theo biểu đồ tháng 6/2026, loại sự cố nào được phát hiện nhiều nhất?",1,1,1,4,1,1,1,1,1,1,1,1,1,1,7.74
+q008,chart,BaoCao_SuCo_T06_2026.docx,"Tháng 6/2026, SIEM phát hiện bao nhiêu phần trăm số sự cố?",1,1,1,8,1,1,1,1,1,1,1,1,1,1,8.72
+q009,text,BaoCao_SuCo_T07_2026.pdf,Tháng 7/2026 trung tâm giám sát ghi nhận bao nhiêu cảnh báo?,1,1,1,11,1,1,1,1,1,1,1,1,1,1,9.3
+q010,table,BaoCao_SuCo_T07_2026.pdf,Trong tháng 7/2026 có bao nhiêu vụ rò rỉ dữ liệu mức Cao được phát hiện?,2,1,1,2,1,1,2,1,1,1,1,2,2,1,8.06
+q011,chart,BaoCao_SuCo_T07_2026.pdf,"Theo biểu đồ tháng 7/2026, loại sự cố nào được phát hiện nhiều nhất?",1,1,1,4,1,1,1,1,1,1,1,1,1,1,8.51
+q012,chart,BaoCao_SuCo_T07_2026.pdf,"Tháng 7/2026, SIEM phát hiện bao nhiêu phần trăm số sự cố?",1,1,1,9,1,1,1,1,1,1,1,1,1,1,9.0
+q013,text,BaoCao_SuCo_T08_2026.pdf,Tháng 8/2026 trung tâm giám sát ghi nhận bao nhiêu cảnh báo?,1,1,1,,1,1,1,1,1,1,1,1,1,1,9.5
+q014,table,BaoCao_SuCo_T08_2026.pdf,Trong tháng 8/2026 có bao nhiêu vụ lừa đảo phishing mức Cao được phát hiện?,2,1,1,1,1,1,2,1,1,1,1,2,2,2,8.2
+q015,chart,BaoCao_SuCo_T08_2026.pdf,"Tháng 8/2026, SIEM phát hiện bao nhiêu phần trăm số sự cố?",1,1,1,10,1,1,1,1,1,1,1,1,1,1,8.63
+q016,text,BaoCao_SuCo_T09_2026.docx,Tháng 9/2026 trung tâm giám sát ghi nhận bao nhiêu cảnh báo?,1,1,1,,1,1,1,1,1,1,1,1,1,1,9.46
+q017,table,BaoCao_SuCo_T09_2026.docx,Trong tháng 9/2026 có bao nhiêu vụ khai thác lỗ hổng web mức Cao được phát hiện?,1,1,1,2,1,1,1,1,1,1,1,2,2,1,8.3
+q018,chart,BaoCao_SuCo_T09_2026.docx,"Tháng 9/2026, SIEM phát hiện bao nhiêu phần trăm số sự cố?",1,1,1,9,1,1,1,1,1,1,1,1,1,1,8.87
+q019,text,BaoCao_SuCo_T10_2026.pdf,Tháng 10/2026 trung tâm giám sát ghi nhận bao nhiêu cảnh báo?,1,1,1,,1,1,1,1,1,1,1,1,1,1,9.48
+q020,table,BaoCao_SuCo_T10_2026.pdf,Trong tháng 10/2026 có bao nhiêu vụ lừa đảo phishing mức Cao được phát hiện?,2,1,1,1,1,1,2,1,1,1,1,2,2,1,7.89
+q021,chart,BaoCao_SuCo_T10_2026.pdf,"Tháng 10/2026, SIEM phát hiện bao nhiêu phần trăm số sự cố?",1,1,1,1,1,1,1,1,1,1,1,1,1,1,8.9
+q022,table,DanhMuc_LoHong_T06_2026.pdf,CVE-2026-06142 ảnh hưởng hệ thống nào và có điểm CVSS bao nhiêu?,1,1,1,1,1,1,1,1,1,1,1,1,1,1,7.86
+q023,table,DanhMuc_LoHong_T06_2026.pdf,Hạn xử lý của CVE-2026-06102 là ngày nào?,1,1,1,1,1,1,1,1,1,1,1,1,1,1,8.19
+q024,table,DanhMuc_LoHong_T06_2026.pdf,Tháng 6/2026 có bao nhiêu lỗ hổng mức Nghiêm trọng?,2,2,1,3,1,1,1,1,1,1,1,1,1,1,8.66
+q025,table,DanhMuc_LoHong_T07_2026.pdf,CVE-2026-07151 ảnh hưởng hệ thống nào và có điểm CVSS bao nhiêu?,1,1,1,1,1,1,1,1,1,1,1,2,2,1,7.93
+q026,table,DanhMuc_LoHong_T07_2026.pdf,Hạn xử lý của CVE-2026-07121 là ngày nào?,1,1,1,1,1,1,1,1,1,1,1,1,1,1,8.29
+q027,table,DanhMuc_LoHong_T07_2026.pdf,Tháng 7/2026 có bao nhiêu lỗ hổng mức Nghiêm trọng?,1,1,1,8,2,1,1,1,1,1,1,1,1,1,8.81
+q028,table,DanhMuc_LoHong_T08_2026.docx,CVE-2026-08125 ảnh hưởng hệ thống nào và có điểm CVSS bao nhiêu?,,,,,,,,,,,,,,,7.88
+q029,table,DanhMuc_LoHong_T08_2026.docx,Hạn xử lý của CVE-2026-08103 là ngày nào?,1,1,1,1,1,1,1,1,1,1,1,1,1,1,8.34
+q030,table,DanhMuc_LoHong_T08_2026.docx,Tháng 8/2026 có bao nhiêu lỗ hổng mức Nghiêm trọng?,1,1,2,8,2,2,1,1,1,1,1,1,1,1,8.84
+q031,table,DanhMuc_LoHong_T09_2026.pdf,CVE-2026-09173 ảnh hưởng hệ thống nào và có điểm CVSS bao nhiêu?,1,1,1,1,1,1,1,1,1,1,1,14,14,1,7.79
+q032,table,DanhMuc_LoHong_T09_2026.pdf,Hạn xử lý của CVE-2026-09102 là ngày nào?,1,1,1,1,1,1,1,1,1,1,1,1,1,1,8.3
+q033,table,DanhMuc_LoHong_T09_2026.pdf,Tháng 9/2026 có bao nhiêu lỗ hổng mức Nghiêm trọng?,1,1,1,10,1,2,1,1,1,1,1,1,1,1,8.9
+q034,table,DanhMuc_LoHong_T10_2026.pdf,CVE-2026-10130 ảnh hưởng hệ thống nào và có điểm CVSS bao nhiêu?,1,1,1,1,1,1,1,1,1,1,1,5,5,1,7.83
+q035,table,DanhMuc_LoHong_T10_2026.pdf,Hạn xử lý của CVE-2026-10119 là ngày nào?,1,1,1,1,1,1,1,1,1,1,1,2,2,1,8.25
+q036,table,DanhMuc_LoHong_T10_2026.pdf,Tháng 10/2026 có bao nhiêu lỗ hổng mức Nghiêm trọng?,1,1,1,3,1,1,1,1,1,1,1,1,1,1,8.93
+q037,table,ThongKe_CanhBao_Q4_2025.pdf,"Tháng 11 quý 4/2025, nguồn WAF sinh ra tổng cộng bao nhiêu cảnh báo?",1,1,1,1,1,1,1,1,1,1,1,1,1,1,8.6
+q038,table,ThongKe_CanhBao_Q4_2025.pdf,Tỷ lệ xác nhận cảnh báo của nguồn Email gateway trong quý 4/2025 là bao nhiêu?,1,1,1,1,1,1,1,1,1,1,1,1,1,1,8.37
+q039,chart,ThongKe_CanhBao_Q4_2025.pdf,Tháng 10 quý 4/2025 có bao nhiêu cảnh báo mức Cao được xác nhận?,1,1,1,1,2,2,1,1,1,1,1,1,1,1,7.8
+q040,table,ThongKe_CanhBao_Q1_2026.docx,"Tháng 2 quý 1/2026, nguồn Email gateway sinh ra tổng cộng bao nhiêu cảnh báo?",1,1,1,1,1,1,1,1,1,1,1,1,1,1,9.55
+q041,table,ThongKe_CanhBao_Q1_2026.docx,Tỷ lệ xác nhận cảnh báo của nguồn EDR trong quý 1/2026 là bao nhiêu?,1,1,1,1,1,1,1,1,1,1,1,1,1,1,8.74
+q042,chart,ThongKe_CanhBao_Q1_2026.docx,Tháng 1 quý 1/2026 có bao nhiêu cảnh báo mức Cao được xác nhận?,1,1,1,1,1,2,1,1,1,1,1,1,1,1,7.63
+q043,table,ThongKe_CanhBao_Q2_2026.pdf,"Tháng 5 quý 2/2026, nguồn WAF sinh ra tổng cộng bao nhiêu cảnh báo?",1,1,1,1,1,1,1,1,1,1,1,1,1,1,9.19
+q044,table,ThongKe_CanhBao_Q2_2026.pdf,Tỷ lệ xác nhận cảnh báo của nguồn Firewall trong quý 2/2026 là bao nhiêu?,1,1,1,1,1,1,1,1,1,1,1,1,1,1,8.92
+q045,chart,ThongKe_CanhBao_Q2_2026.pdf,Tháng 4 quý 2/2026 có bao nhiêu cảnh báo mức Cao được xác nhận?,1,1,1,1,1,1,1,1,1,1,1,1,1,1,7.74
+q046,table,ThongKe_CanhBao_Q3_2026.pdf,"Tháng 8 quý 3/2026, nguồn Email gateway sinh ra tổng cộng bao nhiêu cảnh báo?",1,1,1,1,1,1,1,1,1,1,1,1,1,1,9.45
+q047,table,ThongKe_CanhBao_Q3_2026.pdf,Tỷ lệ xác nhận cảnh báo của nguồn Firewall trong quý 3/2026 là bao nhiêu?,1,1,1,1,1,1,1,1,1,1,1,1,1,1,9.04
+q048,table,BaoCao_HieuQua_SOC_Q3_2026.pdf,Ai là trưởng ca ngày ngày 16/09/2026?,2,2,1,1,1,1,2,1,1,2,1,2,2,1,7.11
+q049,table,BaoCao_HieuQua_SOC_Q3_2026.pdf,Độ phủ giám sát tháng 8 quý 3/2026 là bao nhiêu phần trăm?,3,1,1,1,1,1,1,1,1,1,1,1,1,1,9.5
+q050,chart,BaoCao_HieuQua_SOC_Q3_2026.pdf,Nhóm nào xử lý nhiều phiếu nhất trong quý 3/2026?,1,1,1,1,1,1,1,1,1,1,1,1,1,1,9.47
+q051,table,BaoCao_HieuQua_SOC_Q2_2026.docx,Ai là trưởng ca ngày ngày 16/06/2026?,,,,,,,,,,,,,,,7.35
+q052,table,BaoCao_HieuQua_SOC_Q2_2026.docx,Độ phủ giám sát tháng 5 quý 2/2026 là bao nhiêu phần trăm?,1,1,1,1,1,1,1,1,1,1,1,1,1,1,9.5
+q053,chart,BaoCao_HieuQua_SOC_Q2_2026.docx,Nhóm nào xử lý nhiều phiếu nhất trong quý 2/2026?,1,1,1,1,1,1,1,1,1,1,1,1,1,1,9.43
+q054,table,BaoCao_HieuQua_SOC_Q1_2026.pdf,Ai là trưởng ca ngày ngày 16/03/2026?,2,1,2,2,1,1,2,2,2,1,1,2,2,1,7.34
+q055,table,BaoCao_HieuQua_SOC_Q1_2026.pdf,Độ phủ giám sát tháng 2 quý 1/2026 là bao nhiêu phần trăm?,2,1,1,1,1,1,1,1,1,1,1,1,1,1,9.44
+q056,table,Playbook_Phishing.docx,"Trong playbook lừa đảo phishing, ai phụ trách điều tra chuyên sâu?",1,2,1,1,1,1,1,1,1,1,1,1,1,1,8.96
+q057,table,Playbook_Phishing.docx,"Theo playbook lừa đảo phishing, sự cố mức P2 ngoài giờ phải phản hồi trong bao nhiêu phút?",1,1,1,1,1,1,1,1,1,1,1,1,1,1,8.98
+q058,text,Playbook_Phishing.docx,Bước đầu tiên khi xử lý sự cố lừa đảo phishing là gì?,1,1,1,1,1,1,1,1,1,3,1,1,1,1,9.78
+q059,table,Playbook_Ransomware.pdf,"Trong playbook mã độc tống tiền, ai phụ trách điều tra chuyên sâu?",1,1,1,1,1,4,1,1,1,1,2,1,1,1,9.81
+q060,table,Playbook_Ransomware.pdf,"Theo playbook mã độc tống tiền, sự cố mức P2 ngoài giờ phải phản hồi trong bao nhiêu phút?",1,1,1,4,4,4,1,2,2,1,1,1,1,1,9.7
+q061,text,Playbook_Ransomware.pdf,Bước đầu tiên khi xử lý sự cố mã độc tống tiền là gì?,1,1,1,1,1,1,1,1,1,1,1,1,1,1,9.78
+q062,table,Playbook_DDoS.docx,"Trong playbook tấn công ddos, ai phụ trách điều tra chuyên sâu?",1,1,1,1,1,1,1,1,1,1,1,1,1,1,8.97
+q063,table,Playbook_DDoS.docx,"Theo playbook tấn công ddos, sự cố mức P2 ngoài giờ phải phản hồi trong bao nhiêu phút?",1,1,1,1,1,1,1,1,1,2,1,1,1,1,9.62
+q064,text,Playbook_DDoS.docx,Bước đầu tiên khi xử lý sự cố tấn công ddos là gì?,1,1,1,1,1,1,1,1,1,1,1,1,1,1,10.55
+q065,table,Playbook_RoRiDuLieu.pdf,"Trong playbook rò rỉ dữ liệu, ai phụ trách điều tra chuyên sâu?",5,4,1,5,5,5,3,4,4,2,3,1,1,1,8.76
+q066,table,Playbook_RoRiDuLieu.pdf,"Theo playbook rò rỉ dữ liệu, sự cố mức P2 ngoài giờ phải phản hồi trong bao nhiêu phút?",4,4,1,5,5,5,3,3,3,2,3,2,2,3,9.71
+q067,text,Playbook_RoRiDuLieu.pdf,Bước đầu tiên khi xử lý sự cố rò rỉ dữ liệu là gì?,1,1,1,3,1,1,1,1,1,1,1,1,1,1,9.77
+q068,table,Playbook_TaiKhoan.docx,"Trong playbook tài khoản bị chiếm quyền, ai phụ trách điều tra chuyên sâu?",1,1,1,1,1,1,1,1,1,1,1,1,1,1,7.57
+q069,table,Playbook_TaiKhoan.docx,"Theo playbook tài khoản bị chiếm quyền, sự cố mức P2 ngoài giờ phải phản hồi trong bao nhiêu phút?",1,1,1,1,1,1,1,1,1,1,1,1,1,1,8.46
+q070,text,Playbook_TaiKhoan.docx,Bước đầu tiên khi xử lý sự cố tài khoản bị chiếm quyền là gì?,1,1,1,1,1,1,1,1,1,1,1,1,1,1,9.58
+q071,table,BanTin_TinhBao_DeDoa_So01_2026.pdf,Địa chỉ IP nào được APT-Mây Đen dùng làm máy chủ điều khiển?,1,1,1,2,2,2,1,1,1,1,1,4,4,4,9.6
+q072,table,BanTin_TinhBao_DeDoa_So01_2026.pdf,APT-Mây Đen dùng kỹ thuật MITRE nào cho bước Credential Access?,2,2,1,1,2,2,2,1,1,2,1,2,2,2,9.54
+q073,chart,BanTin_TinhBao_DeDoa_So01_2026.pdf,Ngành tài chính chiếm bao nhiêu phần trăm mục tiêu của APT-Mây Đen?,1,1,1,1,1,1,1,1,1,1,1,1,1,1,9.75
+q074,table,BanTin_TinhBao_DeDoa_So02_2026.docx,Địa chỉ IP nào được Nhóm Sói Xám dùng làm máy chủ điều khiển?,1,1,1,2,2,2,1,1,1,1,1,2,2,2,9.61
+q075,table,BanTin_TinhBao_DeDoa_So02_2026.docx,Nhóm Sói Xám dùng kỹ thuật MITRE nào cho bước Credential Access?,4,4,4,4,4,4,4,5,5,4,5,2,2,2,8.88
+q076,chart,BanTin_TinhBao_DeDoa_So02_2026.docx,Ngành tài chính chiếm bao nhiêu phần trăm mục tiêu của Nhóm Sói Xám?,1,1,1,1,1,1,1,1,1,1,1,1,1,1,9.7
+q077,table,BanTin_TinhBao_DeDoa_So03_2026.pdf,Địa chỉ IP nào được Chiến dịch Bão Tuyết dùng làm máy chủ điều khiển?,1,1,1,,2,2,1,1,1,1,1,3,3,4,8.61
+q078,table,BanTin_TinhBao_DeDoa_So03_2026.pdf,Chiến dịch Bão Tuyết dùng kỹ thuật MITRE nào cho bước Credential Access?,1,1,2,2,2,2,1,2,2,1,2,2,2,2,8.98
+q079,chart,BanTin_TinhBao_DeDoa_So03_2026.pdf,Ngành tài chính chiếm bao nhiêu phần trăm mục tiêu của Chiến dịch Bão Tuyết?,1,1,1,3,1,1,1,1,1,1,1,1,1,1,9.73
+q080,table,BanTin_TinhBao_DeDoa_So04_2026.docx,Địa chỉ IP nào được Nhóm Rắn Lục dùng làm máy chủ điều khiển?,1,1,1,18,2,2,1,1,1,1,1,1,1,1,9.65
+q081,table,BanTin_TinhBao_DeDoa_So04_2026.docx,Nhóm Rắn Lục dùng kỹ thuật MITRE nào cho bước Credential Access?,3,3,3,4,4,4,3,3,3,3,3,1,1,1,8.69
+q082,chart,BanTin_TinhBao_DeDoa_So04_2026.docx,Ngành tài chính chiếm bao nhiêu phần trăm mục tiêu của Nhóm Rắn Lục?,1,1,1,2,1,1,1,1,1,1,1,1,1,1,10.24
+q083,table,NhatKy_VanHanh_SIEM_Tuan43_2026.txt,"Tuần 43/2026, lượng nhật ký trung bình mỗi ngày từ EDR là bao nhiêu GB?",1,1,5,16,1,1,2,1,1,1,1,1,1,1,9.83
+q084,text,NhatKy_VanHanh_SIEM_Tuan43_2026.txt,"Tuần 43/2026, collector nào bị mất kết nối?",1,1,5,1,1,1,2,1,1,2,1,1,1,1,9.74
+q085,table,NhatKy_VanHanh_SIEM_Tuan44_2026.txt,"Tuần 44/2026, lượng nhật ký trung bình mỗi ngày từ WAF là bao nhiêu GB?",1,1,3,5,2,2,1,1,1,3,1,1,1,1,9.82
+q086,text,NhatKy_VanHanh_SIEM_Tuan44_2026.txt,"Tuần 44/2026, collector nào bị mất kết nối?",4,4,3,3,3,3,4,3,3,4,3,2,2,2,9.89
+q087,table,NhatKy_VanHanh_SIEM_Tuan45_2026.txt,"Tuần 45/2026, lượng nhật ký trung bình mỗi ngày từ Active Directory là bao nhiêu GB?",1,1,4,4,3,3,3,1,1,3,2,1,1,1,9.74
+q088,text,NhatKy_VanHanh_SIEM_Tuan45_2026.txt,"Tuần 45/2026, collector nào bị mất kết nối?",1,1,1,3,3,3,1,1,1,1,1,1,1,1,10.1
+q089,table,NhatKy_VanHanh_SIEM_Tuan46_2026.txt,"Tuần 46/2026, lượng nhật ký trung bình mỗi ngày từ Firewall là bao nhiêu GB?",3,3,2,8,4,4,4,1,1,3,1,1,1,1,11.69
+q090,text,NhatKy_VanHanh_SIEM_Tuan46_2026.txt,"Tuần 46/2026, collector nào bị mất kết nối?",1,1,4,4,4,4,2,2,2,2,2,1,1,1,10.13
+q091,table,NhatKy_VanHanh_SIEM_Tuan47_2026.txt,"Tuần 47/2026, lượng nhật ký trung bình mỗi ngày từ WAF là bao nhiêu GB?",1,1,1,7,5,5,1,1,1,1,1,1,1,1,10.15
+q092,text,NhatKy_VanHanh_SIEM_Tuan47_2026.txt,"Tuần 47/2026, collector nào bị mất kết nối?",1,1,3,5,5,5,1,2,2,1,2,1,1,1,10.08
+q093,table,BienBan_GiaoBan_29-10-2026.docx,"Theo biên bản họp ngày 29/10/2026, ai phụ trách việc diễn tập ứng cứu sự cố ransomware?",1,1,1,1,1,1,1,1,1,1,1,1,1,1,9.98
+q094,text,BienBan_GiaoBan_29-10-2026.docx,Ai chủ trì cuộc họp giao ban ngày 29/10/2026?,1,1,1,2,1,1,1,1,1,1,1,1,1,1,9.91
+q095,table,BienBan_GiaoBan_05-11-2026.docx,"Theo biên bản họp ngày 05/11/2026, ai phụ trách việc cập nhật danh sách chặn ioc?",1,1,1,1,1,1,1,1,1,1,1,1,1,1,9.84
+q096,text,BienBan_GiaoBan_05-11-2026.docx,Ai chủ trì cuộc họp giao ban ngày 05/11/2026?,1,1,1,2,1,1,1,1,1,1,1,1,1,1,9.79
+q097,table,BienBan_GiaoBan_12-11-2026.docx,"Theo biên bản họp ngày 12/11/2026, ai phụ trách việc đào tạo nhận diện email lừa đảo?",1,1,1,1,1,1,1,1,1,6,2,1,1,1,9.77
+q098,text,BienBan_GiaoBan_12-11-2026.docx,Ai chủ trì cuộc họp giao ban ngày 12/11/2026?,1,1,1,4,1,1,1,1,1,1,1,1,1,1,9.85
+q099,text,ChinhSach_MatKhau.pdf,Mật khẩu phải có độ dài tối thiểu bao nhiêu ký tự?,1,1,1,1,1,1,1,1,1,1,1,1,1,1,9.68
+q100,text,ChinhSach_MatKhau.pdf,Mật khẩu tài khoản quản trị phải đổi sau bao nhiêu ngày?,1,1,1,1,1,1,1,1,1,1,1,1,1,1,9.68
+q101,text,QuyDinh_KiemSoat_TruyCap.pdf,Quyền truy cập của nhân sự nghỉ việc phải được thu hồi trong bao lâu?,1,1,1,1,1,1,1,1,1,1,1,1,1,1,9.96
+q102,text,QuyDinh_SaoLuu.pdf,Bản sao lưu ngoại tuyến được giữ bao nhiêu ngày?,1,1,1,1,1,1,1,1,1,1,1,1,1,1,8.52
+q103,table,DoiSoat_SoLieu_SuCo_Q3_2026.pdf,"Theo biên bản đối soát quý 3/2026, tổng số sự cố tháng 8 được báo cáo là bao nhiêu?",11,,1,2,1,1,5,1,1,8,4,1,1,1,9.26
+q104,table,BaoCao_DoiTac_QuocTe_2026.pdf,"Theo báo cáo của đối tác quốc tế năm 2026, khu vực Đông Á ghi nhận bao nhiêu cuộc tấn công?",1,1,1,1,1,1,1,1,1,1,1,1,1,1,9.53
+q105,table,DanhSach_IOC_ChienDich_2026.pdf,"Trong danh sách IOC chiến dịch mùa thu 2026, chỉ dấu số 41 có giá trị là gì?",1,1,1,2,1,1,1,1,1,1,1,1,1,1,6.8
+q112,chart,BaoCao_SuCo_T08_2026.pdf,"Trong biểu đồ số vụ phát hiện theo loại sự cố tháng 8/2026, loại sự cố nhiều nhất có nhiều hơn loại ít nhất bao nhiêu vụ?",1,1,1,1,1,1,1,1,1,1,1,1,1,1,8.25
+q113,chart,ThongKe_CanhBao_Q3_2026.pdf,Tỷ lệ cảnh báo giả quý 3/2026 giảm bao nhiêu điểm phần trăm từ tháng 7 đến tháng 9?,1,1,1,1,1,1,1,1,1,1,1,1,1,1,8.81
+q114,chart,BaoCao_HieuQua_SOC_Q1_2026.pdf,"Trong quý 1/2026, nhóm nào xử lý nhiều phiếu nhất và bao nhiêu phiếu?",1,1,1,1,1,1,1,1,1,1,1,1,1,1,9.76
+q115,chart,ThongKe_CanhBao_Q4_2025.pdf,"Trong quý 4/2025, tháng nào có nhiều cảnh báo xác nhận mức Cao nhất và là bao nhiêu?",1,1,1,1,2,1,1,1,1,1,1,1,1,1,7.85
+q116,table,BaoCao_HieuQua_SOC_Q3_2026.pdf,"Theo nhật ký trực ca tháng 9 quý 3/2026, ca Đêm ngày 22/09/2026 do ai làm trưởng ca và ghi nhận bao nhiêu cảnh báo?",2,2,1,1,1,1,2,2,2,2,2,1,1,1,7.47
+q117,table,BaoCao_HieuQua_SOC_Q1_2026.pdf,"Theo nhật ký trực ca tháng 3 quý 1/2026, ca Đêm ngày 22/03/2026 có bao nhiêu cảnh báo và bao nhiêu sự cố?",1,1,2,1,1,1,1,1,1,1,1,1,1,1,7.36
+q118,table,DanhMuc_LoHong_T07_2026.pdf,"Trong danh sách lỗ hổng phát hiện tháng 7/2026, lỗ hổng số thứ tự 62 thuộc hệ thống nào và ở mức độ gì?",1,1,1,1,1,1,1,1,1,1,1,1,1,1,8.41
+q119,table,DanhMuc_LoHong_T09_2026.pdf,"Trong danh sách lỗ hổng phát hiện tháng 9/2026, lỗ hổng số thứ tự 75 có trạng thái xử lý gì và hạn xử lý ngày nào?",5,1,1,6,1,1,3,1,1,1,1,3,3,1,8.05

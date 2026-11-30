@@ -1,0 +1,284 @@
+{
+  "metadata": {
+    "file_suffix": "pdf",
+    "producer": {
+      "name": "mineru",
+      "version": "4.2.3"
+    },
+    "document": {
+      "authors": [
+        "python-docx"
+      ],
+      "languages": [
+        "en-US"
+      ],
+      "created_at": "2026-11-18T19:17:18+07:00",
+      "modified_at": "2026-11-18T19:17:18+07:00",
+      "creator_application": "Writer",
+      "producer_application": "LibreOffice 26.8.2.2 (AARCH64)",
+      "page_count": 1,
+      "page_count_kind": "physical"
+    }
+  },
+  "extensions": {
+    "mineru": {
+      "tier": "basic",
+      "parse_mode": "txt"
+    },
+    "docvortex_layout": {
+      "version": 1,
+      "pages": [
+        {
+          "page_idx": 0,
+          "width_pt": 612.0,
+          "height_pt": 792.0
+        }
+      ]
+    }
+  },
+  "pages": [
+    {
+      "page_idx": 0,
+      "blocks": [
+        {
+          "type": "paragraph_title",
+          "index": 0,
+          "bbox": [
+            0.098,
+            0.065,
+            0.671,
+            0.104
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "QUY ĐỊNH KIỂM SOÁT TRUY CẬP"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.096,
+            0.135,
+            0.89,
+            0.177
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Dữ liệu mẫu phục vụ thử nghiệm hệ thống deep.io. Mọi số liệu, tên người, mã CVE và địa chỉ trong tài liệu là giả lập."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 2,
+          "bbox": [
+            0.097,
+            0.203,
+            0.286,
+            0.226
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Điều 1. Nguyên tắc"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.096,
+            0.231,
+            0.875,
+            0.271
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Quyền truy cập được cấp theo nguyên tắc tối thiểu cần thiết và phải được trưởng đơn vị phê duyệt bằng văn bản."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 4,
+          "bbox": [
+            0.097,
+            0.299,
+            0.249,
+            0.32
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Điều 2. Rà soát"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.096,
+            0.326,
+            0.763,
+            0.348
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Danh sách quyền truy cập hệ thống trọng yếu được rà soát định kỳ 90 ngày một lần."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 6,
+          "bbox": [
+            0.097,
+            0.374,
+            0.25,
+            0.395
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Điều 3. Thu hồi"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.096,
+            0.401,
+            0.756,
+            0.423
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Quyền truy cập của nhân sự nghỉ việc phải được thu hồi trong vòng 4 giờ làm việc."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.169,
+            0.549,
+            0.231,
+            0.567
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Yêu cãu"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.306,
+            0.55,
+            0.381,
+            0.567
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Phê duyt"
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 10,
+          "bbox": [
+            0.166,
+            0.546,
+            0.663,
+            0.57
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 10,
+              "bbox": [
+                0.166,
+                0.546,
+                0.663,
+                0.57
+              ],
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.448,
+            0.55,
+            0.525,
+            0.568
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Câp quyên"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.6,
+            0.55,
+            0.66,
+            0.567
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Rà soát"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.097,
+            0.697,
+            0.402,
+            0.719
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Hình 1. Quy trình cấp quyền truy cập."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "is_full_document": true,
+  "schema": "docvortex.middle",
+  "schema_version": "2.0"
+}

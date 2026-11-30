@@ -1,0 +1,253 @@
+{
+  "metadata": {
+    "file_suffix": "pdf",
+    "producer": {
+      "name": "mineru",
+      "version": "4.2.3"
+    },
+    "document": {
+      "authors": [
+        "python-docx"
+      ],
+      "languages": [
+        "en-US"
+      ],
+      "created_at": "2026-11-18T19:17:17+07:00",
+      "modified_at": "2026-11-18T19:17:17+07:00",
+      "creator_application": "Writer",
+      "producer_application": "LibreOffice 26.8.2.2 (AARCH64)",
+      "page_count": 1,
+      "page_count_kind": "physical"
+    }
+  },
+  "extensions": {
+    "mineru": {
+      "tier": "basic",
+      "parse_mode": "txt"
+    },
+    "docvortex_layout": {
+      "version": 1,
+      "pages": [
+        {
+          "page_idx": 0,
+          "width_pt": 612.0,
+          "height_pt": 792.0
+        }
+      ]
+    }
+  },
+  "pages": [
+    {
+      "page_idx": 0,
+      "blocks": [
+        {
+          "type": "doc_title",
+          "index": 0,
+          "bbox": [
+            0.098,
+            0.064,
+            0.774,
+            0.104
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "CHÍNH SÁCH MẬT KHẨU VÀ XÁC THỰC"
+            }
+          ],
+          "level": 1
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.096,
+            0.135,
+            0.89,
+            0.177
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Dữ liệu mẫu phục vụ thử nghiệm hệ thống deep.io. Mọi số liệu, tên người, mã CVE và địa chỉ trong tài liệu là giả lập."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 2,
+          "bbox": [
+            0.097,
+            0.204,
+            0.296,
+            0.226
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Điều 1. Độ phức tạp"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.096,
+            0.23,
+            0.847,
+            0.272
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Mật khẩu phải có độ dài tối thiểu 14 ký tự, gồm chữ hoa, chữ thường, chữ số và ký tự đặc biệt. Không dùng lại 10 mật khẩu gần nhất."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 4,
+          "bbox": [
+            0.098,
+            0.299,
+            0.263,
+            0.32
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Điều 2. Thời hạn"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.096,
+            0.326,
+            0.868,
+            0.367
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Mật khẩu tài khoản thường phải được thay đổi sau mỗi 180 ngày. Tài khoản quản trị thay đổi sau mỗi 90 ngày."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 6,
+          "bbox": [
+            0.097,
+            0.395,
+            0.321,
+            0.415
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Điều 3. Khoá tài khoản"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.096,
+            0.421,
+            0.796,
+            0.443
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Tài khoản bị khoá tạm thời 30 phút sau 5 lần đăng nhập sai liên tiếp trong vòng 15 phút."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 8,
+          "bbox": [
+            0.097,
+            0.47,
+            0.357,
+            0.491
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Điều 4. Xác thực đa yếu tố"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.096,
+            0.496,
+            0.882,
+            0.537
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Bắt buộc bật xác thực đa yếu tố (MFA) khi truy cập VPN, email từ bên ngoài và các hệ thống quản trị."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 10,
+          "bbox": [
+            0.134,
+            0.632,
+            0.672,
+            0.715
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 10,
+              "bbox": [
+                0.134,
+                0.632,
+                0.672,
+                0.715
+              ],
+              "content": ""
+            },
+            {
+              "type": "image_caption",
+              "index": 11,
+              "bbox": [
+                0.097,
+                0.812,
+                0.467,
+                0.833
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Hình 1. Sơ đồ vùng mạng áp dụng chính sách."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "is_full_document": true,
+  "schema": "docvortex.middle",
+  "schema_version": "2.0"
+}

@@ -1,0 +1,1397 @@
+{
+ "summary": {
+  "queries": 136,
+  "byKind": {
+   "cve": 40,
+   "ipv4": 40,
+   "domain": 40,
+   "sha256": 0,
+   "md5": 15,
+   "sha1": 1
+  },
+  "methods": {
+   "dense": {
+    "hit@1": 0.265,
+    "hit@5": 0.353
+   },
+   "sparseBgeM3": {
+    "hit@1": 0.559,
+    "hit@5": 0.64
+   },
+   "bm25Word": {
+    "hit@1": 0.824,
+    "hit@5": 0.868
+   },
+   "hybridMvp": {
+    "hit@1": 0.507,
+    "hit@5": 0.625
+   },
+   "hybridFull": {
+    "hit@1": 0.787,
+    "hit@5": 0.875
+   }
+  }
+ },
+ "rows": [
+  {
+   "key": "cve:cve-2025-21363",
+   "kind": "cve",
+   "owners": 1,
+   "dense": 1,
+   "sparseBgeM3": 1,
+   "bm25Word": 1,
+   "hybridMvp": 1,
+   "hybridFull": 1
+  },
+  {
+   "key": "cve:cve-2025-21366",
+   "kind": "cve",
+   "owners": 1,
+   "dense": 1,
+   "sparseBgeM3": 1,
+   "bm25Word": 1,
+   "hybridMvp": 1,
+   "hybridFull": 1
+  },
+  {
+   "key": "cve:cve-2024-56337",
+   "kind": "cve",
+   "owners": 1,
+   "dense": 1,
+   "sparseBgeM3": 1,
+   "bm25Word": 1,
+   "hybridMvp": 1,
+   "hybridFull": 1
+  },
+  {
+   "key": "cve:cve-2025-21365",
+   "kind": "cve",
+   "owners": 1,
+   "dense": 1,
+   "sparseBgeM3": 1,
+   "bm25Word": 1,
+   "hybridMvp": 1,
+   "hybridFull": 1
+  },
+  {
+   "key": "cve:cve-2024-25858",
+   "kind": "cve",
+   "owners": 1,
+   "dense": null,
+   "sparseBgeM3": 1,
+   "bm25Word": 1,
+   "hybridMvp": 1,
+   "hybridFull": 1
+  },
+  {
+   "key": "cve:cve-2021-22947",
+   "kind": "cve",
+   "owners": 2,
+   "dense": null,
+   "sparseBgeM3": null,
+   "bm25Word": 1,
+   "hybridMvp": null,
+   "hybridFull": 1
+  },
+  {
+   "key": "cve:cve-2024-1709",
+   "kind": "cve",
+   "owners": 1,
+   "dense": 1,
+   "sparseBgeM3": 1,
+   "bm25Word": 1,
+   "hybridMvp": 1,
+   "hybridFull": 1
+  },
+  {
+   "key": "cve:cve-2025-21334",
+   "kind": "cve",
+   "owners": 1,
+   "dense": 1,
+   "sparseBgeM3": 1,
+   "bm25Word": 1,
+   "hybridMvp": 1,
+   "hybridFull": 1
+  },
+  {
+   "key": "cve:cve-2024-29944",
+   "kind": "cve",
+   "owners": 1,
+   "dense": 1,
+   "sparseBgeM3": 1,
+   "bm25Word": 1,
+   "hybridMvp": 1,
+   "hybridFull": 1
+  },
+  {
+   "key": "cve:cve-2024-20767",
+   "kind": "cve",
+   "owners": 1,
+   "dense": 1,
+   "sparseBgeM3": 1,
+   "bm25Word": 1,
+   "hybridMvp": 1,
+   "hybridFull": 1
+  },
+  {
+   "key": "cve:cve-2022-21839",
+   "kind": "cve",
+   "owners": 1,
+   "dense": null,
+   "sparseBgeM3": null,
+   "bm25Word": 1,
+   "hybridMvp": null,
+   "hybridFull": 1
+  },
+  {
+   "key": "cve:cve-2021-40469",
+   "kind": "cve",
+   "owners": 2,
+   "dense": null,
+   "sparseBgeM3": null,
+   "bm25Word": 1,
+   "hybridMvp": null,
+   "hybridFull": 1
+  },
+  {
+   "key": "cve:cve-2021-41333",
+   "kind": "cve",
+   "owners": 2,
+   "dense": null,
+   "sparseBgeM3": null,
+   "bm25Word": 1,
+   "hybridMvp": null,
+   "hybridFull": 1
+  },
+  {
+   "key": "cve:cve-2022-21836",
+   "kind": "cve",
+   "owners": 3,
+   "dense": null,
+   "sparseBgeM3": null,
+   "bm25Word": 1,
+   "hybridMvp": null,
+   "hybridFull": 1
+  },
+  {
+   "key": "cve:cve-2025-21348",
+   "kind": "cve",
+   "owners": 1,
+   "dense": 1,
+   "sparseBgeM3": 1,
+   "bm25Word": 1,
+   "hybridMvp": 1,
+   "hybridFull": 1
+  },
+  {
+   "key": "cve:cve-2023-48788",
+   "kind": "cve",
+   "owners": 1,
+   "dense": 1,
+   "sparseBgeM3": 1,
+   "bm25Word": 1,
+   "hybridMvp": 1,
+   "hybridFull": 1
+  },
+  {
+   "key": "cve:cve-2024-53677",
+   "kind": "cve",
+   "owners": 1,
+   "dense": 1,
+   "sparseBgeM3": 1,
+   "bm25Word": 1,
+   "hybridMvp": 1,
+   "hybridFull": 1
+  },
+  {
+   "key": "cve:cve-2024-1708",
+   "kind": "cve",
+   "owners": 1,
+   "dense": 1,
+   "sparseBgeM3": 1,
+   "bm25Word": 1,
+   "hybridMvp": 1,
+   "hybridFull": 1
+  },
+  {
+   "key": "cve:cve-2024-7531",
+   "kind": "cve",
+   "owners": 1,
+   "dense": 1,
+   "sparseBgeM3": 1,
+   "bm25Word": 1,
+   "hybridMvp": 1,
+   "hybridFull": 1
+  },
+  {
+   "key": "cve:cve-2025-21362",
+   "kind": "cve",
+   "owners": 1,
+   "dense": 1,
+   "sparseBgeM3": 1,
+   "bm25Word": 1,
+   "hybridMvp": 1,
+   "hybridFull": 1
+  },
+  {
+   "key": "cve:cve-2025-21308",
+   "kind": "cve",
+   "owners": 1,
+   "dense": 1,
+   "sparseBgeM3": 1,
+   "bm25Word": 1,
+   "hybridMvp": 1,
+   "hybridFull": 1
+  },
+  {
+   "key": "cve:cve-2025-21297",
+   "kind": "cve",
+   "owners": 1,
+   "dense": 1,
+   "sparseBgeM3": 1,
+   "bm25Word": 1,
+   "hybridMvp": 1,
+   "hybridFull": 1
+  },
+  {
+   "key": "cve:cve-2024-2631",
+   "kind": "cve",
+   "owners": 1,
+   "dense": 1,
+   "sparseBgeM3": 1,
+   "bm25Word": 1,
+   "hybridMvp": 1,
+   "hybridFull": 1
+  },
+  {
+   "key": "cve:cve-2024-49138",
+   "kind": "cve",
+   "owners": 1,
+   "dense": 1,
+   "sparseBgeM3": 1,
+   "bm25Word": 1,
+   "hybridMvp": 1,
+   "hybridFull": 1
+  },
+  {
+   "key": "cve:cve-2024-26197",
+   "kind": "cve",
+   "owners": 1,
+   "dense": 1,
+   "sparseBgeM3": 1,
+   "bm25Word": 1,
+   "hybridMvp": 1,
+   "hybridFull": 1
+  },
+  {
+   "key": "cve:cve-2024-1939",
+   "kind": "cve",
+   "owners": 1,
+   "dense": 1,
+   "sparseBgeM3": 1,
+   "bm25Word": 1,
+   "hybridMvp": 1,
+   "hybridFull": 1
+  },
+  {
+   "key": "cve:cve-2021-43893",
+   "kind": "cve",
+   "owners": 2,
+   "dense": null,
+   "sparseBgeM3": null,
+   "bm25Word": 1,
+   "hybridMvp": null,
+   "hybridFull": 1
+  },
+  {
+   "key": "cve:cve-2024-7256",
+   "kind": "cve",
+   "owners": 1,
+   "dense": 1,
+   "sparseBgeM3": 1,
+   "bm25Word": 1,
+   "hybridMvp": 1,
+   "hybridFull": 1
+  },
+  {
+   "key": "cve:cve-2021-41335",
+   "kind": "cve",
+   "owners": 2,
+   "dense": null,
+   "sparseBgeM3": null,
+   "bm25Word": 1,
+   "hybridMvp": null,
+   "hybridFull": 1
+  },
+  {
+   "key": "cve:cve-2024-12856",
+   "kind": "cve",
+   "owners": 1,
+   "dense": 1,
+   "sparseBgeM3": 1,
+   "bm25Word": 1,
+   "hybridMvp": 1,
+   "hybridFull": 1
+  },
+  {
+   "key": "cve:cve-2024-7550",
+   "kind": "cve",
+   "owners": 1,
+   "dense": 1,
+   "sparseBgeM3": 1,
+   "bm25Word": 1,
+   "hybridMvp": 1,
+   "hybridFull": 1
+  },
+  {
+   "key": "cve:cve-2025-21335",
+   "kind": "cve",
+   "owners": 1,
+   "dense": 1,
+   "sparseBgeM3": 1,
+   "bm25Word": 1,
+   "hybridMvp": 1,
+   "hybridFull": 1
+  },
+  {
+   "key": "cve:cve-2022-21874",
+   "kind": "cve",
+   "owners": 2,
+   "dense": null,
+   "sparseBgeM3": null,
+   "bm25Word": 1,
+   "hybridMvp": null,
+   "hybridFull": 1
+  },
+  {
+   "key": "cve:cve-2025-21361",
+   "kind": "cve",
+   "owners": 1,
+   "dense": 1,
+   "sparseBgeM3": 1,
+   "bm25Word": 1,
+   "hybridMvp": 1,
+   "hybridFull": 1
+  },
+  {
+   "key": "cve:cve-2025-21344",
+   "kind": "cve",
+   "owners": 1,
+   "dense": 1,
+   "sparseBgeM3": 1,
+   "bm25Word": 1,
+   "hybridMvp": 1,
+   "hybridFull": 1
+  },
+  {
+   "key": "cve:cve-2021-43883",
+   "kind": "cve",
+   "owners": 2,
+   "dense": null,
+   "sparseBgeM3": null,
+   "bm25Word": 1,
+   "hybridMvp": null,
+   "hybridFull": 1
+  },
+  {
+   "key": "cve:cve-2024-8198",
+   "kind": "cve",
+   "owners": 1,
+   "dense": 1,
+   "sparseBgeM3": 1,
+   "bm25Word": 1,
+   "hybridMvp": 1,
+   "hybridFull": 1
+  },
+  {
+   "key": "cve:cve-2024-3393",
+   "kind": "cve",
+   "owners": 1,
+   "dense": 1,
+   "sparseBgeM3": 1,
+   "bm25Word": 1,
+   "hybridMvp": 1,
+   "hybridFull": 1
+  },
+  {
+   "key": "cve:cve-2024-50623",
+   "kind": "cve",
+   "owners": 1,
+   "dense": 1,
+   "sparseBgeM3": 1,
+   "bm25Word": 1,
+   "hybridMvp": 1,
+   "hybridFull": 1
+  },
+  {
+   "key": "cve:cve-2025-21333",
+   "kind": "cve",
+   "owners": 1,
+   "dense": 1,
+   "sparseBgeM3": 1,
+   "bm25Word": 1,
+   "hybridMvp": 1,
+   "hybridFull": 1
+  },
+  {
+   "key": "ipv4:7.2.3.6",
+   "kind": "ipv4",
+   "owners": 1,
+   "dense": null,
+   "sparseBgeM3": 1,
+   "bm25Word": 1,
+   "hybridMvp": 1,
+   "hybridFull": 1
+  },
+  {
+   "key": "ipv4:207.148.90.45",
+   "kind": "ipv4",
+   "owners": 1,
+   "dense": null,
+   "sparseBgeM3": 1,
+   "bm25Word": null,
+   "hybridMvp": 1,
+   "hybridFull": 1
+  },
+  {
+   "key": "ipv4:6.1.5.2",
+   "kind": "ipv4",
+   "owners": 1,
+   "dense": null,
+   "sparseBgeM3": 1,
+   "bm25Word": 1,
+   "hybridMvp": 1,
+   "hybridFull": 1
+  },
+  {
+   "key": "ipv4:5.1.3.3",
+   "kind": "ipv4",
+   "owners": 1,
+   "dense": null,
+   "sparseBgeM3": 1,
+   "bm25Word": 1,
+   "hybridMvp": 1,
+   "hybridFull": 1
+  },
+  {
+   "key": "ipv4:6.1.5.4",
+   "kind": "ipv4",
+   "owners": 1,
+   "dense": null,
+   "sparseBgeM3": 1,
+   "bm25Word": 1,
+   "hybridMvp": 1,
+   "hybridFull": 1
+  },
+  {
+   "key": "ipv4:7.1.3.2",
+   "kind": "ipv4",
+   "owners": 1,
+   "dense": null,
+   "sparseBgeM3": 1,
+   "bm25Word": 1,
+   "hybridMvp": 2,
+   "hybridFull": 1
+  },
+  {
+   "key": "ipv4:6.1.3.3",
+   "kind": "ipv4",
+   "owners": 1,
+   "dense": null,
+   "sparseBgeM3": 1,
+   "bm25Word": 1,
+   "hybridMvp": 1,
+   "hybridFull": 1
+  },
+  {
+   "key": "ipv4:7.2.4.1",
+   "kind": "ipv4",
+   "owners": 1,
+   "dense": null,
+   "sparseBgeM3": 1,
+   "bm25Word": 1,
+   "hybridMvp": 1,
+   "hybridFull": 1
+  },
+  {
+   "key": "ipv4:9.2.2.6",
+   "kind": "ipv4",
+   "owners": 1,
+   "dense": null,
+   "sparseBgeM3": 1,
+   "bm25Word": 1,
+   "hybridMvp": 1,
+   "hybridFull": 1
+  },
+  {
+   "key": "ipv4:5.1.3.2",
+   "kind": "ipv4",
+   "owners": 1,
+   "dense": null,
+   "sparseBgeM3": 1,
+   "bm25Word": 1,
+   "hybridMvp": 1,
+   "hybridFull": 1
+  },
+  {
+   "key": "ipv4:168.100.8.103",
+   "kind": "ipv4",
+   "owners": 1,
+   "dense": null,
+   "sparseBgeM3": 1,
+   "bm25Word": null,
+   "hybridMvp": 1,
+   "hybridFull": 1
+  },
+  {
+   "key": "ipv4:8.1.5.5",
+   "kind": "ipv4",
+   "owners": 1,
+   "dense": null,
+   "sparseBgeM3": 1,
+   "bm25Word": 1,
+   "hybridMvp": 1,
+   "hybridFull": 1
+  },
+  {
+   "key": "ipv4:5.2.1.2",
+   "kind": "ipv4",
+   "owners": 1,
+   "dense": null,
+   "sparseBgeM3": null,
+   "bm25Word": 1,
+   "hybridMvp": null,
+   "hybridFull": 1
+  },
+  {
+   "key": "ipv4:45.77.183.161",
+   "kind": "ipv4",
+   "owners": 1,
+   "dense": null,
+   "sparseBgeM3": 1,
+   "bm25Word": 1,
+   "hybridMvp": 1,
+   "hybridFull": 1
+  },
+  {
+   "key": "ipv4:117.7.236.37",
+   "kind": "ipv4",
+   "owners": 1,
+   "dense": 1,
+   "sparseBgeM3": 1,
+   "bm25Word": 1,
+   "hybridMvp": 1,
+   "hybridFull": 1
+  },
+  {
+   "key": "ipv4:8.2.2.1",
+   "kind": "ipv4",
+   "owners": 1,
+   "dense": null,
+   "sparseBgeM3": 1,
+   "bm25Word": 1,
+   "hybridMvp": 2,
+   "hybridFull": 1
+  },
+  {
+   "key": "ipv4:167.88.173.173",
+   "kind": "ipv4",
+   "owners": 1,
+   "dense": null,
+   "sparseBgeM3": 1,
+   "bm25Word": null,
+   "hybridMvp": 1,
+   "hybridFull": 1
+  },
+  {
+   "key": "ipv4:5.2.2.2",
+   "kind": "ipv4",
+   "owners": 1,
+   "dense": null,
+   "sparseBgeM3": null,
+   "bm25Word": 1,
+   "hybridMvp": null,
+   "hybridFull": 1
+  },
+  {
+   "key": "ipv4:6.2.1.3",
+   "kind": "ipv4",
+   "owners": 1,
+   "dense": null,
+   "sparseBgeM3": null,
+   "bm25Word": 1,
+   "hybridMvp": null,
+   "hybridFull": 1
+  },
+  {
+   "key": "ipv4:9.2.4.1",
+   "kind": "ipv4",
+   "owners": 1,
+   "dense": null,
+   "sparseBgeM3": 1,
+   "bm25Word": 1,
+   "hybridMvp": 1,
+   "hybridFull": 1
+  },
+  {
+   "key": "ipv4:9.1.3.2",
+   "kind": "ipv4",
+   "owners": 1,
+   "dense": null,
+   "sparseBgeM3": 1,
+   "bm25Word": 1,
+   "hybridMvp": 2,
+   "hybridFull": 1
+  },
+  {
+   "key": "ipv4:104.194.152.251",
+   "kind": "ipv4",
+   "owners": 1,
+   "dense": null,
+   "sparseBgeM3": null,
+   "bm25Word": null,
+   "hybridMvp": null,
+   "hybridFull": 4
+  },
+  {
+   "key": "ipv4:8.2.3.1",
+   "kind": "ipv4",
+   "owners": 1,
+   "dense": null,
+   "sparseBgeM3": 1,
+   "bm25Word": 1,
+   "hybridMvp": 1,
+   "hybridFull": 1
+  },
+  {
+   "key": "ipv4:8.1.4.2",
+   "kind": "ipv4",
+   "owners": 1,
+   "dense": null,
+   "sparseBgeM3": 1,
+   "bm25Word": 1,
+   "hybridMvp": 1,
+   "hybridFull": 1
+  },
+  {
+   "key": "ipv4:37.221.126.202",
+   "kind": "ipv4",
+   "owners": 1,
+   "dense": null,
+   "sparseBgeM3": 1,
+   "bm25Word": 1,
+   "hybridMvp": 1,
+   "hybridFull": 1
+  },
+  {
+   "key": "ipv4:7.1.5.9",
+   "kind": "ipv4",
+   "owners": 1,
+   "dense": null,
+   "sparseBgeM3": 1,
+   "bm25Word": 1,
+   "hybridMvp": 1,
+   "hybridFull": 1
+  },
+  {
+   "key": "ipv4:5.1.1.1",
+   "kind": "ipv4",
+   "owners": 1,
+   "dense": null,
+   "sparseBgeM3": null,
+   "bm25Word": 1,
+   "hybridMvp": null,
+   "hybridFull": 1
+  },
+  {
+   "key": "ipv4:5.2.4.1",
+   "kind": "ipv4",
+   "owners": 1,
+   "dense": null,
+   "sparseBgeM3": 1,
+   "bm25Word": 1,
+   "hybridMvp": 1,
+   "hybridFull": 1
+  },
+  {
+   "key": "ipv4:8.1.5.1",
+   "kind": "ipv4",
+   "owners": 1,
+   "dense": null,
+   "sparseBgeM3": 1,
+   "bm25Word": 1,
+   "hybridMvp": 1,
+   "hybridFull": 1
+  },
+  {
+   "key": "ipv4:77.238.245.233",
+   "kind": "ipv4",
+   "owners": 1,
+   "dense": null,
+   "sparseBgeM3": 1,
+   "bm25Word": 1,
+   "hybridMvp": 1,
+   "hybridFull": 1
+  },
+  {
+   "key": "ipv4:7.1.5.2",
+   "kind": "ipv4",
+   "owners": 1,
+   "dense": null,
+   "sparseBgeM3": 1,
+   "bm25Word": 1,
+   "hybridMvp": 1,
+   "hybridFull": 1
+  },
+  {
+   "key": "ipv4:9.1.5.8",
+   "kind": "ipv4",
+   "owners": 1,
+   "dense": null,
+   "sparseBgeM3": 1,
+   "bm25Word": 1,
+   "hybridMvp": 1,
+   "hybridFull": 1
+  },
+  {
+   "key": "ipv4:23.106.124.152",
+   "kind": "ipv4",
+   "owners": 1,
+   "dense": null,
+   "sparseBgeM3": 1,
+   "bm25Word": 1,
+   "hybridMvp": 1,
+   "hybridFull": 1
+  },
+  {
+   "key": "ipv4:146.70.79.68",
+   "kind": "ipv4",
+   "owners": 1,
+   "dense": null,
+   "sparseBgeM3": 1,
+   "bm25Word": null,
+   "hybridMvp": 1,
+   "hybridFull": 1
+  },
+  {
+   "key": "ipv4:45.155.249.97",
+   "kind": "ipv4",
+   "owners": 1,
+   "dense": null,
+   "sparseBgeM3": 1,
+   "bm25Word": 1,
+   "hybridMvp": 1,
+   "hybridFull": 1
+  },
+  {
+   "key": "ipv4:6.1.5.1",
+   "kind": "ipv4",
+   "owners": 1,
+   "dense": null,
+   "sparseBgeM3": 1,
+   "bm25Word": 1,
+   "hybridMvp": 1,
+   "hybridFull": 1
+  },
+  {
+   "key": "ipv4:8.2.2.6",
+   "kind": "ipv4",
+   "owners": 1,
+   "dense": null,
+   "sparseBgeM3": 1,
+   "bm25Word": 1,
+   "hybridMvp": 1,
+   "hybridFull": 1
+  },
+  {
+   "key": "ipv4:95.85.91.15",
+   "kind": "ipv4",
+   "owners": 1,
+   "dense": null,
+   "sparseBgeM3": 1,
+   "bm25Word": null,
+   "hybridMvp": 1,
+   "hybridFull": 1
+  },
+  {
+   "key": "ipv4:7.2.2.4",
+   "kind": "ipv4",
+   "owners": 1,
+   "dense": null,
+   "sparseBgeM3": null,
+   "bm25Word": 1,
+   "hybridMvp": null,
+   "hybridFull": 1
+  },
+  {
+   "key": "ipv4:7.1.3.3",
+   "kind": "ipv4",
+   "owners": 1,
+   "dense": null,
+   "sparseBgeM3": 1,
+   "bm25Word": 1,
+   "hybridMvp": 1,
+   "hybridFull": 1
+  },
+  {
+   "key": "domain:github.com",
+   "kind": "domain",
+   "owners": 1,
+   "dense": null,
+   "sparseBgeM3": null,
+   "bm25Word": 1,
+   "hybridMvp": null,
+   "hybridFull": 9
+  },
+  {
+   "key": "domain:vn.congtygiaohangtietkiemv",
+   "kind": "domain",
+   "owners": 1,
+   "dense": 9,
+   "sparseBgeM3": 16,
+   "bm25Word": 8,
+   "hybridMvp": 5,
+   "hybridFull": 3
+  },
+  {
+   "key": "domain:tructuyenthe.com",
+   "kind": "domain",
+   "owners": 1,
+   "dense": 2,
+   "sparseBgeM3": 1,
+   "bm25Word": 1,
+   "hybridMvp": 2,
+   "hybridFull": 1
+  },
+  {
+   "key": "domain:khcn-han-muc-tin-dung-ca-",
+   "kind": "domain",
+   "owners": 1,
+   "dense": null,
+   "sparseBgeM3": 3,
+   "bm25Word": null,
+   "hybridMvp": 8,
+   "hybridFull": 14
+  },
+  {
+   "key": "domain:dv-ca-nhan-vpbank.com",
+   "kind": "domain",
+   "owners": 1,
+   "dense": 3,
+   "sparseBgeM3": 2,
+   "bm25Word": 2,
+   "hybridMvp": 3,
+   "hybridFull": 1
+  },
+  {
+   "key": "domain:zla963.top",
+   "kind": "domain",
+   "owners": 1,
+   "dense": null,
+   "sparseBgeM3": 4,
+   "bm25Word": 1,
+   "hybridMvp": 9,
+   "hybridFull": 3
+  },
+  {
+   "key": "domain:ebayget.cc",
+   "kind": "domain",
+   "owners": 1,
+   "dense": 3,
+   "sparseBgeM3": 1,
+   "bm25Word": 2,
+   "hybridMvp": 2,
+   "hybridFull": 1
+  },
+  {
+   "key": "domain:twitter.com",
+   "kind": "domain",
+   "owners": 1,
+   "dense": null,
+   "sparseBgeM3": null,
+   "bm25Word": 1,
+   "hybridMvp": null,
+   "hybridFull": 12
+  },
+  {
+   "key": "domain:www.genians.co.kr",
+   "kind": "domain",
+   "owners": 1,
+   "dense": null,
+   "sparseBgeM3": null,
+   "bm25Word": null,
+   "hybridMvp": null,
+   "hybridFull": null
+  },
+  {
+   "key": "domain:vib.com",
+   "kind": "domain",
+   "owners": 1,
+   "dense": 4,
+   "sparseBgeM3": 4,
+   "bm25Word": 1,
+   "hybridMvp": 3,
+   "hybridFull": 1
+  },
+  {
+   "key": "domain:www.vnsendotv.vip",
+   "kind": "domain",
+   "owners": 1,
+   "dense": 9,
+   "sparseBgeM3": 2,
+   "bm25Word": null,
+   "hybridMvp": 4,
+   "hybridFull": 8
+  },
+  {
+   "key": "domain:spmail86.com",
+   "kind": "domain",
+   "owners": 1,
+   "dense": 1,
+   "sparseBgeM3": 1,
+   "bm25Word": 1,
+   "hybridMvp": 1,
+   "hybridFull": 1
+  },
+  {
+   "key": "domain:blogs.security.com",
+   "kind": "domain",
+   "owners": 1,
+   "dense": null,
+   "sparseBgeM3": 14,
+   "bm25Word": 1,
+   "hybridMvp": 27,
+   "hybridFull": 3
+  },
+  {
+   "key": "domain:www.shopeesmarket.com",
+   "kind": "domain",
+   "owners": 1,
+   "dense": 1,
+   "sparseBgeM3": 1,
+   "bm25Word": 3,
+   "hybridMvp": 1,
+   "hybridFull": 1
+  },
+  {
+   "key": "domain:www.cyber.gov.au",
+   "kind": "domain",
+   "owners": 3,
+   "dense": 4,
+   "sparseBgeM3": 3,
+   "bm25Word": 29,
+   "hybridMvp": 3,
+   "hybridFull": 6
+  },
+  {
+   "key": "domain:www.sentinelone.com",
+   "kind": "domain",
+   "owners": 3,
+   "dense": 20,
+   "sparseBgeM3": 26,
+   "bm25Word": 1,
+   "hybridMvp": 32,
+   "hybridFull": 7
+  },
+  {
+   "key": "domain:tpbank.chamsocthekhachang",
+   "kind": "domain",
+   "owners": 1,
+   "dense": 4,
+   "sparseBgeM3": 2,
+   "bm25Word": null,
+   "hybridMvp": 3,
+   "hybridFull": 7
+  },
+  {
+   "key": "domain:dadw22.com",
+   "kind": "domain",
+   "owners": 1,
+   "dense": 8,
+   "sparseBgeM3": 1,
+   "bm25Word": 1,
+   "hybridMvp": 2,
+   "hybridFull": 1
+  },
+  {
+   "key": "domain:cskh-vib.ho-tro-tin-dung-ca-",
+   "kind": "domain",
+   "owners": 1,
+   "dense": null,
+   "sparseBgeM3": 2,
+   "bm25Word": 6,
+   "hybridMvp": 8,
+   "hybridFull": 3
+  },
+  {
+   "key": "domain:558-558-559.com",
+   "kind": "domain",
+   "owners": 1,
+   "dense": null,
+   "sparseBgeM3": 1,
+   "bm25Word": 1,
+   "hybridMvp": 8,
+   "hybridFull": 3
+  },
+  {
+   "key": "domain:mockbin.org",
+   "kind": "domain",
+   "owners": 1,
+   "dense": null,
+   "sparseBgeM3": 1,
+   "bm25Word": 1,
+   "hybridMvp": 7,
+   "hybridFull": 7
+  },
+  {
+   "key": "domain:www.fish.com",
+   "kind": "domain",
+   "owners": 1,
+   "dense": null,
+   "sparseBgeM3": null,
+   "bm25Word": 21,
+   "hybridMvp": null,
+   "hybridFull": 50
+  },
+  {
+   "key": "domain:sendotv.shop",
+   "kind": "domain",
+   "owners": 1,
+   "dense": 1,
+   "sparseBgeM3": 2,
+   "bm25Word": null,
+   "hybridMvp": 1,
+   "hybridFull": 2
+  },
+  {
+   "key": "domain:dienmayxanh389.com",
+   "kind": "domain",
+   "owners": 1,
+   "dense": 2,
+   "sparseBgeM3": 1,
+   "bm25Word": 1,
+   "hybridMvp": 1,
+   "hybridFull": 1
+  },
+  {
+   "key": "domain:www.govinfo.gov",
+   "kind": "domain",
+   "owners": 1,
+   "dense": null,
+   "sparseBgeM3": null,
+   "bm25Word": null,
+   "hybridMvp": null,
+   "hybridFull": null
+  },
+  {
+   "key": "domain:sp61889p.com",
+   "kind": "domain",
+   "owners": 1,
+   "dense": null,
+   "sparseBgeM3": 6,
+   "bm25Word": 1,
+   "hybridMvp": 13,
+   "hybridFull": 3
+  },
+  {
+   "key": "domain:kyaj11.com",
+   "kind": "domain",
+   "owners": 1,
+   "dense": null,
+   "sparseBgeM3": null,
+   "bm25Word": 1,
+   "hybridMvp": null,
+   "hybridFull": 8
+  },
+  {
+   "key": "domain:mbbkh-canhan.com",
+   "kind": "domain",
+   "owners": 1,
+   "dense": 3,
+   "sparseBgeM3": 1,
+   "bm25Word": 1,
+   "hybridMvp": 1,
+   "hybridFull": 1
+  },
+  {
+   "key": "domain:dich",
+   "kind": "domain",
+   "owners": 1,
+   "dense": null,
+   "sparseBgeM3": null,
+   "bm25Word": null,
+   "hybridMvp": null,
+   "hybridFull": null
+  },
+  {
+   "key": "domain:www.shopeesopp.com",
+   "kind": "domain",
+   "owners": 1,
+   "dense": 1,
+   "sparseBgeM3": 1,
+   "bm25Word": 3,
+   "hybridMvp": 1,
+   "hybridFull": 1
+  },
+  {
+   "key": "domain:cybercx.com.au",
+   "kind": "domain",
+   "owners": 1,
+   "dense": null,
+   "sparseBgeM3": null,
+   "bm25Word": 4,
+   "hybridMvp": null,
+   "hybridFull": 14
+  },
+  {
+   "key": "domain:exploit-db.com",
+   "kind": "domain",
+   "owners": 1,
+   "dense": 2,
+   "sparseBgeM3": null,
+   "bm25Word": 1,
+   "hybridMvp": 6,
+   "hybridFull": 3
+  },
+  {
+   "key": "domain:vib.tructuyen-",
+   "kind": "domain",
+   "owners": 1,
+   "dense": 10,
+   "sparseBgeM3": null,
+   "bm25Word": 1,
+   "hybridMvp": 20,
+   "hybridFull": 9
+  },
+  {
+   "key": "domain:www.rfc-editor.org",
+   "kind": "domain",
+   "owners": 8,
+   "dense": 10,
+   "sparseBgeM3": 11,
+   "bm25Word": 1,
+   "hybridMvp": 4,
+   "hybridFull": 3
+  },
+  {
+   "key": "domain:blog.talosintelligence.com",
+   "kind": "domain",
+   "owners": 1,
+   "dense": 6,
+   "sparseBgeM3": 24,
+   "bm25Word": 7,
+   "hybridMvp": 5,
+   "hybridFull": 3
+  },
+  {
+   "key": "domain:info.cert.org",
+   "kind": "domain",
+   "owners": 3,
+   "dense": null,
+   "sparseBgeM3": 6,
+   "bm25Word": 1,
+   "hybridMvp": 15,
+   "hybridFull": 3
+  },
+  {
+   "key": "domain:tuyen-the.online",
+   "kind": "domain",
+   "owners": 1,
+   "dense": null,
+   "sparseBgeM3": 3,
+   "bm25Word": 1,
+   "hybridMvp": 10,
+   "hybridFull": 8
+  },
+  {
+   "key": "domain:www.sans.org",
+   "kind": "domain",
+   "owners": 1,
+   "dense": 4,
+   "sparseBgeM3": null,
+   "bm25Word": 1,
+   "hybridMvp": 9,
+   "hybridFull": 6
+  },
+  {
+   "key": "domain:www.giaohangtietkiem247.com",
+   "kind": "domain",
+   "owners": 1,
+   "dense": 3,
+   "sparseBgeM3": 1,
+   "bm25Word": 3,
+   "hybridMvp": 2,
+   "hybridFull": 1
+  },
+  {
+   "key": "domain:lzd2024.com",
+   "kind": "domain",
+   "owners": 1,
+   "dense": 4,
+   "sparseBgeM3": 5,
+   "bm25Word": 1,
+   "hybridMvp": 3,
+   "hybridFull": 1
+  },
+  {
+   "key": "md5:e98b00f75a148394b2e4b86436c32f4c",
+   "kind": "md5",
+   "owners": 1,
+   "dense": null,
+   "sparseBgeM3": null,
+   "bm25Word": 1,
+   "hybridMvp": null,
+   "hybridFull": 1
+  },
+  {
+   "key": "md5:3e490adbd9e93a49b0fe870d4d0aed71",
+   "kind": "md5",
+   "owners": 1,
+   "dense": null,
+   "sparseBgeM3": null,
+   "bm25Word": 1,
+   "hybridMvp": null,
+   "hybridFull": 1
+  },
+  {
+   "key": "md5:2bf385ee13721c7fdcfc00af9ed63997",
+   "kind": "md5",
+   "owners": 1,
+   "dense": null,
+   "sparseBgeM3": null,
+   "bm25Word": 1,
+   "hybridMvp": null,
+   "hybridFull": 1
+  },
+  {
+   "key": "md5:4f932d6e21fdd0072aba61203c731969",
+   "kind": "md5",
+   "owners": 1,
+   "dense": null,
+   "sparseBgeM3": null,
+   "bm25Word": 1,
+   "hybridMvp": null,
+   "hybridFull": 1
+  },
+  {
+   "key": "md5:b6a8b3bea87fe0e05022f8f3c88bc960",
+   "kind": "md5",
+   "owners": 1,
+   "dense": null,
+   "sparseBgeM3": null,
+   "bm25Word": 1,
+   "hybridMvp": null,
+   "hybridFull": 1
+  },
+  {
+   "key": "md5:f44eef41e053da99b479a4dfa3a04512",
+   "kind": "md5",
+   "owners": 1,
+   "dense": null,
+   "sparseBgeM3": null,
+   "bm25Word": 1,
+   "hybridMvp": null,
+   "hybridFull": 1
+  },
+  {
+   "key": "md5:3aa4aa1e8fd486d047c155c952dc509e",
+   "kind": "md5",
+   "owners": 1,
+   "dense": null,
+   "sparseBgeM3": null,
+   "bm25Word": 1,
+   "hybridMvp": null,
+   "hybridFull": 1
+  },
+  {
+   "key": "md5:3b607692f4457163b5c62ffea69a8108",
+   "kind": "md5",
+   "owners": 1,
+   "dense": 1,
+   "sparseBgeM3": null,
+   "bm25Word": 1,
+   "hybridMvp": 1,
+   "hybridFull": 1
+  },
+  {
+   "key": "md5:b1b7b87609fe4aaa7f1dbacc2c27b361",
+   "kind": "md5",
+   "owners": 1,
+   "dense": null,
+   "sparseBgeM3": null,
+   "bm25Word": 1,
+   "hybridMvp": null,
+   "hybridFull": 1
+  },
+  {
+   "key": "md5:bcd34d436cbac235b56ee5b7273baed6",
+   "kind": "md5",
+   "owners": 1,
+   "dense": null,
+   "sparseBgeM3": null,
+   "bm25Word": 1,
+   "hybridMvp": null,
+   "hybridFull": 1
+  },
+  {
+   "key": "md5:d2a74db6b9c900ad29a81432af72eee8",
+   "kind": "md5",
+   "owners": 1,
+   "dense": null,
+   "sparseBgeM3": null,
+   "bm25Word": 1,
+   "hybridMvp": null,
+   "hybridFull": 1
+  },
+  {
+   "key": "md5:0d59734bdb0e6f4fe6a44312a2d55145",
+   "kind": "md5",
+   "owners": 1,
+   "dense": null,
+   "sparseBgeM3": null,
+   "bm25Word": 1,
+   "hybridMvp": null,
+   "hybridFull": 1
+  },
+  {
+   "key": "md5:5e7cd0461817b390cf05a7c874e017e9",
+   "kind": "md5",
+   "owners": 1,
+   "dense": null,
+   "sparseBgeM3": null,
+   "bm25Word": 1,
+   "hybridMvp": null,
+   "hybridFull": 1
+  },
+  {
+   "key": "md5:b07c7dfb3617cd40edc1ab309a68489a",
+   "kind": "md5",
+   "owners": 1,
+   "dense": null,
+   "sparseBgeM3": null,
+   "bm25Word": 1,
+   "hybridMvp": null,
+   "hybridFull": 1
+  },
+  {
+   "key": "md5:ed4e22bf61055e7e8f7a5f1a33778277",
+   "kind": "md5",
+   "owners": 1,
+   "dense": null,
+   "sparseBgeM3": null,
+   "bm25Word": 1,
+   "hybridMvp": null,
+   "hybridFull": 1
+  },
+  {
+   "key": "sha1:5f2de5521c63a801ab59ccb603d49de44b29100f",
+   "kind": "sha1",
+   "owners": 1,
+   "dense": null,
+   "sparseBgeM3": null,
+   "bm25Word": 1,
+   "hybridMvp": null,
+   "hybridFull": 1
+  }
+ ]
+}

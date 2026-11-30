@@ -1,0 +1,308 @@
+{
+  "metadata": {
+    "file_suffix": "pdf",
+    "producer": {
+      "name": "mineru",
+      "version": "4.2.3"
+    },
+    "document": {
+      "authors": [
+        "python-docx"
+      ],
+      "languages": [
+        "en-US"
+      ],
+      "created_at": "2026-11-18T19:24:22+07:00",
+      "modified_at": "2026-11-18T19:24:22+07:00",
+      "creator_application": "Writer",
+      "producer_application": "LibreOffice 26.8.2.2 (AARCH64)",
+      "page_count": 1,
+      "page_count_kind": "physical"
+    }
+  },
+  "extensions": {
+    "mineru": {
+      "tier": "basic",
+      "parse_mode": "txt"
+    },
+    "docvortex_layout": {
+      "version": 1,
+      "pages": [
+        {
+          "page_idx": 0,
+          "width_pt": 612.0,
+          "height_pt": 792.0
+        }
+      ]
+    }
+  },
+  "pages": [
+    {
+      "page_idx": 0,
+      "blocks": [
+        {
+          "type": "doc_title",
+          "index": 0,
+          "bbox": [
+            0.098,
+            0.064,
+            0.865,
+            0.142
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "PLAYBOOK ỨNG CỨU: TÀI KHOẢN BỊ CHIẾM QUYỀN"
+            }
+          ],
+          "level": 1
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.096,
+            0.176,
+            0.889,
+            0.216
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Dữ liệu mẫu phục vụ thử nghiệm hệ thống deep.io. Mọi số liệu, tên người, mã CVE và địa chỉ trong tài liệu là giả lập."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 2,
+          "bbox": [
+            0.098,
+            0.245,
+            0.216,
+            0.265
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1. Mục đích"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.096,
+            0.271,
+            0.878,
+            0.311
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Playbook hướng dẫn các bước ứng cứu khi phát hiện sự cố tài khoản bị chiếm quyền trên hệ thống do Trung tâm vận hành."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 4,
+          "bbox": [
+            0.098,
+            0.34,
+            0.269,
+            0.36
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2. Các bước xử lý"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.096,
+            0.367,
+            0.631,
+            0.386
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Bước 1. Vô hiệu hoá tài khoản và thu hồi mọi phiên đăng nhập."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.096,
+            0.389,
+            0.482,
+            0.407
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Bước 2. Kiểm tra quy tắc chuyển tiếp email."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.096,
+            0.411,
+            0.459,
+            0.429
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Bước 3. Bật lại MFA và đặt lại mật khẩu."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.096,
+            0.433,
+            0.507,
+            0.452
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Bước 4. Rà soát quyền được cấp trong 30 ngày."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 9,
+          "bbox": [
+            0.099,
+            0.483,
+            0.191,
+            0.502
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3. Vai trò"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.098,
+            0.51,
+            0.382,
+            0.529
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Bảng 1. Vai trò và người phụ trách."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 11,
+          "bbox": [
+            0.141,
+            0.54,
+            0.857,
+            0.639
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 11,
+              "bbox": [
+                0.141,
+                0.54,
+                0.857,
+                0.639
+              ],
+              "content": "<table><tbody><tr><td>Nhóm</td><td>Vai trò</td><td>Người phụ trách</td><td>Liên hệ</td></tr><tr><td rowspan=\"2\">Phân tích cấp 1</td><td>Tiếp nhận và phân loại</td><td>Đặng Quang Vinh</td><td>máy lẻ 2162</td></tr><tr><td>Thu thập chứng cứ ban đầu</td><td>Hoàng Gia Huy</td><td>máy lẻ 2133</td></tr><tr><td rowspan=\"2\">Phân tích cấp 2</td><td>Điều tra chuyên sâu</td><td>Bùi Ngọc Lan</td><td>máy lẻ 2294</td></tr><tr><td>Loại bỏ và khôi phục</td><td>Phan Đức Trí</td><td>máy lẻ 2299</td></tr><tr><td>Quản lý sự cố</td><td>Điều phối và báo cáo lãnh đạo</td><td>Lý Hải Yến</td><td>máy lẻ 2381</td></tr></tbody></table>"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 12,
+          "bbox": [
+            0.098,
+            0.667,
+            0.361,
+            0.686
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "4. Mức ưu tiên và thời hạn"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.098,
+            0.693,
+            0.564,
+            0.713
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Bảng 2. Thời hạn phản hồi và khắc phục theo mức ưu tiên."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 14,
+          "bbox": [
+            0.151,
+            0.725,
+            0.848,
+            0.822
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 14,
+              "bbox": [
+                0.151,
+                0.725,
+                0.848,
+                0.822
+              ],
+              "content": "<table><tbody><tr><td rowspan=\"2\">Mức ưu tiên</td><td colspan=\"2\">Thời gian phản hồi (phút)</td><td rowspan=\"2\">Thời gian khắc phục (giờ)</td></tr><tr><td>Giờ hành chính</td><td>Ngoài giờ</td></tr><tr><td>P1</td><td>20</td><td>35</td><td>4</td></tr><tr><td>P2</td><td>35</td><td>65</td><td>8</td></tr><tr><td>P3</td><td>125</td><td>245</td><td>24</td></tr><tr><td>P4</td><td>485</td><td>965</td><td>72</td></tr></tbody></table>"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "is_full_document": true,
+  "schema": "docvortex.middle",
+  "schema_version": "2.0"
+}

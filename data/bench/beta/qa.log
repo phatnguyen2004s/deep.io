@@ -1,0 +1,245 @@
+W1125 11:26:59.857000 29428 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+Fetching 30 files:   0%|          | 0/30 [00:00<?, ?it/s]Fetching 30 files: 100%|██████████| 30/30 [00:00<00:00, 4417.07it/s]
+Loading weights:   0%|          | 0/391 [00:00<?, ?it/s]Loading weights:   1%|▏         | 5/391 [00:03<04:00,  1.61it/s]Loading weights: 100%|██████████| 391/391 [00:03<00:00, 125.42it/s]
+Loading weights:   0%|          | 0/393 [00:00<?, ?it/s]Loading weights: 100%|██████████| 393/393 [00:00<00:00, 10989.30it/s]
+q001 text  đúng=True hạng=1 35.2s
+q002 table đúng=True hạng=1 20.9s
+q003 chart đúng=True hạng=1 26.8s
+q004 chart đúng=True hạng=1 15.2s
+q005 text  đúng=True hạng=1 22.0s
+q006 table đúng=True hạng=1 18.8s
+q007 chart đúng=True hạng=1 26.4s
+q008 chart đúng=True hạng=1 24.4s
+q009 text  đúng=True hạng=1 17.9s
+q010 table đúng=True hạng=1 20.3s
+q011 chart đúng=True hạng=1 31.5s
+q012 chart đúng=True hạng=1 18.3s
+q013 text  đúng=True hạng=1 18.2s
+q014 table đúng=True hạng=2 18.9s
+q015 chart đúng=True hạng=1 15.0s
+q016 text  đúng=True hạng=1 25.1s
+q017 table đúng=True hạng=1 18.1s
+q018 chart đúng=True hạng=1 23.1s
+q019 text  đúng=True hạng=1 14.0s
+q020 table đúng=True hạng=1 17.1s
+q021 chart đúng=True hạng=1 13.7s
+q022 table đúng=True hạng=1 37.7s
+q023 table đúng=True hạng=1 36.4s
+q024 table đúng=True hạng=1 23.9s
+q025 table đúng=True hạng=1 26.5s
+q026 table đúng=True hạng=1 33.1s
+q027 table đúng=True hạng=1 33.8s
+q028 table đúng=True hạng=None 26.8s
+q029 table đúng=True hạng=1 22.5s
+q030 table đúng=True hạng=1 25.8s
+q031 table đúng=True hạng=1 29.9s
+q032 table đúng=True hạng=1 34.5s
+q033 table đúng=True hạng=1 31.8s
+q034 table đúng=True hạng=1 29.1s
+q035 table đúng=True hạng=1 33.5s
+q036 table đúng=True hạng=1 28.7s
+q037 table đúng=True hạng=1 41.3s
+q038 table đúng=True hạng=1 22.2s
+q039 chart đúng=True hạng=1 18.6s
+q040 table đúng=True hạng=1 42.8s
+q041 table đúng=True hạng=1 25.2s
+q042 chart đúng=True hạng=1 21.6s
+q043 table đúng=True hạng=1 43.0s
+q044 table đúng=True hạng=1 21.8s
+q045 chart đúng=True hạng=1 19.0s
+q046 table đúng=True hạng=1 39.6s
+q047 table đúng=True hạng=1 26.6s
+q048 table đúng=True hạng=1 34.3s
+q049 table đúng=True hạng=1 22.7s
+q050 chart đúng=True hạng=1 25.1s
+q051 table đúng=False hạng=None 36.9s
+q052 table đúng=True hạng=1 18.8s
+q053 chart đúng=True hạng=1 24.4s
+q054 table đúng=True hạng=1 32.0s
+q055 table đúng=True hạng=1 19.2s
+q056 table đúng=True hạng=1 14.0s
+q057 table đúng=True hạng=1 14.6s
+q058 text  đúng=True hạng=1 18.5s
+q059 table đúng=True hạng=1 19.0s
+q060 table đúng=True hạng=1 14.5s
+q061 text  đúng=True hạng=1 17.3s
+q062 table đúng=True hạng=1 15.1s
+q063 table đúng=True hạng=1 18.5s
+q064 text  đúng=True hạng=1 18.6s
+q065 table đúng=True hạng=1 14.8s
+q066 table đúng=True hạng=3 21.6s
+q067 text  đúng=True hạng=1 17.6s
+q068 table đúng=False hạng=1 14.4s
+q069 table đúng=True hạng=1 14.6s
+q070 text  đúng=True hạng=1 12.0s
+q071 table đúng=True hạng=4 49.9s
+q072 table đúng=True hạng=2 18.9s
+q073 chart đúng=True hạng=1 11.9s
+q074 table đúng=True hạng=2 30.4s
+q075 table đúng=True hạng=2 18.2s
+q076 chart đúng=True hạng=1 13.4s
+q077 table đúng=False hạng=4 27.3s
+q078 table đúng=True hạng=2 18.5s
+q079 chart đúng=True hạng=1 18.7s
+q080 table đúng=True hạng=1 88.7s
+q081 table đúng=True hạng=1 18.1s
+q082 chart đúng=True hạng=1 12.4s
+q083 table đúng=True hạng=1 27.8s
+q084 text  đúng=True hạng=1 20.0s
+q085 table đúng=True hạng=1 31.9s
+q086 text  đúng=True hạng=2 19.2s
+q087 table đúng=True hạng=1 29.5s
+q088 text  đúng=True hạng=1 20.2s
+q089 table đúng=True hạng=1 33.5s
+q090 text  đúng=True hạng=1 18.4s
+q091 table đúng=True hạng=1 29.3s
+q092 text  đúng=True hạng=1 18.8s
+q093 table đúng=True hạng=1 23.2s
+q094 text  đúng=True hạng=1 18.8s
+q095 table đúng=True hạng=1 13.5s
+q096 text  đúng=True hạng=1 13.1s
+q097 table đúng=True hạng=1 12.2s
+q098 text  đúng=False hạng=1 12.5s
+q099 text  đúng=True hạng=1 20.3s
+q100 text  đúng=True hạng=1 10.5s
+q101 text  đúng=True hạng=1 11.1s
+q102 text  đúng=True hạng=1 12.5s
+q103 table đúng=False hạng=1 31.3s
+q104 table đúng=True hạng=1 12.9s
+q105 table đúng=True hạng=1 14.7s
+q106 none  đúng=True hạng=None 13.9s
+q107 none  đúng=True hạng=None 24.7s
+q108 none  đúng=True hạng=None 19.1s
+q109 none  đúng=True hạng=None 8.3s
+q110 none  đúng=True hạng=None 23.3s
+q111 none  đúng=True hạng=None 29.5s
+q112 chart đúng=False hạng=1 31.8s
+q113 chart đúng=False hạng=1 75.1s
+q114 chart đúng=False hạng=1 18.7s
+q115 chart đúng=True hạng=1 25.1s
+q116 table đúng=True hạng=1 41.0s
+q117 table đúng=True hạng=1 38.1s
+q118 table đúng=True hạng=1 35.2s
+q119 table đúng=True hạng=1 47.0s
+q120 none  đúng=True hạng=None 30.2s
+q121 none  đúng=True hạng=None 24.4s
+q122 none  đúng=True hạng=None 23.3s
+q123 none  đúng=True hạng=None 30.2s
+{
+ "questions": 123,
+ "recallAt5": 0.982,
+ "mrr": 0.937,
+ "answerAccuracy": 0.929,
+ "citationPrecision": 0.776,
+ "citationPrecisionDoc": 0.795,
+ "citationsWithPage": 0.936,
+ "answersWithCitation": 1.0,
+ "falseRefusal": 0.0,
+ "correctRefusal": 1.0,
+ "latencyP50": 21.8,
+ "latencyP95": 41.3,
+ "jsonValidFirst": 0.992,
+ "jsonValidFinal": 1.0,
+ "unsupportedNumberRate": 0.008,
+ "numbersInAnswers": 124,
+ "contextRecall": 1.0,
+ "recheckUsed": 1,
+ "calcUsed": 3,
+ "byType": {
+  "text": {
+   "n": 23,
+   "recallAt5": 1.0,
+   "answerAccuracy": 0.957,
+   "citationPrecision": 0.957
+  },
+  "table": {
+   "n": 68,
+   "recallAt5": 0.971,
+   "answerAccuracy": 0.941,
+   "citationPrecision": 0.692
+  },
+  "chart": {
+   "n": 22,
+   "recallAt5": 1.0,
+   "answerAccuracy": 0.864,
+   "citationPrecision": 0.931
+  },
+  "none": {
+   "n": 10,
+   "correctRefusal": 1.0
+  }
+ },
+ "byFormat": {
+  "pdf": {
+   "n": 66,
+   "recallAt5": 1.0,
+   "answerAccuracy": 0.924,
+   "citationPrecision": 0.774,
+   "citationsWithPage": 1.0
+  },
+  "docx": {
+   "n": 37,
+   "recallAt5": 0.946,
+   "answerAccuracy": 0.919,
+   "citationPrecision": 0.736,
+   "citationsWithPage": 1.0
+  },
+  "txt": {
+   "n": 10,
+   "recallAt5": 1.0,
+   "answerAccuracy": 1.0,
+   "citationPrecision": 1.0,
+   "citationsWithPage": 0.0
+  }
+ },
+ "bySkill": {
+  "textFact": {
+   "n": 23,
+   "accuracy": 0.957,
+   "recallAt5": 1.0,
+   "citationPrecision": 0.957
+  },
+  "tableLookup": {
+   "n": 40,
+   "accuracy": 0.95,
+   "recallAt5": 1.0,
+   "citationPrecision": 0.606
+  },
+  "chartCompare": {
+   "n": 7,
+   "accuracy": 0.571,
+   "recallAt5": 1.0,
+   "citationPrecision": 0.75
+  },
+  "chartRead": {
+   "n": 15,
+   "accuracy": 1.0,
+   "recallAt5": 1.0,
+   "citationPrecision": 1.0
+  },
+  "entityExact": {
+   "n": 10,
+   "accuracy": 1.0,
+   "recallAt5": 0.9,
+   "citationPrecision": 0.9
+  },
+  "tableCalc": {
+   "n": 10,
+   "accuracy": 0.9,
+   "recallAt5": 1.0,
+   "citationPrecision": 0.9
+  },
+  "tableMultiPage": {
+   "n": 8,
+   "accuracy": 0.875,
+   "recallAt5": 0.875,
+   "citationPrecision": 0.846
+  },
+  "unanswerable": {
+   "n": 10,
+   "accuracy": 1.0,
+   "recallAt5": null,
+   "citationPrecision": null
+  }
+ }
+}

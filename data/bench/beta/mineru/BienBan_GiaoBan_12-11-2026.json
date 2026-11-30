@@ -1,0 +1,170 @@
+{
+  "metadata": {
+    "file_suffix": "pdf",
+    "producer": {
+      "name": "mineru",
+      "version": "4.2.3"
+    },
+    "document": {
+      "authors": [
+        "python-docx"
+      ],
+      "languages": [
+        "en-US"
+      ],
+      "created_at": "2026-11-18T19:24:22+07:00",
+      "modified_at": "2026-11-18T19:24:22+07:00",
+      "creator_application": "Writer",
+      "producer_application": "LibreOffice 26.8.2.2 (AARCH64)",
+      "page_count": 1,
+      "page_count_kind": "physical"
+    }
+  },
+  "extensions": {
+    "mineru": {
+      "tier": "basic",
+      "parse_mode": "txt"
+    },
+    "docvortex_layout": {
+      "version": 1,
+      "pages": [
+        {
+          "page_idx": 0,
+          "width_pt": 612.0,
+          "height_pt": 792.0
+        }
+      ]
+    }
+  },
+  "pages": [
+    {
+      "page_idx": 0,
+      "blocks": [
+        {
+          "type": "doc_title",
+          "index": 0,
+          "bbox": [
+            0.098,
+            0.065,
+            0.883,
+            0.14
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "BIÊN BẢN HỌP GIAO BAN TRUNG TÂM GIÁM SÁT"
+            }
+          ],
+          "level": 1
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.096,
+            0.175,
+            0.889,
+            0.217
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Dữ liệu mẫu phục vụ thử nghiệm hệ thống deep.io. Mọi số liệu, tên người, mã CVE và địa chỉ trong tài liệu là giả lập."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.098,
+            0.229,
+            0.565,
+            0.25
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Thời gian: 9 giờ, ngày 12/11/2026. Chủ trì: Bùi Ngọc Lan."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 3,
+          "bbox": [
+            0.098,
+            0.276,
+            0.331,
+            0.299
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Nội dung đã thống nhất"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.098,
+            0.304,
+            0.361,
+            0.324
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Bảng 1. Danh sách việc cần làm."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 5,
+          "bbox": [
+            0.139,
+            0.336,
+            0.859,
+            0.417
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 5,
+              "bbox": [
+                0.139,
+                0.336,
+                0.859,
+                0.417
+              ],
+              "content": "<table><tbody><tr><td>Việc</td><td>Người phụ trách</td><td>Hạn hoàn tất</td></tr><tr><td>Nâng cấp agent EDR trên máy trạm</td><td>Trần Minh Khoa</td><td>17/12/2026</td></tr><tr><td>Đào tạo nhận diện email lừa đảo</td><td>Vũ Minh Anh</td><td>17/12/2026</td></tr><tr><td>Kiểm tra sao lưu ngoại tuyến</td><td>Lý Hải Yến</td><td>15/12/2026</td></tr><tr><td>Rà soát quy tắc tương quan trên SIEM</td><td>Đỗ Thanh Tâm</td><td>01/12/2026</td></tr></tbody></table>"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.099,
+            0.418,
+            0.401,
+            0.436
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Cuộc họp kết thúc lúc 10 giờ 15 phút."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "is_full_document": true,
+  "schema": "docvortex.middle",
+  "schema_version": "2.0"
+}

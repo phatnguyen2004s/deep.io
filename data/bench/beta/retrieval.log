@@ -1,0 +1,595 @@
+W1125 07:26:25.251000 19869 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+Fetching 30 files:   0%|          | 0/30 [00:00<?, ?it/s]Fetching 30 files: 100%|██████████| 30/30 [00:00<00:00, 4186.35it/s]
+Loading weights:   0%|          | 0/391 [00:00<?, ?it/s]Loading weights:   1%|▏         | 5/391 [00:00<01:04,  5.97it/s]Loading weights: 100%|██████████| 391/391 [00:00<00:00, 463.64it/s]
+Loading weights:   0%|          | 0/393 [00:00<?, ?it/s]Loading weights: 100%|██████████| 393/393 [00:00<00:00, 10412.50it/s]
+q001 11.14s full+rerank=1
+q002 8.43s full+rerank=1
+q003 7.62s full+rerank=1
+q004 8.34s full+rerank=1
+q005 8.83s full+rerank=1
+q006 7.59s full+rerank=1
+q007 7.74s full+rerank=1
+q008 8.72s full+rerank=1
+q009 9.3s full+rerank=1
+q010 8.06s full+rerank=1
+q011 8.51s full+rerank=1
+q012 9.0s full+rerank=1
+q013 9.5s full+rerank=1
+q014 8.2s full+rerank=2
+q015 8.63s full+rerank=1
+q016 9.46s full+rerank=1
+q017 8.3s full+rerank=1
+q018 8.87s full+rerank=1
+q019 9.48s full+rerank=1
+q020 7.89s full+rerank=1
+q021 8.9s full+rerank=1
+q022 7.86s full+rerank=1
+q023 8.19s full+rerank=1
+q024 8.66s full+rerank=1
+q025 7.93s full+rerank=1
+q026 8.29s full+rerank=1
+q027 8.81s full+rerank=1
+q028 7.88s full+rerank=None
+q029 8.34s full+rerank=1
+q030 8.84s full+rerank=1
+q031 7.79s full+rerank=1
+q032 8.3s full+rerank=1
+q033 8.9s full+rerank=1
+q034 7.83s full+rerank=1
+q035 8.25s full+rerank=1
+q036 8.93s full+rerank=1
+q037 8.6s full+rerank=1
+q038 8.37s full+rerank=1
+q039 7.8s full+rerank=1
+q040 9.55s full+rerank=1
+q041 8.74s full+rerank=1
+q042 7.63s full+rerank=1
+q043 9.19s full+rerank=1
+q044 8.92s full+rerank=1
+q045 7.74s full+rerank=1
+q046 9.45s full+rerank=1
+q047 9.04s full+rerank=1
+q048 7.11s full+rerank=1
+q049 9.5s full+rerank=1
+q050 9.47s full+rerank=1
+q051 7.35s full+rerank=None
+q052 9.5s full+rerank=1
+q053 9.43s full+rerank=1
+q054 7.34s full+rerank=1
+q055 9.44s full+rerank=1
+q056 8.96s full+rerank=1
+q057 8.98s full+rerank=1
+q058 9.78s full+rerank=1
+q059 9.81s full+rerank=1
+q060 9.7s full+rerank=1
+q061 9.78s full+rerank=1
+q062 8.97s full+rerank=1
+q063 9.62s full+rerank=1
+q064 10.55s full+rerank=1
+q065 8.76s full+rerank=1
+q066 9.71s full+rerank=3
+q067 9.77s full+rerank=1
+q068 7.57s full+rerank=1
+q069 8.46s full+rerank=1
+q070 9.58s full+rerank=1
+q071 9.6s full+rerank=4
+q072 9.54s full+rerank=2
+q073 9.75s full+rerank=1
+q074 9.61s full+rerank=2
+q075 8.88s full+rerank=2
+q076 9.7s full+rerank=1
+q077 8.61s full+rerank=4
+q078 8.98s full+rerank=2
+q079 9.73s full+rerank=1
+q080 9.65s full+rerank=1
+q081 8.69s full+rerank=1
+q082 10.24s full+rerank=1
+q083 9.83s full+rerank=1
+q084 9.74s full+rerank=1
+q085 9.82s full+rerank=1
+q086 9.89s full+rerank=2
+q087 9.74s full+rerank=1
+q088 10.1s full+rerank=1
+q089 11.69s full+rerank=1
+q090 10.13s full+rerank=1
+q091 10.15s full+rerank=1
+q092 10.08s full+rerank=1
+q093 9.98s full+rerank=1
+q094 9.91s full+rerank=1
+q095 9.84s full+rerank=1
+q096 9.79s full+rerank=1
+q097 9.77s full+rerank=1
+q098 9.85s full+rerank=1
+q099 9.68s full+rerank=1
+q100 9.68s full+rerank=1
+q101 9.96s full+rerank=1
+q102 8.52s full+rerank=1
+q103 9.26s full+rerank=1
+q104 9.53s full+rerank=1
+q105 6.8s full+rerank=1
+q112 8.25s full+rerank=1
+q113 8.81s full+rerank=1
+q114 9.76s full+rerank=1
+q115 7.85s full+rerank=1
+q116 7.47s full+rerank=1
+q117 7.36s full+rerank=1
+q118 8.41s full+rerank=1
+q119 8.05s full+rerank=1
+{
+ "questions": 113,
+ "labels": {
+  "dense": "Dense BGE-M3",
+  "denseMultiRepr": "Dense + đa biểu diễn",
+  "sparseBgeM3": "Sparse BGE-M3",
+  "bm25Syllable": "BM25 âm tiết",
+  "bm25Word": "BM25 tách từ (pyvi)",
+  "bm25WordMultiRepr": "BM25 tách từ + đa biểu diễn",
+  "hybridMvp": "Hybrid dense + sparse (MVP)",
+  "hybridBm25": "+ BM25 tách từ",
+  "hybridBm25Entity": "+ BM25 + khớp mã",
+  "hybridMultiRepr": "Hybrid MVP + đa biểu diễn",
+  "hybridFull": "+ BM25 + khớp mã + đa biểu diễn",
+  "hybridMvp+rerank": "Hybrid MVP + rerank",
+  "hybridBm25Entity+rerank": "+ BM25 + khớp mã + rerank",
+  "hybridFull+rerank": "Đầy đủ + rerank"
+ },
+ "methods": {
+  "dense": {
+   "recall@1": 0.814,
+   "recall@5": 0.973,
+   "recall@10": 0.973,
+   "recall@30": 0.982,
+   "mrr@10": 0.877,
+   "ndcg@10": 0.902
+  },
+  "denseMultiRepr": {
+   "recall@1": 0.876,
+   "recall@5": 0.973,
+   "recall@10": 0.973,
+   "recall@30": 0.973,
+   "mrr@10": 0.913,
+   "ndcg@10": 0.928
+  },
+  "sparseBgeM3": {
+   "recall@1": 0.858,
+   "recall@5": 0.982,
+   "recall@10": 0.982,
+   "recall@30": 0.982,
+   "mrr@10": 0.903,
+   "ndcg@10": 0.922
+  },
+  "bm25Syllable": {
+   "recall@1": 0.531,
+   "recall@5": 0.796,
+   "recall@10": 0.912,
+   "recall@30": 0.938,
+   "mrr@10": 0.639,
+   "ndcg@10": 0.703
+  },
+  "bm25Word": {
+   "recall@1": 0.779,
+   "recall@5": 0.982,
+   "recall@10": 0.982,
+   "recall@30": 0.982,
+   "mrr@10": 0.854,
+   "ndcg@10": 0.886
+  },
+  "bm25WordMultiRepr": {
+   "recall@1": 0.77,
+   "recall@5": 0.982,
+   "recall@10": 0.982,
+   "recall@30": 0.982,
+   "mrr@10": 0.848,
+   "ndcg@10": 0.881
+  },
+  "hybridMvp": {
+   "recall@1": 0.805,
+   "recall@5": 0.982,
+   "recall@10": 0.982,
+   "recall@30": 0.982,
+   "mrr@10": 0.877,
+   "ndcg@10": 0.904
+  },
+  "hybridBm25": {
+   "recall@1": 0.885,
+   "recall@5": 0.982,
+   "recall@10": 0.982,
+   "recall@30": 0.982,
+   "mrr@10": 0.924,
+   "ndcg@10": 0.939
+  },
+  "hybridBm25Entity": {
+   "recall@1": 0.885,
+   "recall@5": 0.982,
+   "recall@10": 0.982,
+   "recall@30": 0.982,
+   "mrr@10": 0.924,
+   "ndcg@10": 0.939
+  },
+  "hybridMultiRepr": {
+   "recall@1": 0.832,
+   "recall@5": 0.965,
+   "recall@10": 0.982,
+   "recall@30": 0.982,
+   "mrr@10": 0.889,
+   "ndcg@10": 0.912
+  },
+  "hybridFull": {
+   "recall@1": 0.867,
+   "recall@5": 0.982,
+   "recall@10": 0.982,
+   "recall@30": 0.982,
+   "mrr@10": 0.914,
+   "ndcg@10": 0.931
+  },
+  "hybridMvp+rerank": {
+   "recall@1": 0.796,
+   "recall@5": 0.973,
+   "recall@10": 0.973,
+   "recall@30": 0.982,
+   "mrr@10": 0.877,
+   "ndcg@10": 0.902
+  },
+  "hybridBm25Entity+rerank": {
+   "recall@1": 0.796,
+   "recall@5": 0.973,
+   "recall@10": 0.973,
+   "recall@30": 0.982,
+   "mrr@10": 0.877,
+   "ndcg@10": 0.902
+  },
+  "hybridFull+rerank": {
+   "recall@1": 0.903,
+   "recall@5": 0.982,
+   "recall@10": 0.982,
+   "recall@30": 0.982,
+   "mrr@10": 0.937,
+   "ndcg@10": 0.948
+  }
+ },
+ "byType": {
+  "text": {
+   "dense": {
+    "recall@1": 0.957,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "recall@30": 1.0,
+    "mrr@10": 0.967,
+    "ndcg@10": 0.975
+   },
+   "denseMultiRepr": {
+    "recall@1": 0.957,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "recall@30": 1.0,
+    "mrr@10": 0.967,
+    "ndcg@10": 0.975
+   },
+   "sparseBgeM3": {
+    "recall@1": 0.826,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "recall@30": 1.0,
+    "mrr@10": 0.875,
+    "ndcg@10": 0.905
+   },
+   "bm25Syllable": {
+    "recall@1": 0.391,
+    "recall@5": 0.739,
+    "recall@10": 0.783,
+    "recall@30": 0.826,
+    "mrr@10": 0.514,
+    "ndcg@10": 0.579
+   },
+   "bm25Word": {
+    "recall@1": 0.826,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "recall@30": 1.0,
+    "mrr@10": 0.875,
+    "ndcg@10": 0.905
+   },
+   "bm25WordMultiRepr": {
+    "recall@1": 0.826,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "recall@30": 1.0,
+    "mrr@10": 0.875,
+    "ndcg@10": 0.905
+   },
+   "hybridMvp": {
+    "recall@1": 0.87,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "recall@30": 1.0,
+    "mrr@10": 0.924,
+    "ndcg@10": 0.943
+   },
+   "hybridBm25": {
+    "recall@1": 0.87,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "recall@30": 1.0,
+    "mrr@10": 0.928,
+    "ndcg@10": 0.946
+   },
+   "hybridBm25Entity": {
+    "recall@1": 0.87,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "recall@30": 1.0,
+    "mrr@10": 0.928,
+    "ndcg@10": 0.946
+   },
+   "hybridMultiRepr": {
+    "recall@1": 0.826,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "recall@30": 1.0,
+    "mrr@10": 0.895,
+    "ndcg@10": 0.921
+   },
+   "hybridFull": {
+    "recall@1": 0.87,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "recall@30": 1.0,
+    "mrr@10": 0.928,
+    "ndcg@10": 0.946
+   },
+   "hybridMvp+rerank": {
+    "recall@1": 0.957,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "recall@30": 1.0,
+    "mrr@10": 0.978,
+    "ndcg@10": 0.984
+   },
+   "hybridBm25Entity+rerank": {
+    "recall@1": 0.957,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "recall@30": 1.0,
+    "mrr@10": 0.978,
+    "ndcg@10": 0.984
+   },
+   "hybridFull+rerank": {
+    "recall@1": 0.957,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "recall@30": 1.0,
+    "mrr@10": 0.978,
+    "ndcg@10": 0.984
+   }
+  },
+  "table": {
+   "dense": {
+    "recall@1": 0.706,
+    "recall@5": 0.956,
+    "recall@10": 0.956,
+    "recall@30": 0.971,
+    "mrr@10": 0.807,
+    "ndcg@10": 0.845
+   },
+   "denseMultiRepr": {
+    "recall@1": 0.809,
+    "recall@5": 0.956,
+    "recall@10": 0.956,
+    "recall@30": 0.956,
+    "mrr@10": 0.866,
+    "ndcg@10": 0.889
+   },
+   "sparseBgeM3": {
+    "recall@1": 0.824,
+    "recall@5": 0.971,
+    "recall@10": 0.971,
+    "recall@30": 0.971,
+    "mrr@10": 0.88,
+    "ndcg@10": 0.903
+   },
+   "bm25Syllable": {
+    "recall@1": 0.574,
+    "recall@5": 0.824,
+    "recall@10": 0.926,
+    "recall@30": 0.956,
+    "mrr@10": 0.679,
+    "ndcg@10": 0.738
+   },
+   "bm25Word": {
+    "recall@1": 0.721,
+    "recall@5": 0.971,
+    "recall@10": 0.971,
+    "recall@30": 0.971,
+    "mrr@10": 0.815,
+    "ndcg@10": 0.854
+   },
+   "bm25WordMultiRepr": {
+    "recall@1": 0.706,
+    "recall@5": 0.971,
+    "recall@10": 0.971,
+    "recall@30": 0.971,
+    "mrr@10": 0.804,
+    "ndcg@10": 0.845
+   },
+   "hybridMvp": {
+    "recall@1": 0.721,
+    "recall@5": 0.971,
+    "recall@10": 0.971,
+    "recall@30": 0.971,
+    "mrr@10": 0.822,
+    "ndcg@10": 0.859
+   },
+   "hybridBm25": {
+    "recall@1": 0.853,
+    "recall@5": 0.971,
+    "recall@10": 0.971,
+    "recall@30": 0.971,
+    "mrr@10": 0.899,
+    "ndcg@10": 0.917
+   },
+   "hybridBm25Entity": {
+    "recall@1": 0.853,
+    "recall@5": 0.971,
+    "recall@10": 0.971,
+    "recall@30": 0.971,
+    "mrr@10": 0.899,
+    "ndcg@10": 0.917
+   },
+   "hybridMultiRepr": {
+    "recall@1": 0.779,
+    "recall@5": 0.941,
+    "recall@10": 0.971,
+    "recall@30": 0.971,
+    "mrr@10": 0.851,
+    "ndcg@10": 0.881
+   },
+   "hybridFull": {
+    "recall@1": 0.824,
+    "recall@5": 0.971,
+    "recall@10": 0.971,
+    "recall@30": 0.971,
+    "mrr@10": 0.882,
+    "ndcg@10": 0.904
+   },
+   "hybridMvp+rerank": {
+    "recall@1": 0.676,
+    "recall@5": 0.956,
+    "recall@10": 0.956,
+    "recall@30": 0.971,
+    "mrr@10": 0.803,
+    "ndcg@10": 0.842
+   },
+   "hybridBm25Entity+rerank": {
+    "recall@1": 0.676,
+    "recall@5": 0.956,
+    "recall@10": 0.956,
+    "recall@30": 0.971,
+    "mrr@10": 0.803,
+    "ndcg@10": 0.842
+   },
+   "hybridFull+rerank": {
+    "recall@1": 0.853,
+    "recall@5": 0.971,
+    "recall@10": 0.971,
+    "recall@30": 0.971,
+    "mrr@10": 0.902,
+    "ndcg@10": 0.919
+   }
+  },
+  "chart": {
+   "dense": {
+    "recall@1": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "recall@30": 1.0,
+    "mrr@10": 1.0,
+    "ndcg@10": 1.0
+   },
+   "denseMultiRepr": {
+    "recall@1": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "recall@30": 1.0,
+    "mrr@10": 1.0,
+    "ndcg@10": 1.0
+   },
+   "sparseBgeM3": {
+    "recall@1": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "recall@30": 1.0,
+    "mrr@10": 1.0,
+    "ndcg@10": 1.0
+   },
+   "bm25Syllable": {
+    "recall@1": 0.545,
+    "recall@5": 0.773,
+    "recall@10": 1.0,
+    "recall@30": 1.0,
+    "mrr@10": 0.644,
+    "ndcg@10": 0.726
+   },
+   "bm25Word": {
+    "recall@1": 0.909,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "recall@30": 1.0,
+    "mrr@10": 0.955,
+    "ndcg@10": 0.966
+   },
+   "bm25WordMultiRepr": {
+    "recall@1": 0.909,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "recall@30": 1.0,
+    "mrr@10": 0.955,
+    "ndcg@10": 0.966
+   },
+   "hybridMvp": {
+    "recall@1": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "recall@30": 1.0,
+    "mrr@10": 1.0,
+    "ndcg@10": 1.0
+   },
+   "hybridBm25": {
+    "recall@1": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "recall@30": 1.0,
+    "mrr@10": 1.0,
+    "ndcg@10": 1.0
+   },
+   "hybridBm25Entity": {
+    "recall@1": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "recall@30": 1.0,
+    "mrr@10": 1.0,
+    "ndcg@10": 1.0
+   },
+   "hybridMultiRepr": {
+    "recall@1": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "recall@30": 1.0,
+    "mrr@10": 1.0,
+    "ndcg@10": 1.0
+   },
+   "hybridFull": {
+    "recall@1": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "recall@30": 1.0,
+    "mrr@10": 1.0,
+    "ndcg@10": 1.0
+   },
+   "hybridMvp+rerank": {
+    "recall@1": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "recall@30": 1.0,
+    "mrr@10": 1.0,
+    "ndcg@10": 1.0
+   },
+   "hybridBm25Entity+rerank": {
+    "recall@1": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "recall@30": 1.0,
+    "mrr@10": 1.0,
+    "ndcg@10": 1.0
+   },
+   "hybridFull+rerank": {
+    "recall@1": 1.0,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "recall@30": 1.0,
+    "mrr@10": 1.0,
+    "ndcg@10": 1.0
+   }
+  }
+ },
+ "latencyP50": 8.97
+}

@@ -1,0 +1,32 @@
+[
+ {
+  "figureId": "ChinhSach_MatKhau#f1",
+  "file": "ChinhSach_MatKhau.pdf",
+  "caption": "Hình 1. Sơ đồ vùng mạng áp dụng chính sách.",
+  "isChart": false
+ },
+ {
+  "figureId": "QuyDinh_KiemSoat_TruyCap#f1",
+  "file": "QuyDinh_KiemSoat_TruyCap.pdf",
+  "caption": "Hình 1. Quy trình cấp quyền truy cập.",
+  "isChart": false
+ },
+ {
+  "figureId": "QuyDinh_SaoLuu#f1",
+  "file": "QuyDinh_SaoLuu.pdf",
+  "caption": "Hình 1. Mô hình lưu giữ bản sao.",
+  "isChart": false
+ },
+ {
+  "figureId": "SoDo_KienTruc_GiamSat_2026#f1",
+  "file": "SoDo_KienTruc_GiamSat_2026.pdf",
+  "caption": "Hình 1. Luồng thu thập nhật ký.",
+  "isChart": false
+ },
+ {
+  "figureId": "SoDo_KienTruc_GiamSat_2026#f2",
+  "file": "SoDo_KienTruc_GiamSat_2026.pdf",
+  "caption": "Hình 2. Phân vùng mạng.",
+  "isChart": false
+ }
+]

@@ -1,0 +1,5347 @@
+{
+  "metadata": {
+    "file_suffix": "pdf",
+    "producer": {
+      "name": "mineru",
+      "version": "4.2.3"
+    },
+    "document": {
+      "languages": [
+        "en"
+      ],
+      "created_at": "2025-01-10T14:47:17+07:00",
+      "modified_at": "2025-01-10T14:47:17+07:00",
+      "creator_application": "Microsoft® Word for Microsoft 365",
+      "producer_application": "Microsoft® Word for Microsoft 365",
+      "page_count": 33,
+      "page_count_kind": "physical"
+    }
+  },
+  "extensions": {
+    "mineru": {
+      "tier": "basic",
+      "parse_mode": "txt"
+    },
+    "docvortex_layout": {
+      "version": 1,
+      "pages": [
+        {
+          "page_idx": 0,
+          "width_pt": 595.3200073242188,
+          "height_pt": 841.9199829101562
+        },
+        {
+          "page_idx": 1,
+          "width_pt": 595.3200073242188,
+          "height_pt": 841.9199829101562
+        },
+        {
+          "page_idx": 2,
+          "width_pt": 595.3200073242188,
+          "height_pt": 841.9199829101562
+        },
+        {
+          "page_idx": 3,
+          "width_pt": 595.3200073242188,
+          "height_pt": 841.9199829101562
+        },
+        {
+          "page_idx": 4,
+          "width_pt": 595.3200073242188,
+          "height_pt": 841.9199829101562
+        },
+        {
+          "page_idx": 5,
+          "width_pt": 595.3200073242188,
+          "height_pt": 841.9199829101562
+        },
+        {
+          "page_idx": 6,
+          "width_pt": 595.3200073242188,
+          "height_pt": 841.9199829101562
+        },
+        {
+          "page_idx": 7,
+          "width_pt": 595.3200073242188,
+          "height_pt": 841.9199829101562
+        },
+        {
+          "page_idx": 8,
+          "width_pt": 595.3200073242188,
+          "height_pt": 841.9199829101562
+        },
+        {
+          "page_idx": 9,
+          "width_pt": 595.3200073242188,
+          "height_pt": 841.9199829101562
+        },
+        {
+          "page_idx": 10,
+          "width_pt": 595.3200073242188,
+          "height_pt": 841.9199829101562
+        },
+        {
+          "page_idx": 11,
+          "width_pt": 595.3200073242188,
+          "height_pt": 841.9199829101562
+        },
+        {
+          "page_idx": 12,
+          "width_pt": 595.3200073242188,
+          "height_pt": 841.9199829101562
+        },
+        {
+          "page_idx": 13,
+          "width_pt": 595.3200073242188,
+          "height_pt": 841.9199829101562
+        },
+        {
+          "page_idx": 14,
+          "width_pt": 595.3200073242188,
+          "height_pt": 841.9199829101562
+        },
+        {
+          "page_idx": 15,
+          "width_pt": 595.3200073242188,
+          "height_pt": 841.9199829101562
+        },
+        {
+          "page_idx": 16,
+          "width_pt": 595.3200073242188,
+          "height_pt": 841.9199829101562
+        },
+        {
+          "page_idx": 17,
+          "width_pt": 595.3200073242188,
+          "height_pt": 841.9199829101562
+        },
+        {
+          "page_idx": 18,
+          "width_pt": 595.3200073242188,
+          "height_pt": 841.9199829101562
+        },
+        {
+          "page_idx": 19,
+          "width_pt": 595.3200073242188,
+          "height_pt": 841.9199829101562
+        },
+        {
+          "page_idx": 20,
+          "width_pt": 595.3200073242188,
+          "height_pt": 841.9199829101562
+        },
+        {
+          "page_idx": 21,
+          "width_pt": 595.3200073242188,
+          "height_pt": 841.9199829101562
+        },
+        {
+          "page_idx": 22,
+          "width_pt": 595.3200073242188,
+          "height_pt": 841.9199829101562
+        },
+        {
+          "page_idx": 23,
+          "width_pt": 595.3200073242188,
+          "height_pt": 841.9199829101562
+        },
+        {
+          "page_idx": 24,
+          "width_pt": 595.3200073242188,
+          "height_pt": 841.9199829101562
+        },
+        {
+          "page_idx": 25,
+          "width_pt": 595.3200073242188,
+          "height_pt": 841.9199829101562
+        },
+        {
+          "page_idx": 26,
+          "width_pt": 595.3200073242188,
+          "height_pt": 841.9199829101562
+        },
+        {
+          "page_idx": 27,
+          "width_pt": 595.3200073242188,
+          "height_pt": 841.9199829101562
+        },
+        {
+          "page_idx": 28,
+          "width_pt": 595.3200073242188,
+          "height_pt": 841.9199829101562
+        },
+        {
+          "page_idx": 29,
+          "width_pt": 595.3200073242188,
+          "height_pt": 841.9199829101562
+        },
+        {
+          "page_idx": 30,
+          "width_pt": 595.3200073242188,
+          "height_pt": 841.9199829101562
+        },
+        {
+          "page_idx": 31,
+          "width_pt": 595.3200073242188,
+          "height_pt": 841.9199829101562
+        },
+        {
+          "page_idx": 32,
+          "width_pt": 595.3200073242188,
+          "height_pt": 841.9199829101562
+        }
+      ]
+    }
+  },
+  "pages": [
+    {
+      "page_idx": 0,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.112,
+            0.08,
+            0.597,
+            0.128
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "CyberCXVNCERT/CC"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 1,
+          "bbox": [
+            0.112,
+            0.421,
+            0.632,
+            0.522
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Sổ tay Ứng phó Sự cố Ransomware"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.111,
+            0.566,
+            0.879,
+            0.631
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Dự án: "
+            },
+            {
+              "type": "text",
+              "content": "Australian Government Cyber Security Training Development Program for Vietnam - Chương trình Phát triển Năng lực An toàn thông tin Việt Nam của Chính phủ Úc",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.113,
+            0.649,
+            0.229,
+            0.67
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Tháng 1/2025"
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 4,
+          "bbox": [
+            0.0,
+            0.789,
+            0.258,
+            1.0
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 4,
+              "bbox": [
+                0.0,
+                0.789,
+                0.258,
+                1.0
+              ],
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.435,
+            0.975,
+            0.565,
+            0.993
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "CONFIDENTIAL"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 1,
+      "blocks": [
+        {
+          "type": "paragraph_title",
+          "index": 0,
+          "bbox": [
+            0.115,
+            0.086,
+            0.234,
+            0.111
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Nội dung"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "index",
+          "index": 1,
+          "bbox": [
+            0.113,
+            0.121,
+            0.885,
+            0.507
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "1 Giới thiệu ...... . 4"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "1.1 Mục đích và mục tiêu.............. . 4"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "1.2 Đối tượng .................... 4"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "1.3 Các tiêu chuẩn và khung tham chiếu . . 4"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "1.4 Ưu tiên ứng phó sự cố ........"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "1.5 Thẩm quyền và Xem xét.."
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "2 Giới thiệu ......"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "3 Cách sử dụng Sổ tay .."
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "4 Điều tra ......"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Ngăn chặn... . 17"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "6 Loại bỏ ........ .... 21"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "7 Phục hồi.. .. 23"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Phụ lục A Điều tra Ransomware........ .. 25"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Phụ lục B Ví dụ các Thông báo tống tiền ........ .. 26"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Phụ lục C Nghiên cứu các biến thể và tác nhân đe dọa ransomware . .. 28"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Phụ lục D Mẫu thông báo cho nhân viên .. . 29"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Phụ lục E Đàm phán Ransomware.. . 31"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 2,
+          "bbox": [
+            0.115,
+            0.536,
+            0.365,
+            0.56
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Danh sách các Bảng"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "index",
+          "index": 3,
+          "bbox": [
+            0.114,
+            0.572,
+            0.886,
+            0.893
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Bảng 1: Kiểm soát và Xem xét Tài liệu... . 5"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Bảng 2: Kiểm soát Phiên bản... .. 5"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Bảng 3: Quy trình Cô lập ngay lập tức. 8"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Table 4: Tài nguyên CVE ... . 15"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Bảng 5: Tài nguyên Bổ sung. . 15"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Bảng 6: Quy trình Điều tra.. 1 6"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Bảng 7: Cân nhắc về liên lạc kênh riêng 1 9"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Table 8: Quy trình Ngăn chặn. . 20"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Bảng 9: Quy trình Loại bỏ. . 22"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Bảng 10: Quy trình Khôi phục. . 24"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Bảng 11: Các nguồn giải mã .. 28"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Bảng 12: Nguồn Quốc tế . . 28"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Bảng 14: Ưu và nhược điểm của các lựa chọn tương tác với tác nhân Ransomware 3 2"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Bảng 13: Các cân nhắc khi Thanh toán Tiền chuộc Ransomware 33"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "footer",
+          "index": 4,
+          "bbox": [
+            0.117,
+            0.952,
+            0.338,
+            0.969
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "© CyberCX-VNCERT/CC 2025"
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 5,
+          "bbox": [
+            0.822,
+            0.953,
+            0.836,
+            0.967
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 2,
+      "blocks": [
+        {
+          "type": "paragraph_title",
+          "index": 0,
+          "bbox": [
+            0.116,
+            0.087,
+            0.36,
+            0.109
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Danh sách các Hình"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "index",
+          "index": 1,
+          "bbox": [
+            0.115,
+            0.123,
+            0.884,
+            0.211
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Hình 1: Thông báo của ransomware Conti.. . 26"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Hình 2: Thông báo của ransomware Peyta . . 26"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Hình 3: Trang web thông tin Rò rỉ của Ransomware Conti 27"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Hình 4: Trang web Rò rỉ của Ransomware Conti.. 27"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "footer",
+          "index": 2,
+          "bbox": [
+            0.117,
+            0.953,
+            0.338,
+            0.968
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "© CyberCX-VNCERT/CC 2025"
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 3,
+          "bbox": [
+            0.822,
+            0.954,
+            0.835,
+            0.967
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 3,
+      "blocks": [
+        {
+          "type": "paragraph_title",
+          "index": 0,
+          "bbox": [
+            0.117,
+            0.094,
+            0.314,
+            0.116
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1 Giới thiệu"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "paragraph_title",
+          "index": 1,
+          "bbox": [
+            0.115,
+            0.134,
+            0.427,
+            0.154
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1.1 Mục đích và mục tiêu"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.113,
+            0.162,
+            0.871,
+            0.227
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Sổ tay Ứng phó Phần mềm tống tiền Ransomware (Ransomware Playbook, gọi tắt là Sổ tay Ứng phó Sự cố Ransomware) này hỗ trợ cho các tổ chức thành viên Mạng lưới ứng cứu sự cố an toàn thông tin mạng quốc gia (gọi tắt là Mạng lưới UCSC) xây dựng Kế hoạch Ứng phó đối với sự cố tấn công tống tiền."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.113,
+            0.233,
+            0.875,
+            0.299
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Tài liệu này khuyến nghị các hành động nên thực hiện khi phát hiện Ransomware. Danh sách các hành động này có thể không đầy đủ, và các giai đoạn có thể được thực hiện đồng thời. Các tổ chức có thể bổ sung thêm các hành động ngoài các hướng dẫn trong Sổ tay này cũng như có thể giảm bớt các hành động được nêu trong Sổ tay nếu không phù hợp với quá trình ứng phó sự cố thực tế."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.114,
+            0.304,
+            0.878,
+            0.353
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Sổ tay này không nêu chi tiết việc xem xét cho các sự cố loại khủng hoảng, cũng như chi tiết cho hoạt động truyền thông cần thiết. Đội ứng cứu sự cố nên tham khảo thêm Kế hoạch ứng phó sự cố an toàn thông tin."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.114,
+            0.359,
+            0.79,
+            0.376
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Sổ tay Ransomware này không bao gồm các hướng dẫn kỹ thuật cụ thể cho việc ứng phó."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.113,
+            0.382,
+            0.86,
+            0.416
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Trong trường hợp xảy ra sự cố an toàn thông tin mạng nghiêm trọng, khuyến nghị các đơn vị tham khảo quy định tại Quyết định 05/2017/QĐ-TTg và báo cho cơ quan điều phối quốc gia hỗ trợ."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 7,
+          "bbox": [
+            0.115,
+            0.43,
+            0.305,
+            0.451
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1.2 Đối tượng"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.115,
+            0.458,
+            0.38,
+            0.475
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Sổ tay Ransomware này dành cho:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.144,
+            0.482,
+            0.712,
+            0.499
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• Trung tâm Ứng cứu khẩn cấp không gian mạng Việt Nam (VNCERT/CC)."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.145,
+            0.5,
+            0.709,
+            0.515
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Thành viên Mạng lưới ứng cứu sự cố an toàn thông tin mạng quốc gia."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.144,
+            0.516,
+            0.713,
+            0.532
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• Các tổ chức, doanh nghiệp trong nước có nhu cầu tham khảo, áp dụng."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 12,
+          "bbox": [
+            0.115,
+            0.548,
+            0.576,
+            0.568
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1.3 Các tiêu chuẩn và khung tham chiếu"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.114,
+            0.576,
+            0.629,
+            0.593
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Sổ tay này đã xem xét và sử dụng các tiêu chuẩn và tham chiếu sau:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.144,
+            0.6,
+            0.858,
+            0.631
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Viện Tiêu chuẩn và Công nghệ Quốc gia Hoa Kỳ NIST: Computer Security Incident Handling Guide – Hướng dẫn xử lý sự cố bảo mật máy tính,"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 15,
+          "bbox": [
+            0.173,
+            0.632,
+            0.753,
+            0.648
+          ],
+          "content": [
+            {
+              "type": "hyperlink",
+              "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-61r2.pdf",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-61r2.pdf"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 16,
+          "bbox": [
+            0.145,
+            0.649,
+            0.868,
+            0.712
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Trung tâm An toàn mạng Úc: Cyber Incident response Plan Guidance and Template - Hướng dẫn và Mẫu Kế hoạch ứng phó sự cố mạng, "
+            },
+            {
+              "type": "hyperlink",
+              "url": "https://www.cyber.gov.au/resources-business-and-government/governance-and-user-education/incident-response/cyber-security-incident-response-planning-practitioner-guidance",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "https://www.cyber.gov.au/resources-business-and-government/governance-and-user-education/incident-response/cyber-security-incident-response-planning-practitioner-guidance"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 17,
+          "bbox": [
+            0.114,
+            0.713,
+            0.883,
+            0.745
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Ngoài ra, trong Sổ tay Ransomware này, có tham khảo thông tin kỹ thuật của các cơ quan an toàn thông tin mạng quốc gia và các công ty an toàn mạng hàng đầu trong ngành:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 18,
+          "bbox": [
+            0.144,
+            0.752,
+            0.651,
+            0.768
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• Trung tâm An toàn mạng Úc ACSC (https://www.cyber.gov.au)"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 19,
+          "bbox": [
+            0.144,
+            0.769,
+            0.783,
+            0.785
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• Trung tâm An toàn mạng Vương quốc Anh NCSC-UK (https://www.ncsc.gov.uk/)"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 20,
+          "bbox": [
+            0.145,
+            0.786,
+            0.825,
+            0.802
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Cơ quan An toàn mạng và An toàn Cơ sở hạ tầng Hoa Kỳ CISA (https://www.cisa.gov/)"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 21,
+          "bbox": [
+            0.145,
+            0.803,
+            0.525,
+            0.818
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• Viện Công nghệ SANS (https://www.sans.org)"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 22,
+          "bbox": [
+            0.145,
+            0.82,
+            0.533,
+            0.835
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• Công ty CyberCX - Úc (https://cybercx.com.au/"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 23,
+          "bbox": [
+            0.145,
+            0.835,
+            0.756,
+            0.852
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• Viện Tiêu chuẩn và Công nghệ Quốc gia Hoa Kỳ NIST (https://www.nist.gov/)"
+            }
+          ]
+        },
+        {
+          "type": "footer",
+          "index": 24,
+          "bbox": [
+            0.12,
+            0.935,
+            0.338,
+            0.95
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "© CyberCX-VNCERT/CC 2025"
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 25,
+          "bbox": [
+            0.822,
+            0.936,
+            0.836,
+            0.948
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "4"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 4,
+      "blocks": [
+        {
+          "type": "paragraph_title",
+          "index": 0,
+          "bbox": [
+            0.115,
+            0.086,
+            0.439,
+            0.107
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1.4 Ưu tiên ứng phó sự cố"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.114,
+            0.114,
+            0.851,
+            0.147
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Các tổ chức Thành viên Mạng lưới UCSC sẽ ưu tiên tiến hành ứng phó các sự cố an toàn thông tin mạng theo trình tự sau:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.144,
+            0.153,
+            0.885,
+            0.201
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1) "
+            },
+            {
+              "type": "text",
+              "content": "Bảo vệ tính mạng và an toàn con người",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": ": nếu một sự cố an toàn thông tin mạng có thể gây thương tích hoặc tử vong cho con người, ưu tiên hàng đầu trong việc ứng phó với sự cố đó là bảo vệ an toàn của con người."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.144,
+            0.202,
+            0.885,
+            0.25
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2) "
+            },
+            {
+              "type": "text",
+              "content": "Duy trì/khôi phục hoạt động của các hệ thống trọng yếu quốc gia",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": ": nếu một sự cố an toàn thông tin mạng đang ảnh hưởng đến một hệ thống trọng yếu cung cấp dịch vụ cho công dân Việt Nam, thì việc duy trì hoặc khôi phục hoạt động của hệ thống đó là ưu tiên."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.144,
+            0.249,
+            0.885,
+            0.297
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3) "
+            },
+            {
+              "type": "text",
+              "content": "Thu thập bằng chứng kỹ thuật số",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": ": nếu không xung đột với hai ưu tiên trên, việc thu thập bằng chứng thích hợp để hỗ trợ điều tra kỹ lưỡng về sự cố an toàn thông tin mạng và có thể đưa ra bằng chứng tại toà án là một ưu tiên."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.144,
+            0.298,
+            0.885,
+            0.33
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "4) "
+            },
+            {
+              "type": "text",
+              "content": "Phục hồi kịp thời sau sự cố",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": ": nếu không xung đột với ba ưu tiên trên, ưu tiên sẽ là đảm bảo phục hồi nhanh chóng sau sự cố an toàn thông tin mạng và đưa hoạt động trở lại bình thường."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 6,
+          "bbox": [
+            0.115,
+            0.345,
+            0.455,
+            0.366
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1.5 Thẩm quyền và Xem xét"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.114,
+            0.374,
+            0.883,
+            0.406
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "[Giám đốc/Người được uỷ quyền của Tổ chức] có thẩm quyền phê duyệt tài liệu này để áp dụng trong toàn tổ chức."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.113,
+            0.412,
+            0.877,
+            0.462
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Hàng năm, tài liệu này phải được [Giám đốc/Người được uỷ quyền của Tổ chức] xem xét để đảm bảo tài liệu luôn được cập nhật. Sử dụng Bảng 1 và Bảng 2 để ghi lại tất cả các cập nhật và phê duyệt đối với Sổ tay này."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 9,
+          "bbox": [
+            0.117,
+            0.466,
+            0.881,
+            0.665
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 9,
+              "bbox": [
+                0.117,
+                0.466,
+                0.881,
+                0.665
+              ],
+              "content": "<table><tbody><tr><td colspan=\"2\">Kiểm soát Tài liệu</td></tr><tr><td>Tác giả</td><td>CyberCX - VNCERT/CC</td></tr><tr><td>Chủ sở hữu</td><td>Tổ chức …</td></tr><tr><td>Ngày tạo</td><td></td></tr><tr><td>Tên người/đơn vị xem xét lần cuối</td><td></td></tr><tr><td>Ngày xem xét lần cuối</td><td></td></tr><tr><td>Tên người/đơn vị phê duyệt lần cuối và ngày</td><td></td></tr><tr><td>Ngày xem xét tiếp theo</td><td></td></tr></tbody></table>"
+            },
+            {
+              "type": "table_caption",
+              "index": 10,
+              "bbox": [
+                0.357,
+                0.674,
+                0.643,
+                0.69
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Bảng 1: Kiểm soát và Xem xét Tài liệu"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 11,
+          "bbox": [
+            0.117,
+            0.715,
+            0.881,
+            0.796
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 11,
+              "bbox": [
+                0.117,
+                0.715,
+                0.881,
+                0.796
+              ],
+              "content": "<table><tbody><tr><td>Phiên bản</td><td>Ngày phê duyệt</td><td>Được phê duyệt bởi</td><td>Mô tả thay đổi</td></tr><tr><td>1.0</td><td>…/…/2024</td><td>Cục An toàn thông tin</td><td>Bản hướng dẫn gửi thành viên Mạng lưới UCSC</td></tr><tr><td>1.1</td><td>…/….2024</td><td></td><td>bản sửa đổi cho phù hợp với …</td></tr></tbody></table>"
+            },
+            {
+              "type": "table_caption",
+              "index": 12,
+              "bbox": [
+                0.389,
+                0.805,
+                0.61,
+                0.821
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Bảng 2: Kiểm soát Phiên bản"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 13,
+          "bbox": [
+            0.118,
+            0.935,
+            0.135,
+            0.948
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "©"
+            }
+          ]
+        },
+        {
+          "type": "footer",
+          "index": 14,
+          "bbox": [
+            0.137,
+            0.935,
+            0.338,
+            0.95
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "CyberCX-VNCERT/CC 2025"
+            }
+          ]
+        },
+        {
+          "type": "footer",
+          "index": 15,
+          "bbox": [
+            0.821,
+            0.874,
+            1.0,
+            0.977
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 5,
+      "blocks": [
+        {
+          "type": "paragraph_title",
+          "index": 0,
+          "bbox": [
+            0.116,
+            0.087,
+            0.314,
+            0.109
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2 Giới thiệu"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.113,
+            0.124,
+            0.885,
+            0.191
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Ransomware là một loại phần mềm độc hại khóa và mã hóa các tệp của nạn nhân để họ không thể truy cập được nữa. 'Tiền chuộc' là khoản tiền để đổi lấy việc khôi phục quyền truy cập vào các tệp, hệ thống và/hoặc mạng, thường ở dạng tiền điện tử. Tội phạm ransomware có thể yêu cầu tiền chuộc để ngăn chặn những dữ liệu và tài sản trí tuệ bị rò rỉ hoặc bán trực tuyến."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.112,
+            0.195,
+            0.886,
+            0.31
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Cũng như các phần mềm độc hại khác, ransomware có thể được kích hoạt sau khi nạn nhân truy cập các trang web không an toàn hoặc đáng ngờ, mở email hoặc tệp từ các nguồn không xác định hoặc nhấp vào các liên kết độc hại trong email hoặc trên mạng xã hội. Khi ransomware thành công, các dấu hiệu phổ biến thường là bật lên các thông báo yêu cầu thanh toán để mở khóa tệp, không thể truy cập thiết bị hoặc đăng nhập, yêu cầu mật khẩu hoặc mã để mở hoặc truy cập tệp, thông báo các tệp đã di chuyển khỏi thư mục hoặc vị trí thông thường của chúng, và/hoặc các tệp có phần mở rộng hoặc tên tệp bất thường."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 3,
+          "bbox": [
+            0.115,
+            0.346,
+            0.441,
+            0.371
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3 Cách sử dụng Sổ tay"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.114,
+            0.384,
+            0.873,
+            0.403
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Sổ tay này trình bày chi tiết cách đội ứng cứu sự cố sẽ phản ứng hiệu quả với các sự cố ransomware."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 5,
+          "bbox": [
+            0.117,
+            0.41,
+            0.881,
+            0.894
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 5,
+              "bbox": [
+                0.117,
+                0.41,
+                0.881,
+                0.894
+              ],
+              "content": "<table><tbody><tr><td>Mục của tài liệu</td><td>Mô tả</td></tr><tr><td colspan=\"2\">Giới thiệu và Tổng quan</td></tr><tr><td>Mục 1-2</td><td>Trước khi đi vào quy trình ứng phó sự cố ransomware, Sổ tay cung cấp phần giới thiệu về mục đích, đối tượng, các tiêu chuẩn và khuôn khổ liên quan, các ưu tiên và bối cảnh. Hướng dẫn sử dụng: Đọc các mục theo thứ tự từ 1 đến 2 để hiểu rõ ngữ cảnh của Sổ tay Ứng phó Ransomware.</td></tr><tr><td colspan=\"2\">Điều tra</td></tr><tr><td>Mục 4</td><td>Giai đoạn điều tra cung cấp cho đội ứng cứu sự cố các nhiệm vụ cần thực hiện khi ứng phó với các cuộc tấn công ransomware. Hướng dẫn sử dụng: Đọc và làm theo các bước từ B0.01 đến B1.15 (đồng thời tham khảo các Phụ lục và Hình ảnh liên quan). Các bước 'Quyết định' được sử dụng để tạo một khoảng dừng trong quy trình để đưa ra quyết định trước khi quy trình có thể tiếp tục.</td></tr><tr><td colspan=\"2\">Ngăn chặn</td></tr><tr><td>Mục 5</td><td>Giai đoạn ngăn chặn nhằm mục đích hạn chế mức độ ảnh hưởng của sự cố và sử dụng thông tin thu thập được từ giai đoạn điều tra để bảo vệ khỏi bị tấn công và hạn chế sự di chuyển ngang (lateral movement) của ransomware. Hướng dẫn sử dụng: Đọc và làm theo các bước từ B2.01 đến B2.06 (đồng thời tham khảo các Phụ lục liên quan). Các bước 'Quyết định' được sử dụng để tạo một khoảng dừng trong quy trình để đưa ra quyết định trước khi thực hiện tiếp quy trình.</td></tr></tbody></table>"
+            }
+          ]
+        },
+        {
+          "type": "footer",
+          "index": 6,
+          "bbox": [
+            0.117,
+            0.934,
+            0.338,
+            0.95
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "© CyberCX-VNCERT/CC 2025"
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 7,
+          "bbox": [
+            0.822,
+            0.935,
+            0.836,
+            0.949
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "6"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 6,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.118,
+            0.935,
+            0.135,
+            0.949
+          ],
+          "content": []
+        },
+        {
+          "type": "table",
+          "index": 1,
+          "bbox": [
+            0.117,
+            0.081,
+            0.881,
+            0.336
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 1,
+              "bbox": [
+                0.117,
+                0.081,
+                0.881,
+                0.336
+              ],
+              "content": "<table><tbody><tr><td colspan=\"2\">Loại bỏ</td></tr><tr><td>Mục 6</td><td>Giai đoạn loại bỏ nhằm đảm bảo rằng sự cố đã được khắc phục. Hướng dẫn sử dụng: Đọc và làm theo các bước từ B3.01 đến B3.03 (đồng thời tham khảo các Phụ lục liên quan). Các bước 'Quyết định' được sử dụng để tạo một khoảng dừng trong quy trình để đưa ra quyết định trước khi thực hiện tiếp quy trình.</td></tr><tr><td colspan=\"2\">Phục hồi</td></tr><tr><td>Mục 7</td><td>Giai đoạn phục hồi nhằm mục đích xác định nguyên nhân của sự cố, từ đó đưa ra các cải tiến trong tương lai hoặc triển khai các công nghệ kỹ thuật, cũng như xác nhận các bước khắc phục đã thực hiện trước đó và khôi phục bất kỳ chức năng nào bị hạn chế. Hướng dẫn sử dụng: Đọc và làm theo các bước từ B4.01 đến B4.03 (đồng thời tham khảo các Phụ lục liên quan).</td></tr></tbody></table>"
+            }
+          ],
+          "continues_prev": true
+        },
+        {
+          "type": "paragraph_title",
+          "index": 2,
+          "bbox": [
+            0.115,
+            0.354,
+            0.292,
+            0.376
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "4 Điều tra"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.114,
+            0.392,
+            0.863,
+            0.442
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Điều tra ransomware gồm nghiên cứu và phân tích về kẻ tấn công đang nghi ngờ hoặc đã biết, và/hoặc biến thể ransomware. Nghiên cứu này có thể hỗ trợ Đội ứng cứu sự cố trong việc xác định phản ứng phù hợp nhất đối với cuộc tấn công ransomware cụ thể."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.114,
+            0.446,
+            0.882,
+            0.497
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Trước khi thực hiện các bước điều tra từ B0.01 đến B1.14, đội ứng cứu sự cố sẽ làm việc với đơn vị bị ảnh hưởng để thực hiện các biện pháp ngăn chặn ngay lập tức nhằm hạn chế tác động của sự cố đang diễn ra."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 5,
+          "bbox": [
+            0.117,
+            0.523,
+            0.901,
+            0.89
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 5,
+              "bbox": [
+                0.117,
+                0.523,
+                0.901,
+                0.89
+              ],
+              "content": "<table><tbody><tr><td colspan=\"2\">Hành động</td><td>Mô tả</td></tr><tr><td colspan=\"2\">Cô lập ransomware ngay lập tức</td><td>Đội ứng cứu sự cố sẽ ngay lập tức cô lập ransomware.</td></tr><tr><td>#</td><td>Nhiệm vụ</td><td>Người chịu trách nhiệm:</td></tr><tr><td>B1.01</td><td>Ngay lập tức cô lập ransomware</td><td>[Nhập vị trí công việc liên quan cụ thể…]</td></tr><tr><td colspan=\"3\">Mô tả hành động</td></tr><tr><td colspan=\"3\">Sau khi xác định máy chủ/mạng bị ảnh hưởng, đội ứng cứu sự cố sẽ thực hiện ngay lập tức các biện pháp để cô lập ransomware. Cân nhắc các bước cô lập dưới đây, tùy theo hoàn cảnh sự cố ransomware cụ thể: 1. Khoá các kết nối của hệ thống, sử dụng các kỹ thuật như ngăn chặn qua EDR, triển khai tường lửa cục bộ, tắt giao diện mạng hoặc vô hiệu hóa cổng chuyển mạch của bộ định tuyến. 2. Sau khi chặn kết nối, các hệ thống bị ảnh hưởng phải được cách ly để ngăn chặn sự di chuyển ngang của ransomware. Phương pháp tốt nhất cho việc này sẽ được xác định bởi các hệ thống được đề cập và công cụ có sẵn. Trong một số trường hợp, điều này có thể yêu cầu ngắt kết nối vật lý các hệ thống hoặc máy chủ khỏi mạng, vô hiệu hóa giao diện mạng hoặc cấu hình lại các thiết bị mạng. 3. Nếu không thể tạm ngừng mạng bị ảnh hưởng, đội ứng cứu sự cố sẽ:</td></tr></tbody></table>"
+            }
+          ]
+        },
+        {
+          "type": "footer",
+          "index": 6,
+          "bbox": [
+            0.127,
+            0.934,
+            0.337,
+            0.95
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "© CyberCX-VNCERT/CC 2025"
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 7,
+          "bbox": [
+            0.822,
+            0.935,
+            0.836,
+            0.949
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "7"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 7,
+      "blocks": [
+        {
+          "type": "table",
+          "index": 0,
+          "bbox": [
+            0.116,
+            0.081,
+            0.902,
+            0.378
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 0,
+              "bbox": [
+                0.116,
+                0.081,
+                0.902,
+                0.378
+              ],
+              "content": "<table><tr><td>Ngt kt mi kt ni vi các Thit b Lưu tr Mng như máy ch, máy tính, đin thoi và máy tính bng.</td></tr><tr><td>Nu có th, rút cáp ethernet ca các thit b b nhim. Ngt kt ni Wi-Fi (nu có) ca các thit b b nh hưng.</td></tr><tr><td>Nu thit b b nh hưng không th g khi mng, tt nguồn ca thit b (sau khi đã</td></tr><tr><td>trích xut toàn b b nh đ điu tra).</td></tr><tr><td>Cn lưu ý rng các bưc trên s b nh hưng nhiu vào các hoàn cnh c th ca s c ransomware và đi ng cu s c. Quy trình cô lp s đưc điu chinh cho tng trưng hp c th.</td></tr><tr><td>Vic trích xut d liu ca ransomware thưng bao gồm trích xut thông tin đăng nhp hàng lot. Nu nghi ng mt s c như vy, bt buc phi bo v mng và các nguồn thông tin khác khi kh</td></tr><tr><td>năng truy cp trái phép da trên thông tin xác thc. Nu phù hp, Đi ng cu s c cn vô hiu:</td></tr><tr><td>Mng riêng o VPN.</td></tr><tr><td>Máy ch truy cp tù xa</td></tr><tr><td>Tài nguyên đăng nhp mt lân SSO</td></tr><tr><td>Sau khi hoàn thành, hãy chuyn sang giai đon Điu tra.</td></tr></table>"
+            },
+            {
+              "type": "table_caption",
+              "index": 1,
+              "bbox": [
+                0.356,
+                0.385,
+                0.643,
+                0.401
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Bảng 3: Quy trình Cô lập ngay lập tức"
+                }
+              ]
+            }
+          ],
+          "continues_prev": true
+        },
+        {
+          "type": "table",
+          "index": 3,
+          "bbox": [
+            0.117,
+            0.452,
+            0.901,
+            0.911
+          ],
+          "content": [
+            {
+              "type": "table_caption",
+              "index": 2,
+              "bbox": [
+                0.115,
+                0.43,
+                0.54,
+                0.447
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Xem chi tiết các tiến trình điều tra trong bảng bên dưới."
+                }
+              ]
+            },
+            {
+              "type": "table_body",
+              "index": 3,
+              "bbox": [
+                0.117,
+                0.452,
+                0.901,
+                0.911
+              ],
+              "content": "<table><tbody><tr><td colspan=\"2\">Hành động</td><td>Mô tả</td></tr><tr><td colspan=\"2\">Điều tra sự cố</td><td>Đội ứng cứu sự cố điều tra sự cố ransomware.</td></tr><tr><td>#</td><td>Nhiệm vụ</td><td>Người chịu trách nhiệm:</td></tr><tr><td>B1.02</td><td>Loại bỏ các thông báo ransomware</td><td>[Nhập vị trí công việc liên quan cụ thể…]</td></tr><tr><td colspan=\"3\">Mô tả hành động</td></tr><tr><td colspan=\"3\">Ransomware là một dạng phần mềm độc hại có thể lây lan qua các trang web độc hại, tệp đính kèm hoặc liên kết trong email, bài đăng trên mạng xã hội và các ứng dụng hoặc tệp có thể tải xuống. Một khi đã thực thi thành công, ransomware có thể lây lan qua các máy tính, máy chủ, mã hóa các thiết bị và có thể đánh cắp dữ liệu. Tuy nhiên, một số tội phạm dùng nỗi lo sợ về ransomware trong chiêu lừa nhằm đòi tiền chuộc. Một số khác kém tinh vi hơn có thể gửi hàng loạt email lừa đảo cho các cá nhân và tuyên bố đã lây nhiễm máy tính, máy chủ trong khi họ chưa làm. Khi nhận được báo cáo sự cố, đội ứng cứu sự cố nên yêu cầu thông tin sau từ người hoặc bên báo cáo: • Nạn nhân biết hoặc nhận được thông báo về một khả năng sự cố ransomware khi nào? • Nếu đã nhận được tin nhắn, có kèm theo bất kỳ mối đe dọa, yêu cầu và bằng chứng nào về sự xâm nhập không? o Những mối đe dọa chứa các tuyên bố đó có dễ bác bỏ không? o Tin nhắn có không đề cập đến tên cá nhân hoặc bất kỳ tham chiếu nào đến tổ chức hay không? • Đã có bất kỳ thiết bị nào bị mã hóa chưa? Đội ứng cứu sự cố sẽ xem xét các cân nhắc trên và quyết định xem sự cố có phải là lừa đảo hay không. Nếu sự cố là một trò lừa đảo chứ không phải ransomwares, sẽ hướng dẫn nạn nhân/tổ chức</td></tr></tbody></table>"
+            }
+          ]
+        },
+        {
+          "type": "footer",
+          "index": 4,
+          "bbox": [
+            0.117,
+            0.935,
+            0.338,
+            0.95
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "© CyberCX-VNCERT/CC 2025"
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 5,
+          "bbox": [
+            0.822,
+            0.936,
+            0.836,
+            0.949
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "8"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 8,
+      "blocks": [
+        {
+          "type": "table",
+          "index": 0,
+          "bbox": [
+            0.117,
+            0.083,
+            0.901,
+            0.894
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 0,
+              "bbox": [
+                0.117,
+                0.083,
+                0.901,
+                0.894
+              ],
+              "content": "<table><tbody><tr><td colspan=\"3\">xóa và chặn email. Nếu đã trả tiền cho các kẻ lừa đảo, thì cá nhân/tổ chức cần gửi báo cáo đến các cơ quan thực thi pháp luật. Sau khi hoàn thành, hãy tiếp tục đến Bước B1.03.</td></tr><tr><td>#</td><td>Nhiệm vụ</td><td>Người chịu trách nhiệm:</td></tr><tr><td>B1.03</td><td>Xác định phạm vi ảnh hưởng</td><td>[Nhập vị trí công việc liên quan cụ thể…]</td></tr><tr><td colspan=\"3\">Mô tả hành động</td></tr><tr><td colspan=\"3\">Đội ứng cứu sự cố sẽ xác định phạm vi ảnh hưởng gần đúng trên các hệ thống/dịch vụ của tổ chức và các tác động tiềm ẩn có thể xảy ra. Đội ứng cứu sự cố sẽ xem xét các câu hỏi dưới đây: 1. Các dịch vụ và/hoặc hệ thống của tổ chức đã bị ảnh hưởng đến mức độ nào? • Những hệ thống nào được biết là bị ảnh hưởng? • Bản chất của các hệ thống bị ảnh hưởng là gì? (Hệ điều hành, hệ thống tệp, kết nối mạng, loại cơ sở hạ tầng) • (Nếu có thể áp dụng) Phiên bản của hạt nhân (kernel), thông tin gói dịch vụ, cơ sở dữ liệu bị ảnh hưởng, ổ đĩa chia sẻ, SAN và trạng thái sao lưu cho các hệ thống bị ảnh hưởng là gì? • Các vectơ nào có thể đã phát tán ransomware từ các hệ thống này sang các hệ thống khác? • Những hệ thống nào có thể bị ảnh hưởng nhưng cần phải điều tra thêm? • Đã không thể truy cập được trong bao lâu? • Điều này có tác động gì đến hoạt động của tổ chức? • Nếu tổ chức thuộc cơ quan trọng yếu, liệu cuộc tấn công có cản trở khả năng thực hiện các dịch vụ quan trọng của tổ chức không? 2. Những thành phần phụ thuộc nào có thể dẫn đến lỗi liên hoàn? • Những lỗi liên hoàn đó có ảnh hưởng đến các tổ chức và bên liên quan khác không? 3. Tình trạng sao lưu của tổ chức đối với các hệ thống và dịch vụ bị ảnh hưởng là gì? • (Nếu có thể) Thời gian khôi phục ước tính là bao lâu? • (Nếu có thể) Các bản sao lưu có đầy đủ không hay có dữ liệu nào bị thiếu? Sẽ tác động gì đến hoạt động của tổ chức? • Có lịch tắt sao lưu cho đến khi xác thực tính toàn vẹn của tài liệu không? • Có ngắt kết nối mạng giữa các hệ thống có khả năng bị ảnh hưởng và hệ thống sao lưu không? • Có tạo bản sao trên máy của hệ thống sao lưu không? • Có tắt nguồn hệ thống sao lưu trên máy không? • Nếu không có bản sao lưu nào có thể dùng được: o Tổ chức có bất kỳ tùy chọn dự phòng nào khác không? o Điều này ảnh hưởng như thế nào đến thời gian khôi phục cho các dịch vụ bị ảnh hưởng? 4. Có cần xem xét những tác động rộng hơn bên ngoài hệ thống CNTT không? Đội ứng cứu sự cố sẽ xem xét và cân nhắc các câu hỏi trên, làm chi tiết các câu trả lời có sẵn cho mỗi câu hỏi và thực hiện phân tích thêm để khám phá các khu vực chưa rõ. Trong trường hợp bước điều tra này tiết lộ các tổ chức và bên liên quan khác có thể bị ảnh hưởng, Đội ứng cứu sự cố cần thông báo cho các tổ chức và hoặc bên liên quan đó. Sau khi hoàn thành, hãy tiếp tục đến Bước B1.04.</td></tr></tbody></table>"
+            }
+          ],
+          "continues_prev": true
+        },
+        {
+          "type": "footer",
+          "index": 1,
+          "bbox": [
+            0.117,
+            0.934,
+            0.339,
+            0.95
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "© CyberCX-VNCERT/CC 2025"
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 2,
+          "bbox": [
+            0.822,
+            0.935,
+            0.836,
+            0.949
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "9"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 9,
+      "blocks": [
+        {
+          "type": "table",
+          "index": 0,
+          "bbox": [
+            0.115,
+            0.082,
+            0.901,
+            0.911
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 0,
+              "bbox": [
+                0.115,
+                0.082,
+                0.901,
+                0.911
+              ],
+              "content": "<table><tbody><tr><td>#</td><td>Nhiệm vụ</td><td>Người chịu trách nhiệm:</td></tr><tr><td>B1.04</td><td>Rà soát các tài sản các cơ quan trọng yếu</td><td>[Nhập vị trí công việc liên quan cụ thể…]</td></tr><tr><td colspan=\"3\">Mô tả hành động</td></tr><tr><td colspan=\"3\">Đội ứng cứu sự cố sẽ rà soát các tài sản của các cơ quan trọng yếu bị ảnh hưởng, dựa trên phân loại cơ sở hạ tầng trọng yếu đã được quy định trong quyết định 632/QĐ-TTg Ban hành Danh mục lĩnh vực quan trọng cần ưu tiên bảo đảm an toàn thông tin mạng và hệ thống thông tin quan trọng quốc gia khi áp dụng cho danh sách hệ thống thông tin của họ. Nếu có bất kỳ tài sản quan trọng nào của quốc gia bị ảnh hưởng, cần liên hệ chủ sở hữu tài sản có liên quan ngay lập tức. Sau khi hoàn thành, hãy tiếp tục đến bước B1.05.</td></tr><tr><td>#</td><td>Nhiệm vụ</td><td>Người chịu trách nhiệm:</td></tr><tr><td>B1.05</td><td>Xác định và ngăn chặn kiểu xâm nhập</td><td>[Nhập vị trí công việc liên quan cụ thể…]</td></tr><tr><td colspan=\"3\">Mô tả hành động</td></tr><tr><td colspan=\"3\">Đội ứng cứu sự cố sẽ điều tra sự cần thiết phải thực hiện các biện pháp ngăn chặn ngay lập tức trong trường hợp xâm phạm của ransomware có khả năng lây lan sang các nơi khác. Đội ứng cứu sự cố sẽ phải xác định nguyên nhân gốc rễ của sự cố để giúp thông báo các việc cần làm nhằm ngăn chặn kiểu xâm phạm. Các kiểu phổ biến là: • Lừa đảo qua email phishing • Lừa đảo qua giọng nói • Dẫn dụ tải về • Các lỗ hổng như: Thực thi mã từ xa, SSRF, Injection (chèn), Dịch vụ từ xa, dùng mật khẩu mặc định hoặc yếu, khai thác CVE. • Mất thiết bị • Lỗi của con người Nếu xác định có khả năng là một cuộc tấn công khai thác CVE, đội nên chuyển sang ngăn chặn do tính chất có thể phức tạp của các cuộc tấn công khai thác CVE và việc cần thiết phải ngăn chặn kiểu xâm phạm đó ngay. B1.12. sẽ phác thảo các bước để điều tra sâu về khai thác CVE. Đội ứng cứu sự cố sẽ làm việc với nạn nhân để tìm hiểu xem liệu có nguy cơ xâm phạm thêm đối với các nạn nhân khác hay không do phần mềm độc hại nằm trong email, trang web, ứng dụng, tệp và/hoặc tin nhắn mạng xã hội độc hại mà người khác có thể tương tác. Nếu có thể, đội ứng cứu sự cố sẽ xác định vị trí của email, trang web, ứng dụng, tệp và/hoặc tin nhắn mạng xã hội độc hại mà người dùng khác có thể tương tác. Sau đó, nếu thích hợp hoặc tuỳ trường hợp cụ thể mà đội sẽ thực hiện các hoạt động để từ chối truy cập, ngăn chặn sự xâm nhập thêm. Ví dụ: đội ứng cứu sự cố có thể: • Xóa hoặc chặn truy cập vào email độc hại. • Chặn truy cập vào liên kết URL độc hại. • Từ chối ứng dụng hoặc tệp sử dụng whitelist (danh sách trắng). • Chặn hoặc xóa tin nhắn mạng xã hội. Ngoài ra, hoặc kết hợp với các hành động trên, nên truyền đạt cảnh báo cho toàn tổ chức bị ảnh hưởng. Sau khi hoàn thành, hãy tiếp tục đến bước B1.06.</td></tr></tbody></table>"
+            }
+          ],
+          "continues_prev": true
+        },
+        {
+          "type": "footer",
+          "index": 1,
+          "bbox": [
+            0.117,
+            0.934,
+            0.338,
+            0.95
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "© CyberCX-VNCERT/CC 2025"
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 2,
+          "bbox": [
+            0.813,
+            0.935,
+            0.836,
+            0.949
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "10"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 10,
+      "blocks": [
+        {
+          "type": "table",
+          "index": 0,
+          "bbox": [
+            0.116,
+            0.082,
+            0.901,
+            0.896
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 0,
+              "bbox": [
+                0.116,
+                0.082,
+                0.901,
+                0.896
+              ],
+              "content": "<table><tbody><tr><td>#</td><td>Nhiệm vụ</td><td>Người chịu trách nhiệm:</td></tr><tr><td>B1.06</td><td>Điều tra mức độ xâm phạm</td><td>[Nhập vị trí công việc liên quan cụ thể…]</td></tr><tr><td colspan=\"3\">Mô tả hành động</td></tr><tr><td colspan=\"3\">Đội ứng cứu sự cố sẽ điều tra mức độ xâm phạm của ransomware. Tham khảo Phụ lục A hướng dẫn về cách điều tra mức độ xâm phạm. Sau khi hoàn thành, tiếp tục như bên dưới.</td></tr><tr><td colspan=\"2\">Quyết định: Cuộc tấn công ransomware có bao gồm thông báo hoặc tin nhắn đòi tiền chuộc không?</td><td>• Nếu có - Tiếp tục đến bước B1.07 • Nếu không - Tiếp tục đến bước B1.08.</td></tr><tr><td>#</td><td>Nhiệm vụ</td><td>Người chịu trách nhiệm:</td></tr><tr><td>B1.07</td><td>Điều tra và xác định tác nhân đe doạ</td><td>[Nhập vị trí công việc liên quan cụ thể…]</td></tr><tr><td colspan=\"3\">Mô tả hành động</td></tr><tr><td colspan=\"3\">Các kẻ tấn công thường để lại các thông báo hoặc tin nhắn đòi tiền chuộc sau khi lây nhiễm thành công vào hệ thống của tổ chức và yêu cầu thanh toán. Các thông báo, đôi khi được hiển thị trên màn hình của các thiết bị đã bị mã hóa hoặc được lưu vào màn hình nền (thường có tiêu đề là \"readme.txt\"), cung cấp các thông tin sau: • Thông tin về cuộc tấn công • Các yêu cầu • Thời gian phải tuân thủ • Chi tiết liên hệ • (Nếu có) Liên kết TOR có liên quan đến trang web rò rỉ ransomware • Loại biến thể ransomware Những tin nhắn đó cần phải được phân tích và lưu lại vì các chi tiết trong đó sẽ cung cấp thông tin cho các bước điều tra tiếp theo. Tham khảo Phụ lục B để xem các ví dụ về thông báo đòi tiền chuộc. Nhóm có thể xác định kẻ tấn công dựa trên cuộc tấn công. Việc xác định kẻ tấn công sẽ giúp hiểu các TTP mà họ thường dùng. Các thông tin thường dùng để xác định kẻ tấn công là: • Thông báo đòi tiền chuộc • Payload phần mềm độc hại • Phần mở rộng tệp bị mã hóa • Email / Cổng thông tin web • Địa chỉ Bitcoin Tùy thuộc vào mức độ tinh vi của kẻ tấn công, biến thể ransomware đã dùng có thể lỗi thời, có sẵn các bước dễ dàng giải mã. Đội ứng cứu sự cố sẽ thực hiện nghiên cứu về nhóm tấn công ransomware, sử dụng thông tin thu thập được trong các bước trên để khám phá thêm các yếu tố dưới đây: • Danh tiếng và lịch sử của tác nhân đe dọa ransomware là gì?</td></tr></tbody></table>"
+            }
+          ],
+          "continues_prev": true
+        },
+        {
+          "type": "footer",
+          "index": 1,
+          "bbox": [
+            0.117,
+            0.934,
+            0.339,
+            0.95
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "© CyberCX-VNCERT/CC 2025"
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 2,
+          "bbox": [
+            0.813,
+            0.936,
+            0.835,
+            0.949
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "11"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 11,
+      "blocks": [
+        {
+          "type": "table",
+          "index": 0,
+          "bbox": [
+            0.117,
+            0.083,
+            0.902,
+            0.888
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 0,
+              "bbox": [
+                0.117,
+                0.083,
+                0.902,
+                0.888
+              ],
+              "content": "<table><tr><td colspan=3>Ho có danh ting v viêc tôn trong các khon thanh toán không?H có đưc bit đn vi vic bán d liu công khai trên darkweb không?H có đang b điu tra t bt k CERT quc t nào mà có th h tr không?Nhóm có tinh vi không?Nhóm có liên kt vi mt quc gia nào không?H có mt trang web công b các rò r có th truy cp công khai không?Nhóm có s dng mt loi bin th ransomware c th không?Bin th này có ni ting vi vic đánh cp d liu hàng lot không?Tham kho Ph lc C đ bit các tài nguyên có th đưc tn dng đ nghiên cu các bin thransomware và tác nhân đe da.Sau khi hoàn thành, hãy tip tc đn bưc B1.08.</td></tr><tr><td>#</td><td>Nhim v</td><td>Ngưi chu trách nhim:</td></tr><tr><td>B1.08</td><td>Tham gia vi cácCERT quc t</td><td>[Nhp v trí công vic liên quan c th ..]</td></tr><tr><td colspan=3>Mô t hành đng</td></tr><tr><td colspan=3>Ransomware là mt thách thc đáng k đi vi các chính ph và t chc trên toàn cu. Do đó, các cơquan an toàn thông tin mng quc t (đôi khi đưc goi là CERT) s hp tác vi nhau đ gim tác đngca ransomware và h tr ln nhau trong vic ng phó vi các s c, thông qua:Gim thiu các bin th ransomwareSách trng v các nhóm ransomwareHồ tr k thutNu bưc B1.07 không tit l bt k tư vn công khai nào liên quan đn các nhóm và/hoc bin thransomware c th, Đi ng cu s c nên cân nhc liên h vi các CERT quc t.Đi ng cu s c s xem xét Hình 8, trong đó có nêu các CERT quc gia ni bt nht có th đưc liênh đ yêu cu h tr và/hoc cung cp thông tin v bin th ransomware c th có liên quan đn sc Ransomware.Sau khi hoàn thành, hãy tip tc bưc B1.09.</td></tr><tr><td>#</td><td>Nhim v</td><td>Ngưi chu trách nhim:</td></tr><tr><td>B1.09</td><td>Đánh giá tác đngca các h thngvà/hoc mng bikhóa</td><td>[Nhp v trí công vic liên quan c th ...]</td></tr><tr><td colspan=3>Mô t hành đng</td></tr><tr><td colspan=3>Đi ng phó s c s điu tra m rng tác đng ca các h thng và/hoc mng b khóa.Đi ng phó s c s tn dng bt k công c k thut nào có sãn có th h tr xác đnh các h thngđưc thuê ngoài.</td></tr></table>"
+            }
+          ],
+          "continues_prev": true
+        },
+        {
+          "type": "footer",
+          "index": 1,
+          "bbox": [
+            0.123,
+            0.935,
+            0.338,
+            0.95
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "© CyberCX-VNCERT/CC 2025"
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 2,
+          "bbox": [
+            0.813,
+            0.935,
+            0.836,
+            0.949
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "12"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 12,
+      "blocks": [
+        {
+          "type": "table",
+          "index": 0,
+          "bbox": [
+            0.115,
+            0.083,
+            0.901,
+            0.895
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 0,
+              "bbox": [
+                0.115,
+                0.083,
+                0.901,
+                0.895
+              ],
+              "content": "<table><tbody><tr><td colspan=\"3\">Sau khi hoàn thành, hãy tiếp tục bước B1.10.</td></tr><tr><td>#</td><td>Nhiệm vụ</td><td>Người chịu trách nhiệm:</td></tr><tr><td>B1.10</td><td>Đánh giá tác động của sự cố</td><td>[Nhập vị trí công việc liên quan cụ thể…]</td></tr><tr><td colspan=\"3\">Mô tả hành động</td></tr><tr><td colspan=\"3\">Đội ứng cứu sự cố sẽ đánh giá tác động của các hệ thống và/hoặc dữ liệu đã bị mã hóa và xem xét những thông tin có khả năng bị trích xuất. Đội ứng cứu sự cố sẽ đánh giá tác động này dựa trên tác động đã biết của các mối đe dọa phổ biến và cụ thể của công ty. Các tác động có thể bao gồm: • Đánh cắp thông tin đăng nhập • Phát tán phần mềm độc hại • Hoạt động tội phạm • Tống tiền/Ransomware • Tổn thất tài chính • Mất hợp đồng • Hợp đồng không được gia hạn • Giảm giá thầu cho khách hàng của mình • Tiền phạt • Quy định Thiết lập danh sách các điểm cuối bị ảnh hưởng, các tài khoản/máy chủ bị xâm nhập và xác định mức độ ưu tiên mà các tài sản bị ảnh hưởng cần phải được khôi phục. Trên các thiết bị bị ảnh hưởng, (nếu có thể) chạy bất kỳ phần mềm chống vi-rút/chống mã độc nào có sẵn để hỗ trợ xác định tác động trên toàn mạng. Nếu việc nhiễm mã độc được xác nhận, hãy sử dụng Sổ tay Mã độc để ứng phó. Đội ứng cứu sự cố sẽ điều tra các câu hỏi về đánh cắp dữ liệu cụ thể của ransomware như bên dưới: • Loại dữ liệu nào đã bị đánh cắp? o Phân loại dữ liệu (bí mật, nhạy cảm, v.v.). o Tính quan trọng của dữ liệu đối với hoạt động, kinh doanh. • Có bao nhiêu dữ liệu đã bị đánh cắp? • Từ những hệ thống nào bị nghi ngờ có dữ liệu bị đánh cắp? • Các cân nhắc về uy tín, tổ chức, pháp lý và đạo đức nào cần cho việc xem xét hậu quả của việc mã hóa và trích xuất dữ liệu dữ liệu? • Những ai hoặc tổ chức nào có thể cần liên hệ do đánh cắp dữ liệu? Chẳng hạn như: o Cơ quan thực thi pháp luật. o Bộ phận An toàn An ninh Quốc gia. o Công chúng và/hoặc Ngành.</td></tr></tbody></table>"
+            }
+          ],
+          "continues_prev": true
+        },
+        {
+          "type": "footer",
+          "index": 1,
+          "bbox": [
+            0.136,
+            0.934,
+            0.338,
+            0.95
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "CyberCX-VNCERT/CC 2025"
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 2,
+          "bbox": [
+            0.812,
+            0.935,
+            0.836,
+            0.949
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "13"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 13,
+      "blocks": [
+        {
+          "type": "table",
+          "index": 0,
+          "bbox": [
+            0.117,
+            0.082,
+            0.902,
+            0.888
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 0,
+              "bbox": [
+                0.117,
+                0.082,
+                0.902,
+                0.888
+              ],
+              "content": "<table><tbody><tr><td colspan=\"3\">o Quốc hội. o Bộ trưởng. o Công chúng. o Truyền thông. Nếu có sẵn và có thể áp dụng, hãy cân nhắc sử dụng Sổ tay Ứng phó Mất Dữ liệu để thông báo các hành động tiếp theo sau khi hoàn thành các câu hỏi trên. Đội ứng cứu sự cố cũng sẽ cần xem xét rủi ro liên quan đến việc công bố dữ liệu bị đánh cắp: • Dữ liệu đã được công bố trực tuyến chưa? • Dữ liệu có thể truy cập miễn phí hoặc đang được bán trực tuyến hay không? o Nếu có, chi phí và lợi ích của việc công khai thừa nhận rằng đơn vị đã gặp sự cố an toàn thông tin mạng là gì? o Thông tin nào, nếu được công khai, có thể làm suy yếu vị thế của đơn vị trong việc đàm phán với tác nhân đe dọa? Sau khi hoàn thành, hãy tiếp tục bước B1.11.</td></tr><tr><td>#</td><td>Nhiệm vụ</td><td>Người chịu trách nhiệm:</td></tr><tr><td>B1.11</td><td>Điều tra động cơ và bản chất của cuộc tấn công từ tác nhân đe dọa.</td><td>[Nhập vị trí công việc liên quan cụ thể…]</td></tr><tr><td colspan=\"3\">Mô tả hành động</td></tr><tr><td colspan=\"3\">Hiểu động cơ của tác nhân đe dọa là một bước quan trọng để hướng dẫn hướng ứng phó. Khi thực hiện điều tra, đội ứng cứu sự cố sẽ xem xét động cơ đằng sau cuộc tấn công, có thể bao gồm: • Lợi ích tài chính. • Lợi ích chính trị. • Lợi ích quân sự. • Theo chủ nghĩa hack - Hacktivism (sử dụng tấn công mạng để thúc đẩy chương trình chính trị hoặc xã hội). Hiểu động cơ, hoặc ít nhất là xác định các động cơ tiềm ẩn đằng sau các cuộc tấn công ransomware có thể hỗ trợ Đội ứng cứu sự cố trong việc xác định các rủi ro liên quan và quyết định các bước tiếp theo. Tương tự như vậy, việc xác định bản chất của cuộc tấn công là rất quan trọng để khắc phục. Khi phân loại loại tấn công, Đội ứng cứu sự cố sẽ đặt câu hỏi liệu mã độc ransomware có tinh vi hay không và liệu nó có nhắm mục tiêu vào một tổ chức hoặc cá nhân cụ thể hay không. Ngoài ra, phải xác định xem tác nhân đe dọa có được phê chuẩn hay hỗ trợ của một quốc gia nào hay không nếu có thể. Nếu xác định được rằng tác nhân đe dọa là một tổ chức có hậu thuẫn của nhà nước, Đội ứng cứu sự cố sẽ nêu vấn đề này với [Nhập vị trí công việc liên quan cụ thể…]. Sau khi hoàn thành, hãy tiếp tục bước B1.12.</td></tr></tbody></table>"
+            }
+          ],
+          "continues_prev": true
+        },
+        {
+          "type": "footer",
+          "index": 1,
+          "bbox": [
+            0.128,
+            0.934,
+            0.339,
+            0.95
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "© CyberCX-VNCERT/CC 2025"
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 2,
+          "bbox": [
+            0.813,
+            0.935,
+            0.836,
+            0.949
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "14"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 14,
+      "blocks": [
+        {
+          "type": "table",
+          "index": 0,
+          "bbox": [
+            0.117,
+            0.081,
+            0.901,
+            0.254
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 0,
+              "bbox": [
+                0.117,
+                0.081,
+                0.901,
+                0.254
+              ],
+              "content": "<table><tbody><tr><td>#</td><td>Nhiệm vụ</td><td>Người chịu trách nhiệm:</td></tr><tr><td>B1.12</td><td>Điều tra các CVE (Lỗ hổng Bảo mật Phổ biến) được sử dụng trong cuộc tấn công.</td><td>[Nhập vị trí công việc liên quan cụ thể…]</td></tr><tr><td colspan=\"3\">Mô tả hành động</td></tr><tr><td colspan=\"3\">Nếu có thể, Đội ứng cứu sự cố sẽ xem xét tất cả thông tin thu thập được trong giai đoạn điều tra và xác định xem liệu CVE mới hay CVE hiện có đã bị sử dụng trong cuộc tấn công ransomware hay không.</td></tr></tbody></table>"
+            }
+          ],
+          "continues_prev": true
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.124,
+            0.259,
+            0.59,
+            0.276
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Xem bảng dưới đây để biết các tài nguyên CVE được đề xuất:"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 2,
+          "bbox": [
+            0.157,
+            0.28,
+            0.861,
+            0.456
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 2,
+              "bbox": [
+                0.157,
+                0.28,
+                0.861,
+                0.456
+              ],
+              "content": "<table><tbody><tr><td>Tài nguyên CVE đáng tin cậy</td><td>URL</td></tr><tr><td>NIST ●</td><td>NVD - Home (nist.gov) https://nvd.nist.gov/</td></tr><tr><td>MITRE ●</td><td>CVE - CVE (mitre.org) https://cve.mitre.org/</td></tr><tr><td>NCSC ●</td><td>Reports &amp; advisories - NCSC.GOV.UK https://www.ncsc.gov.uk/section/keep-up-to-date/reports-advisories</td></tr></tbody></table>"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 4,
+          "bbox": [
+            0.156,
+            0.485,
+            0.862,
+            0.686
+          ],
+          "content": [
+            {
+              "type": "table_caption",
+              "index": 3,
+              "bbox": [
+                0.418,
+                0.464,
+                0.602,
+                0.48
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Table 4: Tài nguyên CVE"
+                }
+              ]
+            },
+            {
+              "type": "table_body",
+              "index": 4,
+              "bbox": [
+                0.156,
+                0.485,
+                0.862,
+                0.686
+              ],
+              "content": "<table><tbody><tr><td>Tài nguyên Bổ sung</td><td></td><td>URL</td></tr><tr><td>Offensive Security ●</td><td></td><td>Exploit Database - Exploits for Penetration Testers, Researchers, and Ethical Hackers (exploit-db.com) https://www.exploit-db.com/</td></tr><tr><td>Trung tâm An toàn thông ●</td><td></td><td>View all advisories</td></tr><tr><td>tin Úc ACSC</td><td></td><td>https://www.cyber.gov.au/acsc/view-all-content/advisories</td></tr><tr><td>VulDB ●</td><td></td><td>Vulnerability Database https://vuldb.com/</td></tr><tr><td>Công cụ CVE ưa thích của ●</td><td></td><td>[Nhập công cụ CVE ưa thích của Đội ứng cứu sự cố]</td></tr><tr><td>Đội ứng cứu sự cố</td><td></td><td></td></tr></tbody></table>"
+            },
+            {
+              "type": "table_caption",
+              "index": 5,
+              "bbox": [
+                0.403,
+                0.693,
+                0.616,
+                0.71
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Bảng 5: Tài nguyên Bổ sung"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 7,
+          "bbox": [
+            0.117,
+            0.737,
+            0.901,
+            0.887
+          ],
+          "content": [
+            {
+              "type": "table_caption",
+              "index": 6,
+              "bbox": [
+                0.124,
+                0.716,
+                0.467,
+                0.733
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Sau khi hoàn thành, hãy tiếp tục bước B1.13."
+                }
+              ]
+            },
+            {
+              "type": "table_body",
+              "index": 7,
+              "bbox": [
+                0.117,
+                0.737,
+                0.901,
+                0.887
+              ],
+              "content": "<table><tr><td>#</td><td>Nhim v</td><td>Ngưòi chu trách nhim:</td></tr><tr><td>B1.13</td><td>Thuê Nhà cung cãpBo him</td><td>[Nhp vi trí công vic liên quan c th...]</td></tr><tr><td colspan=3>Mô t hành đng</td></tr><tr><td colspan=3>Nu có th, Đi ng cu s c s làm vic vi đơn v b nh hưng đ liên h vi nhà cung cp bohim có liên quan nhm tho lun v các la chn bo him.Đi ng cu s c và đơn v b nh hưng s điu tra:</td></tr></table>"
+            }
+          ]
+        },
+        {
+          "type": "footer",
+          "index": 8,
+          "bbox": [
+            0.117,
+            0.935,
+            0.338,
+            0.95
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "© CyberCX-VNCERT/CC 2025"
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 9,
+          "bbox": [
+            0.813,
+            0.936,
+            0.836,
+            0.949
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "15"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 15,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.117,
+            0.083,
+            0.901,
+            0.435
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1. Chính sách bảo hiểm an toàn mạng bao gồm những gì? 2. Chính sách bảo hiểm an toàn mạng có chi trả chi phí phục hồi sau sự cố mạng hay không? 3. Có bị trường hợp loại trừ nào có thể áp dụng cho sự cố ransomware không? Sau khi hoàn thành, hãy tiếp tục bước B1.14. # Nhiệm vụ Người chịu trách nhiệm: Cập nhật Thẻ (ticket) B1.14 [Nhập vị trí công việc liên quan cụ thể …] Sự cố Mô tả hành động Cập nhật thẻ sự cố với tất cả thông tin thu thập được trong suốt giai đoạn điều tra này, sử dụng [nhập công cụ quản lý /thẻ dịch vụ và các hướng dẫn cách truy cập công cụ/thẻ]. Thẻ sự cố nên được phổ biến cho các bên liên quan, bao gồm: [Nhập thông tin liên hệ của các bên liên quan bao gồm nhóm bảo mật nội bộ, khách hàng bị ảnh hưởng, các nhóm nội bộ để khắc phục/tư vấn] Sau khi hoàn thành, hãy tiếp tục đến phần Ngăn chặn và Loại bỏ."
+            }
+          ]
+        },
+        {
+          "type": "header",
+          "index": 1,
+          "bbox": [
+            0.398,
+            0.443,
+            0.602,
+            0.46
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Bảng 6: Quy trình Điều tra"
+            }
+          ]
+        },
+        {
+          "type": "footer",
+          "index": 2,
+          "bbox": [
+            0.117,
+            0.935,
+            0.339,
+            0.95
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "© CyberCX-VNCERT/CC 2025"
+            }
+          ]
+        },
+        {
+          "type": "footer",
+          "index": 3,
+          "bbox": [
+            0.812,
+            0.874,
+            1.0,
+            0.977
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "16"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 16,
+      "blocks": [
+        {
+          "type": "paragraph_title",
+          "index": 0,
+          "bbox": [
+            0.115,
+            0.087,
+            0.323,
+            0.11
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "5 Ngăn chặn"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.112,
+            0.124,
+            0.876,
+            0.174
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Mục tiêu chính của giai đoạn ngăn chặn là hạn chế mở rộng tác động của sự cố và thiệt hại hoặc mất mát tiềm tàng do sự cố gây ra, cũng như cung cấp thời gian để loại bỏ và khôi phục. Các hoạt động ngăn chặn được tiếp theo sau đánh giá tác động của sự cố từ giai đoạn điều tra."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.113,
+            0.179,
+            0.877,
+            0.23
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Ngăn chặn chủ yếu tập trung vào việc bảo vệ các điểm bị tấn công để chúng không bị kẻ tấn công lợi dụng để xâm phạm thêm. Việc quan trọng là giai đoạn này cũng gồm việc thông báo cho các bên liên quan trong tổ chức về sự cố để nâng cao nhận thức và ngăn chặn sự xâm nhập thêm."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.115,
+            0.234,
+            0.55,
+            0.251
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Xem chi tiết về giai đoạn ngăn chặn trong bảng dưới đây."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 4,
+          "bbox": [
+            0.117,
+            0.256,
+            0.881,
+            0.906
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 4,
+              "bbox": [
+                0.117,
+                0.256,
+                0.881,
+                0.906
+              ],
+              "content": "<table><tbody><tr><td colspan=\"2\">Hành động</td><td>Mô tả</td></tr><tr><td colspan=\"2\">Ngăn chặn Sự cố</td><td>Đội ứng cứu sự cố ngăn chặn sự cố ransomware.</td></tr><tr><td>#</td><td>Nhiệm vụ</td><td>Người chịu trách nhiệm:</td></tr><tr><td>B2.01</td><td>Xác nhận việc cô lập</td><td>[Nhập vị trí công việc liên quan cụ thể…]</td></tr><tr><td colspan=\"3\">Mô tả hành động</td></tr><tr><td colspan=\"3\">Đội ứng cứu sự cố sẽ tham khảo Bảng 3: Quy trình Cô lập Ngay lập tức và xác nhận sự cô lập sự cố ransomware. Đội ứng cứu sự cố sẽ sử dụng thông tin thu thập được trong quá trình điều tra để xác định nhu cầu đối với các biện pháp ngăn chặn thêm. Nếu không thành công, Đội ứng cứu sự cố sẽ tham khảo B3.01. Sau khi hoàn thành, hãy tiếp tục bước B2.02.</td></tr><tr><td>#</td><td>Nhiệm vụ</td><td>Người chịu trách nhiệm:</td></tr><tr><td>B2.02</td><td>Thiết đặt lại truy cập</td><td>[Nhập vị trí công việc liên quan cụ thể…]</td></tr><tr><td colspan=\"3\">Mô tả hành động</td></tr><tr><td colspan=\"3\">Để ngăn chặn tác động của các xâm phạm tài khoản, Đội ứng cứu sự cố sẽ bắt đầu bằng cách đặt lại (các) tài khoản bị xâm phạm bằng thông tin đăng nhập mới. Quá trình này cũng có thể bao gồm xem xét các quyền quản trị. Trong suốt quá trình này, nạn nhân sẽ giả định rằng các tài khoản dưới đây đã bị xâm nhập: • Các thông tin đăng nhập thiết bị máy chủ. • Các tài khoản lưu trữ trên đám mây. • Các tài khoản email. • Các tài khoản ngân hàng. • Các tài khoản doanh nghiệp. Điều quan trọng là quá trình này cũng sẽ liên quan đến việc đăng xuất khỏi tất cả các phiên trên tất cả các thiết bị có liên quan, để hỗ trợ từ chối quyền truy cập đang có của tác nhân đe dọa. Đội ứng cứu sự cố sẽ làm việc với (các) nạn nhân để điều tra them các xâm phạm tiềm tàng, do thông tin đăng nhập có thể đã bị đánh cắp, bao gồm nhưng không giới hạn ở: • Các tài khoản làm việc và tài khoản cá nhân. • Các thông tin đăng nhập khác được lưu trong môi trường bị xâm phạm. • Thông tin Nhận dạng Cá nhân có sẵn có thể bị lợi dụng để xâm phạm thêm.</td></tr></tbody></table>"
+            }
+          ]
+        },
+        {
+          "type": "footer",
+          "index": 5,
+          "bbox": [
+            0.117,
+            0.934,
+            0.339,
+            0.95
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "© CyberCX-VNCERT/CC 2025"
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 6,
+          "bbox": [
+            0.813,
+            0.935,
+            0.836,
+            0.949
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "17"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 17,
+      "blocks": [
+        {
+          "type": "table",
+          "index": 0,
+          "bbox": [
+            0.116,
+            0.082,
+            0.881,
+            0.867
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 0,
+              "bbox": [
+                0.116,
+                0.082,
+                0.881,
+                0.867
+              ],
+              "content": "<table><tr><td colspan=\"4\">Nu chưa có, nên kích hoach xác thc đa yu t. Sau đó, Đi ng cu s c s:</td></tr><tr><td>Directory)</td><td colspan=\"3\">Thit đt li mt khu KRBTGT hai ln. (KRBTGT là tài khon mt đnh t Microsoft Active</td></tr><tr><td></td><td colspan=\"3\">Đt li tt c các tài khon đc quyn. Nu Tài khon Qun tr tên Min b xâm phm: khôi phc Active Directory tù bn sao lưu</td></tr><tr><td></td><td colspan=\"3\">có trưc khi b xâm phm.</td></tr><tr><td></td><td colspan=\"3\">Nu bn sao lưu này chưa có, hãy cân nhc xây dng li AD t đu Nu có liên quan đn kin trúc ca khách hang: thu hồi và cp li tt c các chng chi.</td></tr><tr><td></td><td colspan=\"3\">Nu có liên quan: loi b mi tác v đc hi nào đã lên lch.</td></tr><tr><td></td><td colspan=\"3\">Xây dng li danh sách liên h, tư cách thành viên nhóm và quyn truy cp vào các tp,</td></tr><tr><td>Sau khi hoàn thành, hãy tip tc bưc B2.03.</td><td colspan=\"3\">nhóm hoc hp thư quan trng.</td></tr><tr><td colspan=\"3\">Ngưi chu trách nhim: Nhim v #</td></tr><tr><td>B2.03</td><td colspan=\"2\">Cân nhc chuyn sang liên lc dùng</td><td>[Nhp v trí công vic liên quan c th爸 ..]</td></tr><tr><td></td><td colspan=\"3\">kênh riêng Mô t hành đng</td></tr><tr><td colspan=\"3\">Đi ng cu s c s xem xét chuyn sang kênh liên c riêng, là liên lc khác vi kênh chính thc. Liên lc kênh riêng có th cn thitcn d đoán rng tác nhân đe da đã có quyn truy cp vào các kênh liên lc ca đơn v. Liên lc kênh triêngriêng s cung cp mt phương thc liên lc an toàn trong khi din ra quá trình ngăn chn, điu tra, loi b và khôi phc.</td></tr><tr><td colspan=\"3\">Hãy xem xét nhng điu sau đây khi quyt đnh xem có cn liên lc kênh riêng hay không: Có nghi ngò rng tác nhân đe da đã xâm nhp hoc truy cp các kênh liên lc hay không?</td></tr><tr><td colspan=\"3\">Có xác nhn đưc cách thc xâm nhp hay không? Nu đưc xác nhn, cách thc xâm nhp đó có đưc kt ni vi bt k kênh liên</td></tr><tr><td colspan=\"3\">O lc nào không? Xem bng dưi đây đ quyt đnh xem có cn liên lc kênh riêng hay không.</td></tr><tr><td colspan=\"3\">Considerations for when out-of-band</td></tr><tr><td colspan=\"3\">Cân nhc khi nào nên liên lc ngoài kênh riêng</td></tr><tr><td colspan=\"2\">Mt hoc nhiu thit bi/h thng b nh hưng đã kt ni và/hoc liên quan đn các</td><td>communication is not recommended/ Cân nhc khi nào không nên liên lc kênh riêng</td></tr><tr><td colspan=\"2\">thit b b nh hưng.</td><td>Các cá nhân đã kt ni và/hoc liên quan đn thit b b nh hưng.</td></tr><tr><td colspan=\"3\">Cách thc xâm nhp không rõ. Đã bit cách thc xâm phm không kt ni vi các kênh liên lc.</td></tr></table>"
+            }
+          ],
+          "continues_prev": true
+        },
+        {
+          "type": "footer",
+          "index": 1,
+          "bbox": [
+            0.136,
+            0.935,
+            0.338,
+            0.95
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "CyberCX-VNCERT/CC 2025"
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 2,
+          "bbox": [
+            0.813,
+            0.935,
+            0.836,
+            0.949
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "18"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 18,
+      "blocks": [
+        {
+          "type": "table",
+          "index": 0,
+          "bbox": [
+            0.116,
+            0.083,
+            0.881,
+            0.907
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 0,
+              "bbox": [
+                0.116,
+                0.083,
+                0.881,
+                0.907
+              ],
+              "content": "<table><tr><td colspan=3>Có bng chng v trích xut d liu.              Không có bng chng v di chuynngang (lateral movement) sang các hthng và/hoc mng.Bng 7: Cân nhc v liên lc kênh riêngSau khi hoàn thành, hãy tip tc bưc B2.04.</td></tr><tr><td>#</td><td>Nhim v</td><td>Ngưi chu trách nhim:</td></tr><tr><td>B2.04</td><td>Liên h vi các bênliên quan</td><td>[Nhp v trí công vic liên quan c th ...]</td></tr><tr><td colspan=3>Mô t hành đng</td></tr><tr><td colspan=3>Nu có th, Đi ng cu s c s thông báo cho nhân viên có liên quan ca đơn v v gián đon dkin và các hưng dn cho h.Đi ng cu s c cũng phi thông báo cho tt c các đơn vi/cơ quan có liên quan trong nưctheo yêu cu ca Lut An toàn thông tin mng.Xem Ph lc D đ có th áp dng theo mãu thông báo đó. Sau khi hoàn thành, hãy tip tc bưcB2.05.</td></tr><tr><td>#</td><td>Nhim v</td><td>Ngưi chu trách nhim:</td></tr><tr><td>B2.05</td><td>Xây dng và trinkhai chin lưcngăn chn</td><td>[Nhp v trí công vic liên quan c th ..]</td></tr><tr><td colspan=3>Mô t hành đng</td></tr><tr><td colspan=3>Đi ng cu s c s xây dng mt chin lưc ngăn chn, xem xét các bưc bên dưi (nu phùhp):Quy tc tưng la đ chn lưu lưng truy cp, ngăn chn da trên các hàm băm ca mãđôc và làm vô hiêu các tài khon liên quan. Xem xét các nôi dung bên dưi:S cn thit bo qun bng chng;O  Tính kh dng ca dch v (ví d: kt ni mng, các dch v đưc cung cp cho các bênbên ngoài)O  Thi gian và tài nguyên cn thit đ trin khai chin lưc;O  Hiu qu ca chin lưc (ví d: ngăn chn mt phn, ngăn chn toàn b);O  Thi gian ca gii pháp (ví d: yêu cu ng cu s c trong vòng 48 gi, gii pháp vĩnhvin);O  K hoch phê duyt các bin pháp ngăn chn có th gây gián đon đ gim thiu thithąi.Ri ro gia tăng thêm nu s c không đưc ngăn chn ngay lp tc.Da trên chin lưc ngăn chn, Đi ng cu s c s hoàn thin vic ngăn chn s c.Sau khi hoàn thành, hãy tip tc bưc B2.06.</td></tr><tr><td>#</td><td>Nhim v</td><td>Ngưi chu trách nhim:</td></tr></table>"
+            }
+          ],
+          "continues_prev": true
+        },
+        {
+          "type": "footer",
+          "index": 1,
+          "bbox": [
+            0.117,
+            0.935,
+            0.339,
+            0.95
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "© CyberCX-VNCERT/CC 2025"
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 2,
+          "bbox": [
+            0.813,
+            0.935,
+            0.836,
+            0.949
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "19"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 19,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.118,
+            0.082,
+            0.88,
+            0.247
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Bắt đầu tiến trình ra B2.06 quyết định về tiền [Nhập vị trí công việc liên quan cụ thể …] chuộc Mô tả hành động Đội ứng cứu sự cố sẽ bắt đầu tiến trình xem xét thanh toán tiền chuộc ransomware. Tham khảo Phụ lục E hướng dẫn xem xét thanh toán tiền chuộc ransomware. Các cơ quan quản lý nhà nước không khuyến khích thanh toán tiền chuộc cho những kẻ tấn công ransomware và các quyết định cần phù hợp với từng hoàn cảnh."
+            }
+          ]
+        },
+        {
+          "type": "header",
+          "index": 1,
+          "bbox": [
+            0.388,
+            0.257,
+            0.612,
+            0.273
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Table 8: Quy trình Ngăn chặn"
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 2,
+          "bbox": [
+            0.118,
+            0.935,
+            0.135,
+            0.949
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "©"
+            }
+          ]
+        },
+        {
+          "type": "footer",
+          "index": 3,
+          "bbox": [
+            0.136,
+            0.935,
+            0.339,
+            0.95
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "CyberCX-VNCERT/CC 2025"
+            }
+          ]
+        },
+        {
+          "type": "footer",
+          "index": 4,
+          "bbox": [
+            0.811,
+            0.874,
+            1.0,
+            0.977
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "20"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 20,
+      "blocks": [
+        {
+          "type": "paragraph_title",
+          "index": 0,
+          "bbox": [
+            0.115,
+            0.086,
+            0.283,
+            0.109
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "6 Loại bỏ"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.113,
+            0.124,
+            0.865,
+            0.175
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Giai đoạn loại bỏ thực hiện sau khi một sự cố ransomware đã được điều tra và ngăn chặn (các) mối đe dọa. Mục tiêu chính của giai đoạn này là đảm bảo rằng sự cố đã được khắc phục, không còn tác nhân đe dọa nào có quyền truy cập, sự cố không lan rộng và các cách tấn công vào đã bị chặn."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.112,
+            0.179,
+            0.86,
+            0.23
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Việc loại bỏ này cũng phải được xác thực để đảm bảo rằng nó đã thành công, thường là thông qua việc giám sát liên tục người dùng hoặc hệ thống bị ảnh hưởng để đảm bảo bất kỳ hoạt động bất thường/đáng ngờ nào đều được phát hiện và điều tra nhanh chóng."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.114,
+            0.234,
+            0.524,
+            0.252
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Xem chi tiết về giai đoạn loại bỏ trong bảng dưới đây."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 4,
+          "bbox": [
+            0.117,
+            0.279,
+            0.882,
+            0.89
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 4,
+              "bbox": [
+                0.117,
+                0.279,
+                0.882,
+                0.89
+              ],
+              "content": "<table><tbody><tr><td colspan=\"2\">Hành động</td><td>Mô tả</td></tr><tr><td colspan=\"2\">Loại bỏ Sự cố</td><td>Đội ứng cứu sự cố loại bỏ sự cố ransomware.</td></tr><tr><td>#</td><td>Nhiệm vụ</td><td>Người chịu trách nhiệm:</td></tr><tr><td>B3.01</td><td>Xem xét việc bên thứ ba tham gia hỗ trợ</td><td>[Nhập vị trí công việc liên quan cụ thể…]</td></tr><tr><td colspan=\"3\">Mô tả hành động</td></tr><tr><td colspan=\"3\">Nếu nhà cung cấp bên thứ ba chưa được sử dụng, hãy xem xét lại yêu cầu hỗ trợ từ bên thứ ba dựa trên thông tin thu thập được trong giai đoạn điều tra và ngăn chặn. Tham khảo Quy trình Ứng cứu sự cố an toàn thông tin mạng (CSIRP) trong dự án này để xác định xem Đội ứng cứu sự cố có khả năng loại bỏ và khôi phục hay không. Nếu chọn 'cách thức bên ngoài', tham khảo CSIRP khi xem xét về bên thứ ba. Sau khi hoàn thành, hãy tiếp tục B3.02.</td></tr><tr><td>#</td><td>Nhiệm vụ</td><td>Người chịu trách nhiệm:</td></tr><tr><td>B3.02</td><td>Xây dựng và triển khai kế hoạch loại bỏ</td><td>[Nhập vị trí công việc liên quan cụ thể…]</td></tr><tr><td colspan=\"3\">Mô tả hành động</td></tr><tr><td colspan=\"3\">Đội ứng cứu sự cố sẽ xây dựng kế hoạch loại bỏ dựa trên thông tin thu thập được và ưu tiên các tài sản đã thiết lập trong các giai đoạn trước đó. Đội ứng cứu sự cố sẽ kết hợp các kế hoạch để xác thực các hoạt động loại bỏ vào chiến lược, nhất là qua việc giám sát liên tục người dùng bị ảnh hưởng. Sau khi hoàn thành, hãy tiếp tục B3.03.</td></tr><tr><td>#</td><td>Nhiệm vụ</td><td>Người chịu trách nhiệm:</td></tr><tr><td>B3.03</td><td>Cố bỏ qua màn hình khóa</td><td>[Nhập vị trí công việc liên quan cụ thể…]</td></tr><tr><td colspan=\"3\">Mô tả hành động</td></tr></tbody></table>"
+            }
+          ]
+        },
+        {
+          "type": "footer",
+          "index": 5,
+          "bbox": [
+            0.117,
+            0.934,
+            0.339,
+            0.95
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "© CyberCX-VNCERT/CC 2025"
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 6,
+          "bbox": [
+            0.812,
+            0.935,
+            0.835,
+            0.949
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "21"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 21,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.123,
+            0.084,
+            0.859,
+            0.118
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Nếu (các) thiết bị máy tính/máy chủ bị khóa màn hình, Đội ứng cứu sự cố sẽ xem xét các phương pháp thay thế:"
+            }
+          ]
+        },
+        {
+          "type": "header",
+          "index": 1,
+          "bbox": [
+            0.152,
+            0.123,
+            0.871,
+            0.158
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Khởi động máy trong chế độ Safe Mode, sao cho máy vẫn có thể chạy phần mềm chống virút (hoặc chạy thêm phần mềm chống vi-rút)."
+            }
+          ]
+        },
+        {
+          "type": "header",
+          "index": 2,
+          "bbox": [
+            0.153,
+            0.162,
+            0.856,
+            0.196
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Ngoài ra, hãy xem lại hướng dẫn dành riêng cho thiết bị từ nhà sản xuất để biết các cách thiết lập lại."
+            }
+          ]
+        },
+        {
+          "type": "header",
+          "index": 3,
+          "bbox": [
+            0.124,
+            0.201,
+            0.523,
+            0.219
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Sau khi hoàn thành, hãy tiếp tục đến phần Phục hồi."
+            }
+          ]
+        },
+        {
+          "type": "header",
+          "index": 4,
+          "bbox": [
+            0.402,
+            0.256,
+            0.598,
+            0.271
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Bảng 9: Quy trình Loại bỏ"
+            }
+          ]
+        },
+        {
+          "type": "footer",
+          "index": 5,
+          "bbox": [
+            0.117,
+            0.935,
+            0.338,
+            0.95
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "© CyberCX-VNCERT/CC 2025"
+            }
+          ]
+        },
+        {
+          "type": "footer",
+          "index": 6,
+          "bbox": [
+            0.811,
+            0.874,
+            1.0,
+            0.978
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "22"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 22,
+      "blocks": [
+        {
+          "type": "paragraph_title",
+          "index": 0,
+          "bbox": [
+            0.115,
+            0.086,
+            0.3,
+            0.109
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "7 Phục hồi"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.113,
+            0.124,
+            0.872,
+            0.158
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Giai đoạn phục hồi nhằm phục hồi và khôi phục từ sự cố, đồng thời xác định các nguyên nhân để cải tiến trong tương lai."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.114,
+            0.163,
+            0.657,
+            0.182
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Xem bảng dưới đây để biết chi tiết về các bước liên quan đến phục hồi."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 3,
+          "bbox": [
+            0.117,
+            0.208,
+            0.869,
+            0.888
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 3,
+              "bbox": [
+                0.117,
+                0.208,
+                0.869,
+                0.888
+              ],
+              "content": "<table><tr><td colspan=2>Hành đng</td><td>Mô tá</td></tr><tr><td colspan=2>Phc hồi S c</td><td>Đi ng cu s c khôi phc sau s c ransomware.</td></tr><tr><td>#</td><td>Nhim v</td><td>Ngưi chu trách nhim:</td></tr><tr><td>B4.01</td><td>Khôi phc t cácbn sao luu</td><td>[Nhp v trí công vic liên quan c th ...]</td></tr><tr><td colspan=3>Mô t hành đng</td></tr><tr><td colspan=3>Đi ng cu s c s làm vic vi b phn b hi đ xác đnh kh năng khôi phc d liu t cácbn sao lưu, gồm điu tra và xem xét nhng vic sau:B phn b nh hưng có các bn sao lưu đ có th khôi phc hay không?Tn sut sao lưu và s hoàn chinh ca các bn sao như th nào?Các bn sao lưu này đã đươc xác minh chưa?Các bn sao lưu này có đưc tách bit khi mng trong s c không?Ngoài ra, Đi ng cu s c s xem xét khong thi gian xy ra ransomware nu s c này xy rat nhiu tháng trưc, có kh năng các bn sao lưu có th đã vô tình sao lưu các tp đưc mãhóa. Nu vy, cn phi điu tra các bn sao lưu trưc khi khôi phc.Nu có th, Đi ng cu s c s h tr đơn v trong vic khôi phc t bn sao lưu.Sau khi hoàn thành, hãy tip tuc bưc B4.02.</td></tr><tr><td>#</td><td>Nhim v</td><td>Ngưi chu trách nhim:</td></tr><tr><td>B4.02</td><td>Tin trình xem xétthanh toán tinchucransomware</td><td>[Nhp v trí công vic liên quan c th ...]</td></tr><tr><td colspan=3>Mô t hành đng</td></tr><tr><td colspan=3>Nu các giai đon Ngăn chn, Loi b và Phc hồi trong S tay này không th tin hành khôi phcthành công và các bên th ba cũng không th hồ tr, Đi ng cu s c s xem xét vic thanhtoán tiên chuc ransomware.Tham kho Ph lc E hưng dn xem xét thanh toán tin chuc ransomware.Các cơ quan qun lý nhà nưc không khuyn khích thanh toán tin chuc cho nhng k tn côngransomware, vic đưa ra quyt đnh tu theo hoàn cnh thc t.Sau khi hoàn thành, hãy tip tc bưc B4.03</td></tr></table>"
+            }
+          ]
+        },
+        {
+          "type": "footer",
+          "index": 4,
+          "bbox": [
+            0.132,
+            0.934,
+            0.339,
+            0.95
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "CyberCX-VNCERT/CC 2025"
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 5,
+          "bbox": [
+            0.812,
+            0.935,
+            0.836,
+            0.949
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "23"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 23,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.117,
+            0.082,
+            0.869,
+            0.464
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "# Nhiệm vụ Người chịu trách nhiệm: B4.03 Khôi phục [Nhập vị trí công việc liên quan cụ thể …] Mô tả hành động Sau giai đoạn loại bỏ, Đội ứng cứu sự cố sẽ tiếp tục phần Phục hồi trong Kế hoạch ứng cứu sự cố CSIRP. Đội ứng cứu sự cố nên xác định những hành động phục hồi nào cần được thực hiện: Bỏ ngăn chặn Cập nhật Proxy Cập nhật quy tắc Tường lửa Kết nối lại các ổ đĩa dùng chung Bật lại các liên kết sao lưu Cho phép các kết nối mạng Cập nhật EDR/AV Xác thực các chính sách và định nghĩa Ngoài ra, Đội ứng cứu sự cố cũng sẽ tham khảo Cập nhật dành cho cấp Điều hành và xem xét Bài học Kinh nghiệm của Kế hoạch ứng cứu sự cố CSIRP."
+            }
+          ]
+        },
+        {
+          "type": "header",
+          "index": 1,
+          "bbox": [
+            0.388,
+            0.472,
+            0.612,
+            0.489
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Bảng 10: Quy trình Khôi phục"
+            }
+          ]
+        },
+        {
+          "type": "footer",
+          "index": 2,
+          "bbox": [
+            0.117,
+            0.935,
+            0.339,
+            0.95
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "© CyberCX-VNCERT/CC 2025"
+            }
+          ]
+        },
+        {
+          "type": "footer",
+          "index": 3,
+          "bbox": [
+            0.811,
+            0.874,
+            1.0,
+            0.977
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "24"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 24,
+      "blocks": [
+        {
+          "type": "paragraph_title",
+          "index": 0,
+          "bbox": [
+            0.115,
+            0.087,
+            0.509,
+            0.11
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Phụ lục A Điều tra Ransomware"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.113,
+            0.126,
+            0.866,
+            0.159
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Đội ứng cứu sự cố sẽ xem xét tổ chức có hay không các hệ thống phát hiện hoặc ngăn chặn. Nếu có sẵn, đội sẽ xem xét:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.144,
+            0.166,
+            0.336,
+            0.182
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• Dữ liệu chống vi-rút."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.144,
+            0.189,
+            0.533,
+            0.206
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Thông tin Phát hiện và Ứng phó trên Endpoint."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.144,
+            0.212,
+            0.495,
+            0.228
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Thông tin Hệ thống Ngăn chặn Xâm nhập."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.145,
+            0.235,
+            0.316,
+            0.251
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Nhật ký hệ thống."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.113,
+            0.257,
+            0.802,
+            0.29
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Các bước trên có thể cho phép đội ứng cứu sự cố khám phá các hệ thống khác đã bị nhiễm ransomware."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.114,
+            0.297,
+            0.402,
+            0.314
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Đội ứng cứu sự cố sau đó sẽ điều tra:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.144,
+            0.321,
+            0.402,
+            0.336
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Những tệp nào đã bị mã hóa."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.144,
+            0.344,
+            0.49,
+            0.36
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• Phần mở rộng tệp của các tệp bị mã hóa."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.144,
+            0.367,
+            0.527,
+            0.383
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Có bao nhiêu người dùng sẽ/đã bị ảnh hưởng."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.144,
+            0.39,
+            0.458,
+            0.406
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Bao nhiêu máy chủ đã bị ảnh hưởng."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.144,
+            0.413,
+            0.586,
+            0.429
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Mức độ nghiêm trọng của các hệ thống bị ảnh hưởng."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.113,
+            0.436,
+            0.88,
+            0.501
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Sau đó, Đội ứng cứu sự cố sẽ tiến hành chụp ảnh hệ thống và bộ nhớ của các thiết bị bị nhiễm, tập trung vào kiểu xâm nhập đã biết và các máy chủ bị nhiễm ban đầu (nếu biết), tiếp theo là các máy chủ/mạng bị ảnh hưởng khác. Nếu có thể, quá trình này sẽ xem từ các tài sản và/hoặc hệ thống quan trọng nhất đến ít quan trọng nhất."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.115,
+            0.507,
+            0.562,
+            0.523
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Thực hiện thu thập các thông tin cho điều tra forensic sau:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 15,
+          "bbox": [
+            0.144,
+            0.53,
+            0.684,
+            0.546
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Mọi nhật ký liên quan trước sự cố, bao gồm nhưng không giới hạn:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 16,
+          "bbox": [
+            0.205,
+            0.546,
+            0.385,
+            0.561
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "o Nhật ký tường lửa."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 17,
+          "bbox": [
+            0.206,
+            0.563,
+            0.395,
+            0.577
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "o Hành vi người dùng."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 18,
+          "bbox": [
+            0.206,
+            0.578,
+            0.47,
+            0.593
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "o Bất kỳ nhật ký mạng nào khác."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 19,
+          "bbox": [
+            0.145,
+            0.594,
+            0.464,
+            0.609
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Nhật ký và dữ liệu Bảo mật Windows."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 20,
+          "bbox": [
+            0.146,
+            0.61,
+            0.369,
+            0.625
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• Tệp ban đầu của mã độc."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 21,
+          "bbox": [
+            0.145,
+            0.625,
+            0.599,
+            0.641
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Các chỉ báo xâm phạm (IoC - Indicators of compromise)."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 22,
+          "bbox": [
+            0.145,
+            0.642,
+            0.513,
+            0.658
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "(Nếu có thể) (các) tệp thực thi đã khôi phục."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 23,
+          "bbox": [
+            0.146,
+            0.658,
+            0.384,
+            0.673
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• Các mẫu tệp được mã hóa."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 24,
+          "bbox": [
+            0.146,
+            0.674,
+            0.339,
+            0.688
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Tập lệnh PowerShell."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 25,
+          "bbox": [
+            0.146,
+            0.69,
+            0.31,
+            0.705
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Bộ nhớ trực tiếp."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 26,
+          "bbox": [
+            0.145,
+            0.705,
+            0.672,
+            0.721
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Mọi tài khoản người dùng nào được tạo ra trong active directory."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 27,
+          "bbox": [
+            0.145,
+            0.721,
+            0.842,
+            0.754
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Địa chỉ email/số điện thoại/hồ sơ mạng xã hội được những kẻ tấn công sử dụng để phát động cuộc tấn công."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 28,
+          "bbox": [
+            0.113,
+            0.768,
+            0.875,
+            0.802
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Trong suốt tất cả các bước trên, Đội ứng cứu sự cố cần cẩn thận bảo quản bằng chứng của tất cả các bước và các tiến trình để nó có thể đủ điều kiện tham gia vào các thủ tục pháp lý."
+            }
+          ]
+        },
+        {
+          "type": "footer",
+          "index": 29,
+          "bbox": [
+            0.117,
+            0.935,
+            0.339,
+            0.95
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "© CyberCX-VNCERT/CC 2025"
+            }
+          ]
+        },
+        {
+          "type": "footer",
+          "index": 30,
+          "bbox": [
+            0.812,
+            0.874,
+            1.0,
+            0.977
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "25"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 25,
+      "blocks": [
+        {
+          "type": "footer",
+          "index": 0,
+          "bbox": [
+            0.812,
+            0.875,
+            1.0,
+            0.978
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "26"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 1,
+          "bbox": [
+            0.115,
+            0.086,
+            0.606,
+            0.111
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Phụ lục B Ví dụ các Thông báo tống tiền"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.114,
+            0.127,
+            0.868,
+            0.176
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Xem các ví dụ dưới đây về thông báo tống tiền và các trang web cung cấp thông tin bị rò rỉ trên darkweb. Đội ứng cứu sự cố sẽ xem xét và so sánh các ví dụ dưới đây với sự cố ransomware, để xác định thông tin quan trọng về sự cố để điều tra thêm."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 3,
+          "bbox": [
+            0.124,
+            0.182,
+            0.377,
+            0.198
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1: Thông báo tống tiền của Conti"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "image",
+          "index": 4,
+          "bbox": [
+            0.208,
+            0.203,
+            0.789,
+            0.518
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 4,
+              "bbox": [
+                0.208,
+                0.203,
+                0.789,
+                0.518
+              ],
+              "content": ""
+            },
+            {
+              "type": "image_caption",
+              "index": 5,
+              "bbox": [
+                0.34,
+                0.525,
+                0.659,
+                0.54
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Hình 1: Thông báo của ransomware Conti"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 6,
+          "bbox": [
+            0.124,
+            0.548,
+            0.381,
+            0.564
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2: Thông báo Tống tiền của Peyta"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "image",
+          "index": 7,
+          "bbox": [
+            0.175,
+            0.569,
+            0.823,
+            0.871
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 7,
+              "bbox": [
+                0.175,
+                0.569,
+                0.823,
+                0.871
+              ],
+              "content": ""
+            },
+            {
+              "type": "image_caption",
+              "index": 8,
+              "bbox": [
+                0.339,
+                0.879,
+                0.66,
+                0.895
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Hình 2: Thông báo của ransomware Peyta"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "footer",
+          "index": 9,
+          "bbox": [
+            0.131,
+            0.935,
+            0.338,
+            0.95
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "CyberCX-VNCERT/CC 2025"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 26,
+      "blocks": [
+        {
+          "type": "paragraph_title",
+          "index": 0,
+          "bbox": [
+            0.124,
+            0.085,
+            0.513,
+            0.1
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3: Trang web thông tin rò rỉ của Ransomware Conti"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "image",
+          "index": 1,
+          "bbox": [
+            0.149,
+            0.106,
+            0.84,
+            0.434
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 1,
+              "bbox": [
+                0.149,
+                0.106,
+                0.84,
+                0.434
+              ],
+              "content": ""
+            },
+            {
+              "type": "image_caption",
+              "index": 2,
+              "bbox": [
+                0.283,
+                0.446,
+                0.716,
+                0.461
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Hình 3: Trang web thông tin Rò rỉ của Ransomware Conti"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 3,
+          "bbox": [
+            0.124,
+            0.469,
+            0.514,
+            0.485
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "4: Trang web rò rỉ thông tin của Ransomware Conti"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "paragraph_title",
+          "index": 4,
+          "bbox": [
+            0.396,
+            0.5,
+            0.603,
+            0.516
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "“BANK OF INDONESIA”"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "paragraph_title",
+          "index": 5,
+          "bbox": [
+            0.183,
+            0.52,
+            0.359,
+            0.535
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "https://www.bi.go.id"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.184,
+            0.542,
+            0.547,
+            0.557
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "JI. MH. Thamrin 2, Jakarta, Jakarta, Indonesia"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.181,
+            0.558,
+            0.816,
+            0.621
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "In its capacity as central bank, Bank Indonesia is mandated with one overarching go al, namely to create and maintain rupiah stability. Towards that goal, Bank Indonesia is tasked with managing the Monetary sector, Payment System and Financial Syste m Stability, which are integrated to ensure the overarching goal is achieved effective ly and efficiently."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 8,
+          "bbox": [
+            0.177,
+            0.624,
+            0.825,
+            0.791
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 8,
+              "bbox": [
+                0.177,
+                0.624,
+                0.825,
+                0.791
+              ],
+              "content": ""
+            },
+            {
+              "type": "image_caption",
+              "index": 9,
+              "bbox": [
+                0.318,
+                0.793,
+                0.679,
+                0.808
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Hình 4: Trang web Rò rỉ của Ransomware Conti"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "footer",
+          "index": 10,
+          "bbox": [
+            0.117,
+            0.935,
+            0.338,
+            0.95
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "© CyberCX-VNCERT/CC 2025"
+            }
+          ]
+        },
+        {
+          "type": "footer",
+          "index": 11,
+          "bbox": [
+            0.811,
+            0.874,
+            1.0,
+            0.978
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "27"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 27,
+      "blocks": [
+        {
+          "type": "doc_title",
+          "index": 0,
+          "bbox": [
+            0.114,
+            0.086,
+            0.778,
+            0.138
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Phụ lục C Nghiên cứu các biến thể và tác nhân đe dọa ransomware"
+            }
+          ],
+          "level": 1
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.114,
+            0.154,
+            0.86,
+            0.189
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Đội ứng cứu sự cố sẽ điều tra biến thể ransomware thông qua nguồn giải mã dưới đây để xác định xem có tài nguyên hỗ trợ nào khả dụng hay không."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 2,
+          "bbox": [
+            0.117,
+            0.192,
+            0.881,
+            0.347
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 2,
+              "bbox": [
+                0.117,
+                0.192,
+                0.881,
+                0.347
+              ],
+              "content": "<table><tbody><tr><td>Nguồn giải mã</td><td>Mô tả</td></tr><tr><td>No More Ransom https://www.nomoreransom.org/en/index.html</td><td>No More Ransom là một trang web lưu trữ các công cụ giải mã đã biết cho các biến thể ransomware phổ biến. Dự án này là sáng kiến do Đơn vị Chống tội phạm công nghệ cao của Cảnh sát Hà Lan, Trung tâm tội phạm mạng châu Âu của Europol (Cảnh sát Châu Âu), Kaspersky và McAfee thành lập.</td></tr></tbody></table>"
+            },
+            {
+              "type": "table_caption",
+              "index": 3,
+              "bbox": [
+                0.391,
+                0.355,
+                0.608,
+                0.372
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Bảng 11: Các nguồn giải mã"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.114,
+            0.378,
+            0.859,
+            0.427
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Ngoài ra, có thể các CERT quốc tế đã công bố tư vấn liên quan đến những biến thể ransomware cụ thể hoặc các nhóm ransomware. Đội ứng cứu sự cố có thể tham khảo các nguồn được liệt kê dưới đây."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 5,
+          "bbox": [
+            0.118,
+            0.44,
+            0.881,
+            0.772
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 5,
+              "bbox": [
+                0.118,
+                0.44,
+                0.881,
+                0.772
+              ],
+              "content": "<table><tbody><tr><td>Các nguồn từ các CERT/cơ quan an toàn thông tin quốc gia</td><td>Mô tả</td></tr><tr><td>Cơ quan an toàn thông tin và an toàn hạ tầng Hoa Kỳ CISA (Cybersecurity and Infrastructure Security Agency): https://www.cisa.gov/stopransomware/resourcesTrung tâm An toàn thông tin Úc ACSC (Australian Cyber Security Centre): https://www.cyber.gov.au/ransomwareTrung tâm An toàn thông tin Vương quốc Anh NCSC UK (National Cyber Security Centre - UK): https://www.ncsc.gov.uk/Trung tâm An toàn thông tin mạng Canada (Canadian Centre for Cyber Security): https://cyber.gc.ca/enCục An toàn thông tin | Trung tâm Ứng cứu khẩn cấp không gian mạng Việt Nam: https://ais.gov.vn/ | https://vncert.vn</td><td>Các cơ quan an toàn mạng của các quốc gia thường xuyên đăng các tư vấn và ấn phẩm chi tiết về các tác nhân đe doạ ransomware, có thể hỗ trợ trong việc ứng phó với tấn công ransomware.</td></tr></tbody></table>"
+            },
+            {
+              "type": "table_caption",
+              "index": 6,
+              "bbox": [
+                0.405,
+                0.78,
+                0.597,
+                0.797
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Bảng 12: Nguồn Quốc tế"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "footer",
+          "index": 7,
+          "bbox": [
+            0.12,
+            0.935,
+            0.339,
+            0.95
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "© CyberCX-VNCERT/CC 2025"
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 8,
+          "bbox": [
+            0.812,
+            0.935,
+            0.836,
+            0.949
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2 8"
+            }
+          ]
+        },
+        {
+          "type": "footer",
+          "index": 9,
+          "bbox": [
+            0.823,
+            0.874,
+            1.0,
+            0.978
+          ],
+          "content": []
+        }
+      ]
+    },
+    {
+      "page_idx": 28,
+      "blocks": [
+        {
+          "type": "doc_title",
+          "index": 0,
+          "bbox": [
+            0.114,
+            0.108,
+            0.612,
+            0.134
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Phụ lục D Mẫu thông báo cho nhân viên"
+            }
+          ],
+          "level": 1
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.113,
+            0.148,
+            0.858,
+            0.183
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Bên dưới là một ví dụ về mẫu thông báo cho nhân viên, dùng song ngữ nếu cần thông báo cho các nhân viên người nước ngoài."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 2,
+          "bbox": [
+            0.122,
+            0.191,
+            0.579,
+            0.211
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Staff notification template/ Mẫu thông báo cho nhân viên"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.123,
+            0.219,
+            0.36,
+            0.239
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "From/Từ: [Entity/Tên tổ chức]"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.123,
+            0.242,
+            0.665,
+            0.262
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "To/Gửi đến: [Insert relevant stakeholders/ Nhập tên các bên liên quan]"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.123,
+            0.265,
+            0.817,
+            0.285
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Subject/Tiêu đề: URGENT/KHẨN: [Insert relevant subject line /Nhập đòng tiêu đề liên quan]"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.124,
+            0.31,
+            0.393,
+            0.331
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Good morning/afternoon/evening,"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.122,
+            0.357,
+            0.851,
+            0.394
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "[Entity/Tổ chức] is contacting you to notify you of a cyber security (ransomware) incident / đang liên lạc với bạn đển thông báo về một sự cố an toàn mạng loại ransomware."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.122,
+            0.419,
+            0.802,
+            0.472
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "We were notified of the incident on / Chúng tôi đã được thông báo sự cố vào ngày [insert date/nhập ngày] at/lúc [insert time/nhập thời gian] by/bởi [if applicable, insert reporting source/nếu có thể, nhập nguồn báo cáo]."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.124,
+            0.497,
+            0.81,
+            0.518
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The declared incident is / Sự cố được báo là [insert incident summary/nhập tóm tắt sự cố]"
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 10,
+          "bbox": [
+            0.117,
+            0.188,
+            0.86,
+            0.866
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 10,
+              "bbox": [
+                0.117,
+                0.188,
+                0.86,
+                0.866
+              ],
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.123,
+            0.543,
+            0.849,
+            0.58
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The Incident response team is / Đội ứng cứu sự cố đang [insert current activities /nhập các hành động hiện tại]."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.122,
+            0.605,
+            0.843,
+            0.689
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "If any individuals or organisations associated attempt to make contact with you regarding ransom demands, do not engage with them and please notify [enter contact details] immediately. / Nếu bất kỳ cá nhân hoặc tổ chức nào liên quan cố gắng liên hệ với bạn yêu cầu đòi tiền chuộc, đừng tương tác với họ và vui lòng thông báo cho [nhập chi tiết liên hệ] ngay lập tức."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.123,
+            0.693,
+            0.829,
+            0.746
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "[Include any instructions regarding engaging with media, how to continue with work and any other considerations / Bao gồm các hướng dẫn liên quan đến việc tương tác với giới truyền thông, cách tiếp tục công việc và các xem xét khác]"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.125,
+            0.77,
+            0.673,
+            0.791
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "We appreciate your cooperation / Chúng tôi cảm ơn sự hợp tác của bạn."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 15,
+          "bbox": [
+            0.124,
+            0.817,
+            0.326,
+            0.836
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Kind regards / Trân trọng,"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 16,
+          "bbox": [
+            0.123,
+            0.841,
+            0.689,
+            0.859
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "[Insert position title or name / Nhập chức danh hoặc tên người phát hành]"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 17,
+          "bbox": [
+            0.354,
+            0.872,
+            0.644,
+            0.889
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Hình 3: Mẫu thông báo cho nhân viên"
+            }
+          ]
+        },
+        {
+          "type": "footer",
+          "index": 18,
+          "bbox": [
+            0.116,
+            0.952,
+            0.339,
+            0.968
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "© CyberCX-VNCERT/CC 2025"
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 19,
+          "bbox": [
+            0.812,
+            0.953,
+            0.836,
+            0.968
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "29"
+            }
+          ]
+        },
+        {
+          "type": "footer",
+          "index": 20,
+          "bbox": [
+            0.839,
+            0.892,
+            1.0,
+            0.993
+          ],
+          "content": []
+        }
+      ]
+    },
+    {
+      "page_idx": 29,
+      "blocks": [
+        {
+          "type": "footer",
+          "index": 0,
+          "bbox": [
+            0.811,
+            0.891,
+            1.0,
+            0.994
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "30"
+            }
+          ]
+        },
+        {
+          "type": "footer",
+          "index": 1,
+          "bbox": [
+            0.116,
+            0.952,
+            0.339,
+            0.968
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "© CyberCX-VNCERT/CC 2025"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 30,
+      "blocks": [
+        {
+          "type": "paragraph_title",
+          "index": 0,
+          "bbox": [
+            0.115,
+            0.11,
+            0.535,
+            0.133
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Phụ lục E Đàm phán Ransomware"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.113,
+            0.149,
+            0.866,
+            0.2
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Mặc dù quan điểm chung của các cơ quan quản lý nhà nước là không trả tiền chuộc liên quan đến đạo đức và pháp lý, nhưng vẫn có thể có những trường hợp cần thiết để tương tác với kẻ tấn công. Phụ lục này cung cấp một số cân nhắc trong việc tiến hành đàm phán với kẻ tấn công."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.114,
+            0.204,
+            0.792,
+            0.223
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Đội ứng cứu sự cố sẽ làm việc với đơn vị bị ảnh hưởng để xem xét các lựa chọn dưới đây:"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 3,
+          "bbox": [
+            0.117,
+            0.248,
+            0.881,
+            0.681
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 3,
+              "bbox": [
+                0.117,
+                0.248,
+                0.881,
+                0.681
+              ],
+              "content": "<table><tbody><tr><td>Lựa chọn</td><td>Ưu điểm</td><td>Nhược điểm</td></tr><tr><td>Không tương tác với kẻ tấn công</td><td>• Tiếp tục tuân thủ các yêu cầu pháp lý và quy định. • Giảm thiểu sự công khai về tiêu cực và tạo cơ hội để làm chủ diễn tiến. • Có thể giảm nguy cơ tăng chi phí bảo hiểm trong tương lai.</td><td>• Giảm cơ hội thu thập thêm thông tin về cuộc tấn công và kẻ tấn công. • Kẻ tấn công có thể tiết lộ thông tin hoặc thực hiện các hành động gây hại khác để tăng áp lực. • Tiếp tục gián đoạn hoạt động/kinh doanh.</td></tr><tr><td>Tương tác với kẻ tấn công nhưng không thanh toán</td><td>Cơ hội để: • Thu thập thông tin về các cách tấn công, tác động của tấn công và kẻ tấn công. • Tạm dừng bất kỳ hoạt động độc hại khác. • Đàm phán gia hạn thời hạn thanh toán. • Đàm phán giảm tiền chuộc.</td><td>• Đàm phán không thành công có nguy cơ làm khó chịu những kẻ tấn công. Điều này có thể hạn chế các lựa chọn đàm phán trong tương lai hoặc làm tăng khả năng hoạt động độc hại (bao gồm cả việc phát hành hoặc bán dữ liệu bị đánh cắp) của kẻ tấn công.</td></tr><tr><td>Tương tác với kẻ tấn công và xem xét đàm phán thanh toán</td><td>• Có thể tạo điều kiện cho việc nối lại các quy trình hoạt động / kinh doanh sớm hơn.</td><td>• Các cuộc đàm phán có thể không diễn ra nhanh chóng như mong đợi hoặc mong muốn. • Các công ty bảo hiểm có thể không chi trả tiền chuộc, khiếu nại, có thể ảnh hưởng đến chi</td></tr></tbody></table>"
+            }
+          ]
+        },
+        {
+          "type": "footer",
+          "index": 4,
+          "bbox": [
+            0.117,
+            0.952,
+            0.339,
+            0.968
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "© CyberCX-VNCERT/CC 2025"
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 5,
+          "bbox": [
+            0.812,
+            0.953,
+            0.835,
+            0.968
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "31"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 31,
+      "blocks": [
+        {
+          "type": "table",
+          "index": 0,
+          "bbox": [
+            0.116,
+            0.081,
+            0.881,
+            0.333
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 0,
+              "bbox": [
+                0.116,
+                0.081,
+                0.881,
+                0.333
+              ],
+              "content": "<table><tr><td></td><td></td><td>phí trong tương lai hoc khå năng đm bo bo him. Không có gì đm bo rng vic tr tin chuc s dn đn kt qu mong mun. Tiêm năng cho: Công khai tiêu cc và tác đng đn danh ting. Khuyn khích các cuc tn công trong tương lai tù cùng mt hoc k tn công khác. Tha nhn pháp lý và đo đc. S can thip/kim toán theo quy đnh t cơ quan qun lý.</td></tr></table>"
+            },
+            {
+              "type": "table_caption",
+              "index": 1,
+              "bbox": [
+                0.187,
+                0.341,
+                0.812,
+                0.357
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Bảng 13: Ưu và nhược điểm của các lựa chọn tương tác với tác nhân Ransomware"
+                }
+              ]
+            }
+          ],
+          "continues_prev": true
+        },
+        {
+          "type": "table",
+          "index": 3,
+          "bbox": [
+            0.117,
+            0.386,
+            0.881,
+            0.908
+          ],
+          "content": [
+            {
+              "type": "table_caption",
+              "index": 2,
+              "bbox": [
+                0.115,
+                0.364,
+                0.465,
+                0.381
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Đội ứng cứu sự cố sẽ xem xét những việc sau:"
+                }
+              ]
+            },
+            {
+              "type": "table_body",
+              "index": 3,
+              "bbox": [
+                0.117,
+                0.386,
+                0.881,
+                0.908
+              ],
+              "content": "<table><tbody><tr><td>Xem xét các Trụ cột</td><td>Cân nhắc các Câu hỏi</td></tr><tr><td>Đạo đức</td><td>• Xét đến hoàn cảnh cụ thể của sự cố ransomware thì liệu việc tương tác với nhóm ransomware có đạo đức hay không? • Sức khỏe, sự an toàn của nhân viên/khách hàng/công chúng có bị ảnh hưởng bởi sự cố ransomware không?</td></tr><tr><td>Kinh doanh và Kỹ thuật</td><td>• Dự kiến mất bao lâu để phục hồi? • Tổ chức có thể khôi phục hệ thống trong một khung thời gian hợp lý để hạn chế tối thiểu rủi ro đối với sức khỏe và an toàn, và sự gián đoạn hoạt động có thể chấp nhận được không? • Việc khôi phục dịch vụ có hiệu quả về chi phí và khả thi không?</td></tr><tr><td>Thông tin tình báo về Mối đe dọa</td><td>• Dựa trên những gì chúng ta biết về kẻ tấn công thông qua thông tin tình báo nội bộ và bên ngoài, liệu việc tương tác với kẻ tấn công và/hoặc thanh toán tiền chuộc có khả năng mang lại kết quả có ý nghĩa cho tổ chức không? • Dựa trên những gì chúng ta biết về (các) kẻ tấn công, khả năng (các) kẻ tấn công sẽ tôn trọng các thỏa thuận là gì? • Đặc biệt, kẻ tấn công có tiền sử rò rỉ dữ liệu sau khi thanh toán không?</td></tr><tr><td>Riêng tư và Dữ liệu</td><td>• Bản chất của dữ liệu bị xâm hại có thực sự cần phải tương tác với kẻ tấn công không?</td></tr><tr><td>Quy định và Danh tiếng</td><td>• Các tác động đến quy định từ cuộc tấn công ransomware đã được xem xét chưa? • Các tác động đến danh tiếng từ cuộc tấn công ransomware đã được lên kế hoạch chưa?</td></tr></tbody></table>"
+            }
+          ]
+        },
+        {
+          "type": "footer",
+          "index": 4,
+          "bbox": [
+            0.117,
+            0.952,
+            0.339,
+            0.968
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "© CyberCX-VNCERT/CC 2025"
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 5,
+          "bbox": [
+            0.813,
+            0.953,
+            0.836,
+            0.968
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "32"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 32,
+      "blocks": [
+        {
+          "type": "table",
+          "index": 0,
+          "bbox": [
+            0.118,
+            0.082,
+            0.881,
+            0.209
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 0,
+              "bbox": [
+                0.118,
+                0.082,
+                0.881,
+                0.209
+              ],
+              "content": "<table><tbody><tr><td>Pháp lý và Bảo hiểm</td><td>Công ty bảo hiểm của tổ chức có chi trả không? o Việc yêu cầu bồi thường có ngăn cản các yêu cầu trong tương lai không? o Công ty bảo hiểm có chấp thuận việc thanh toán không? o Công ty bảo hiểm có chi trả thiệt hại nếu tiền chuộc được trả và dữ liệu không được khôi phục không?</td></tr></tbody></table>"
+            }
+          ],
+          "continues_prev": true
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.259,
+            0.218,
+            0.74,
+            0.235
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Bảng 14: Các cân nhắc khi Thanh toán Tiền chuộc Ransomware"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.114,
+            0.241,
+            0.849,
+            0.259
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Đội ứng cứu sự cố sẽ xem xét những điều sau đây trước khi bắt đầu liên lạc với (các) kẻ tấn công:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.144,
+            0.265,
+            0.683,
+            0.282
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1. Đội ứng cứu sự cố có chuyên môn về đàm phán tiền chuộc không?"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.204,
+            0.287,
+            0.782,
+            0.304
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "o Nếu không, đã được tư vấn của chuyên gia đàm phán bên thứ ba chưa?"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.144,
+            0.31,
+            0.845,
+            0.343
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2. Thông tin nào nên được tìm kiếm từ (các) kẻ tấn công ransomware để xác định xem việc thanh toán tiền chuộc có phải là một lựa chọn phù hợp không?"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.204,
+            0.35,
+            0.706,
+            0.367
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "o Liệu kẻ tấn công ransomware có xem xét giảm số tiền không?"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.205,
+            0.372,
+            0.781,
+            0.39
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "o Liệu kẻ tấn công có chứng minh được rằng chúng có thể giải mã không?"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.205,
+            0.395,
+            0.753,
+            0.413
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "o Liệu kẻ tấn công có cung cấp bằng chứng về việc xóa dữ liệu không?"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.144,
+            0.419,
+            0.607,
+            0.436
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3. Thực hiện các bước điều tra sau đây đối với kẻ tấn công:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.205,
+            0.442,
+            0.833,
+            0.475
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "o Liệu kẻ tấn công có đáng tin trong việc tôn trọng các thỏa thuận đòi tiền chuộc không?"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.206,
+            0.481,
+            0.848,
+            0.499
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "o Trước đó, kẻ tấn công đã bao giờ công bố dữ liệu sau khi nhận thanh toán chưa?"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.206,
+            0.504,
+            0.87,
+            0.537
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "o Việc thuê hoặc trả tiền cho kẻ tấn công có vi phạm bất kỳ nghĩa vụ pháp lý hoặc quy định nào không?"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.206,
+            0.543,
+            0.602,
+            0.56
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "o Kẻ tấn công có phải là tổ chức khủng bố không?"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.114,
+            0.566,
+            0.867,
+            0.6
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Đội ứng cứu sự cố sẽ làm việc với tổ chức để xem xét tất cả các cân nhắc trên và quyết định xem có nên tiếp tục hay không."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 15,
+          "bbox": [
+            0.114,
+            0.605,
+            0.883,
+            0.638
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Nếu quyết định giao tiếp với kẻ tấn công, tổ chức nên thuê một nhóm đàm phán ransomware chuyên nghiệp của bên thứ ba."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 16,
+          "bbox": [
+            0.114,
+            0.644,
+            0.857,
+            0.677
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Nếu quyết định không giao tiếp với kẻ tấn công, tổ chức nên thuê một bên thứ ba khi cần thiết để xây dựng lại và phục hồi."
+            }
+          ]
+        },
+        {
+          "type": "footer",
+          "index": 17,
+          "bbox": [
+            0.117,
+            0.952,
+            0.339,
+            0.968
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "© CyberCX-VNCERT/CC 2025"
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 18,
+          "bbox": [
+            0.813,
+            0.953,
+            0.836,
+            0.968
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "33"
+            }
+          ]
+        },
+        {
+          "type": "footer",
+          "index": 19,
+          "bbox": [
+            0.837,
+            0.892,
+            1.0,
+            0.993
+          ],
+          "content": []
+        }
+      ]
+    }
+  ],
+  "is_full_document": true,
+  "schema": "docvortex.middle",
+  "schema_version": "2.0"
+}

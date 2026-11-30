@@ -1,0 +1,352 @@
+W1126 19:24:45.648000 38789 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+19:24:47 INFO httpx: HTTP Request: GET https://huggingface.co/api/models/BAAI/bge-m3 "HTTP/1.1 200 OK"
+19:24:47 INFO httpx: HTTP Request: GET https://huggingface.co/api/models/BAAI/bge-m3/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+19:24:48 INFO httpx: HTTP Request: GET https://huggingface.co/api/models/BAAI/bge-m3/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+19:24:49 INFO httpx: HTTP Request: GET https://huggingface.co/api/models/BAAI/bge-m3 "HTTP/1.1 200 OK"
+19:24:50 INFO httpx: HTTP Request: GET https://huggingface.co/api/models/BAAI/bge-m3/revision/main "HTTP/1.1 200 OK"
+Fetching 30 files:   0%|          | 0/30 [00:00<?, ?it/s]Fetching 30 files: 100%|██████████| 30/30 [00:00<00:00, 5625.41it/s]
+Loading weights:   0%|          | 0/391 [00:00<?, ?it/s]Loading weights:   1%|▏         | 5/391 [00:03<04:34,  1.41it/s]Loading weights: 100%|██████████| 391/391 [00:03<00:00, 109.32it/s]
+19:24:54 INFO FlagEmbedding.finetune.embedder.encoder_only.m3.runner: loading existing colbert_linear and sparse_linear---------
+19:24:56 INFO docling.datamodel.document: detected formats: [<InputFormat.PDF: 'pdf'>]
+19:24:56 INFO docling.document_converter: Going to convert document batch...
+19:24:56 INFO docling.document_converter: Initializing pipeline for StandardPdfPipeline with options hash aa019ec63b6318e9a9a07fe80cc9c951
+19:24:56 INFO docling.models.factories.base_factory: Loading plugin 'docling_defaults'
+19:24:56 INFO docling.models.factories: Registered picture descriptions: ['picture_description_vlm_engine', 'vlm', 'api']
+19:24:56 INFO docling.models.factories.base_factory: Loading plugin 'docling_defaults'
+19:24:56 INFO docling.models.factories: Registered ocr engines: ['auto', 'easyocr', 'kserve_v2_ocr', 'nemotron-ocr', 'ocrmac', 'rapidocr', 'tesserocr', 'tesseract']
+19:24:56 INFO docling.models.factories.base_factory: Loading plugin 'docling_defaults'
+19:24:56 INFO docling.models.factories: Registered layout engines: ['layout_object_detection', 'docling_layout_default', 'docling_experimental_table_crops_layout']
+19:24:56 INFO docling.models.inference_engines.object_detection.transformers_engine: Initializing Transformers object-detection engine
+19:24:56 INFO docling.models.inference_engines.common.hf_vision_base: Downloading object-detection model from HuggingFace: docling-project/docling-layout-heron@main
+19:24:56 INFO docling.models.utils.hf_model_download: Fetching model docling-project/docling-layout-heron (revision: main)...
+19:24:57 INFO httpx: HTTP Request: GET https://huggingface.co/api/models/docling-project/docling-layout-heron/revision/main "HTTP/1.1 200 OK"
+19:24:57 INFO docling.models.utils.hf_model_download: Model docling-project/docling-layout-heron already cached at /Users/macintosh/.cache/huggingface/hub/models--docling-project--docling-layout-heron/snapshots/8f39ad3c0b4c58e9c2d2c84a38465abf757272d8
+19:24:57 INFO docling.utils.accelerator_utils: Accelerator device: 'mps'
+Loading weights:   0%|          | 0/770 [00:00<?, ?it/s]Loading weights: 100%|██████████| 770/770 [00:00<00:00, 9829.45it/s]
+19:24:58 INFO docling.models.inference_engines.object_detection.transformers_engine: Transformers engine ready (device=mps, dtype=torch.float32)
+19:24:58 INFO docling.models.factories.base_factory: Loading plugin 'docling_defaults'
+19:24:58 INFO docling.models.factories: Registered table structure engines: ['docling_tableformer', 'docling_tableformer_v2', 'granite_vision_table']
+19:24:58 INFO docling.models.utils.hf_model_download: Fetching model docling-project/docling-models (revision: v2.3.0)...
+19:24:58 INFO httpx: HTTP Request: GET https://huggingface.co/api/models/docling-project/docling-models/revision/v2.3.0 "HTTP/1.1 200 OK"
+19:24:58 INFO docling.models.utils.hf_model_download: Model docling-project/docling-models already cached at /Users/macintosh/.cache/huggingface/hub/models--docling-project--docling-models/snapshots/fc0f2d45e2218ea24bce5045f58a389aed16dc23
+19:24:58 INFO docling.utils.accelerator_utils: Accelerator device: 'mps'
+19:24:59 INFO docling.pipeline.base_pipeline: Processing document BanChup_BaoCao_Cu_2024.pdf
+19:25:00 INFO docling.document_converter: Finished converting document BanChup_BaoCao_Cu_2024.pdf in 4.52 sec.
+[32m[INFO] 2026-11-26 19:25:01,816 [RapidOCR] base.py:23: Using engine_name: onnxruntime[0m
+[32m[INFO] 2026-11-26 19:25:01,907 [RapidOCR] download_file.py:60: File exists and is valid: /Users/macintosh/iDo/deep.io/.venv/lib/python3.11/site-packages/rapidocr/models/PP-OCRv6_det_small.onnx[0m
+[32m[INFO] 2026-11-26 19:25:01,908 [RapidOCR] main.py:63: Using /Users/macintosh/iDo/deep.io/.venv/lib/python3.11/site-packages/rapidocr/models/PP-OCRv6_det_small.onnx[0m
+[32m[INFO] 2026-11-26 19:25:02,084 [RapidOCR] base.py:23: Using engine_name: onnxruntime[0m
+[32m[INFO] 2026-11-26 19:25:02,086 [RapidOCR] download_file.py:60: File exists and is valid: /Users/macintosh/iDo/deep.io/.venv/lib/python3.11/site-packages/rapidocr/models/ch_ppocr_mobile_v2.0_cls_mobile.onnx[0m
+[32m[INFO] 2026-11-26 19:25:02,086 [RapidOCR] main.py:63: Using /Users/macintosh/iDo/deep.io/.venv/lib/python3.11/site-packages/rapidocr/models/ch_ppocr_mobile_v2.0_cls_mobile.onnx[0m
+[32m[INFO] 2026-11-26 19:25:02,099 [RapidOCR] base.py:23: Using engine_name: onnxruntime[0m
+[32m[INFO] 2026-11-26 19:25:02,112 [RapidOCR] download_file.py:60: File exists and is valid: /Users/macintosh/iDo/deep.io/.venv/lib/python3.11/site-packages/rapidocr/models/PP-OCRv6_rec_small.onnx[0m
+[32m[INFO] 2026-11-26 19:25:02,112 [RapidOCR] main.py:63: Using /Users/macintosh/iDo/deep.io/.venv/lib/python3.11/site-packages/rapidocr/models/PP-OCRv6_rec_small.onnx[0m
+[33m[WARNING] 2026-11-26 19:25:02,498 [RapidOCR] main.py:164: The text detection result is empty[0m
+19:25:06 INFO ingest: d5b8d6e1172 [pdf] BanChup_BaoCao_Cu_2024.pdf: 5 phần tử ({'paragraph': 2, 'table': 0, 'chart': 0}), 3 chunk, 12.1s
+19:25:06 INFO docling.datamodel.document: detected formats: [<InputFormat.PDF: 'pdf'>]
+19:25:06 INFO docling.document_converter: Going to convert document batch...
+19:25:06 INFO docling.pipeline.base_pipeline: Processing document BanTin_TinhBao_DeDoa_So01_2026.pdf
+19:25:08 INFO docling.document_converter: Finished converting document BanTin_TinhBao_DeDoa_So01_2026.pdf in 2.28 sec.
+pre tokenize:   0%|          | 0/2 [00:00<?, ?it/s]pre tokenize: 100%|██████████| 2/2 [00:00<00:00, 47.99it/s]
+Inference Embeddings:   0%|          | 0/2 [00:00<?, ?it/s]Inference Embeddings:  50%|█████     | 1/2 [00:02<00:02,  2.09s/it]Inference Embeddings: 100%|██████████| 2/2 [00:02<00:00,  1.06it/s]Inference Embeddings: 100%|██████████| 2/2 [00:02<00:00,  1.11s/it]
+pre tokenize:   0%|          | 0/2 [00:00<?, ?it/s]pre tokenize: 100%|██████████| 2/2 [00:00<00:00, 125.10it/s]
+Inference Embeddings:   0%|          | 0/2 [00:00<?, ?it/s]Inference Embeddings:  50%|█████     | 1/2 [00:03<00:03,  3.66s/it]Inference Embeddings: 100%|██████████| 2/2 [00:04<00:00,  1.77s/it]Inference Embeddings: 100%|██████████| 2/2 [00:04<00:00,  2.05s/it]
+19:25:15 INFO ingest: d955d421d06 [pdf] BanTin_TinhBao_DeDoa_So01_2026.pdf: 8 phần tử ({'paragraph': 2, 'table': 2, 'chart': 1}), 22 chunk, 9.5s
+19:25:21 INFO ingest: BanTin_TinhBao_DeDoa_So02_2026.docx: dựng 2 trang, định vị 8/8 phần tử
+pre tokenize:   0%|          | 0/2 [00:00<?, ?it/s]pre tokenize: 100%|██████████| 2/2 [00:00<00:00, 25.42it/s]
+Inference Embeddings:   0%|          | 0/2 [00:00<?, ?it/s]Inference Embeddings:  50%|█████     | 1/2 [00:02<00:02,  2.50s/it]Inference Embeddings: 100%|██████████| 2/2 [00:02<00:00,  1.13s/it]Inference Embeddings: 100%|██████████| 2/2 [00:02<00:00,  1.34s/it]
+pre tokenize:   0%|          | 0/2 [00:00<?, ?it/s]pre tokenize: 100%|██████████| 2/2 [00:00<00:00, 396.04it/s]
+Inference Embeddings:   0%|          | 0/2 [00:00<?, ?it/s]Inference Embeddings:  50%|█████     | 1/2 [00:02<00:02,  2.52s/it]Inference Embeddings: 100%|██████████| 2/2 [00:02<00:00,  1.13s/it]Inference Embeddings: 100%|██████████| 2/2 [00:02<00:00,  1.34s/it]
+19:25:28 INFO ingest: d319d993dcf [docx] BanTin_TinhBao_DeDoa_So02_2026.docx: 8 phần tử ({'paragraph': 2, 'table': 2, 'chart': 1}), 22 chunk, 12.3s
+19:25:28 INFO docling.datamodel.document: detected formats: [<InputFormat.PDF: 'pdf'>]
+19:25:28 INFO docling.document_converter: Going to convert document batch...
+19:25:28 INFO docling.pipeline.base_pipeline: Processing document BanTin_TinhBao_DeDoa_So03_2026.pdf
+19:25:33 INFO docling.document_converter: Finished converting document BanTin_TinhBao_DeDoa_So03_2026.pdf in 5.47 sec.
+pre tokenize:   0%|          | 0/2 [00:00<?, ?it/s]pre tokenize: 100%|██████████| 2/2 [00:00<00:00, 65.88it/s]
+Inference Embeddings:   0%|          | 0/2 [00:00<?, ?it/s]Inference Embeddings:  50%|█████     | 1/2 [00:02<00:02,  2.12s/it]Inference Embeddings: 100%|██████████| 2/2 [00:02<00:00,  1.06it/s]Inference Embeddings: 100%|██████████| 2/2 [00:02<00:00,  1.12s/it]
+pre tokenize:   0%|          | 0/2 [00:00<?, ?it/s]pre tokenize: 100%|██████████| 2/2 [00:00<00:00, 230.82it/s]
+Inference Embeddings:   0%|          | 0/2 [00:00<?, ?it/s]Inference Embeddings:  50%|█████     | 1/2 [00:02<00:02,  2.55s/it]Inference Embeddings: 100%|██████████| 2/2 [00:02<00:00,  1.11s/it]Inference Embeddings: 100%|██████████| 2/2 [00:02<00:00,  1.33s/it]
+19:25:39 INFO ingest: d598df351b2 [pdf] BanTin_TinhBao_DeDoa_So03_2026.pdf: 8 phần tử ({'paragraph': 2, 'table': 2, 'chart': 1}), 22 chunk, 11.3s
+19:25:43 INFO ingest: BanTin_TinhBao_DeDoa_So04_2026.docx: dựng 2 trang, định vị 8/8 phần tử
+pre tokenize:   0%|          | 0/2 [00:00<?, ?it/s]pre tokenize: 100%|██████████| 2/2 [00:00<00:00, 44.95it/s]
+Inference Embeddings:   0%|          | 0/2 [00:00<?, ?it/s]Inference Embeddings:  50%|█████     | 1/2 [00:02<00:02,  2.35s/it]Inference Embeddings: 100%|██████████| 2/2 [00:02<00:00,  1.13s/it]Inference Embeddings: 100%|██████████| 2/2 [00:02<00:00,  1.32s/it]
+pre tokenize:   0%|          | 0/2 [00:00<?, ?it/s]pre tokenize: 100%|██████████| 2/2 [00:00<00:00, 98.91it/s]
+Inference Embeddings:   0%|          | 0/2 [00:00<?, ?it/s]Inference Embeddings:  50%|█████     | 1/2 [00:03<00:03,  3.88s/it]Inference Embeddings: 100%|██████████| 2/2 [00:04<00:00,  1.72s/it]Inference Embeddings: 100%|██████████| 2/2 [00:04<00:00,  2.05s/it]
+19:25:50 INFO ingest: da37d064522 [docx] BanTin_TinhBao_DeDoa_So04_2026.docx: 8 phần tử ({'paragraph': 2, 'table': 2, 'chart': 1}), 22 chunk, 11.2s
+19:25:50 INFO docling.datamodel.document: detected formats: [<InputFormat.PDF: 'pdf'>]
+19:25:50 INFO docling.document_converter: Going to convert document batch...
+19:25:50 INFO docling.pipeline.base_pipeline: Processing document BangAnh_ThongKe_CanhBao_2026.pdf
+19:25:53 INFO docling.document_converter: Finished converting document BangAnh_ThongKe_CanhBao_2026.pdf in 3.15 sec.
+19:26:02 INFO ingest: dc7765fca82 [pdf] BangAnh_ThongKe_CanhBao_2026.pdf: 3 phần tử ({'paragraph': 1, 'table': 1, 'chart': 0}), 7 chunk, 11.6s
+19:26:02 INFO docling.datamodel.document: detected formats: [<InputFormat.PDF: 'pdf'>]
+19:26:02 INFO docling.document_converter: Going to convert document batch...
+19:26:02 INFO docling.pipeline.base_pipeline: Processing document BaoCao_ChiPhi_SuCo_QuocTe_2026.pdf
+19:26:05 INFO docling.document_converter: Finished converting document BaoCao_ChiPhi_SuCo_QuocTe_2026.pdf in 3.72 sec.
+19:26:08 INFO ingest: d25ce63e4bd [pdf] BaoCao_ChiPhi_SuCo_QuocTe_2026.pdf: 3 phần tử ({'paragraph': 1, 'table': 1, 'chart': 0}), 7 chunk, 6.2s
+19:26:08 INFO docling.datamodel.document: detected formats: [<InputFormat.PDF: 'pdf'>]
+19:26:08 INFO docling.document_converter: Going to convert document batch...
+19:26:08 INFO docling.pipeline.base_pipeline: Processing document BaoCao_DoiTac_QuocTe_2026.pdf
+19:26:09 INFO docling.document_converter: Finished converting document BaoCao_DoiTac_QuocTe_2026.pdf in 1.58 sec.
+19:26:10 INFO ingest: d50f336e79b [pdf] BaoCao_DoiTac_QuocTe_2026.pdf: 3 phần tử ({'paragraph': 1, 'table': 1, 'chart': 0}), 7 chunk, 2.4s
+19:26:10 INFO docling.datamodel.document: detected formats: [<InputFormat.PDF: 'pdf'>]
+19:26:10 INFO docling.document_converter: Going to convert document batch...
+19:26:10 INFO docling.pipeline.base_pipeline: Processing document BaoCao_HieuQua_SOC_Q1_2026.pdf
+19:26:20 INFO docling.document_converter: Finished converting document BaoCao_HieuQua_SOC_Q1_2026.pdf in 9.87 sec.
+pre tokenize:   0%|          | 0/5 [00:00<?, ?it/s]pre tokenize:  40%|████      | 2/5 [00:00<00:00, 15.04it/s]pre tokenize: 100%|██████████| 5/5 [00:00<00:00, 31.35it/s]
+Inference Embeddings:   0%|          | 0/5 [00:00<?, ?it/s]Inference Embeddings:  20%|██        | 1/5 [00:01<00:07,  1.84s/it]Inference Embeddings:  40%|████      | 2/5 [00:02<00:02,  1.06it/s]Inference Embeddings:  60%|██████    | 3/5 [00:02<00:01,  1.61it/s]Inference Embeddings:  80%|████████  | 4/5 [00:02<00:00,  2.07it/s]Inference Embeddings: 100%|██████████| 5/5 [00:02<00:00,  2.64it/s]Inference Embeddings: 100%|██████████| 5/5 [00:02<00:00,  1.75it/s]
+pre tokenize:   0%|          | 0/5 [00:00<?, ?it/s]pre tokenize: 100%|██████████| 5/5 [00:00<00:00, 233.76it/s]
+Inference Embeddings:   0%|          | 0/5 [00:00<?, ?it/s]Inference Embeddings:  20%|██        | 1/5 [00:02<00:08,  2.09s/it]Inference Embeddings:  40%|████      | 2/5 [00:02<00:03,  1.00s/it]Inference Embeddings:  60%|██████    | 3/5 [00:02<00:01,  1.57it/s]Inference Embeddings:  80%|████████  | 4/5 [00:02<00:00,  2.10it/s]Inference Embeddings: 100%|██████████| 5/5 [00:02<00:00,  1.77it/s]
+19:26:27 INFO ingest: d794143ed1d [pdf] BaoCao_HieuQua_SOC_Q1_2026.pdf: 9 phần tử ({'paragraph': 2, 'table': 2, 'chart': 2}), 68 chunk, 16.7s
+19:26:31 INFO ingest: BaoCao_HieuQua_SOC_Q2_2026.docx: dựng 3 trang, định vị 8/8 phần tử
+pre tokenize:   0%|          | 0/5 [00:00<?, ?it/s]pre tokenize: 100%|██████████| 5/5 [00:00<00:00, 145.31it/s]
+Inference Embeddings:   0%|          | 0/5 [00:00<?, ?it/s]Inference Embeddings:  20%|██        | 1/5 [00:02<00:11,  2.85s/it]Inference Embeddings:  40%|████      | 2/5 [00:03<00:04,  1.50s/it]Inference Embeddings:  60%|██████    | 3/5 [00:03<00:02,  1.09s/it]Inference Embeddings:  80%|████████  | 4/5 [00:04<00:00,  1.15it/s]Inference Embeddings: 100%|██████████| 5/5 [00:04<00:00,  1.60it/s]Inference Embeddings: 100%|██████████| 5/5 [00:04<00:00,  1.06it/s]
+pre tokenize:   0%|          | 0/5 [00:00<?, ?it/s]pre tokenize: 100%|██████████| 5/5 [00:00<00:00, 501.95it/s]
+Inference Embeddings:   0%|          | 0/5 [00:00<?, ?it/s]Inference Embeddings:  20%|██        | 1/5 [00:04<00:16,  4.16s/it]Inference Embeddings:  40%|████      | 2/5 [00:05<00:06,  2.22s/it]Inference Embeddings:  60%|██████    | 3/5 [00:05<00:03,  1.52s/it]Inference Embeddings:  80%|████████  | 4/5 [00:06<00:01,  1.13s/it]Inference Embeddings: 100%|██████████| 5/5 [00:06<00:00,  1.31it/s]Inference Embeddings: 100%|██████████| 5/5 [00:06<00:00,  1.27s/it]
+19:26:43 INFO ingest: d6a1771924b [docx] BaoCao_HieuQua_SOC_Q2_2026.docx: 8 phần tử ({'paragraph': 2, 'table': 2, 'chart': 2}), 68 chunk, 15.7s
+19:26:43 INFO docling.datamodel.document: detected formats: [<InputFormat.PDF: 'pdf'>]
+19:26:43 INFO docling.document_converter: Going to convert document batch...
+19:26:43 INFO docling.pipeline.base_pipeline: Processing document BaoCao_HieuQua_SOC_Q3_2026.pdf
+19:26:58 INFO docling.document_converter: Finished converting document BaoCao_HieuQua_SOC_Q3_2026.pdf in 14.80 sec.
+pre tokenize:   0%|          | 0/5 [00:00<?, ?it/s]pre tokenize: 100%|██████████| 5/5 [00:00<00:00, 73.99it/s]
+Inference Embeddings:   0%|          | 0/5 [00:00<?, ?it/s]Inference Embeddings:  20%|██        | 1/5 [00:02<00:08,  2.09s/it]Inference Embeddings:  40%|████      | 2/5 [00:02<00:03,  1.03s/it]Inference Embeddings:  60%|██████    | 3/5 [00:02<00:01,  1.51it/s]Inference Embeddings:  80%|████████  | 4/5 [00:02<00:00,  2.06it/s]Inference Embeddings: 100%|██████████| 5/5 [00:02<00:00,  1.73it/s]
+pre tokenize:   0%|          | 0/5 [00:00<?, ?it/s]pre tokenize: 100%|██████████| 5/5 [00:00<00:00, 181.15it/s]
+Inference Embeddings:   0%|          | 0/5 [00:00<?, ?it/s]Inference Embeddings:  20%|██        | 1/5 [00:01<00:07,  1.87s/it]Inference Embeddings:  40%|████      | 2/5 [00:02<00:02,  1.09it/s]Inference Embeddings:  60%|██████    | 3/5 [00:02<00:01,  1.65it/s]Inference Embeddings:  80%|████████  | 4/5 [00:02<00:00,  2.22it/s]Inference Embeddings: 100%|██████████| 5/5 [00:02<00:00,  3.07it/s]Inference Embeddings: 100%|██████████| 5/5 [00:02<00:00,  1.87it/s]
+19:27:04 INFO ingest: db41570d38e [pdf] BaoCao_HieuQua_SOC_Q3_2026.pdf: 9 phần tử ({'paragraph': 2, 'table': 2, 'chart': 2}), 68 chunk, 21.7s
+19:27:05 INFO docling.datamodel.document: detected formats: [<InputFormat.PDF: 'pdf'>]
+19:27:05 INFO docling.document_converter: Going to convert document batch...
+19:27:05 INFO docling.pipeline.base_pipeline: Processing document BaoCao_SuCo_T05_2026.pdf
+19:27:07 INFO docling.document_converter: Finished converting document BaoCao_SuCo_T05_2026.pdf in 2.29 sec.
+pre tokenize:   0%|          | 0/2 [00:00<?, ?it/s]pre tokenize: 100%|██████████| 2/2 [00:00<00:00, 22.85it/s]
+Inference Embeddings:   0%|          | 0/2 [00:00<?, ?it/s]Inference Embeddings:  50%|█████     | 1/2 [00:02<00:02,  2.44s/it]Inference Embeddings: 100%|██████████| 2/2 [00:03<00:00,  1.37s/it]Inference Embeddings: 100%|██████████| 2/2 [00:03<00:00,  1.53s/it]
+pre tokenize:   0%|          | 0/2 [00:00<?, ?it/s]pre tokenize: 100%|██████████| 2/2 [00:00<00:00, 125.46it/s]
+Inference Embeddings:   0%|          | 0/2 [00:00<?, ?it/s]Inference Embeddings:  50%|█████     | 1/2 [00:02<00:02,  2.07s/it]Inference Embeddings: 100%|██████████| 2/2 [00:02<00:00,  1.09it/s]Inference Embeddings: 100%|██████████| 2/2 [00:02<00:00,  1.09s/it]
+19:27:13 INFO ingest: df659e75ce4 [pdf] BaoCao_SuCo_T05_2026.pdf: 10 phần tử ({'paragraph': 3, 'table': 1, 'chart': 2}), 24 chunk, 8.4s
+19:27:19 INFO ingest: BaoCao_SuCo_T06_2026.docx: dựng 2 trang, định vị 10/10 phần tử
+pre tokenize:   0%|          | 0/2 [00:00<?, ?it/s]pre tokenize: 100%|██████████| 2/2 [00:00<00:00, 113.92it/s]
+Inference Embeddings:   0%|          | 0/2 [00:00<?, ?it/s]Inference Embeddings:  50%|█████     | 1/2 [00:02<00:02,  2.92s/it]Inference Embeddings: 100%|██████████| 2/2 [00:03<00:00,  1.37s/it]Inference Embeddings: 100%|██████████| 2/2 [00:03<00:00,  1.61s/it]
+pre tokenize:   0%|          | 0/2 [00:00<?, ?it/s]pre tokenize: 100%|██████████| 2/2 [00:00<00:00, 164.98it/s]
+Inference Embeddings:   0%|          | 0/2 [00:00<?, ?it/s]Inference Embeddings:  50%|█████     | 1/2 [00:02<00:02,  2.81s/it]Inference Embeddings: 100%|██████████| 2/2 [00:02<00:00,  1.22s/it]Inference Embeddings: 100%|██████████| 2/2 [00:02<00:00,  1.46s/it]
+19:27:27 INFO ingest: db01dca679c [docx] BaoCao_SuCo_T06_2026.docx: 10 phần tử ({'paragraph': 4, 'table': 1, 'chart': 2}), 24 chunk, 14.1s
+19:27:27 INFO docling.datamodel.document: detected formats: [<InputFormat.PDF: 'pdf'>]
+19:27:28 INFO docling.document_converter: Going to convert document batch...
+19:27:28 INFO docling.pipeline.base_pipeline: Processing document BaoCao_SuCo_T07_2026.pdf
+19:27:34 INFO docling.document_converter: Finished converting document BaoCao_SuCo_T07_2026.pdf in 7.38 sec.
+pre tokenize:   0%|          | 0/2 [00:00<?, ?it/s]pre tokenize: 100%|██████████| 2/2 [00:00<00:00, 27.04it/s]
+Inference Embeddings:   0%|          | 0/2 [00:00<?, ?it/s]Inference Embeddings:  50%|█████     | 1/2 [00:01<00:01,  1.74s/it]Inference Embeddings: 100%|██████████| 2/2 [00:01<00:00,  1.27it/s]Inference Embeddings: 100%|██████████| 2/2 [00:01<00:00,  1.07it/s]
+pre tokenize:   0%|          | 0/2 [00:00<?, ?it/s]pre tokenize: 100%|██████████| 2/2 [00:00<00:00, 197.47it/s]
+Inference Embeddings:   0%|          | 0/2 [00:00<?, ?it/s]Inference Embeddings:  50%|█████     | 1/2 [00:02<00:02,  2.27s/it]Inference Embeddings: 100%|██████████| 2/2 [00:02<00:00,  1.00s/it]Inference Embeddings: 100%|██████████| 2/2 [00:02<00:00,  1.19s/it]
+19:27:40 INFO ingest: deab7bc9017 [pdf] BaoCao_SuCo_T07_2026.pdf: 10 phần tử ({'paragraph': 3, 'table': 1, 'chart': 2}), 24 chunk, 13.2s
+19:27:40 INFO docling.datamodel.document: detected formats: [<InputFormat.PDF: 'pdf'>]
+19:27:41 INFO docling.document_converter: Going to convert document batch...
+19:27:41 INFO docling.pipeline.base_pipeline: Processing document BaoCao_SuCo_T08_2026.pdf
+19:27:43 INFO docling.document_converter: Finished converting document BaoCao_SuCo_T08_2026.pdf in 3.02 sec.
+pre tokenize:   0%|          | 0/2 [00:00<?, ?it/s]pre tokenize: 100%|██████████| 2/2 [00:00<00:00, 27.26it/s]
+Inference Embeddings:   0%|          | 0/2 [00:00<?, ?it/s]Inference Embeddings:  50%|█████     | 1/2 [00:02<00:02,  2.48s/it]Inference Embeddings: 100%|██████████| 2/2 [00:02<00:00,  1.15s/it]Inference Embeddings: 100%|██████████| 2/2 [00:02<00:00,  1.35s/it]
+pre tokenize:   0%|          | 0/2 [00:00<?, ?it/s]pre tokenize: 100%|██████████| 2/2 [00:00<00:00, 167.01it/s]
+Inference Embeddings:   0%|          | 0/2 [00:00<?, ?it/s]Inference Embeddings:  50%|█████     | 1/2 [00:02<00:02,  2.10s/it]Inference Embeddings: 100%|██████████| 2/2 [00:02<00:00,  1.05it/s]Inference Embeddings: 100%|██████████| 2/2 [00:02<00:00,  1.13s/it]
+19:27:49 INFO ingest: d56fb3b1ed1 [pdf] BaoCao_SuCo_T08_2026.pdf: 10 phần tử ({'paragraph': 3, 'table': 1, 'chart': 2}), 24 chunk, 9.1s
+19:27:56 INFO ingest: BaoCao_SuCo_T09_2026.docx: dựng 2 trang, định vị 10/10 phần tử
+pre tokenize:   0%|          | 0/2 [00:00<?, ?it/s]pre tokenize: 100%|██████████| 2/2 [00:00<00:00, 51.29it/s]
+Inference Embeddings:   0%|          | 0/2 [00:00<?, ?it/s]Inference Embeddings:  50%|█████     | 1/2 [00:03<00:03,  3.49s/it]Inference Embeddings: 100%|██████████| 2/2 [00:03<00:00,  1.70s/it]Inference Embeddings: 100%|██████████| 2/2 [00:03<00:00,  1.97s/it]
+pre tokenize:   0%|          | 0/2 [00:00<?, ?it/s]pre tokenize: 100%|██████████| 2/2 [00:00<00:00, 71.26it/s]
+Inference Embeddings:   0%|          | 0/2 [00:00<?, ?it/s]Inference Embeddings:  50%|█████     | 1/2 [00:02<00:02,  2.46s/it]Inference Embeddings: 100%|██████████| 2/2 [00:02<00:00,  1.13s/it]Inference Embeddings: 100%|██████████| 2/2 [00:02<00:00,  1.33s/it]
+19:28:10 INFO ingest: dcf03035165 [docx] BaoCao_SuCo_T09_2026.docx: 10 phần tử ({'paragraph': 4, 'table': 1, 'chart': 2}), 24 chunk, 20.7s
+19:28:10 INFO docling.datamodel.document: detected formats: [<InputFormat.PDF: 'pdf'>]
+19:28:10 INFO docling.document_converter: Going to convert document batch...
+19:28:10 INFO docling.pipeline.base_pipeline: Processing document BaoCao_SuCo_T10_2026.pdf
+19:28:16 INFO docling.document_converter: Finished converting document BaoCao_SuCo_T10_2026.pdf in 6.09 sec.
+pre tokenize:   0%|          | 0/2 [00:00<?, ?it/s]pre tokenize: 100%|██████████| 2/2 [00:00<00:00, 74.94it/s]
+Inference Embeddings:   0%|          | 0/2 [00:00<?, ?it/s]Inference Embeddings:  50%|█████     | 1/2 [00:01<00:01,  1.94s/it]Inference Embeddings: 100%|██████████| 2/2 [00:02<00:00,  1.15it/s]Inference Embeddings: 100%|██████████| 2/2 [00:02<00:00,  1.03s/it]
+pre tokenize:   0%|          | 0/2 [00:00<?, ?it/s]pre tokenize: 100%|██████████| 2/2 [00:00<00:00, 810.02it/s]
+Inference Embeddings:   0%|          | 0/2 [00:00<?, ?it/s]Inference Embeddings:  50%|█████     | 1/2 [00:02<00:02,  2.35s/it]Inference Embeddings: 100%|██████████| 2/2 [00:02<00:00,  1.22s/it]
+19:28:22 INFO ingest: dfed27821d1 [pdf] BaoCao_SuCo_T10_2026.pdf: 10 phần tử ({'paragraph': 3, 'table': 1, 'chart': 2}), 24 chunk, 11.5s
+19:28:22 INFO docling.datamodel.document: detected formats: [<InputFormat.PDF: 'pdf'>]
+19:28:22 INFO docling.document_converter: Going to convert document batch...
+19:28:22 INFO docling.pipeline.base_pipeline: Processing document BaoCao_TrungTamDuPhong_AnhChup_2026.pdf
+19:28:23 INFO docling.document_converter: Finished converting document BaoCao_TrungTamDuPhong_AnhChup_2026.pdf in 1.28 sec.
+19:28:26 INFO ingest: db017a06677 [pdf] BaoCao_TrungTamDuPhong_AnhChup_2026.pdf: 5 phần tử ({'paragraph': 2, 'table': 1, 'chart': 1}), 13 chunk, 4.4s
+19:28:29 INFO ingest: BienBan_GiaoBan_05-11-2026.docx: dựng 1 trang, định vị 5/5 phần tử
+19:28:34 INFO ingest: d65d1b9bec4 [docx] BienBan_GiaoBan_05-11-2026.docx: 5 phần tử ({'paragraph': 3, 'table': 1, 'chart': 0}), 8 chunk, 8.2s
+19:28:39 INFO ingest: BienBan_GiaoBan_12-11-2026.docx: dựng 1 trang, định vị 5/5 phần tử
+19:28:42 INFO ingest: d1315dd6d78 [docx] BienBan_GiaoBan_12-11-2026.docx: 5 phần tử ({'paragraph': 3, 'table': 1, 'chart': 0}), 8 chunk, 8.0s
+19:28:46 INFO ingest: BienBan_GiaoBan_29-10-2026.docx: dựng 1 trang, định vị 5/5 phần tử
+19:28:47 INFO ingest: d9ffd7f3ed9 [docx] BienBan_GiaoBan_29-10-2026.docx: 5 phần tử ({'paragraph': 3, 'table': 1, 'chart': 0}), 8 chunk, 5.0s
+19:28:47 INFO docling.datamodel.document: detected formats: [<InputFormat.PDF: 'pdf'>]
+19:28:48 INFO docling.document_converter: Going to convert document batch...
+19:28:48 INFO docling.pipeline.base_pipeline: Processing document ChinhSach_MatKhau.pdf
+19:28:49 INFO docling.document_converter: Finished converting document ChinhSach_MatKhau.pdf in 1.47 sec.
+19:28:49 INFO ingest: d551b2f5770 [pdf] ChinhSach_MatKhau.pdf: 11 phần tử ({'paragraph': 5, 'table': 0, 'chart': 0}), 6 chunk, 1.8s
+19:28:51 INFO ingest: DanhGia_NhaCungCap_SOC_2026.docx: dựng 1 trang, định vị 6/6 phần tử
+19:28:52 INFO ingest: d2f673fd083 [docx] DanhGia_NhaCungCap_SOC_2026.docx: 6 phần tử ({'paragraph': 5, 'table': 1, 'chart': 0}), 7 chunk, 3.1s
+19:28:52 INFO docling.datamodel.document: detected formats: [<InputFormat.PDF: 'pdf'>]
+19:28:52 INFO docling.document_converter: Going to convert document batch...
+19:28:52 INFO docling.pipeline.base_pipeline: Processing document DanhMuc_LoHong_T06_2026.pdf
+19:29:03 INFO docling.document_converter: Finished converting document DanhMuc_LoHong_T06_2026.pdf in 10.62 sec.
+pre tokenize:   0%|          | 0/4 [00:00<?, ?it/s]pre tokenize:  50%|█████     | 2/4 [00:00<00:00, 19.61it/s]pre tokenize: 100%|██████████| 4/4 [00:00<00:00, 36.97it/s]
+Inference Embeddings:   0%|          | 0/4 [00:00<?, ?it/s]Inference Embeddings:  25%|██▌       | 1/4 [00:02<00:08,  2.76s/it]Inference Embeddings:  50%|█████     | 2/4 [00:03<00:02,  1.30s/it]Inference Embeddings:  75%|███████▌  | 3/4 [00:03<00:00,  1.21it/s]Inference Embeddings: 100%|██████████| 4/4 [00:03<00:00,  1.60it/s]Inference Embeddings: 100%|██████████| 4/4 [00:03<00:00,  1.11it/s]
+pre tokenize:   0%|          | 0/4 [00:00<?, ?it/s]pre tokenize: 100%|██████████| 4/4 [00:00<00:00, 169.31it/s]
+Inference Embeddings:   0%|          | 0/4 [00:00<?, ?it/s]Inference Embeddings:  25%|██▌       | 1/4 [00:03<00:09,  3.16s/it]Inference Embeddings:  50%|█████     | 2/4 [00:03<00:03,  1.67s/it]Inference Embeddings:  75%|███████▌  | 3/4 [00:04<00:01,  1.12s/it]Inference Embeddings: 100%|██████████| 4/4 [00:04<00:00,  1.20it/s]Inference Embeddings: 100%|██████████| 4/4 [00:04<00:00,  1.16s/it]
+19:29:17 INFO ingest: da53f8f1501 [pdf] DanhMuc_LoHong_T06_2026.pdf: 8 phần tử ({'paragraph': 3, 'table': 2, 'chart': 0}), 60 chunk, 25.1s
+19:29:17 INFO docling.datamodel.document: detected formats: [<InputFormat.PDF: 'pdf'>]
+19:29:18 INFO docling.document_converter: Going to convert document batch...
+19:29:18 INFO docling.pipeline.base_pipeline: Processing document DanhMuc_LoHong_T07_2026.pdf
+19:29:44 INFO docling.document_converter: Finished converting document DanhMuc_LoHong_T07_2026.pdf in 27.13 sec.
+pre tokenize:   0%|          | 0/5 [00:00<?, ?it/s]pre tokenize: 100%|██████████| 5/5 [00:00<00:00, 97.86it/s]
+Inference Embeddings:   0%|          | 0/5 [00:00<?, ?it/s]Inference Embeddings:  20%|██        | 1/5 [00:02<00:11,  2.80s/it]Inference Embeddings:  40%|████      | 2/5 [00:03<00:04,  1.39s/it]Inference Embeddings:  60%|██████    | 3/5 [00:03<00:01,  1.12it/s]Inference Embeddings:  80%|████████  | 4/5 [00:03<00:00,  1.44it/s]Inference Embeddings: 100%|██████████| 5/5 [00:04<00:00,  1.86it/s]Inference Embeddings: 100%|██████████| 5/5 [00:04<00:00,  1.20it/s]
+pre tokenize:   0%|          | 0/5 [00:00<?, ?it/s]pre tokenize: 100%|██████████| 5/5 [00:00<00:00, 285.25it/s]
+Inference Embeddings:   0%|          | 0/5 [00:00<?, ?it/s]Inference Embeddings:  20%|██        | 1/5 [00:02<00:10,  2.64s/it]Inference Embeddings:  40%|████      | 2/5 [00:02<00:03,  1.28s/it]Inference Embeddings:  60%|██████    | 3/5 [00:03<00:01,  1.22it/s]Inference Embeddings:  80%|████████  | 4/5 [00:03<00:00,  1.53it/s]Inference Embeddings: 100%|██████████| 5/5 [00:03<00:00,  2.06it/s]Inference Embeddings: 100%|██████████| 5/5 [00:03<00:00,  1.31it/s]
+19:29:54 INFO ingest: d42602c1fdf [pdf] DanhMuc_LoHong_T07_2026.pdf: 8 phần tử ({'paragraph': 3, 'table': 2, 'chart': 0}), 75 chunk, 36.4s
+19:29:57 INFO ingest: DanhMuc_LoHong_T08_2026.docx: dựng 2 trang, định vị 7/7 phần tử
+pre tokenize:   0%|          | 0/4 [00:00<?, ?it/s]pre tokenize: 100%|██████████| 4/4 [00:00<00:00, 298.57it/s]
+Inference Embeddings:   0%|          | 0/4 [00:00<?, ?it/s]Inference Embeddings:  25%|██▌       | 1/4 [00:02<00:08,  2.76s/it]Inference Embeddings:  50%|█████     | 2/4 [00:03<00:02,  1.32s/it]Inference Embeddings:  75%|███████▌  | 3/4 [00:03<00:00,  1.23it/s]Inference Embeddings: 100%|██████████| 4/4 [00:03<00:00,  1.19it/s]
+pre tokenize:   0%|          | 0/4 [00:00<?, ?it/s]pre tokenize: 100%|██████████| 4/4 [00:00<00:00, 97.66it/s]
+Inference Embeddings:   0%|          | 0/4 [00:00<?, ?it/s]Inference Embeddings:  25%|██▌       | 1/4 [00:02<00:06,  2.14s/it]Inference Embeddings:  50%|█████     | 2/4 [00:02<00:02,  1.05s/it]Inference Embeddings:  75%|███████▌  | 3/4 [00:02<00:00,  1.47it/s]Inference Embeddings: 100%|██████████| 4/4 [00:02<00:00,  1.46it/s]
+19:30:04 INFO ingest: d49a2ba376c [docx] DanhMuc_LoHong_T08_2026.docx: 7 phần tử ({'paragraph': 3, 'table': 2, 'chart': 0}), 51 chunk, 10.4s
+19:30:04 INFO docling.datamodel.document: detected formats: [<InputFormat.PDF: 'pdf'>]
+19:30:05 INFO docling.document_converter: Going to convert document batch...
+19:30:05 INFO docling.pipeline.base_pipeline: Processing document DanhMuc_LoHong_T09_2026.pdf
+19:30:40 INFO docling.document_converter: Finished converting document DanhMuc_LoHong_T09_2026.pdf in 35.94 sec.
+pre tokenize:   0%|          | 0/6 [00:00<?, ?it/s]pre tokenize: 100%|██████████| 6/6 [00:00<00:00, 59.91it/s]
+Inference Embeddings:   0%|          | 0/6 [00:00<?, ?it/s]Inference Embeddings:  17%|█▋        | 1/6 [00:01<00:09,  1.99s/it]Inference Embeddings:  33%|███▎      | 2/6 [00:02<00:03,  1.01it/s]Inference Embeddings:  50%|█████     | 3/6 [00:02<00:01,  1.55it/s]Inference Embeddings:  67%|██████▋   | 4/6 [00:02<00:00,  2.07it/s]Inference Embeddings:  83%|████████▎ | 5/6 [00:02<00:00,  2.59it/s]Inference Embeddings: 100%|██████████| 6/6 [00:03<00:00,  3.38it/s]Inference Embeddings: 100%|██████████| 6/6 [00:03<00:00,  1.95it/s]
+pre tokenize:   0%|          | 0/6 [00:00<?, ?it/s]pre tokenize: 100%|██████████| 6/6 [00:00<00:00, 130.62it/s]
+Inference Embeddings:   0%|          | 0/6 [00:00<?, ?it/s]Inference Embeddings:  17%|█▋        | 1/6 [00:02<00:11,  2.37s/it]Inference Embeddings:  33%|███▎      | 2/6 [00:02<00:04,  1.15s/it]Inference Embeddings:  50%|█████     | 3/6 [00:02<00:02,  1.34it/s]Inference Embeddings:  67%|██████▋   | 4/6 [00:03<00:01,  1.82it/s]Inference Embeddings:  83%|████████▎ | 5/6 [00:03<00:00,  2.28it/s]Inference Embeddings: 100%|██████████| 6/6 [00:03<00:00,  3.03it/s]Inference Embeddings: 100%|██████████| 6/6 [00:03<00:00,  1.69it/s]
+19:31:00 INFO ingest: d97e060d8c8 [pdf] DanhMuc_LoHong_T09_2026.pdf: 8 phần tử ({'paragraph': 3, 'table': 2, 'chart': 0}), 88 chunk, 55.8s
+19:31:00 INFO docling.datamodel.document: detected formats: [<InputFormat.PDF: 'pdf'>]
+19:31:00 INFO docling.document_converter: Going to convert document batch...
+19:31:00 INFO docling.pipeline.base_pipeline: Processing document DanhMuc_LoHong_T10_2026.pdf
+19:31:15 INFO docling.document_converter: Finished converting document DanhMuc_LoHong_T10_2026.pdf in 14.91 sec.
+pre tokenize:   0%|          | 0/5 [00:00<?, ?it/s]pre tokenize:  20%|██        | 1/5 [00:00<00:00,  4.50it/s]pre tokenize: 100%|██████████| 5/5 [00:00<00:00, 18.98it/s]
+Inference Embeddings:   0%|          | 0/5 [00:00<?, ?it/s]Inference Embeddings:  20%|██        | 1/5 [00:03<00:15,  3.91s/it]Inference Embeddings:  40%|████      | 2/5 [00:04<00:05,  1.90s/it]Inference Embeddings:  60%|██████    | 3/5 [00:04<00:02,  1.27s/it]Inference Embeddings:  80%|████████  | 4/5 [00:05<00:00,  1.03it/s]Inference Embeddings: 100%|██████████| 5/5 [00:05<00:00,  1.41it/s]Inference Embeddings: 100%|██████████| 5/5 [00:05<00:00,  1.14s/it]
+pre tokenize:   0%|          | 0/5 [00:00<?, ?it/s]pre tokenize: 100%|██████████| 5/5 [00:00<00:00, 99.80it/s]
+Inference Embeddings:   0%|          | 0/5 [00:00<?, ?it/s]Inference Embeddings:  20%|██        | 1/5 [00:03<00:15,  3.86s/it]Inference Embeddings:  40%|████      | 2/5 [00:04<00:05,  1.95s/it]Inference Embeddings:  60%|██████    | 3/5 [00:04<00:02,  1.28s/it]Inference Embeddings:  80%|████████  | 4/5 [00:05<00:00,  1.02it/s]Inference Embeddings: 100%|██████████| 5/5 [00:05<00:00,  1.41it/s]Inference Embeddings: 100%|██████████| 5/5 [00:05<00:00,  1.14s/it]
+19:31:37 INFO ingest: d96cf7503a0 [pdf] DanhMuc_LoHong_T10_2026.pdf: 8 phần tử ({'paragraph': 3, 'table': 2, 'chart': 0}), 67 chunk, 37.8s
+19:31:38 INFO docling.datamodel.document: detected formats: [<InputFormat.PDF: 'pdf'>]
+19:31:38 INFO docling.document_converter: Going to convert document batch...
+19:31:38 INFO docling.pipeline.base_pipeline: Processing document DanhSach_IOC_ChienDich_2026.pdf
+19:31:45 INFO docling.document_converter: Finished converting document DanhSach_IOC_ChienDich_2026.pdf in 7.22 sec.
+pre tokenize:   0%|          | 0/4 [00:00<?, ?it/s]pre tokenize: 100%|██████████| 4/4 [00:00<00:00, 82.97it/s]
+Inference Embeddings:   0%|          | 0/4 [00:00<?, ?it/s]Inference Embeddings:  25%|██▌       | 1/4 [00:02<00:06,  2.17s/it]Inference Embeddings:  50%|█████     | 2/4 [00:02<00:02,  1.05s/it]Inference Embeddings:  75%|███████▌  | 3/4 [00:02<00:00,  1.49it/s]Inference Embeddings: 100%|██████████| 4/4 [00:02<00:00,  2.22it/s]Inference Embeddings: 100%|██████████| 4/4 [00:02<00:00,  1.45it/s]
+pre tokenize:   0%|          | 0/4 [00:00<?, ?it/s]pre tokenize: 100%|██████████| 4/4 [00:00<00:00, 721.14it/s]
+Inference Embeddings:   0%|          | 0/4 [00:00<?, ?it/s]Inference Embeddings:  25%|██▌       | 1/4 [00:01<00:05,  1.90s/it]Inference Embeddings:  50%|█████     | 2/4 [00:02<00:01,  1.03it/s]Inference Embeddings:  75%|███████▌  | 3/4 [00:02<00:00,  1.54it/s]Inference Embeddings: 100%|██████████| 4/4 [00:02<00:00,  2.24it/s]Inference Embeddings: 100%|██████████| 4/4 [00:02<00:00,  1.52it/s]
+19:31:51 INFO ingest: d23b8678f6e [pdf] DanhSach_IOC_ChienDich_2026.pdf: 3 phần tử ({'paragraph': 1, 'table': 1, 'chart': 0}), 55 chunk, 13.2s
+19:31:51 INFO docling.datamodel.document: detected formats: [<InputFormat.PDF: 'pdf'>]
+19:31:51 INFO docling.document_converter: Going to convert document batch...
+19:31:51 INFO docling.pipeline.base_pipeline: Processing document DoiSoat_SoLieu_SuCo_Q3_2026.pdf
+19:31:52 INFO docling.document_converter: Finished converting document DoiSoat_SoLieu_SuCo_Q3_2026.pdf in 1.01 sec.
+19:31:53 INFO ingest: d1d3f594e86 [pdf] DoiSoat_SoLieu_SuCo_Q3_2026.pdf: 3 phần tử ({'paragraph': 1, 'table': 1, 'chart': 0}), 8 chunk, 2.0s
+19:31:53 INFO ingest: db2121a83fb [txt] GhiChu_VanHanh_NoiBo_18-11-2026.txt: 6 phần tử ({'paragraph': 1, 'table': 0, 'chart': 0}), 1 chunk, 0.3s
+19:31:54 INFO ingest: d79873ad01c [txt] NhatKy_VanHanh_SIEM_Tuan43_2026.txt: 7 phần tử ({'paragraph': 3, 'table': 1, 'chart': 0}), 10 chunk, 1.0s
+19:31:55 INFO ingest: d889ed350b5 [txt] NhatKy_VanHanh_SIEM_Tuan44_2026.txt: 7 phần tử ({'paragraph': 3, 'table': 1, 'chart': 0}), 10 chunk, 1.1s
+19:31:56 INFO ingest: d5b849829b2 [txt] NhatKy_VanHanh_SIEM_Tuan45_2026.txt: 7 phần tử ({'paragraph': 3, 'table': 1, 'chart': 0}), 10 chunk, 1.0s
+19:31:57 INFO ingest: d821f734d94 [txt] NhatKy_VanHanh_SIEM_Tuan46_2026.txt: 7 phần tử ({'paragraph': 3, 'table': 1, 'chart': 0}), 10 chunk, 1.2s
+19:31:59 INFO ingest: dd19d356dcb [txt] NhatKy_VanHanh_SIEM_Tuan47_2026.txt: 7 phần tử ({'paragraph': 3, 'table': 1, 'chart': 0}), 10 chunk, 1.4s
+19:32:03 INFO ingest: Playbook_DDoS.docx: dựng 1 trang, định vị 12/12 phần tử
+pre tokenize:   0%|          | 0/1 [00:00<?, ?it/s]pre tokenize: 100%|██████████| 1/1 [00:00<00:00, 30.93it/s]
+Inference Embeddings:   0%|          | 0/1 [00:00<?, ?it/s]Inference Embeddings: 100%|██████████| 1/1 [00:01<00:00,  1.33s/it]Inference Embeddings: 100%|██████████| 1/1 [00:01<00:00,  1.34s/it]
+pre tokenize:   0%|          | 0/1 [00:00<?, ?it/s]pre tokenize: 100%|██████████| 1/1 [00:00<00:00, 193.84it/s]
+Inference Embeddings:   0%|          | 0/1 [00:00<?, ?it/s]Inference Embeddings: 100%|██████████| 1/1 [00:01<00:00,  1.56s/it]Inference Embeddings: 100%|██████████| 1/1 [00:01<00:00,  1.56s/it]
+19:32:06 INFO ingest: d2da5015895 [docx] Playbook_DDoS.docx: 12 phần tử ({'paragraph': 2, 'table': 2, 'chart': 0}), 16 chunk, 7.7s
+19:32:11 INFO ingest: Playbook_Phishing.docx: dựng 1 trang, định vị 12/12 phần tử
+pre tokenize:   0%|          | 0/1 [00:00<?, ?it/s]pre tokenize: 100%|██████████| 1/1 [00:00<00:00,  8.54it/s]pre tokenize: 100%|██████████| 1/1 [00:00<00:00,  8.52it/s]
+Inference Embeddings:   0%|          | 0/1 [00:00<?, ?it/s]Inference Embeddings: 100%|██████████| 1/1 [00:01<00:00,  1.97s/it]Inference Embeddings: 100%|██████████| 1/1 [00:01<00:00,  1.98s/it]
+pre tokenize:   0%|          | 0/1 [00:00<?, ?it/s]pre tokenize: 100%|██████████| 1/1 [00:00<00:00, 27.98it/s]
+Inference Embeddings:   0%|          | 0/1 [00:00<?, ?it/s]Inference Embeddings: 100%|██████████| 1/1 [00:01<00:00,  1.96s/it]Inference Embeddings: 100%|██████████| 1/1 [00:01<00:00,  1.96s/it]
+19:32:16 INFO ingest: d81f01a506c [docx] Playbook_Phishing.docx: 12 phần tử ({'paragraph': 2, 'table': 2, 'chart': 0}), 16 chunk, 10.2s
+19:32:17 INFO docling.datamodel.document: detected formats: [<InputFormat.PDF: 'pdf'>]
+19:32:17 INFO docling.document_converter: Going to convert document batch...
+19:32:17 INFO docling.pipeline.base_pipeline: Processing document Playbook_Ransomware.pdf
+19:32:24 INFO docling.document_converter: Finished converting document Playbook_Ransomware.pdf in 7.82 sec.
+pre tokenize:   0%|          | 0/1 [00:00<?, ?it/s]pre tokenize: 100%|██████████| 1/1 [00:00<00:00,  7.61it/s]pre tokenize: 100%|██████████| 1/1 [00:00<00:00,  7.61it/s]
+Inference Embeddings:   0%|          | 0/1 [00:00<?, ?it/s]Inference Embeddings: 100%|██████████| 1/1 [00:02<00:00,  2.02s/it]Inference Embeddings: 100%|██████████| 1/1 [00:02<00:00,  2.03s/it]
+pre tokenize:   0%|          | 0/1 [00:00<?, ?it/s]pre tokenize: 100%|██████████| 1/1 [00:00<00:00, 21.63it/s]
+Inference Embeddings:   0%|          | 0/1 [00:00<?, ?it/s]Inference Embeddings: 100%|██████████| 1/1 [00:01<00:00,  1.63s/it]Inference Embeddings: 100%|██████████| 1/1 [00:01<00:00,  1.63s/it]
+19:32:37 INFO ingest: daa2e71b600 [pdf] Playbook_Ransomware.pdf: 12 phần tử ({'paragraph': 2, 'table': 2, 'chart': 0}), 16 chunk, 20.0s
+19:32:37 INFO docling.datamodel.document: detected formats: [<InputFormat.PDF: 'pdf'>]
+19:32:37 INFO docling.document_converter: Going to convert document batch...
+19:32:37 INFO docling.pipeline.base_pipeline: Processing document Playbook_RoRiDuLieu.pdf
+19:32:42 INFO docling.document_converter: Finished converting document Playbook_RoRiDuLieu.pdf in 5.60 sec.
+pre tokenize:   0%|          | 0/1 [00:00<?, ?it/s]pre tokenize: 100%|██████████| 1/1 [00:00<00:00,  8.89it/s]pre tokenize: 100%|██████████| 1/1 [00:00<00:00,  8.87it/s]
+Inference Embeddings:   0%|          | 0/1 [00:00<?, ?it/s]Inference Embeddings: 100%|██████████| 1/1 [00:02<00:00,  2.08s/it]Inference Embeddings: 100%|██████████| 1/1 [00:02<00:00,  2.08s/it]
+pre tokenize:   0%|          | 0/1 [00:00<?, ?it/s]pre tokenize: 100%|██████████| 1/1 [00:00<00:00, 23.17it/s]
+Inference Embeddings:   0%|          | 0/1 [00:00<?, ?it/s]Inference Embeddings: 100%|██████████| 1/1 [00:02<00:00,  2.30s/it]Inference Embeddings: 100%|██████████| 1/1 [00:02<00:00,  2.30s/it]
+19:32:49 INFO ingest: d7bd34461b7 [pdf] Playbook_RoRiDuLieu.pdf: 13 phần tử ({'paragraph': 2, 'table': 2, 'chart': 0}), 16 chunk, 12.0s
+19:32:53 INFO ingest: Playbook_TaiKhoan.docx: dựng 1 trang, định vị 12/12 phần tử
+pre tokenize:   0%|          | 0/1 [00:00<?, ?it/s]pre tokenize: 100%|██████████| 1/1 [00:00<00:00,  6.12it/s]pre tokenize: 100%|██████████| 1/1 [00:00<00:00,  6.11it/s]
+Inference Embeddings:   0%|          | 0/1 [00:00<?, ?it/s]Inference Embeddings: 100%|██████████| 1/1 [00:02<00:00,  2.06s/it]Inference Embeddings: 100%|██████████| 1/1 [00:02<00:00,  2.07s/it]
+pre tokenize:   0%|          | 0/1 [00:00<?, ?it/s]pre tokenize: 100%|██████████| 1/1 [00:00<00:00, 34.25it/s]
+Inference Embeddings:   0%|          | 0/1 [00:00<?, ?it/s]Inference Embeddings: 100%|██████████| 1/1 [00:01<00:00,  1.76s/it]Inference Embeddings: 100%|██████████| 1/1 [00:01<00:00,  1.76s/it]
+19:32:59 INFO ingest: dbd45f0fcb4 [docx] Playbook_TaiKhoan.docx: 12 phần tử ({'paragraph': 2, 'table': 2, 'chart': 0}), 16 chunk, 10.9s
+19:33:00 INFO docling.datamodel.document: detected formats: [<InputFormat.PDF: 'pdf'>]
+19:33:01 INFO docling.document_converter: Going to convert document batch...
+19:33:01 INFO docling.pipeline.base_pipeline: Processing document QuyDinh_KiemSoat_TruyCap.pdf
+19:33:03 INFO docling.document_converter: Finished converting document QuyDinh_KiemSoat_TruyCap.pdf in 3.75 sec.
+19:33:04 INFO ingest: d92f383704f [pdf] QuyDinh_KiemSoat_TruyCap.pdf: 9 phần tử ({'paragraph': 4, 'table': 0, 'chart': 0}), 5 chunk, 4.4s
+19:33:04 INFO docling.datamodel.document: detected formats: [<InputFormat.PDF: 'pdf'>]
+19:33:04 INFO docling.document_converter: Going to convert document batch...
+19:33:04 INFO docling.pipeline.base_pipeline: Processing document QuyDinh_SaoLuu.pdf
+19:33:04 INFO docling.document_converter: Finished converting document QuyDinh_SaoLuu.pdf in 0.19 sec.
+19:33:04 INFO ingest: d96ff54a4c8 [pdf] QuyDinh_SaoLuu.pdf: 9 phần tử ({'paragraph': 4, 'table': 0, 'chart': 0}), 5 chunk, 0.5s
+19:33:04 INFO docling.datamodel.document: detected formats: [<InputFormat.PDF: 'pdf'>]
+19:33:04 INFO docling.document_converter: Going to convert document batch...
+19:33:04 INFO docling.pipeline.base_pipeline: Processing document Scan_BaoCao_ThongKe_Phishing_T09_2026.pdf
+19:33:07 INFO docling.document_converter: Finished converting document Scan_BaoCao_ThongKe_Phishing_T09_2026.pdf in 2.46 sec.
+19:34:00 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+19:34:13 INFO ingest: d80eeba76d8 [pdf] Scan_BaoCao_ThongKe_Phishing_T09_2026.pdf: 4 phần tử ({'paragraph': 2, 'table': 1, 'chart': 0}), 7 chunk, 68.5s
+19:34:13 INFO docling.datamodel.document: detected formats: [<InputFormat.PDF: 'pdf'>]
+19:34:13 INFO docling.document_converter: Going to convert document batch...
+19:34:13 INFO docling.pipeline.base_pipeline: Processing document Scan_BienBan_KiemTra_PhongMay_2026.pdf
+19:34:14 INFO docling.document_converter: Finished converting document Scan_BienBan_KiemTra_PhongMay_2026.pdf in 1.10 sec.
+19:34:17 INFO ingest: d4f43b907f1 [pdf] Scan_BienBan_KiemTra_PhongMay_2026.pdf: 5 phần tử ({'paragraph': 4, 'table': 0, 'chart': 0}), 1 chunk, 4.2s
+19:34:17 INFO docling.datamodel.document: detected formats: [<InputFormat.PDF: 'pdf'>]
+19:34:17 INFO docling.document_converter: Going to convert document batch...
+19:34:17 INFO docling.pipeline.base_pipeline: Processing document Scan_CongVan_TangCuong_ATTT_2026.pdf
+19:34:18 INFO docling.document_converter: Finished converting document Scan_CongVan_TangCuong_ATTT_2026.pdf in 0.42 sec.
+19:34:20 INFO ingest: de9f062a095 [pdf] Scan_CongVan_TangCuong_ATTT_2026.pdf: 7 phần tử ({'paragraph': 6, 'table': 0, 'chart': 0}), 1 chunk, 3.3s
+19:34:20 INFO docling.datamodel.document: detected formats: [<InputFormat.PDF: 'pdf'>]
+19:34:21 INFO docling.document_converter: Going to convert document batch...
+19:34:21 INFO docling.pipeline.base_pipeline: Processing document SoDo_KienTruc_GiamSat_2026.pdf
+19:34:21 INFO docling.document_converter: Finished converting document SoDo_KienTruc_GiamSat_2026.pdf in 0.46 sec.
+19:34:25 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+19:34:36 INFO ingest: de4fb40f106 [pdf] SoDo_KienTruc_GiamSat_2026.pdf: 4 phần tử ({'paragraph': 2, 'table': 0, 'chart': 0}), 3 chunk, 15.1s
+19:34:36 INFO docling.datamodel.document: detected formats: [<InputFormat.PDF: 'pdf'>]
+19:34:36 INFO docling.document_converter: Going to convert document batch...
+19:34:36 INFO docling.pipeline.base_pipeline: Processing document ThongBao_BaoTri_Email_2026.pdf
+19:34:39 INFO docling.document_converter: Finished converting document ThongBao_BaoTri_Email_2026.pdf in 3.84 sec.
+19:34:40 INFO ingest: d85b10a4cf9 [pdf] ThongBao_BaoTri_Email_2026.pdf: 2 phần tử ({'paragraph': 1, 'table': 0, 'chart': 0}), 1 chunk, 4.3s
+19:34:44 INFO ingest: ThongKe_CanhBao_Q1_2026.docx: dựng 2 trang, định vị 7/7 phần tử
+pre tokenize:   0%|          | 0/2 [00:00<?, ?it/s]pre tokenize: 100%|██████████| 2/2 [00:00<00:00, 27.82it/s]
+Inference Embeddings:   0%|          | 0/2 [00:00<?, ?it/s]Inference Embeddings:  50%|█████     | 1/2 [00:03<00:03,  3.03s/it]Inference Embeddings: 100%|██████████| 2/2 [00:03<00:00,  1.33s/it]Inference Embeddings: 100%|██████████| 2/2 [00:03<00:00,  1.59s/it]
+pre tokenize:   0%|          | 0/2 [00:00<?, ?it/s]pre tokenize: 100%|██████████| 2/2 [00:00<00:00, 68.98it/s]
+Inference Embeddings:   0%|          | 0/2 [00:00<?, ?it/s]Inference Embeddings:  50%|█████     | 1/2 [00:02<00:02,  2.67s/it]Inference Embeddings: 100%|██████████| 2/2 [00:02<00:00,  1.16s/it]Inference Embeddings: 100%|██████████| 2/2 [00:02<00:00,  1.39s/it]
+19:34:50 INFO ingest: d645a9ca311 [docx] ThongKe_CanhBao_Q1_2026.docx: 7 phần tử ({'paragraph': 2, 'table': 1, 'chart': 2}), 20 chunk, 10.6s
+19:34:50 INFO docling.datamodel.document: detected formats: [<InputFormat.PDF: 'pdf'>]
+19:34:51 INFO docling.document_converter: Going to convert document batch...
+19:34:51 INFO docling.pipeline.base_pipeline: Processing document ThongKe_CanhBao_Q2_2026.pdf
+19:34:55 INFO docling.document_converter: Finished converting document ThongKe_CanhBao_Q2_2026.pdf in 4.85 sec.
+pre tokenize:   0%|          | 0/2 [00:00<?, ?it/s]pre tokenize: 100%|██████████| 2/2 [00:00<00:00, 42.36it/s]
+Inference Embeddings:   0%|          | 0/2 [00:00<?, ?it/s]Inference Embeddings:  50%|█████     | 1/2 [00:02<00:02,  2.65s/it]Inference Embeddings: 100%|██████████| 2/2 [00:02<00:00,  1.22s/it]Inference Embeddings: 100%|██████████| 2/2 [00:02<00:00,  1.43s/it]
+pre tokenize:   0%|          | 0/2 [00:00<?, ?it/s]pre tokenize: 100%|██████████| 2/2 [00:00<00:00, 451.78it/s]
+Inference Embeddings:   0%|          | 0/2 [00:00<?, ?it/s]Inference Embeddings:  50%|█████     | 1/2 [00:04<00:04,  4.98s/it]Inference Embeddings: 100%|██████████| 2/2 [00:05<00:00,  2.22s/it]Inference Embeddings: 100%|██████████| 2/2 [00:05<00:00,  2.63s/it]
+19:35:05 INFO ingest: df392c7290f [pdf] ThongKe_CanhBao_Q2_2026.pdf: 7 phần tử ({'paragraph': 2, 'table': 1, 'chart': 2}), 20 chunk, 14.8s
+19:35:05 INFO docling.datamodel.document: detected formats: [<InputFormat.PDF: 'pdf'>]
+19:35:05 INFO docling.document_converter: Going to convert document batch...
+19:35:05 INFO docling.pipeline.base_pipeline: Processing document ThongKe_CanhBao_Q3_2026.pdf
+19:35:08 INFO docling.document_converter: Finished converting document ThongKe_CanhBao_Q3_2026.pdf in 2.77 sec.
+pre tokenize:   0%|          | 0/2 [00:00<?, ?it/s]pre tokenize: 100%|██████████| 2/2 [00:00<00:00, 82.94it/s]
+Inference Embeddings:   0%|          | 0/2 [00:00<?, ?it/s]Inference Embeddings:  50%|█████     | 1/2 [00:02<00:02,  2.17s/it]Inference Embeddings: 100%|██████████| 2/2 [00:02<00:00,  1.12s/it]
+pre tokenize:   0%|          | 0/2 [00:00<?, ?it/s]pre tokenize: 100%|██████████| 2/2 [00:00<00:00, 499.00it/s]
+Inference Embeddings:   0%|          | 0/2 [00:00<?, ?it/s]Inference Embeddings:  50%|█████     | 1/2 [00:02<00:02,  2.42s/it]Inference Embeddings: 100%|██████████| 2/2 [00:02<00:00,  1.25s/it]
+19:35:13 INFO ingest: d9a4e302489 [pdf] ThongKe_CanhBao_Q3_2026.pdf: 8 phần tử ({'paragraph': 3, 'table': 1, 'chart': 2}), 20 chunk, 8.0s
+19:35:13 INFO docling.datamodel.document: detected formats: [<InputFormat.PDF: 'pdf'>]
+19:35:13 INFO docling.document_converter: Going to convert document batch...
+19:35:13 INFO docling.pipeline.base_pipeline: Processing document ThongKe_CanhBao_Q4_2025.pdf
+19:35:15 INFO docling.document_converter: Finished converting document ThongKe_CanhBao_Q4_2025.pdf in 1.58 sec.
+pre tokenize:   0%|          | 0/2 [00:00<?, ?it/s]pre tokenize: 100%|██████████| 2/2 [00:00<00:00, 157.70it/s]
+Inference Embeddings:   0%|          | 0/2 [00:00<?, ?it/s]Inference Embeddings:  50%|█████     | 1/2 [00:02<00:02,  2.17s/it]Inference Embeddings: 100%|██████████| 2/2 [00:02<00:00,  1.12s/it]
+pre tokenize:   0%|          | 0/2 [00:00<?, ?it/s]pre tokenize: 100%|██████████| 2/2 [00:00<00:00, 1294.54it/s]
+Inference Embeddings:   0%|          | 0/2 [00:00<?, ?it/s]Inference Embeddings:  50%|█████     | 1/2 [00:02<00:02,  2.64s/it]Inference Embeddings: 100%|██████████| 2/2 [00:02<00:00,  1.36s/it]
+19:35:20 INFO ingest: daccae9de05 [pdf] ThongKe_CanhBao_Q4_2025.pdf: 7 phần tử ({'paragraph': 2, 'table': 1, 'chart': 2}), 20 chunk, 6.8s
+19:35:38 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+19:35:59 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+19:36:14 INFO ingest: ThongKe_PhanLoai_SuCo_AnhChup_Q3_2026.docx: dựng 2 trang, định vị 4/4 phần tử
+19:36:27 INFO ingest: d49979cf7b1 [docx] ThongKe_PhanLoai_SuCo_AnhChup_Q3_2026.docx: 4 phần tử ({'paragraph': 2, 'table': 0, 'chart': 2}), 15 chunk, 66.9s

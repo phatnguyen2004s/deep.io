@@ -1,0 +1,3090 @@
+{
+  "metadata": {
+    "file_suffix": "pdf",
+    "producer": {
+      "name": "mineru",
+      "version": "4.2.3"
+    },
+    "document": {
+      "title": "PowerPoint Presentation",
+      "authors": [
+        "Nguyễn Minh Dũng"
+      ],
+      "languages": [
+        "en-US"
+      ],
+      "created_at": "2023-05-16T10:29:16+07:00",
+      "modified_at": "2023-05-16T16:45:18+07:00",
+      "creator_application": "Microsoft® PowerPoint® 2010",
+      "producer_application": "Microsoft® PowerPoint® 2010",
+      "page_count": 15,
+      "page_count_kind": "physical"
+    }
+  },
+  "extensions": {
+    "mineru": {
+      "tier": "basic",
+      "parse_mode": "txt"
+    },
+    "docvortex_layout": {
+      "version": 1,
+      "pages": [
+        {
+          "page_idx": 0,
+          "width_pt": 720.0,
+          "height_pt": 405.0
+        },
+        {
+          "page_idx": 1,
+          "width_pt": 720.0,
+          "height_pt": 405.0
+        },
+        {
+          "page_idx": 2,
+          "width_pt": 720.0,
+          "height_pt": 405.0
+        },
+        {
+          "page_idx": 3,
+          "width_pt": 720.0,
+          "height_pt": 405.0
+        },
+        {
+          "page_idx": 4,
+          "width_pt": 720.0,
+          "height_pt": 405.0
+        },
+        {
+          "page_idx": 5,
+          "width_pt": 720.0,
+          "height_pt": 405.0
+        },
+        {
+          "page_idx": 6,
+          "width_pt": 720.0,
+          "height_pt": 405.0
+        },
+        {
+          "page_idx": 7,
+          "width_pt": 720.0,
+          "height_pt": 405.0
+        },
+        {
+          "page_idx": 8,
+          "width_pt": 720.0,
+          "height_pt": 405.0
+        },
+        {
+          "page_idx": 9,
+          "width_pt": 720.0,
+          "height_pt": 405.0
+        },
+        {
+          "page_idx": 10,
+          "width_pt": 720.0,
+          "height_pt": 405.0
+        },
+        {
+          "page_idx": 11,
+          "width_pt": 720.0,
+          "height_pt": 405.0
+        },
+        {
+          "page_idx": 12,
+          "width_pt": 720.0,
+          "height_pt": 405.0
+        },
+        {
+          "page_idx": 13,
+          "width_pt": 720.0,
+          "height_pt": 405.0
+        },
+        {
+          "page_idx": 14,
+          "width_pt": 720.0,
+          "height_pt": 405.0
+        }
+      ]
+    }
+  },
+  "pages": [
+    {
+      "page_idx": 0,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.013,
+            0.022,
+            0.245,
+            0.187
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "CC AN TOÀN THÔNG TIN AUTHORITY OF INFORMATION SECURITY"
+            }
+          ]
+        },
+        {
+          "type": "header",
+          "index": 1,
+          "bbox": [
+            0.726,
+            0.05,
+            0.975,
+            0.148
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Năm 2023 Năm dữ liệu số quốc gia"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 2,
+          "bbox": [
+            0.218,
+            0.426,
+            0.782,
+            0.571
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Giới thiệu một số quy định mới của Thông tư số 12/2022/TT-BTTTT"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.544,
+            0.681,
+            0.856,
+            0.729
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Hà Nội, ngày 17 tháng 5 năm 2023"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 1,
+      "blocks": [
+        {
+          "type": "paragraph_title",
+          "index": 0,
+          "bbox": [
+            0.355,
+            0.141,
+            0.69,
+            0.223
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "QUAN ĐIỂM CHỈ ĐẠO"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.127,
+            0.317,
+            0.886,
+            0.413
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "An toàn, an ninh mạng là trọng tâm của quá trình chuyển đổi số, là trụ cột quan trọng tạo lập niềm tin số và sự phát triển thịnh vượng trong kỷ nguyên số."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.128,
+            0.466,
+            0.887,
+            0.611
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Chủ quản hệ thống thông tin: Thực hiện nghiêm túc các quy định pháp luật về bảo vệ an ninh mạng; xác định cấp độ và trách nhiệm bảo đảm an toàn hệ thống thông tin theo từng cấp độ và triển khai mô hình bảo vệ 4 lớp trước khi đưa vào sử dụng."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.216,
+            0.616,
+            0.888,
+            0.66
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Chiến lược An toàn, An ninh mạng quốc gia, chủ động ứng phó với các thách thức từ"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.402,
+            0.666,
+            0.887,
+            0.71
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "không gian mạng đến năm 2025, tầm nhìn 2030 [964/QĐ-TTg]"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 2,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.013,
+            0.022,
+            0.245,
+            0.187
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "CC AN TOÀN THÔNG TIN AUTHORITY OF INFORMATION SECURITY"
+            }
+          ]
+        },
+        {
+          "type": "header",
+          "index": 1,
+          "bbox": [
+            0.297,
+            0.056,
+            0.706,
+            0.144
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Nội dung trình bày"
+            }
+          ]
+        },
+        {
+          "type": "header",
+          "index": 2,
+          "bbox": [
+            0.876,
+            0.079,
+            0.982,
+            0.12
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Trang 01/12"
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 3,
+          "bbox": [
+            0.177,
+            0.424,
+            0.234,
+            0.521
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 3,
+              "bbox": [
+                0.177,
+                0.424,
+                0.234,
+                0.521
+              ],
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.141,
+            0.565,
+            0.271,
+            0.685
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Hiện trạng phân loại, xác định và phê duyệt HSĐXCĐ an toàn HTTT"
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 5,
+          "bbox": [
+            0.629,
+            0.185,
+            0.994,
+            0.987
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 5,
+              "bbox": [
+                0.629,
+                0.185,
+                0.994,
+                0.987
+              ],
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "footer",
+          "index": 6,
+          "bbox": [
+            0.016,
+            0.883,
+            0.265,
+            0.978
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Năm 2023 Năm dữ liệu số quốc gia"
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 7,
+          "bbox": [
+            0.894,
+            0.94,
+            0.93,
+            0.976
+          ],
+          "content": []
+        }
+      ]
+    },
+    {
+      "page_idx": 3,
+      "blocks": [
+        {
+          "type": "paragraph_title",
+          "index": 0,
+          "bbox": [
+            0.138,
+            0.05,
+            0.984,
+            0.196
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Hiện trạng phân loại, xác định và phê duyệt 4Trang 02/12 cấp độ an toàn HTTT (đến hết T4/2023)"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "chart",
+          "index": 1,
+          "bbox": [
+            0.013,
+            0.213,
+            0.331,
+            0.513
+          ],
+          "content": [
+            {
+              "type": "chart_body",
+              "index": 1,
+              "bbox": [
+                0.013,
+                0.213,
+                0.331,
+                0.513
+              ],
+              "content": ""
+            },
+            {
+              "type": "chart_footnote",
+              "index": 2,
+              "bbox": [
+                0.16,
+                0.524,
+                0.343,
+                0.604
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Toàn quốc: 3.092 HTTT đang vận hành"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "chart",
+          "index": 3,
+          "bbox": [
+            0.352,
+            0.208,
+            0.986,
+            0.696
+          ],
+          "content": [
+            {
+              "type": "chart_body",
+              "index": 3,
+              "bbox": [
+                0.352,
+                0.208,
+                0.986,
+                0.696
+              ],
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 4,
+          "bbox": [
+            0.022,
+            0.718,
+            0.204,
+            0.93
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 4,
+              "bbox": [
+                0.022,
+                0.718,
+                0.204,
+                0.93
+              ],
+              "content": ""
+            },
+            {
+              "type": "image_footnote",
+              "index": 5,
+              "bbox": [
+                0.244,
+                0.723,
+                0.889,
+                0.765
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Chủ quản HTTT chưa làm tròn trách nhiệm tại Điều 20 Nghị định 85/2016/NĐ-CP;"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.244,
+            0.773,
+            0.963,
+            0.816
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Đơn vị chuyên trách ATTT chưa làm tròn trách nhiệm tại Điều 21 Nghị định 85/2016/NĐ-CP;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.244,
+            0.823,
+            0.936,
+            0.867
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Đơn vị vận hành HTTT chưa làm tròn trách nhiệm tại Điều 22 Nghị định 85/2016/NĐ-CP."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.244,
+            0.886,
+            0.929,
+            0.929
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Việc này "
+            },
+            {
+              "type": "text",
+              "content": "có thể bị xử phạt",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " theo quy định tại Điều 88 của Nghị định số 15/2020/NĐ-CP."
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 9,
+          "bbox": [
+            0.893,
+            0.94,
+            0.93,
+            0.975
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "00"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 4,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.013,
+            0.021,
+            0.246,
+            0.187
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "CUC AN TOÀN THÔNG TIN AUTHORITY OF INFORMATION SECURITY"
+            }
+          ]
+        },
+        {
+          "type": "header",
+          "index": 1,
+          "bbox": [
+            0.297,
+            0.056,
+            0.706,
+            0.144
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Nội dung trình bày"
+            }
+          ]
+        },
+        {
+          "type": "header",
+          "index": 2,
+          "bbox": [
+            0.876,
+            0.079,
+            0.982,
+            0.119
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Trang 03/12"
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 3,
+          "bbox": [
+            0.176,
+            0.424,
+            0.234,
+            0.522
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 3,
+              "bbox": [
+                0.176,
+                0.424,
+                0.234,
+                0.522
+              ],
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 4,
+          "bbox": [
+            0.297,
+            0.45,
+            0.372,
+            0.497
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 4,
+              "bbox": [
+                0.297,
+                0.45,
+                0.372,
+                0.497
+              ],
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.141,
+            0.565,
+            0.272,
+            0.686
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Hiện trạng phân loại, xác định và phê duyệt HSĐXCĐ an toàn HTTT"
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 6,
+          "bbox": [
+            0.445,
+            0.425,
+            0.502,
+            0.522
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 6,
+              "bbox": [
+                0.445,
+                0.425,
+                0.502,
+                0.522
+              ],
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.394,
+            0.56,
+            0.552,
+            0.685
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Công tác đôn đốc các Bộ, ngành, địa phương hoàn thành phân loại, phê duyệt HSĐXCĐ"
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 8,
+          "bbox": [
+            0.63,
+            0.193,
+            0.994,
+            0.988
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 8,
+              "bbox": [
+                0.63,
+                0.193,
+                0.994,
+                0.988
+              ],
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "footer",
+          "index": 9,
+          "bbox": [
+            0.016,
+            0.883,
+            0.265,
+            0.979
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Năm 2023 Năm dữ liệu số quốc gia"
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 10,
+          "bbox": [
+            0.894,
+            0.94,
+            0.93,
+            0.976
+          ],
+          "content": []
+        }
+      ]
+    },
+    {
+      "page_idx": 5,
+      "blocks": [
+        {
+          "type": "paragraph_title",
+          "index": 0,
+          "bbox": [
+            0.09,
+            0.045,
+            0.983,
+            0.199
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Công tác đôn đốc các Bộ, ngành, địa phương 6Trang 04/12 hoàn thành phân loại, phê duyệt cấp độ"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "paragraph_title",
+          "index": 1,
+          "bbox": [
+            0.062,
+            0.295,
+            0.332,
+            0.34
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Thủ tướng Chính phủ yêu cầu"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.064,
+            0.34,
+            0.324,
+            0.397
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Hoàn thành phân loại, xác định và phê duyệt đề xuất cấp độ HTTT trước 01/12/2022;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.065,
+            0.396,
+            0.324,
+            0.487
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Triển khai đầy đủ phương án BĐATHTTT theo cấp độ các HTTT đang vận hành trước 01/6/2023."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.114,
+            0.516,
+            0.242,
+            0.579
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Chỉ thị số 02/CT-TTg ngày 26/4/2022",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.359,
+            0.514,
+            0.554,
+            0.577
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Văn bản số 1598/BTTTT-CATTT ngày 28/4/2022",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 6,
+          "bbox": [
+            0.624,
+            0.282,
+            0.788,
+            0.327
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Bộ TT&TT đề nghị"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.624,
+            0.326,
+            0.953,
+            0.413
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Tập trung rà soát, hoàn thành phân loại, xác định và phê duyệt đề xuất cấp độ ATTT 100% HTTT đang vận hành trước 31/3/2023;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.623,
+            0.413,
+            0.952,
+            0.477
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Triển khai đầy đủ phương án bảo đảm ATHTTT theo cấp độ cho 100% HTTT đang vận hành trước ngày 30/9/2023."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.642,
+            0.511,
+            0.83,
+            0.573
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Văn bản số 652/BTTTT-CATTT ngày 28/02/2023",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 10,
+          "bbox": [
+            0.34,
+            0.604,
+            0.502,
+            0.649
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Bộ TT&TT đề nghị"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.341,
+            0.648,
+            0.625,
+            0.707
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Hoàn thành phê duyệt HSĐXCĐ cho tất cả các HTTT trước ngày 30/6/2022;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.34,
+            0.707,
+            0.626,
+            0.766
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Triển khai đầy đủ phương án BĐATHTTT theo cấp độ trước ngày 15/11/2022;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.341,
+            0.765,
+            0.626,
+            0.828
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Cho dừng các HTTT không BĐATTT mạng theo quy định của pháp luật từ ngày 01/01/2023."
+            }
+          ]
+        },
+        {
+          "type": "footer",
+          "index": 14,
+          "bbox": [
+            0.229,
+            0.878,
+            0.76,
+            0.918
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Mẫu HSĐXCĐ: https://ais.gov.vn/thong-tin-tham-khao/mau-hsdxcd.htm"
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 15,
+          "bbox": [
+            0.893,
+            0.94,
+            0.93,
+            0.976
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "00"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 6,
+      "blocks": [
+        {
+          "type": "image",
+          "index": 0,
+          "bbox": [
+            0.279,
+            0.451,
+            0.387,
+            0.498
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 0,
+              "bbox": [
+                0.279,
+                0.451,
+                0.387,
+                0.498
+              ],
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "header",
+          "index": 1,
+          "bbox": [
+            0.013,
+            0.021,
+            0.246,
+            0.187
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "CUC AN TOÀN THÔNG TIN AUTHORITY OF INFORMATION SECURITY"
+            }
+          ]
+        },
+        {
+          "type": "header",
+          "index": 2,
+          "bbox": [
+            0.297,
+            0.056,
+            0.706,
+            0.144
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Nội dung trình bày"
+            }
+          ]
+        },
+        {
+          "type": "header",
+          "index": 3,
+          "bbox": [
+            0.876,
+            0.079,
+            0.982,
+            0.12
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Trang 05/12"
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 4,
+          "bbox": [
+            0.176,
+            0.424,
+            0.234,
+            0.522
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 4,
+              "bbox": [
+                0.176,
+                0.424,
+                0.234,
+                0.522
+              ],
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.141,
+            0.564,
+            0.272,
+            0.686
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Hiện trạng phân loại, xác định và phê duyệt HSĐXCĐ an toàn HTTT"
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 6,
+          "bbox": [
+            0.453,
+            0.424,
+            0.509,
+            0.522
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 6,
+              "bbox": [
+                0.453,
+                0.424,
+                0.509,
+                0.522
+              ],
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.402,
+            0.559,
+            0.559,
+            0.685
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Công tác đôn đốc các Bộ, ngành, địa phương hoàn thành phân loại, phê duyệt HSĐXCĐ"
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 8,
+          "bbox": [
+            0.725,
+            0.421,
+            0.783,
+            0.521
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 8,
+              "bbox": [
+                0.725,
+                0.421,
+                0.783,
+                0.521
+              ],
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.691,
+            0.57,
+            0.822,
+            0.667
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Một số quy định mới của Thông tư số 12/2022/TT-BTTTT"
+            }
+          ]
+        },
+        {
+          "type": "footer",
+          "index": 10,
+          "bbox": [
+            0.016,
+            0.883,
+            0.265,
+            0.979
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Năm 2023 Năm dữ liệu số quốc gia"
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 11,
+          "bbox": [
+            0.894,
+            0.94,
+            0.93,
+            0.976
+          ],
+          "content": []
+        }
+      ]
+    },
+    {
+      "page_idx": 7,
+      "blocks": [
+        {
+          "type": "index",
+          "index": 0,
+          "bbox": [
+            0.37,
+            0.302,
+            0.957,
+            0.838
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "01 Về xác định cácchủ thể có liên quan 02 "
+                },
+                {
+                  "type": "text",
+                  "content": "Thuyết minh cấp độan toàn hệ thống thông tin",
+                  "styles": [
+                    "bold"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Điều 4, 5, 6 Điều 7, 8, 9, 10"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "03 Kiểm tra, đánh giáan toàn thông tin 04 "
+                },
+                {
+                  "type": "text",
+                  "content": "Chế độ báo cáo",
+                  "styles": [
+                    "bold"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Điều 11, 12 Điều 13, 14"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "05 Các biện pháp bảo vệ 06 "
+                },
+                {
+                  "type": "text",
+                  "content": "Thời điểm phê duyệt",
+                  "styles": [
+                    "bold"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "hệ thống thông tin "
+                },
+                {
+                  "type": "text",
+                  "content": "HSĐXCĐ",
+                  "styles": [
+                    "bold"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Phụ lục I, II, III, IV, V Điều 15"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 1,
+          "bbox": [
+            0.242,
+            0.045,
+            0.758,
+            0.193
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Một số quy định mới của Thông tư số 12/2022/TT-BTTTT"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "header",
+          "index": 2,
+          "bbox": [
+            0.877,
+            0.08,
+            0.981,
+            0.118
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Trang 06/12"
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 3,
+          "bbox": [
+            0.138,
+            0.186,
+            0.343,
+            1.0
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 3,
+              "bbox": [
+                0.138,
+                0.186,
+                0.343,
+                1.0
+              ],
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 4,
+          "bbox": [
+            0.894,
+            0.94,
+            0.929,
+            0.974
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "00"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 8,
+      "blocks": [
+        {
+          "type": "paragraph_title",
+          "index": 0,
+          "bbox": [
+            0.217,
+            0.047,
+            0.781,
+            0.12
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Xác định các chủ thể có liên quan"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "header",
+          "index": 1,
+          "bbox": [
+            0.877,
+            0.079,
+            0.982,
+            0.119
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Trang 07/12"
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 2,
+          "bbox": [
+            0.137,
+            0.251,
+            0.175,
+            0.319
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 2,
+              "bbox": [
+                0.137,
+                0.251,
+                0.175,
+                0.319
+              ],
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.19,
+            0.245,
+            0.842,
+            0.365
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Chủ quản HTTT: Làm rõ quy định việc quyết định chủ quản HTTT là cấp có thẩm quyền quyết định đầu tư dự án thì phải bảo đảm điều kiện cơ quan, tổ chức được giao nhiệm vụ chủ quản HTTT có đủ năng lực để thực thi đầy đủ các quy định tại Điều 20 Nghị định 85/2016/NĐ-CP."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 4,
+          "bbox": [
+            0.135,
+            0.483,
+            0.17,
+            0.546
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 4,
+              "bbox": [
+                0.135,
+                0.483,
+                0.17,
+                0.546
+              ],
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.189,
+            0.472,
+            0.842,
+            0.589
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Đơn vị vận hành HTTT: Xác định đơn vị vận hành trong trường hợp thuê DVCNTT với 3 giai đoạn: Chưa xác định được đơn vị cung cấp dịch vụ, đã xác định được đơn vị cung cấp dịch vụ, hết thời hạn cung cấp dịch vụ."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 6,
+          "bbox": [
+            0.135,
+            0.694,
+            0.17,
+            0.758
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 6,
+              "bbox": [
+                0.135,
+                0.694,
+                0.17,
+                0.758
+              ],
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.191,
+            0.689,
+            0.843,
+            0.809
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Tổ chức thẩm định HSĐXCĐ trong trường hợp Đơn vị chuyên trách về ATTT đồng thời là Đơn vị vận hành, tiến hành tổ chức thẩm định theo 01 trong 02 phương án: giao một đơn vị trực thuộc có đủ năng lực chủ trì hoặc tổ chức thẩm định hoặc thành lập Hội đồng thẩm định độc lập."
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 8,
+          "bbox": [
+            0.893,
+            0.94,
+            0.93,
+            0.975
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "00"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 9,
+      "blocks": [
+        {
+          "type": "paragraph_title",
+          "index": 0,
+          "bbox": [
+            0.077,
+            0.044,
+            0.983,
+            0.124
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "10Thuyết minh cấp độ an toàn hệ thống thông tin Trang 08/12"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "image",
+          "index": 1,
+          "bbox": [
+            0.066,
+            0.216,
+            0.152,
+            0.372
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 1,
+              "bbox": [
+                0.066,
+                0.216,
+                0.152,
+                0.372
+              ],
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 2,
+          "bbox": [
+            0.168,
+            0.231,
+            0.479,
+            0.281
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Về xác định hệ thống thông tin"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.168,
+            0.283,
+            0.921,
+            0.351
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Định kz hàng quý (ngày đầu tiên của quý), Cục An toàn thông tin sẽ cập nhật, bổ sung danh mục các hệ thống thông tin theo quy định tại Điều 7 và công bố trên Cổng thông tin điện tử của Bộ Thông tin và Truyền thông."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 4,
+          "bbox": [
+            0.066,
+            0.387,
+            0.152,
+            0.543
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 4,
+              "bbox": [
+                0.066,
+                0.387,
+                0.152,
+                0.543
+              ],
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 5,
+          "bbox": [
+            0.168,
+            0.389,
+            0.569,
+            0.438
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Hướng dẫn thuyết minh cấp độ ATHTTT"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.168,
+            0.441,
+            0.922,
+            0.541
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Yêu cầu đối với HTTT được đầu tư xây dựng mới hoặc mở rộng, nâng cấp cần đồng bộ phương án kỹ thuật trong các tài liệu Báo cáo kinh tế - kỹ thuật / Thiết kế cơ sở thuộc BCNCKT / Kế hoạch thuê DVCNTT / Đề cương và dự toán chi tiết với các yêu cầu của phương án BĐATTT theo cấp độ được đề xuất, được thuyết minh trong HSĐXCĐ."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 7,
+          "bbox": [
+            0.066,
+            0.56,
+            0.152,
+            0.716
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 7,
+              "bbox": [
+                0.066,
+                0.56,
+                0.152,
+                0.716
+              ],
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 8,
+          "bbox": [
+            0.169,
+            0.579,
+            0.525,
+            0.627
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Yêu cầu cơ bản BĐATTT về quản lý"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.168,
+            0.629,
+            0.921,
+            0.698
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Bổ sung yêu cầu về Phương án Quản lý rủi ro an toàn thông tin và Phương án Kết thúc vận hành, khai thác, thanh lý, hủy bỏ hệ thống thông tin. Quy chế bảo đảm ATHTTT đáp ứng các yêu cầu an toàn về quản lý cần được ban hành trước khi HSĐXCĐ được phê duyệt."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 10,
+          "bbox": [
+            0.065,
+            0.73,
+            0.152,
+            0.886
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 10,
+              "bbox": [
+                0.065,
+                0.73,
+                0.152,
+                0.886
+              ],
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 11,
+          "bbox": [
+            0.169,
+            0.746,
+            0.533,
+            0.794
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Yêu cầu cơ bản BĐATTT về kỹ thuật"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.168,
+            0.799,
+            0.921,
+            0.866
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Triển khai đầy đủ phương án bảo đảm ATTT đã được phê duyệt tại HSĐXCĐ và đáp ứng các yêu cầu an toàn trước khi đưa vào vận hành, khai thác. Yêu cầu về phần mềm nội bộ tuân thủ Khung phát triển phần mềm an toàn…"
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 13,
+          "bbox": [
+            0.893,
+            0.94,
+            0.93,
+            0.975
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "00"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 10,
+      "blocks": [
+        {
+          "type": "paragraph_title",
+          "index": 0,
+          "bbox": [
+            0.18,
+            0.044,
+            0.823,
+            0.125
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Phương án thiết kế hệ thống thông tin"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.191,
+            0.152,
+            0.498,
+            0.304
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "07 phần vùng mạng; 16 biện pháp bảo đảm ATTT cần triển khai (VPN, WAF, DB Firewall, SIEM, AntiDDoS, giám sát bởi SOC…)."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.062,
+            0.374,
+            0.332,
+            0.488
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "05 phân vùng mạng; 06 biện pháp bảo đảm ATTT cần triển khai (VPN, WAF…)."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.051,
+            0.649,
+            0.286,
+            0.76
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "03 phân vùng mạng; 03 biện pháp bảo đảm ATTT cần triển khai (VPN…)."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.308,
+            0.64,
+            0.328,
+            0.681
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.489,
+            0.317,
+            0.509,
+            0.358
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.59,
+            0.195,
+            0.94,
+            0.348
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "08 phần vùng mạng; 17 biện pháp bảo đảm ATTT cần triển khai (VPN, WAF, DB Firewall, SIEM, AntiDDoS, giám sát bởi SOC, PIM/PAM…)."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.359,
+            0.41,
+            0.381,
+            0.45
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2"
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 8,
+          "bbox": [
+            0.459,
+            0.511,
+            0.54,
+            0.684
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 8,
+              "bbox": [
+                0.459,
+                0.511,
+                0.54,
+                0.684
+              ],
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.395,
+            0.718,
+            0.607,
+            0.813
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Phụ lục I, II, III, IV, V Đồng bộ với Tiêu chuẩn quốc gia TCVN 11930:2017"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.62,
+            0.41,
+            0.64,
+            0.451
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "4"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.673,
+            0.639,
+            0.693,
+            0.679
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "5"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.724,
+            0.579,
+            0.98,
+            0.907
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "08 phân vùng mạng; 19 biện pháp bảo đảm ATTT cần triển khai (VPN, WAF, DB Firewall, SIEM, AntiDDoS, giám sát bởi SOC, PIM/PAM, DR cách DC tối thiểu 30km, dự phòng kết nối mạng giữa các hệ thống chính và dự phòng…)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 11,
+      "blocks": [
+        {
+          "type": "paragraph_title",
+          "index": 0,
+          "bbox": [
+            0.107,
+            0.045,
+            0.982,
+            0.123
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "12Kiểm tra, đánh giá an toàn hệ thống thông tin Trang 10/12"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "image",
+          "index": 1,
+          "bbox": [
+            0.24,
+            0.232,
+            0.277,
+            0.284
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 1,
+              "bbox": [
+                0.24,
+                0.232,
+                0.277,
+                0.284
+              ],
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 2,
+          "bbox": [
+            0.298,
+            0.243,
+            0.491,
+            0.28
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Nội dung kiểm tra, đánh giá"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.234,
+            0.3,
+            0.808,
+            0.335
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Kiểm tra, đánh giá việc tuân thủ quy định của pháp luật về bảo đảm ATHTTT theo cấp độ;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.234,
+            0.335,
+            0.933,
+            0.371
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Kiểm tra, đánh giá hiệu quả của các biện pháp bảo đảm ATTT theo phương án bảo đảm ATTT được phê duyệt;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.234,
+            0.371,
+            0.928,
+            0.409
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Kiểm tra, đánh giá phát hiện mã độc, lỗ hổng, điểm yếu, thử nghiệm xâm nhập HTTT (có đánh giá mã nguồn)."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 6,
+          "bbox": [
+            0.074,
+            0.42,
+            0.167,
+            0.585
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 6,
+              "bbox": [
+                0.074,
+                0.42,
+                0.167,
+                0.585
+              ],
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 7,
+          "bbox": [
+            0.239,
+            0.469,
+            0.278,
+            0.523
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 7,
+              "bbox": [
+                0.239,
+                0.469,
+                0.278,
+                0.523
+              ],
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 8,
+          "bbox": [
+            0.298,
+            0.478,
+            0.489,
+            0.518
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Tần suất kiểm tra, đánh giá"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.234,
+            0.537,
+            0.845,
+            0.572
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Kiểm tra, đánh giá định kz theo quy định tại điểm c khoản 2 Điều 20 Nghị định 85/2016/NĐ-CP;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.234,
+            0.572,
+            0.658,
+            0.609
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Kiểm tra, đánh giá đột xuất theo yêu cầu của cấp có thẩm quyền."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 11,
+          "bbox": [
+            0.245,
+            0.713,
+            0.28,
+            0.764
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 11,
+              "bbox": [
+                0.245,
+                0.713,
+                0.28,
+                0.764
+              ],
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 12,
+          "bbox": [
+            0.295,
+            0.721,
+            0.495,
+            0.758
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Hình thức kiểm tra, đánh giá"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.235,
+            0.78,
+            0.5,
+            0.814
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Kiểm tra, đánh giá hộp đen (Black box);"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.234,
+            0.817,
+            0.5,
+            0.851
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Kiểm tra, đánh giá hộp xám (Gray box);"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 15,
+          "bbox": [
+            0.235,
+            0.852,
+            0.514,
+            0.887
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Kiểm tra, đánh giá hộp trắng (White box)."
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 16,
+          "bbox": [
+            0.893,
+            0.94,
+            0.93,
+            0.974
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "00"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 12,
+      "blocks": [
+        {
+          "type": "paragraph_title",
+          "index": 0,
+          "bbox": [
+            0.368,
+            0.045,
+            0.632,
+            0.121
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Chế độ báo cáo"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "header",
+          "index": 1,
+          "bbox": [
+            0.876,
+            0.079,
+            0.981,
+            0.12
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Trang 11/12"
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 2,
+          "bbox": [
+            0.142,
+            0.253,
+            0.21,
+            0.371
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 2,
+              "bbox": [
+                0.142,
+                0.253,
+                0.21,
+                0.371
+              ],
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 3,
+          "bbox": [
+            0.217,
+            0.251,
+            0.501,
+            0.29
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Phương thức gửi, nhận báo cáo"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.217,
+            0.289,
+            0.648,
+            0.363
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Phần mềm QLVB&ĐH, Hệ thống phần mềm báo cáo do Bộ TT&TT triển khai, Hệ thống thư điện tử…"
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 5,
+          "bbox": [
+            0.143,
+            0.398,
+            0.21,
+            0.515
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 5,
+              "bbox": [
+                0.143,
+                0.398,
+                0.21,
+                0.515
+              ],
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 6,
+          "bbox": [
+            0.217,
+            0.39,
+            0.459,
+            0.433
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Tần suất thực hiện báo cáo"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.218,
+            0.434,
+            0.553,
+            0.506
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Định kz hàng năm; Đột xuất theo đề nghị của cơ quan có thẩm quyền."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 8,
+          "bbox": [
+            0.143,
+            0.545,
+            0.209,
+            0.661
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 8,
+              "bbox": [
+                0.143,
+                0.545,
+                0.209,
+                0.661
+              ],
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.216,
+            0.54,
+            0.658,
+            0.652
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Thời gian chốt số liệu báo cáo định kỳ hàng năm",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " Tính từ ngày 15 tháng 12 năm trước kz báo cáo đến ngày 14 tháng 12 của kz báo cáo."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 10,
+          "bbox": [
+            0.699,
+            0.332,
+            0.935,
+            0.653
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 10,
+              "bbox": [
+                0.699,
+                0.332,
+                0.935,
+                0.653
+              ],
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 11,
+          "bbox": [
+            0.143,
+            0.687,
+            0.211,
+            0.803
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 11,
+              "bbox": [
+                0.143,
+                0.687,
+                0.211,
+                0.803
+              ],
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 12,
+          "bbox": [
+            0.219,
+            0.685,
+            0.571,
+            0.724
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Thời hạn gửi báo cáo định kỳ hàng năm"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.22,
+            0.725,
+            0.708,
+            0.795
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Đơn vị chuyên trách về ATTT, Đơn vị vận hành: báo cáo tới Chủ quản HTTT trước ngày 20 tháng 12 hàng năm;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.22,
+            0.796,
+            0.692,
+            0.832
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Chủ quản HTTT gửi báo cáo Bộ TT&TT trước ngày 25 tháng 12 hàng năm."
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 15,
+          "bbox": [
+            0.893,
+            0.94,
+            0.93,
+            0.974
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "00"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 13,
+      "blocks": [
+        {
+          "type": "paragraph_title",
+          "index": 0,
+          "bbox": [
+            0.248,
+            0.044,
+            0.752,
+            0.122
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Thời điểm phê duyệt HSĐXCĐ"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "header",
+          "index": 1,
+          "bbox": [
+            0.876,
+            0.079,
+            0.982,
+            0.12
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Trang 12/12"
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 2,
+          "bbox": [
+            0.171,
+            0.271,
+            0.218,
+            0.505
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 2,
+              "bbox": [
+                0.171,
+                0.271,
+                0.218,
+                0.505
+              ],
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 3,
+          "bbox": [
+            0.231,
+            0.261,
+            0.477,
+            0.305
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Thời điểm phê duyệt HSĐXCĐ"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.23,
+            0.312,
+            0.605,
+            0.47
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Khuyến khích phê duyệt HSĐXCĐ an toàn thông tin trước khi cấp có thẩm quyền phê duyệt Báo cáo kinh tế - kỹ thuật hoặc thiết kế cơ sở thuộc BCNCKT hoặc Kế hoạch thuê DVCNTT hoặc Đề cương và dự toán chi tiết tương ứng."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 5,
+          "bbox": [
+            0.388,
+            0.565,
+            0.485,
+            0.687
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 5,
+              "bbox": [
+                0.388,
+                0.565,
+                0.485,
+                0.687
+              ],
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 6,
+          "bbox": [
+            0.494,
+            0.573,
+            0.968,
+            0.617
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "HTTT đang vận hành, khai thác, đã được phê duyệt cấp độ"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.493,
+            0.621,
+            0.986,
+            0.742
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Chủ quản hệ thống thông tin cần tiến hành rà soát HSĐXCĐ và Phương án đảm bảo ATTT đã được phê duyệt, hoàn thành việc điều chỉnh, phê duyệt lại HSĐXCĐ và Phương án bảo đảm ATTT (nếu cần) trước 01/6/2023."
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 8,
+          "bbox": [
+            0.893,
+            0.94,
+            0.93,
+            0.975
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "00"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 14,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.013,
+            0.022,
+            0.245,
+            0.187
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "CC AN TOÀN THÔNG TIN AUTHORITY OF INFORMATION SECURITY"
+            }
+          ]
+        },
+        {
+          "type": "header",
+          "index": 1,
+          "bbox": [
+            0.727,
+            0.051,
+            0.974,
+            0.146
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Năm 2023 Năm dữ liệu số quốc gia"
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 2,
+          "bbox": [
+            0.004,
+            0.384,
+            0.541,
+            0.978
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 2,
+              "bbox": [
+                0.004,
+                0.384,
+                0.541,
+                0.978
+              ],
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 3,
+          "bbox": [
+            0.605,
+            0.422,
+            0.927,
+            0.486
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "TRÂN TRỌNG CẢM ƠN!"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.541,
+            0.568,
+            0.859,
+            0.617
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Chi tiết liên hệ: "
+            },
+            {
+              "type": "text",
+              "content": "Nguyễn Minh Dũng",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.542,
+            0.627,
+            0.993,
+            0.716
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Phòng An toàn hệ thống thông tin, Cục An toàn thông tin, Bộ Thông tin và Truyền thông;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.542,
+            0.725,
+            0.802,
+            0.769
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Điện thoại: 0914.646.840;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.542,
+            0.782,
+            0.838,
+            0.826
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Email: "
+            },
+            {
+              "type": "hyperlink",
+              "url": "mailto:dungnm@mic.gov.vn",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "dungnm@mic.gov.vn",
+                  "styles": [
+                    "bold"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": "."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "is_full_document": true,
+  "schema": "docvortex.middle",
+  "schema_version": "2.0"
+}

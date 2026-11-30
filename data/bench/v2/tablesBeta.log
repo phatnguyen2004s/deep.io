@@ -1,0 +1,572 @@
+23:28:09 INFO docling.datamodel.document: detected formats: [<InputFormat.PDF: 'pdf'>]
+23:28:09 INFO docling.document_converter: Going to convert document batch...
+23:28:09 INFO docling.document_converter: Initializing pipeline for StandardPdfPipeline with options hash c1ef0391c2c53d005af2400b12cbadd8
+23:28:09 INFO docling.models.factories.base_factory: Loading plugin 'docling_defaults'
+23:28:09 INFO docling.models.factories: Registered picture descriptions: ['picture_description_vlm_engine', 'vlm', 'api']
+23:28:09 INFO docling.models.factories.base_factory: Loading plugin 'docling_defaults'
+23:28:09 INFO docling.models.factories: Registered ocr engines: ['auto', 'easyocr', 'kserve_v2_ocr', 'nemotron-ocr', 'ocrmac', 'rapidocr', 'tesserocr', 'tesseract']
+23:28:09 INFO docling.models.factories.base_factory: Loading plugin 'docling_defaults'
+23:28:09 INFO docling.models.factories: Registered layout engines: ['layout_object_detection', 'docling_layout_default', 'docling_experimental_table_crops_layout']
+23:28:09 INFO docling.models.inference_engines.object_detection.transformers_engine: Initializing Transformers object-detection engine
+23:28:09 INFO docling.models.inference_engines.common.hf_vision_base: Downloading object-detection model from HuggingFace: docling-project/docling-layout-heron@main
+23:28:09 INFO docling.models.utils.hf_model_download: Fetching model docling-project/docling-layout-heron (revision: main)...
+23:28:10 INFO httpx: HTTP Request: GET https://huggingface.co/api/models/docling-project/docling-layout-heron/revision/main "HTTP/1.1 200 OK"
+23:28:10 INFO docling.models.utils.hf_model_download: Model docling-project/docling-layout-heron already cached at /Users/macintosh/.cache/huggingface/hub/models--docling-project--docling-layout-heron/snapshots/8f39ad3c0b4c58e9c2d2c84a38465abf757272d8
+23:28:10 INFO docling.utils.accelerator_utils: Accelerator device: 'mps'
+W1126 23:28:11.023000 47383 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+Loading weights:   0%|          | 0/770 [00:00<?, ?it/s]Loading weights: 100%|██████████| 770/770 [00:00<00:00, 24731.89it/s]
+23:28:11 INFO docling.models.inference_engines.object_detection.transformers_engine: Transformers engine ready (device=mps, dtype=torch.float32)
+23:28:11 INFO docling.models.factories.base_factory: Loading plugin 'docling_defaults'
+23:28:11 INFO docling.models.factories: Registered table structure engines: ['docling_tableformer', 'docling_tableformer_v2', 'granite_vision_table']
+23:28:11 INFO docling.models.utils.hf_model_download: Fetching model docling-project/docling-models (revision: v2.3.0)...
+23:28:12 INFO httpx: HTTP Request: GET https://huggingface.co/api/models/docling-project/docling-models/revision/v2.3.0 "HTTP/1.1 200 OK"
+23:28:12 INFO docling.models.utils.hf_model_download: Model docling-project/docling-models already cached at /Users/macintosh/.cache/huggingface/hub/models--docling-project--docling-models/snapshots/fc0f2d45e2218ea24bce5045f58a389aed16dc23
+23:28:12 INFO docling.utils.accelerator_utils: Accelerator device: 'mps'
+23:28:12 INFO docling.pipeline.base_pipeline: Processing document BaoCao_SuCo_T05_2026.pdf
+23:28:13 INFO docling.document_converter: Finished converting document BaoCao_SuCo_T05_2026.pdf in 4.41 sec.
+23:28:13 INFO docling.datamodel.document: detected formats: [<InputFormat.PDF: 'pdf'>]
+23:28:13 INFO docling.document_converter: Going to convert document batch...
+23:28:13 INFO docling.pipeline.base_pipeline: Processing document BaoCao_SuCo_T05_2026.pdf
+23:28:14 INFO docling.document_converter: Finished converting document BaoCao_SuCo_T05_2026.pdf in 0.75 sec.
+23:28:14 INFO docling.datamodel.document: detected formats: [<InputFormat.PDF: 'pdf'>]
+23:28:14 INFO docling.document_converter: Going to convert document batch...
+23:28:14 INFO docling.pipeline.base_pipeline: Processing document BaoCao_SuCo_T06_2026.pdf
+23:28:15 INFO docling.document_converter: Finished converting document BaoCao_SuCo_T06_2026.pdf in 0.83 sec.
+23:28:15 INFO docling.datamodel.document: detected formats: [<InputFormat.PDF: 'pdf'>]
+23:28:15 INFO docling.document_converter: Going to convert document batch...
+23:28:15 INFO docling.pipeline.base_pipeline: Processing document BaoCao_SuCo_T06_2026.pdf
+23:28:16 INFO docling.document_converter: Finished converting document BaoCao_SuCo_T06_2026.pdf in 0.83 sec.
+23:28:16 INFO docling.datamodel.document: detected formats: [<InputFormat.PDF: 'pdf'>]
+23:28:16 INFO docling.document_converter: Going to convert document batch...
+23:28:16 INFO docling.pipeline.base_pipeline: Processing document BaoCao_SuCo_T07_2026.pdf
+23:28:17 INFO docling.document_converter: Finished converting document BaoCao_SuCo_T07_2026.pdf in 0.77 sec.
+23:28:17 INFO docling.datamodel.document: detected formats: [<InputFormat.PDF: 'pdf'>]
+23:28:17 INFO docling.document_converter: Going to convert document batch...
+23:28:17 INFO docling.pipeline.base_pipeline: Processing document BaoCao_SuCo_T07_2026.pdf
+23:28:18 INFO docling.document_converter: Finished converting document BaoCao_SuCo_T07_2026.pdf in 1.01 sec.
+23:28:18 INFO docling.datamodel.document: detected formats: [<InputFormat.PDF: 'pdf'>]
+23:28:18 INFO docling.document_converter: Going to convert document batch...
+23:28:18 INFO docling.pipeline.base_pipeline: Processing document BaoCao_SuCo_T08_2026.pdf
+23:28:19 INFO docling.document_converter: Finished converting document BaoCao_SuCo_T08_2026.pdf in 1.04 sec.
+23:28:19 INFO docling.datamodel.document: detected formats: [<InputFormat.PDF: 'pdf'>]
+23:28:19 INFO docling.document_converter: Going to convert document batch...
+23:28:19 INFO docling.pipeline.base_pipeline: Processing document BaoCao_SuCo_T08_2026.pdf
+23:28:20 INFO docling.document_converter: Finished converting document BaoCao_SuCo_T08_2026.pdf in 0.99 sec.
+23:28:21 INFO docling.datamodel.document: detected formats: [<InputFormat.PDF: 'pdf'>]
+23:28:21 INFO docling.document_converter: Going to convert document batch...
+23:28:21 INFO docling.pipeline.base_pipeline: Processing document BaoCao_SuCo_T09_2026.pdf
+23:28:22 INFO docling.document_converter: Finished converting document BaoCao_SuCo_T09_2026.pdf in 0.95 sec.
+23:28:22 INFO docling.datamodel.document: detected formats: [<InputFormat.PDF: 'pdf'>]
+23:28:22 INFO docling.document_converter: Going to convert document batch...
+23:28:22 INFO docling.pipeline.base_pipeline: Processing document BaoCao_SuCo_T09_2026.pdf
+23:28:23 INFO docling.document_converter: Finished converting document BaoCao_SuCo_T09_2026.pdf in 0.92 sec.
+23:28:28 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+23:28:38 INFO docling.datamodel.document: detected formats: [<InputFormat.PDF: 'pdf'>]
+23:28:38 INFO docling.document_converter: Going to convert document batch...
+23:28:38 INFO docling.pipeline.base_pipeline: Processing document BaoCao_SuCo_T10_2026.pdf
+23:28:39 INFO docling.document_converter: Finished converting document BaoCao_SuCo_T10_2026.pdf in 1.00 sec.
+23:28:39 INFO docling.datamodel.document: detected formats: [<InputFormat.PDF: 'pdf'>]
+23:28:39 INFO docling.document_converter: Going to convert document batch...
+23:28:39 INFO docling.pipeline.base_pipeline: Processing document BaoCao_SuCo_T10_2026.pdf
+23:28:40 INFO docling.document_converter: Finished converting document BaoCao_SuCo_T10_2026.pdf in 0.93 sec.
+23:28:40 INFO docling.datamodel.document: detected formats: [<InputFormat.PDF: 'pdf'>]
+23:28:40 INFO docling.document_converter: Going to convert document batch...
+23:28:40 INFO docling.pipeline.base_pipeline: Processing document DanhMuc_LoHong_T06_2026.pdf
+23:28:45 INFO docling.document_converter: Finished converting document DanhMuc_LoHong_T06_2026.pdf in 4.30 sec.
+23:28:45 INFO docling.datamodel.document: detected formats: [<InputFormat.PDF: 'pdf'>]
+23:28:45 INFO docling.document_converter: Going to convert document batch...
+23:28:45 INFO docling.pipeline.base_pipeline: Processing document DanhMuc_LoHong_T06_2026.pdf
+23:28:49 INFO docling.document_converter: Finished converting document DanhMuc_LoHong_T06_2026.pdf in 4.37 sec.
+23:29:03 INFO docling.datamodel.document: detected formats: [<InputFormat.PDF: 'pdf'>]
+23:29:03 INFO docling.document_converter: Going to convert document batch...
+23:29:03 INFO docling.pipeline.base_pipeline: Processing document DanhMuc_LoHong_T07_2026.pdf
+23:29:09 INFO docling.document_converter: Finished converting document DanhMuc_LoHong_T07_2026.pdf in 5.53 sec.
+23:29:09 INFO docling.datamodel.document: detected formats: [<InputFormat.PDF: 'pdf'>]
+23:29:09 INFO docling.document_converter: Going to convert document batch...
+23:29:09 INFO docling.pipeline.base_pipeline: Processing document DanhMuc_LoHong_T07_2026.pdf
+23:29:14 INFO docling.document_converter: Finished converting document DanhMuc_LoHong_T07_2026.pdf in 5.46 sec.
+23:29:44 INFO docling.datamodel.document: detected formats: [<InputFormat.PDF: 'pdf'>]
+23:29:44 INFO docling.document_converter: Going to convert document batch...
+23:29:44 INFO docling.pipeline.base_pipeline: Processing document DanhMuc_LoHong_T08_2026.pdf
+23:29:48 INFO docling.document_converter: Finished converting document DanhMuc_LoHong_T08_2026.pdf in 4.14 sec.
+23:29:48 INFO docling.datamodel.document: detected formats: [<InputFormat.PDF: 'pdf'>]
+23:29:48 INFO docling.document_converter: Going to convert document batch...
+23:29:48 INFO docling.pipeline.base_pipeline: Processing document DanhMuc_LoHong_T08_2026.pdf
+23:29:51 INFO docling.document_converter: Finished converting document DanhMuc_LoHong_T08_2026.pdf in 3.65 sec.
+23:30:02 INFO docling.datamodel.document: detected formats: [<InputFormat.PDF: 'pdf'>]
+23:30:02 INFO docling.document_converter: Going to convert document batch...
+23:30:02 INFO docling.pipeline.base_pipeline: Processing document DanhMuc_LoHong_T09_2026.pdf
+23:30:08 INFO docling.document_converter: Finished converting document DanhMuc_LoHong_T09_2026.pdf in 6.49 sec.
+23:30:08 INFO docling.datamodel.document: detected formats: [<InputFormat.PDF: 'pdf'>]
+23:30:08 INFO docling.document_converter: Going to convert document batch...
+23:30:08 INFO docling.pipeline.base_pipeline: Processing document DanhMuc_LoHong_T09_2026.pdf
+23:30:15 INFO docling.document_converter: Finished converting document DanhMuc_LoHong_T09_2026.pdf in 6.53 sec.
+23:30:50 INFO docling.datamodel.document: detected formats: [<InputFormat.PDF: 'pdf'>]
+23:30:50 INFO docling.document_converter: Going to convert document batch...
+23:30:50 INFO docling.pipeline.base_pipeline: Processing document DanhMuc_LoHong_T10_2026.pdf
+23:30:55 INFO docling.document_converter: Finished converting document DanhMuc_LoHong_T10_2026.pdf in 4.93 sec.
+23:30:55 INFO docling.datamodel.document: detected formats: [<InputFormat.PDF: 'pdf'>]
+23:30:55 INFO docling.document_converter: Going to convert document batch...
+23:30:55 INFO docling.pipeline.base_pipeline: Processing document DanhMuc_LoHong_T10_2026.pdf
+23:31:00 INFO docling.document_converter: Finished converting document DanhMuc_LoHong_T10_2026.pdf in 4.76 sec.
+23:31:20 INFO docling.datamodel.document: detected formats: [<InputFormat.PDF: 'pdf'>]
+23:31:20 INFO docling.document_converter: Going to convert document batch...
+23:31:20 INFO docling.pipeline.base_pipeline: Processing document ThongKe_CanhBao_Q4_2025.pdf
+23:31:21 INFO docling.document_converter: Finished converting document ThongKe_CanhBao_Q4_2025.pdf in 0.97 sec.
+23:31:21 INFO docling.datamodel.document: detected formats: [<InputFormat.PDF: 'pdf'>]
+23:31:21 INFO docling.document_converter: Going to convert document batch...
+23:31:21 INFO docling.pipeline.base_pipeline: Processing document ThongKe_CanhBao_Q4_2025.pdf
+23:31:22 INFO docling.document_converter: Finished converting document ThongKe_CanhBao_Q4_2025.pdf in 1.14 sec.
+23:31:23 INFO docling.datamodel.document: detected formats: [<InputFormat.PDF: 'pdf'>]
+23:31:23 INFO docling.document_converter: Going to convert document batch...
+23:31:23 INFO docling.pipeline.base_pipeline: Processing document ThongKe_CanhBao_Q1_2026.pdf
+23:31:24 INFO docling.document_converter: Finished converting document ThongKe_CanhBao_Q1_2026.pdf in 1.14 sec.
+23:31:24 INFO docling.datamodel.document: detected formats: [<InputFormat.PDF: 'pdf'>]
+23:31:24 INFO docling.document_converter: Going to convert document batch...
+23:31:24 INFO docling.pipeline.base_pipeline: Processing document ThongKe_CanhBao_Q1_2026.pdf
+23:31:25 INFO docling.document_converter: Finished converting document ThongKe_CanhBao_Q1_2026.pdf in 1.03 sec.
+23:31:26 INFO docling.datamodel.document: detected formats: [<InputFormat.PDF: 'pdf'>]
+23:31:26 INFO docling.document_converter: Going to convert document batch...
+23:31:26 INFO docling.pipeline.base_pipeline: Processing document ThongKe_CanhBao_Q2_2026.pdf
+23:31:26 INFO docling.document_converter: Finished converting document ThongKe_CanhBao_Q2_2026.pdf in 0.97 sec.
+23:31:26 INFO docling.datamodel.document: detected formats: [<InputFormat.PDF: 'pdf'>]
+23:31:26 INFO docling.document_converter: Going to convert document batch...
+23:31:26 INFO docling.pipeline.base_pipeline: Processing document ThongKe_CanhBao_Q2_2026.pdf
+23:31:28 INFO docling.document_converter: Finished converting document ThongKe_CanhBao_Q2_2026.pdf in 1.06 sec.
+23:31:28 INFO docling.datamodel.document: detected formats: [<InputFormat.PDF: 'pdf'>]
+23:31:28 INFO docling.document_converter: Going to convert document batch...
+23:31:28 INFO docling.pipeline.base_pipeline: Processing document ThongKe_CanhBao_Q3_2026.pdf
+23:31:29 INFO docling.document_converter: Finished converting document ThongKe_CanhBao_Q3_2026.pdf in 0.96 sec.
+23:31:29 INFO docling.datamodel.document: detected formats: [<InputFormat.PDF: 'pdf'>]
+23:31:29 INFO docling.document_converter: Going to convert document batch...
+23:31:29 INFO docling.pipeline.base_pipeline: Processing document ThongKe_CanhBao_Q3_2026.pdf
+23:31:30 INFO docling.document_converter: Finished converting document ThongKe_CanhBao_Q3_2026.pdf in 1.03 sec.
+23:31:30 INFO docling.datamodel.document: detected formats: [<InputFormat.PDF: 'pdf'>]
+23:31:30 INFO docling.document_converter: Going to convert document batch...
+23:31:30 INFO docling.pipeline.base_pipeline: Processing document BaoCao_HieuQua_SOC_Q3_2026.pdf
+23:31:34 INFO docling.document_converter: Finished converting document BaoCao_HieuQua_SOC_Q3_2026.pdf in 3.72 sec.
+23:31:34 INFO docling.datamodel.document: detected formats: [<InputFormat.PDF: 'pdf'>]
+23:31:34 INFO docling.document_converter: Going to convert document batch...
+23:31:34 INFO docling.pipeline.base_pipeline: Processing document BaoCao_HieuQua_SOC_Q3_2026.pdf
+23:31:38 INFO docling.document_converter: Finished converting document BaoCao_HieuQua_SOC_Q3_2026.pdf in 3.73 sec.
+23:31:48 INFO docling.datamodel.document: detected formats: [<InputFormat.PDF: 'pdf'>]
+23:31:48 INFO docling.document_converter: Going to convert document batch...
+23:31:48 INFO docling.pipeline.base_pipeline: Processing document BaoCao_HieuQua_SOC_Q2_2026.pdf
+23:31:51 INFO docling.document_converter: Finished converting document BaoCao_HieuQua_SOC_Q2_2026.pdf in 3.78 sec.
+23:31:51 INFO docling.datamodel.document: detected formats: [<InputFormat.PDF: 'pdf'>]
+23:31:51 INFO docling.document_converter: Going to convert document batch...
+23:31:51 INFO docling.pipeline.base_pipeline: Processing document BaoCao_HieuQua_SOC_Q2_2026.pdf
+23:31:55 INFO docling.document_converter: Finished converting document BaoCao_HieuQua_SOC_Q2_2026.pdf in 3.67 sec.
+23:32:00 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+23:32:15 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+23:32:29 INFO docling.datamodel.document: detected formats: [<InputFormat.PDF: 'pdf'>]
+23:32:29 INFO docling.document_converter: Going to convert document batch...
+23:32:29 INFO docling.pipeline.base_pipeline: Processing document BaoCao_HieuQua_SOC_Q1_2026.pdf
+23:32:33 INFO docling.document_converter: Finished converting document BaoCao_HieuQua_SOC_Q1_2026.pdf in 3.87 sec.
+23:32:33 INFO docling.datamodel.document: detected formats: [<InputFormat.PDF: 'pdf'>]
+23:32:33 INFO docling.document_converter: Going to convert document batch...
+23:32:33 INFO docling.pipeline.base_pipeline: Processing document BaoCao_HieuQua_SOC_Q1_2026.pdf
+23:32:37 INFO docling.document_converter: Finished converting document BaoCao_HieuQua_SOC_Q1_2026.pdf in 3.77 sec.
+23:32:43 INFO docling.datamodel.document: detected formats: [<InputFormat.PDF: 'pdf'>]
+23:32:43 INFO docling.document_converter: Going to convert document batch...
+23:32:43 INFO docling.pipeline.base_pipeline: Processing document Playbook_Phishing.pdf
+23:32:44 INFO docling.document_converter: Finished converting document Playbook_Phishing.pdf in 0.84 sec.
+23:32:44 INFO docling.datamodel.document: detected formats: [<InputFormat.PDF: 'pdf'>]
+23:32:44 INFO docling.document_converter: Going to convert document batch...
+23:32:44 INFO docling.pipeline.base_pipeline: Processing document Playbook_Phishing.pdf
+23:32:45 INFO docling.document_converter: Finished converting document Playbook_Phishing.pdf in 0.86 sec.
+23:32:45 INFO docling.datamodel.document: detected formats: [<InputFormat.PDF: 'pdf'>]
+23:32:45 INFO docling.document_converter: Going to convert document batch...
+23:32:45 INFO docling.pipeline.base_pipeline: Processing document Playbook_Ransomware.pdf
+23:32:46 INFO docling.document_converter: Finished converting document Playbook_Ransomware.pdf in 0.90 sec.
+23:32:46 INFO docling.datamodel.document: detected formats: [<InputFormat.PDF: 'pdf'>]
+23:32:46 INFO docling.document_converter: Going to convert document batch...
+23:32:46 INFO docling.pipeline.base_pipeline: Processing document Playbook_Ransomware.pdf
+23:32:47 INFO docling.document_converter: Finished converting document Playbook_Ransomware.pdf in 0.90 sec.
+23:32:47 INFO docling.datamodel.document: detected formats: [<InputFormat.PDF: 'pdf'>]
+23:32:47 INFO docling.document_converter: Going to convert document batch...
+23:32:47 INFO docling.pipeline.base_pipeline: Processing document Playbook_DDoS.pdf
+23:32:48 INFO docling.document_converter: Finished converting document Playbook_DDoS.pdf in 0.82 sec.
+23:32:48 INFO docling.datamodel.document: detected formats: [<InputFormat.PDF: 'pdf'>]
+23:32:48 INFO docling.document_converter: Going to convert document batch...
+23:32:48 INFO docling.pipeline.base_pipeline: Processing document Playbook_DDoS.pdf
+23:32:49 INFO docling.document_converter: Finished converting document Playbook_DDoS.pdf in 0.85 sec.
+23:32:49 INFO docling.datamodel.document: detected formats: [<InputFormat.PDF: 'pdf'>]
+23:32:49 INFO docling.document_converter: Going to convert document batch...
+23:32:49 INFO docling.pipeline.base_pipeline: Processing document Playbook_RoRiDuLieu.pdf
+23:32:50 INFO docling.document_converter: Finished converting document Playbook_RoRiDuLieu.pdf in 0.88 sec.
+23:32:50 INFO docling.datamodel.document: detected formats: [<InputFormat.PDF: 'pdf'>]
+23:32:50 INFO docling.document_converter: Going to convert document batch...
+23:32:50 INFO docling.pipeline.base_pipeline: Processing document Playbook_RoRiDuLieu.pdf
+23:32:51 INFO docling.document_converter: Finished converting document Playbook_RoRiDuLieu.pdf in 0.86 sec.
+23:32:51 INFO docling.datamodel.document: detected formats: [<InputFormat.PDF: 'pdf'>]
+23:32:51 INFO docling.document_converter: Going to convert document batch...
+23:32:51 INFO docling.pipeline.base_pipeline: Processing document Playbook_TaiKhoan.pdf
+23:32:52 INFO docling.document_converter: Finished converting document Playbook_TaiKhoan.pdf in 0.84 sec.
+23:32:52 INFO docling.datamodel.document: detected formats: [<InputFormat.PDF: 'pdf'>]
+23:32:52 INFO docling.document_converter: Going to convert document batch...
+23:32:52 INFO docling.pipeline.base_pipeline: Processing document Playbook_TaiKhoan.pdf
+23:32:53 INFO docling.document_converter: Finished converting document Playbook_TaiKhoan.pdf in 0.86 sec.
+23:32:53 INFO docling.datamodel.document: detected formats: [<InputFormat.PDF: 'pdf'>]
+23:32:53 INFO docling.document_converter: Going to convert document batch...
+23:32:53 INFO docling.pipeline.base_pipeline: Processing document BanTin_TinhBao_DeDoa_So01_2026.pdf
+23:32:54 INFO docling.document_converter: Finished converting document BanTin_TinhBao_DeDoa_So01_2026.pdf in 0.90 sec.
+23:32:54 INFO docling.datamodel.document: detected formats: [<InputFormat.PDF: 'pdf'>]
+23:32:54 INFO docling.document_converter: Going to convert document batch...
+23:32:54 INFO docling.pipeline.base_pipeline: Processing document BanTin_TinhBao_DeDoa_So01_2026.pdf
+23:32:55 INFO docling.document_converter: Finished converting document BanTin_TinhBao_DeDoa_So01_2026.pdf in 0.96 sec.
+23:32:56 INFO docling.datamodel.document: detected formats: [<InputFormat.PDF: 'pdf'>]
+23:32:56 INFO docling.document_converter: Going to convert document batch...
+23:32:56 INFO docling.pipeline.base_pipeline: Processing document BanTin_TinhBao_DeDoa_So02_2026.pdf
+23:32:56 INFO docling.document_converter: Finished converting document BanTin_TinhBao_DeDoa_So02_2026.pdf in 0.89 sec.
+23:32:56 INFO docling.datamodel.document: detected formats: [<InputFormat.PDF: 'pdf'>]
+23:32:56 INFO docling.document_converter: Going to convert document batch...
+23:32:56 INFO docling.pipeline.base_pipeline: Processing document BanTin_TinhBao_DeDoa_So02_2026.pdf
+23:32:57 INFO docling.document_converter: Finished converting document BanTin_TinhBao_DeDoa_So02_2026.pdf in 0.94 sec.
+23:32:58 INFO docling.datamodel.document: detected formats: [<InputFormat.PDF: 'pdf'>]
+23:32:58 INFO docling.document_converter: Going to convert document batch...
+23:32:58 INFO docling.pipeline.base_pipeline: Processing document BanTin_TinhBao_DeDoa_So03_2026.pdf
+23:32:59 INFO docling.document_converter: Finished converting document BanTin_TinhBao_DeDoa_So03_2026.pdf in 0.85 sec.
+23:32:59 INFO docling.datamodel.document: detected formats: [<InputFormat.PDF: 'pdf'>]
+23:32:59 INFO docling.document_converter: Going to convert document batch...
+23:32:59 INFO docling.pipeline.base_pipeline: Processing document BanTin_TinhBao_DeDoa_So03_2026.pdf
+23:33:00 INFO docling.document_converter: Finished converting document BanTin_TinhBao_DeDoa_So03_2026.pdf in 0.92 sec.
+23:33:00 INFO docling.datamodel.document: detected formats: [<InputFormat.PDF: 'pdf'>]
+23:33:00 INFO docling.document_converter: Going to convert document batch...
+23:33:00 INFO docling.pipeline.base_pipeline: Processing document BanTin_TinhBao_DeDoa_So04_2026.pdf
+23:33:01 INFO docling.document_converter: Finished converting document BanTin_TinhBao_DeDoa_So04_2026.pdf in 0.83 sec.
+23:33:01 INFO docling.datamodel.document: detected formats: [<InputFormat.PDF: 'pdf'>]
+23:33:01 INFO docling.document_converter: Going to convert document batch...
+23:33:01 INFO docling.pipeline.base_pipeline: Processing document BanTin_TinhBao_DeDoa_So04_2026.pdf
+23:33:02 INFO docling.document_converter: Finished converting document BanTin_TinhBao_DeDoa_So04_2026.pdf in 0.89 sec.
+23:33:05 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+23:33:16 INFO docling.datamodel.document: detected formats: [<InputFormat.PDF: 'pdf'>]
+23:33:16 INFO docling.document_converter: Going to convert document batch...
+23:33:16 INFO docling.pipeline.base_pipeline: Processing document BienBan_GiaoBan_29-10-2026.pdf
+23:33:16 INFO docling.document_converter: Finished converting document BienBan_GiaoBan_29-10-2026.pdf in 0.56 sec.
+23:33:16 INFO docling.datamodel.document: detected formats: [<InputFormat.PDF: 'pdf'>]
+23:33:16 INFO docling.document_converter: Going to convert document batch...
+23:33:16 INFO docling.pipeline.base_pipeline: Processing document BienBan_GiaoBan_29-10-2026.pdf
+23:33:17 INFO docling.document_converter: Finished converting document BienBan_GiaoBan_29-10-2026.pdf in 0.41 sec.
+23:33:17 INFO docling.datamodel.document: detected formats: [<InputFormat.PDF: 'pdf'>]
+23:33:17 INFO docling.document_converter: Going to convert document batch...
+23:33:17 INFO docling.pipeline.base_pipeline: Processing document BienBan_GiaoBan_05-11-2026.pdf
+23:33:17 INFO docling.document_converter: Finished converting document BienBan_GiaoBan_05-11-2026.pdf in 0.40 sec.
+23:33:17 INFO docling.datamodel.document: detected formats: [<InputFormat.PDF: 'pdf'>]
+23:33:17 INFO docling.document_converter: Going to convert document batch...
+23:33:17 INFO docling.pipeline.base_pipeline: Processing document BienBan_GiaoBan_05-11-2026.pdf
+23:33:18 INFO docling.document_converter: Finished converting document BienBan_GiaoBan_05-11-2026.pdf in 0.40 sec.
+23:33:18 INFO docling.datamodel.document: detected formats: [<InputFormat.PDF: 'pdf'>]
+23:33:18 INFO docling.document_converter: Going to convert document batch...
+23:33:18 INFO docling.pipeline.base_pipeline: Processing document BienBan_GiaoBan_12-11-2026.pdf
+23:33:18 INFO docling.document_converter: Finished converting document BienBan_GiaoBan_12-11-2026.pdf in 0.40 sec.
+23:33:18 INFO docling.datamodel.document: detected formats: [<InputFormat.PDF: 'pdf'>]
+23:33:18 INFO docling.document_converter: Going to convert document batch...
+23:33:18 INFO docling.pipeline.base_pipeline: Processing document BienBan_GiaoBan_12-11-2026.pdf
+23:33:19 INFO docling.document_converter: Finished converting document BienBan_GiaoBan_12-11-2026.pdf in 0.41 sec.
+23:33:19 INFO docling.datamodel.document: detected formats: [<InputFormat.PDF: 'pdf'>]
+23:33:19 INFO docling.document_converter: Going to convert document batch...
+23:33:19 INFO docling.pipeline.base_pipeline: Processing document DoiSoat_SoLieu_SuCo_Q3_2026.pdf
+23:33:19 INFO docling.document_converter: Finished converting document DoiSoat_SoLieu_SuCo_Q3_2026.pdf in 0.56 sec.
+23:33:19 INFO docling.datamodel.document: detected formats: [<InputFormat.PDF: 'pdf'>]
+23:33:19 INFO docling.document_converter: Going to convert document batch...
+23:33:19 INFO docling.pipeline.base_pipeline: Processing document DoiSoat_SoLieu_SuCo_Q3_2026.pdf
+23:33:20 INFO docling.document_converter: Finished converting document DoiSoat_SoLieu_SuCo_Q3_2026.pdf in 0.59 sec.
+23:33:20 INFO docling.datamodel.document: detected formats: [<InputFormat.PDF: 'pdf'>]
+23:33:20 INFO docling.document_converter: Going to convert document batch...
+23:33:20 INFO docling.pipeline.base_pipeline: Processing document BaoCao_DoiTac_QuocTe_2026.pdf
+23:33:20 INFO docling.document_converter: Finished converting document BaoCao_DoiTac_QuocTe_2026.pdf in 0.47 sec.
+23:33:20 INFO docling.datamodel.document: detected formats: [<InputFormat.PDF: 'pdf'>]
+23:33:20 INFO docling.document_converter: Going to convert document batch...
+23:33:20 INFO docling.pipeline.base_pipeline: Processing document BaoCao_DoiTac_QuocTe_2026.pdf
+23:33:21 INFO docling.document_converter: Finished converting document BaoCao_DoiTac_QuocTe_2026.pdf in 0.45 sec.
+23:33:21 INFO docling.datamodel.document: detected formats: [<InputFormat.PDF: 'pdf'>]
+23:33:21 INFO docling.document_converter: Going to convert document batch...
+23:33:21 INFO docling.pipeline.base_pipeline: Processing document DanhSach_IOC_ChienDich_2026.pdf
+23:33:24 INFO docling.document_converter: Finished converting document DanhSach_IOC_ChienDich_2026.pdf in 2.85 sec.
+23:33:24 INFO docling.datamodel.document: detected formats: [<InputFormat.PDF: 'pdf'>]
+23:33:24 INFO docling.document_converter: Going to convert document batch...
+23:33:24 INFO docling.pipeline.base_pipeline: Processing document DanhSach_IOC_ChienDich_2026.pdf
+23:33:26 INFO docling.document_converter: Finished converting document DanhSach_IOC_ChienDich_2026.pdf in 2.65 sec.
+23:33:35 INFO docling.datamodel.document: detected formats: [<InputFormat.PDF: 'pdf'>]
+23:33:35 INFO docling.document_converter: Going to convert document batch...
+23:33:35 INFO docling.pipeline.base_pipeline: Processing document BangAnh_ThongKe_CanhBao_2026.pdf
+23:33:36 INFO docling.document_converter: Finished converting document BangAnh_ThongKe_CanhBao_2026.pdf in 0.55 sec.
+23:33:36 INFO docling.datamodel.document: detected formats: [<InputFormat.PDF: 'pdf'>]
+23:33:36 INFO docling.document_converter: Going to convert document batch...
+23:33:36 INFO docling.pipeline.base_pipeline: Processing document BangAnh_ThongKe_CanhBao_2026.pdf
+23:33:36 INFO docling.document_converter: Finished converting document BangAnh_ThongKe_CanhBao_2026.pdf in 0.37 sec.
+[32m[INFO] 2026-11-26 23:33:36,952 [RapidOCR] base.py:23: Using engine_name: onnxruntime[0m
+[32m[INFO] 2026-11-26 23:33:37,037 [RapidOCR] download_file.py:60: File exists and is valid: /Users/macintosh/iDo/deep.io/.venv/lib/python3.11/site-packages/rapidocr/models/PP-OCRv6_det_small.onnx[0m
+[32m[INFO] 2026-11-26 23:33:37,037 [RapidOCR] main.py:63: Using /Users/macintosh/iDo/deep.io/.venv/lib/python3.11/site-packages/rapidocr/models/PP-OCRv6_det_small.onnx[0m
+[32m[INFO] 2026-11-26 23:33:37,351 [RapidOCR] base.py:23: Using engine_name: onnxruntime[0m
+[32m[INFO] 2026-11-26 23:33:37,354 [RapidOCR] download_file.py:60: File exists and is valid: /Users/macintosh/iDo/deep.io/.venv/lib/python3.11/site-packages/rapidocr/models/ch_ppocr_mobile_v2.0_cls_mobile.onnx[0m
+[32m[INFO] 2026-11-26 23:33:37,354 [RapidOCR] main.py:63: Using /Users/macintosh/iDo/deep.io/.venv/lib/python3.11/site-packages/rapidocr/models/ch_ppocr_mobile_v2.0_cls_mobile.onnx[0m
+[32m[INFO] 2026-11-26 23:33:37,381 [RapidOCR] base.py:23: Using engine_name: onnxruntime[0m
+[32m[INFO] 2026-11-26 23:33:37,397 [RapidOCR] download_file.py:60: File exists and is valid: /Users/macintosh/iDo/deep.io/.venv/lib/python3.11/site-packages/rapidocr/models/PP-OCRv6_rec_small.onnx[0m
+[32m[INFO] 2026-11-26 23:33:37,397 [RapidOCR] main.py:63: Using /Users/macintosh/iDo/deep.io/.venv/lib/python3.11/site-packages/rapidocr/models/PP-OCRv6_rec_small.onnx[0m
+23:33:37 INFO docling.datamodel.document: detected formats: [<InputFormat.PDF: 'pdf'>]
+23:33:37 INFO docling.document_converter: Going to convert document batch...
+23:33:37 INFO docling.pipeline.base_pipeline: Processing document BaoCao_TrungTamDuPhong_AnhChup_2026.pdf
+23:33:38 INFO docling.document_converter: Finished converting document BaoCao_TrungTamDuPhong_AnhChup_2026.pdf in 0.58 sec.
+23:33:38 INFO docling.datamodel.document: detected formats: [<InputFormat.PDF: 'pdf'>]
+23:33:38 INFO docling.document_converter: Going to convert document batch...
+23:33:38 INFO docling.pipeline.base_pipeline: Processing document BaoCao_TrungTamDuPhong_AnhChup_2026.pdf
+23:33:38 INFO docling.document_converter: Finished converting document BaoCao_TrungTamDuPhong_AnhChup_2026.pdf in 0.45 sec.
+23:33:39 INFO docling.datamodel.document: detected formats: [<InputFormat.PDF: 'pdf'>]
+23:33:39 INFO docling.document_converter: Going to convert document batch...
+23:33:39 INFO docling.pipeline.base_pipeline: Processing document BanChup_BaoCao_Cu_2024.pdf
+23:33:39 INFO docling.document_converter: Finished converting document BanChup_BaoCao_Cu_2024.pdf in 0.32 sec.
+23:33:39 INFO docling.datamodel.document: detected formats: [<InputFormat.PDF: 'pdf'>]
+23:33:39 INFO docling.document_converter: Going to convert document batch...
+23:33:39 INFO docling.pipeline.base_pipeline: Processing document BanChup_BaoCao_Cu_2024.pdf
+23:33:39 INFO docling.document_converter: Finished converting document BanChup_BaoCao_Cu_2024.pdf in 0.29 sec.
+[33m[WARNING] 2026-11-26 23:33:40,384 [RapidOCR] main.py:164: The text detection result is empty[0m
+[33m[WARNING] 2026-11-26 23:33:40,488 [RapidOCR] main.py:164: The text detection result is empty[0m
+23:33:40 INFO docling.datamodel.document: detected formats: [<InputFormat.PDF: 'pdf'>]
+23:33:40 INFO docling.document_converter: Going to convert document batch...
+23:33:40 INFO docling.pipeline.base_pipeline: Processing document Scan_BaoCao_ThongKe_Phishing_T09_2026.pdf
+23:33:41 INFO docling.document_converter: Finished converting document Scan_BaoCao_ThongKe_Phishing_T09_2026.pdf in 0.60 sec.
+23:33:41 INFO docling.datamodel.document: detected formats: [<InputFormat.PDF: 'pdf'>]
+23:33:41 INFO docling.document_converter: Going to convert document batch...
+23:33:41 INFO docling.pipeline.base_pipeline: Processing document Scan_BaoCao_ThongKe_Phishing_T09_2026.pdf
+23:33:41 INFO docling.document_converter: Finished converting document Scan_BaoCao_ThongKe_Phishing_T09_2026.pdf in 0.47 sec.
+23:33:43 INFO docling.datamodel.document: detected formats: [<InputFormat.PDF: 'pdf'>]
+23:33:43 INFO docling.document_converter: Going to convert document batch...
+23:33:43 INFO docling.pipeline.base_pipeline: Processing document DanhGia_NhaCungCap_SOC_2026.pdf
+23:33:43 INFO docling.document_converter: Finished converting document DanhGia_NhaCungCap_SOC_2026.pdf in 0.49 sec.
+23:33:43 INFO docling.datamodel.document: detected formats: [<InputFormat.PDF: 'pdf'>]
+23:33:43 INFO docling.document_converter: Going to convert document batch...
+23:33:43 INFO docling.pipeline.base_pipeline: Processing document DanhGia_NhaCungCap_SOC_2026.pdf
+23:33:44 INFO docling.document_converter: Finished converting document DanhGia_NhaCungCap_SOC_2026.pdf in 0.41 sec.
+23:33:44 INFO docling.datamodel.document: detected formats: [<InputFormat.PDF: 'pdf'>]
+23:33:44 INFO docling.document_converter: Going to convert document batch...
+23:33:44 INFO docling.pipeline.base_pipeline: Processing document BaoCao_ChiPhi_SuCo_QuocTe_2026.pdf
+23:33:44 INFO docling.document_converter: Finished converting document BaoCao_ChiPhi_SuCo_QuocTe_2026.pdf in 0.64 sec.
+23:33:44 INFO docling.datamodel.document: detected formats: [<InputFormat.PDF: 'pdf'>]
+23:33:44 INFO docling.document_converter: Going to convert document batch...
+23:33:44 INFO docling.pipeline.base_pipeline: Processing document BaoCao_ChiPhi_SuCo_QuocTe_2026.pdf
+23:33:45 INFO docling.document_converter: Finished converting document BaoCao_ChiPhi_SuCo_QuocTe_2026.pdf in 0.67 sec.
+{
+ "nGold": 62,
+ "nPdfView": 57,
+ "tools": {
+  "docling": {
+   "all": {
+    "n": 57,
+    "teds": 0.8499,
+    "tedsStruct": 0.8499,
+    "adjF1": 0.8847,
+    "contentF1": 0.8882,
+    "shapeOk": 44,
+    "found": 56
+   },
+   "multiPage": {
+    "n": 9,
+    "teds": 0.5979,
+    "tedsStruct": 0.5979,
+    "adjF1": 0.7398,
+    "contentF1": 0.7473,
+    "shapeOk": 0,
+    "found": 9
+   },
+   "singlePage": {
+    "n": 48,
+    "teds": 0.8972,
+    "tedsStruct": 0.8972,
+    "adjF1": 0.9119,
+    "contentF1": 0.9146,
+    "shapeOk": 44,
+    "found": 47
+   },
+   "mergedCells": {
+    "n": 20,
+    "teds": 0.9461,
+    "tedsStruct": 0.9461,
+    "adjF1": 0.9885,
+    "contentF1": 0.995,
+    "shapeOk": 20,
+    "found": 20
+   },
+   "stitchRate": {
+    "ok": 0,
+    "n": 9,
+    "rate": 0.0
+   }
+  },
+  "deepio": {
+   "all": {
+    "n": 57,
+    "teds": 0.9825,
+    "tedsStruct": 0.9825,
+    "adjF1": 0.9825,
+    "contentF1": 0.9825,
+    "shapeOk": 56,
+    "found": 56
+   },
+   "multiPage": {
+    "n": 9,
+    "teds": 1.0,
+    "tedsStruct": 1.0,
+    "adjF1": 1.0,
+    "contentF1": 1.0,
+    "shapeOk": 9,
+    "found": 9
+   },
+   "singlePage": {
+    "n": 48,
+    "teds": 0.9792,
+    "tedsStruct": 0.9792,
+    "adjF1": 0.9792,
+    "contentF1": 0.9792,
+    "shapeOk": 47,
+    "found": 47
+   },
+   "mergedCells": {
+    "n": 20,
+    "teds": 1.0,
+    "tedsStruct": 1.0,
+    "adjF1": 1.0,
+    "contentF1": 1.0,
+    "shapeOk": 20,
+    "found": 20
+   },
+   "stitchRate": {
+    "ok": 9,
+    "n": 9,
+    "rate": 1.0
+   }
+  },
+  "mineru": {
+   "all": {
+    "n": 57,
+    "teds": 0.831,
+    "tedsStruct": 0.8312,
+    "adjF1": 0.8505,
+    "contentF1": 0.8525,
+    "shapeOk": 42,
+    "found": 51
+   },
+   "multiPage": {
+    "n": 9,
+    "teds": 0.5979,
+    "tedsStruct": 0.5979,
+    "adjF1": 0.7398,
+    "contentF1": 0.7473,
+    "shapeOk": 0,
+    "found": 9
+   },
+   "singlePage": {
+    "n": 48,
+    "teds": 0.8747,
+    "tedsStruct": 0.875,
+    "adjF1": 0.8712,
+    "contentF1": 0.8722,
+    "shapeOk": 42,
+    "found": 42
+   },
+   "mergedCells": {
+    "n": 20,
+    "teds": 1.0,
+    "tedsStruct": 1.0,
+    "adjF1": 1.0,
+    "contentF1": 1.0,
+    "shapeOk": 20,
+    "found": 20
+   },
+   "stitchRate": {
+    "ok": 0,
+    "n": 9,
+    "rate": 0.0
+   }
+  }
+ },
+ "native": {
+  "n": 26,
+  "teds": 1.0,
+  "tedsStruct": 1.0,
+  "adjF1": 1.0,
+  "contentF1": 1.0,
+  "shapeOk": 26,
+  "found": 26
+ },
+ "nativeByFormat": {
+  "docx": {
+   "n": 21,
+   "teds": 1.0,
+   "tedsStruct": 1.0,
+   "adjF1": 1.0,
+   "contentF1": 1.0,
+   "shapeOk": 21,
+   "found": 21
+  },
+  "txt": {
+   "n": 5,
+   "teds": 1.0,
+   "tedsStruct": 1.0,
+   "adjF1": 1.0,
+   "contentF1": 1.0,
+   "shapeOk": 5,
+   "found": 5
+  }
+ },
+ "seconds": {
+  "docling": 67.5,
+  "deepio": 123.6,
+  "mineru": 0.0
+ },
+ "deepioChecks": {
+  "totalsOk": 16,
+  "totalMismatch": 1,
+  "withTotals": 16,
+  "numberFormatVi": 18,
+  "numberFormatMixed": 0,
+  "unparsedNumber": 2,
+  "rowSequenceGap": 0
+ },
+ "expectFlags": {
+  "n": 2,
+  "ok": 2,
+  "rows": [
+   {
+    "tableId": "DoiSoat_SoLieu_SuCo_Q3_2026#t1",
+    "ok": true,
+    "flags": "totalMismatch:r5c2,totalColMismatch:r2c4,totalColMismatch:r5c4"
+   },
+   {
+    "tableId": "BaoCao_DoiTac_QuocTe_2026#t1",
+    "ok": true,
+    "flags": "numberFormat:en"
+   }
+  ]
+ },
+ "imageTables": {
+  "docling": {
+   "n": 3,
+   "teds": 0.0317,
+   "tedsStruct": 0.0317,
+   "adjF1": 0.0,
+   "contentF1": 0.0,
+   "shapeOk": 0,
+   "found": 2
+  },
+  "deepio": {
+   "n": 3,
+   "teds": 0.6667,
+   "tedsStruct": 0.6667,
+   "adjF1": 0.6667,
+   "contentF1": 0.6667,
+   "shapeOk": 2,
+   "found": 2
+  },
+  "mineru": {
+   "n": 3,
+   "teds": 0.3288,
+   "tedsStruct": 0.3333,
+   "adjF1": 0.2727,
+   "contentF1": 0.2889,
+   "shapeOk": 1,
+   "found": 1
+  }
+ }
+}

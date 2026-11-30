@@ -1,0 +1,37 @@
+W1125 07:43:28.643000 20563 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+Fetching 30 files:   0%|          | 0/30 [00:00<?, ?it/s]Fetching 30 files: 100%|██████████| 30/30 [00:00<00:00, 5325.65it/s]
+Loading weights:   0%|          | 0/391 [00:00<?, ?it/s]Loading weights:   1%|▏         | 5/391 [00:00<01:04,  6.00it/s]Loading weights: 100%|██████████| 391/391 [00:00<00:00, 466.58it/s]
+Loading weights:   0%|          | 0/393 [00:00<?, ?it/s]Loading weights: 100%|██████████| 393/393 [00:00<00:00, 10421.39it/s]
+{
+ "queries": 116,
+ "byKind": {
+  "cve": 40,
+  "ipv4": 34,
+  "domain": 40,
+  "sha256": 2,
+  "md5": 0,
+  "sha1": 0
+ },
+ "methods": {
+  "dense": {
+   "hit@1": 0.724,
+   "hit@5": 0.897
+  },
+  "sparseBgeM3": {
+   "hit@1": 0.974,
+   "hit@5": 0.983
+  },
+  "bm25Word": {
+   "hit@1": 0.793,
+   "hit@5": 0.931
+  },
+  "hybridMvp": {
+   "hit@1": 0.776,
+   "hit@5": 0.983
+  },
+  "hybridFull": {
+   "hit@1": 0.784,
+   "hit@5": 0.983
+  }
+ }
+}

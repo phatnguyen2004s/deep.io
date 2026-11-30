@@ -1,0 +1,2364 @@
+{
+  "metadata": {
+    "file_suffix": "pdf",
+    "producer": {
+      "name": "mineru",
+      "version": "4.2.3"
+    },
+    "document": {
+      "title": "Trung tâm CNTT",
+      "authors": [
+        "Dinh Nhat Thanh"
+      ],
+      "languages": [
+        "en-US"
+      ],
+      "created_at": "2022-02-24T09:24:00Z",
+      "modified_at": "2022-02-25T08:16:32+07:00",
+      "creator_application": "Microsoft Office Word",
+      "producer_application": "Aspose.Words for .NET 19.5; modified using iTextSharp™ 5.5.13.1 ©2000-2019 iText Group NV (AGPL-version)",
+      "page_count": 21,
+      "page_count_kind": "physical"
+    }
+  },
+  "extensions": {
+    "mineru": {
+      "tier": "basic",
+      "parse_mode": "txt"
+    },
+    "docvortex_layout": {
+      "version": 1,
+      "pages": [
+        {
+          "page_idx": 0,
+          "width_pt": 595.2999877929688,
+          "height_pt": 841.9000244140625
+        },
+        {
+          "page_idx": 1,
+          "width_pt": 595.2999877929688,
+          "height_pt": 841.9000244140625
+        },
+        {
+          "page_idx": 2,
+          "width_pt": 595.2999877929688,
+          "height_pt": 841.9000244140625
+        },
+        {
+          "page_idx": 3,
+          "width_pt": 595.2999877929688,
+          "height_pt": 841.9000244140625
+        },
+        {
+          "page_idx": 4,
+          "width_pt": 595.2999877929688,
+          "height_pt": 841.9000244140625
+        },
+        {
+          "page_idx": 5,
+          "width_pt": 595.2999877929688,
+          "height_pt": 841.9000244140625
+        },
+        {
+          "page_idx": 6,
+          "width_pt": 595.2999877929688,
+          "height_pt": 841.9000244140625
+        },
+        {
+          "page_idx": 7,
+          "width_pt": 595.2999877929688,
+          "height_pt": 841.9000244140625
+        },
+        {
+          "page_idx": 8,
+          "width_pt": 595.2999877929688,
+          "height_pt": 841.9000244140625
+        },
+        {
+          "page_idx": 9,
+          "width_pt": 595.2999877929688,
+          "height_pt": 841.9000244140625
+        },
+        {
+          "page_idx": 10,
+          "width_pt": 841.9000244140625,
+          "height_pt": 595.2999877929688
+        },
+        {
+          "page_idx": 11,
+          "width_pt": 841.9000244140625,
+          "height_pt": 595.2999877929688
+        },
+        {
+          "page_idx": 12,
+          "width_pt": 841.9000244140625,
+          "height_pt": 595.2999877929688
+        },
+        {
+          "page_idx": 13,
+          "width_pt": 841.9000244140625,
+          "height_pt": 595.2999877929688
+        },
+        {
+          "page_idx": 14,
+          "width_pt": 841.9000244140625,
+          "height_pt": 595.2999877929688
+        },
+        {
+          "page_idx": 15,
+          "width_pt": 841.9000244140625,
+          "height_pt": 595.2999877929688
+        },
+        {
+          "page_idx": 16,
+          "width_pt": 595.2999877929688,
+          "height_pt": 841.9000244140625
+        },
+        {
+          "page_idx": 17,
+          "width_pt": 595.2999877929688,
+          "height_pt": 841.9000244140625
+        },
+        {
+          "page_idx": 18,
+          "width_pt": 841.9000244140625,
+          "height_pt": 595.2999877929688
+        },
+        {
+          "page_idx": 19,
+          "width_pt": 841.9000244140625,
+          "height_pt": 595.2999877929688
+        },
+        {
+          "page_idx": 20,
+          "width_pt": 841.9000244140625,
+          "height_pt": 595.2999877929688
+        }
+      ]
+    }
+  },
+  "pages": [
+    {
+      "page_idx": 0,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.197,
+            0.138,
+            0.397,
+            0.159
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Số: /BC-CNTT"
+            }
+          ]
+        },
+        {
+          "type": "header",
+          "index": 1,
+          "bbox": [
+            0.102,
+            0.082,
+            0.493,
+            0.123
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "BẢO HIỂM XÃ HỘI VIỆT NAM TRUNG TÂM CÔNG NGHỆ THÔNG TIN"
+            }
+          ]
+        },
+        {
+          "type": "header",
+          "index": 2,
+          "bbox": [
+            0.509,
+            0.081,
+            0.943,
+            0.124
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "CỘNG HOÀ XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.544,
+            0.14,
+            0.908,
+            0.162
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Hà Nội, ngày tháng năm 2022"
+            }
+          ]
+        },
+        {
+          "type": "doc_title",
+          "index": 4,
+          "bbox": [
+            0.423,
+            0.183,
+            0.672,
+            0.206
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "BÁO CÁO KỸ THUẬT"
+            }
+          ],
+          "level": 1
+        },
+        {
+          "type": "doc_title",
+          "index": 5,
+          "bbox": [
+            0.228,
+            0.209,
+            0.866,
+            0.273
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Tình hình an toàn thông tin tháng 01/2022 của các đơn vị trực thuộc Bảo hiểm xã hội Việt Nam và Bảo hiểm xã hội các tỉnh, thành phố trực thuộc Trung ương"
+            }
+          ],
+          "level": 1
+        },
+        {
+          "type": "paragraph_title",
+          "index": 6,
+          "bbox": [
+            0.187,
+            0.295,
+            0.648,
+            0.316
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1. Thông tin cảnh báo về các lỗ hổng bảo mật"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.137,
+            0.318,
+            0.909,
+            0.377
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Trung tâm Công nghệ thông tin (CNTT) đã ghi nhận, tổng hợp các cảnh báo an toàn thông tin, lỗ hổng bảo mật từ các đơn vị chuyên trách về an toàn thông tin như sau:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.135,
+            0.379,
+            0.91,
+            0.611
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Công văn số 380/TB-BCA-A05 của Bộ Công An ngày 05/01/2022 thông báo về việc ngăn chặn hoạt động tấn công mạng, khai thác lỗ hổng bảo mật trên Apache Log4j va Apache HTTP. Theo đó, lỗ hổng Apache Log4shell cho phép tin tặc thực thi lệnh điều khiển từ xa, chiếm quyền quản trị, tấn công từ chối dịch vụ máy chủ web; lỗ hổng bảo mật trên Apache HTTP cho phép tin tặc chiếm quyền quản trị từ xa máy chủ, kiểm soát, đánh cắp thông tin, dữ liệu hoặc thực hiện tấn công từ chối dịch vụ. Trung tâm CNTT đã hỗ trợ các đơn vị thiết lập, cập nhật dấu hiệu phát hiện, ngăn chặn hoạt động tấn công, khai thác lỗ hổng, xâm nhập trái phép trên hệ thống mạng trên hệ thống giám sát, tường lửa, thiết bị phòng, chống tấn công mạng và có Công văn số 2644/CNTT-HTA ngày 28/12/2021 về việc rà soát, xử lý lỗ hổng bảo mật trong Apache Log4j ảnh hưởng nghiêm trọng để hướng dẫn các đơn vị rà soát, xác định và khắc phục lỗ hổng."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.135,
+            0.612,
+            0.91,
+            0.844
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Công văn số 56/CATTT-NCSC của Cục An toàn thông tin - Bộ Thông tin và Truyền thông ngày 13/01/2022 về việc lỗ hổng bảo mật ảnh hưởng cao và nghiêm trọng trong các sản phẩm Microsoft công bố tháng 01/2022. Theo đó, Microsoft đã phát hành danh sách bản vá tháng 01 ngày 11/01/2022 với 96 lỗ hổng bảo mật trong các sản phẩm của mình trong đó chú ý lỗ hổng CVE-2022-21857 trong Active Directory cho phép đối tượng nâng cao đặc quyền; lỗ hổng bảo mật CVE-2022-21911 trong .NET Framework cho phép đối tượng tấn công thực hiện tấn công từ chối dịch vụ; lỗ hổng bảo mật CVE-2022-21836 trong Windows Certificate cho phép đối tượng tấn công giả mạo. Trung tâm CNTT đã có Công văn số 75/CNTT-HTA ngày 17/01/2022 về việc xử lý lỗ hổng bảo mật trong các sản phẩm Microsoft công bố tháng 01/2022 để hướng dẫn các đơn vị thực hiện rà soát và cập nhật bản vá lỗ hổng."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.135,
+            0.844,
+            0.911,
+            0.906
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Đề nghị phòng CNTT và bộ phận chuyên trách về ứng cứu sự cố tại các đơn vị thực hiện kiểm tra, rà soát, xác định và cập nhật bản vá bảo đảm công tác an toàn thông tin theo quy định; Thường xuyên theo dõi trên hệ thống mạng trên hệ"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 1,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.539,
+            0.044,
+            0.555,
+            0.058
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.137,
+            0.083,
+            0.908,
+            0.125
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "thống giám sát, tường lửa, thiết bị phòng, chống tấn công mạng để kịp thời ngăn chặn hoạt động tấn công mạng, khai thác lỗ hổng bảo mật."
+            }
+          ],
+          "continues_prev": true
+        },
+        {
+          "type": "paragraph_title",
+          "index": 2,
+          "bbox": [
+            0.184,
+            0.126,
+            0.502,
+            0.146
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2. Tình hình lây nhiễm mã độc"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.135,
+            0.148,
+            0.91,
+            0.246
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Hệ thống giám sát của Trung tâm điều hành hệ thống thông tin Ngành BHXH Việt Nam đã ghi nhận 1.228 IP của các đơn vị trực thuộc BHXH Việt Nam và BHXH các tỉnh, thành phố (sau đây gọi chung là các đơn vị) nằm trong mạng botnet, trong đó thông tin giám sát trực tiếp 1.161 địa chỉ IP, thông tin giám sát gián tiếp 67 địa chỉ IP."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 4,
+          "bbox": [
+            0.184,
+            0.248,
+            0.518,
+            0.268
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2.1. Thông tin giám sát trực tiếp"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "paragraph_title",
+          "index": 5,
+          "bbox": [
+            0.185,
+            0.27,
+            0.707,
+            0.291
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "a) Thông tin kết nối máy chủ điều khiển mã độc (CnC)"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "chart",
+          "index": 6,
+          "bbox": [
+            0.19,
+            0.293,
+            0.902,
+            0.545
+          ],
+          "content": [
+            {
+              "type": "chart_body",
+              "index": 6,
+              "bbox": [
+                0.19,
+                0.293,
+                0.902,
+                0.545
+              ],
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.136,
+            0.55,
+            0.909,
+            0.628
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "BHXH tỉnh, thành phố: Hà Nội, Quảng Ninh, TP. Hồ Chí Minh, Phú Thọ, Quảng Trị, Long An, Đắk Lắk, Hà Giang, Bắc Giang, Thanh Hóa là những đơn vị có nhiều địa chỉ IP trong mạng nội bộ kết nối đến các máy chủ CnC. Chi tiết các đơn vị có địa chỉ IP kết nối máy chủ CnC tại Phụ lục 1."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 8,
+          "bbox": [
+            0.185,
+            0.63,
+            0.524,
+            0.651
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "b) Thông tin kết nối spyware, virus"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.136,
+            0.653,
+            0.909,
+            0.713
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Hệ thống tường lửa được BHXH Việt Nam trang bị tại BHXH các tỉnh, thành phố đã ghi nhận 683 địa chỉ IP"
+            },
+            {
+              "type": "text",
+              "content": "1",
+              "styles": [
+                "superscript"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " trong mạng nội bộ của các đơn vị có kết nối mã độc spyware, virus."
+            }
+          ]
+        },
+        {
+          "type": "page_footnote",
+          "index": 10,
+          "bbox": [
+            0.136,
+            0.895,
+            0.909,
+            0.926
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1 Thông tin chi tiết về các địa chỉ IP nội bộ kết nối mã độc spyware, virus các đơn vị tra cứu trên thiết bị tường lửa biên PaloAlto."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 2,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.541,
+            0.044,
+            0.554,
+            0.058
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.227,
+            0.088,
+            0.861,
+            0.13
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Thống kê số lượng địa chỉ IP trong mạng nội bộ có kết nối mã độc spyware tại một số đơn vị"
+            }
+          ]
+        },
+        {
+          "type": "chart",
+          "index": 2,
+          "bbox": [
+            0.19,
+            0.139,
+            0.895,
+            0.336
+          ],
+          "content": [
+            {
+              "type": "chart_body",
+              "index": 2,
+              "bbox": [
+                0.19,
+                0.139,
+                0.895,
+                0.336
+              ],
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.136,
+            0.341,
+            0.909,
+            0.419
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "BHXH các tỉnh, thành phố: TP. Hồ Chí Minh, Quảng Ninh, Thanh Hóa, Hà Giang, Hà Tĩnh, Đà Nẵng, Kon Tum, An Giang, Quảng Nam, Hà Nội có nhiều địa chỉ IP kết nối đến mã độc spyware. Danh sách đơn vị có địa chỉ IP nội bộ kết nối mã độc spyware, virus tại Phụ lục 2."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 4,
+          "bbox": [
+            0.185,
+            0.421,
+            0.518,
+            0.441
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2.2. Thông tin giám sát gián tiếp"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.137,
+            0.444,
+            0.908,
+            0.483
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "BHXH tỉnh, thành phố: TP. Hồ Chí Minh, Nam Định có địa chỉ IP public"
+            },
+            {
+              "type": "text",
+              "content": "2",
+              "styles": [
+                "superscript"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " có tình trạng bị rà quét hệ thống."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 6,
+          "bbox": [
+            0.15,
+            0.484,
+            0.941,
+            0.565
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 6,
+              "bbox": [
+                0.15,
+                0.484,
+                0.941,
+                0.565
+              ],
+              "content": "<table><tbody><tr><td>STT</td><td>Địa chỉ IP</td><td>Tỉnh</td><td>Loại sự cố</td><td>Mức độ</td></tr><tr><td>8</td><td>210.245.33.136</td><td>TP. Hồ Chí Minh</td><td>event4_sinkhole_http</td><td>Nghiêm trọng</td></tr><tr><td>9</td><td>117.7.236.37</td><td>Nam Định</td><td>event4_sinkhole_http</td><td>Nghiêm trọng</td></tr></tbody></table>"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.137,
+            0.571,
+            0.908,
+            0.611
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- event4_sinkhole_http: Mã độc được cài đặt trên máy trạm trong hệ thống mạng nội bộ của đơn vị, các ip nhiễm mã độc thuộc mạng botnet HTTP Drone."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.136,
+            0.612,
+            0.909,
+            0.69
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Cách xử lý: Sử dụng phần mềm diệt virus quét sâu đối với các máy tính bị lây nhiễm mã độc, dùng bộ công cụ của Microsoft bóc tách các tiến trình đang nhiễm mã độc theo các bước đã được tập huấn tại diễn tập ứng cứu sự cố an toàn thông tin do Ngành tổ chức."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 9,
+          "bbox": [
+            0.137,
+            0.692,
+            0.907,
+            0.732
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2.3. Thông tin mã độc được phát hiện, xử lý tại các hệ thống phòng, chống mã độc của Ngành"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.136,
+            0.733,
+            0.909,
+            0.811
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Ngành BHXH Việt Nam đã triển khai các giải pháp phòng, chống phần mềm độc hại (phần mềm diệt virus; phần mềm phát hiện và phản ứng với các cuộc tấn công chưa biết - EDR) để nâng cao năng lực bảo vệ cho máy tính người dùng cuối."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.185,
+            0.814,
+            0.533,
+            0.835
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "a) Thông tin mã độc được phát hiện"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.138,
+            0.836,
+            0.909,
+            0.877
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Hệ thống phần mềm diệt virus được Ngành trang bị đã phát hiện tổng số 1.105 máy tính bị nhiễm mã độc, phát hiện 607 loại mã độc đã lây nhiễm trong hệ"
+            }
+          ]
+        },
+        {
+          "type": "page_footnote",
+          "index": 13,
+          "bbox": [
+            0.136,
+            0.895,
+            0.907,
+            0.927
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2 Thông tin địa chỉ IP public của các đơn vị được cung cấp cho Trung tâm CNTT để giám sát, trường hợp có thay đổi địa chỉ IP public cần thông báo Trung tâm CNTT bổ sung, cập nhật."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 3,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.54,
+            0.044,
+            0.555,
+            0.058
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "4"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.137,
+            0.083,
+            0.908,
+            0.162
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "thống máy tính toàn Ngành. Để hệ thống phần mềm diệt virus hoạt động hiệu quả, đưa ra các cảnh báo kịp thời về tình hình lây nhiễm virus trên máy tính cho người dùng đề nghị các đơn vị thường xuyên kiểm tra, bật tính năng quét thời gian thực (real-"
+            },
+            {
+              "type": "text",
+              "content": "time scanning) trên hệ thống phần mềm diệt virus.",
+              "styles": [
+                "underline"
+              ]
+            }
+          ],
+          "continues_prev": true
+        },
+        {
+          "type": "chart",
+          "index": 2,
+          "bbox": [
+            0.19,
+            0.164,
+            0.903,
+            0.416
+          ],
+          "content": [
+            {
+              "type": "chart_body",
+              "index": 2,
+              "bbox": [
+                0.19,
+                0.164,
+                0.903,
+                0.416
+              ],
+              "content": ""
+            },
+            {
+              "type": "chart_caption",
+              "index": 3,
+              "bbox": [
+                0.137,
+                0.421,
+                0.909,
+                0.499
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "BHXH tỉnh, thành phố: Long An, Nghệ An, TP. Hồ Chí Minh, Hà Nội, Đà Nẵng, Quảng Ninh, Hải Dương, Thanh Hóa, Thái Bình, Bà Rịa – Vũng Tàu có nhiều máy tính nhiễm mã độc. Thông tin tổng hợp, đánh giá tình hình lây nhiễm mã độc của các đơn vị trên hệ thống quản trị tập trung tại Phụ lục 3."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 4,
+          "bbox": [
+            0.185,
+            0.501,
+            0.456,
+            0.52
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "b) Thông tin cảnh báo EDR"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.136,
+            0.523,
+            0.91,
+            0.698
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Hệ thống quản trị tập trung phần mềm phát hiện và phản ứng với cuộc tấn công chưa biết (EDR) ngành BHXH Việt Nam đã thống kê có 271.217 lượt cảnh báo tiến trình mã độc MD5/SHA256 (BHXH tỉnh, thành phố: Lạng Sơn, Phú Thọ, Quảng Ninh, Phú Yên...). Trong đó có 56 máy tính người dùng tại các đơn vị chạy tiến trình bị cảnh báo nghi ngờ mã độc, 29 mẫu tiến trình nghi ngờ mã độc được ghi nhận; 163 cảnh báo máy tính thuộc các đơn vị kết nối đến domain độc hại, lừa đảo (BHXH tỉnh, thành phố: Thanh Hóa, Lạng Sơn, Phú Thọ, Hải Dương...); 50 máy tính người dùng nghi ngờ kết nối đến domain độc hại, lừa đảo; 44 domain độc hại, lừa đảo được phát hiện."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.135,
+            0.699,
+            0.909,
+            0.797
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Thông tin chi tiết máy tính tại các đơn vị chạy tiến trình chứa mã độc và kết nối đến domail độc hại/lừa đảo được tổng hợp từ hệ thống quản trị tập trung tại Phụ lục 4. Đề nghị các đơn vị rà soát, xử lý đảm bảo an toàn thông tin đồng thời kiểm tra cài đặt lại phần mềm cho những máy tính bị mất kết nối để bảo đảm việc phát hiện và cảnh báo sớm những máy tính có nguy cơ mất ATTT."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 7,
+          "bbox": [
+            0.185,
+            0.799,
+            0.63,
+            0.819
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2.4. Thông tin rò quét, tấn công thư điện tử"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.136,
+            0.821,
+            0.911,
+            0.92
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Hệ thống tường lửa chống virus được phát tán qua thư điện tử của Ngành đã ghi nhận, ngăn chặn số lượng lớn thư điện tử phát hiện có virus: 134 thư điện tử có virus trên tầng application; 128.887 | 372 (vào | ra) thư điện tử bị nghi ngờ là thư rác được ngăn chặn và cảnh báo đến người dùng; 187 thư điện tử đính kèm link giả mạo với mục đích đánh cắp mật khẩu của người dùng; 01 tài khoản thư"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 4,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.541,
+            0.044,
+            0.555,
+            0.058
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "5"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.136,
+            0.084,
+            0.906,
+            0.124
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "điện tử người dùng thuộc BHXH tỉnh Hà Nam lộ lọt mật khẩu: "
+            },
+            {
+              "type": "hyperlink",
+              "url": "mailto:khuongdtm@hanam.vss.gov.vn",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "khuongdtm@hanam.vss.gov.vn"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": "."
+            }
+          ],
+          "continues_prev": true
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.137,
+            0.125,
+            0.907,
+            0.166
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Đề nghị các đơn vị yêu cầu các cá nhân thay đổi mật khẩu tài khoản và thực hiện nghiêm quy định sử dụng thư điện tử."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 3,
+          "bbox": [
+            0.137,
+            0.168,
+            0.908,
+            0.208
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3. Thông tin giám sát, bảo đảm an toàn đường truyền mạng diện rộng (WAN) Ngành BHXH Việt Nam"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.136,
+            0.209,
+            0.909,
+            0.287
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Hệ thống giám sát phát hiện có 1.023 sự cố kênh truyền gây gián đoạn hoạt động, trong đó 76 sự cố kênh truyền Viettel, 43 sự cố kênh truyền VNPT, 65 sự cố thiết bị, 754 sự cố mất điện, 85 sự cố khác; 23 kênh truyền di chuyển sang trụ sở làm việc mới của BHXH tỉnh, thành phố và BHXH cấp huyện."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 5,
+          "bbox": [
+            0.186,
+            0.289,
+            0.567,
+            0.311
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "4. Thông tin về các điểm yếu, lỗ hổng"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "chart",
+          "index": 7,
+          "bbox": [
+            0.192,
+            0.345,
+            0.897,
+            0.565
+          ],
+          "content": [
+            {
+              "type": "chart_caption",
+              "index": 6,
+              "bbox": [
+                0.226,
+                0.316,
+                0.869,
+                0.339
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Thống kê số lượng máy tính chưa cập nhật bản vá tại một số đơn vị"
+                }
+              ]
+            },
+            {
+              "type": "chart_body",
+              "index": 7,
+              "bbox": [
+                0.192,
+                0.345,
+                0.897,
+                0.565
+              ],
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.137,
+            0.569,
+            0.908,
+            0.667
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "BHXH các tỉnh, thành phố: Điện Biên, Vĩnh Phúc, Bình Phước, Quảng Ngãi, Bến Tre, Sóc Trăng, Bạc Liêu, Gia Lai, Lai Châu, Vĩnh Long có nhiều máy tính người dùng trong mạng nội bộ chưa được cập nhật bản vá từ máy chủ quản trị tập trung của Ngành. Thông tin về các đơn vị có máy tính chưa được cập nhật bản vá từ máy chủ quản trị tại Phụ lục 5."
+            }
+          ]
+        },
+        {
+          "type": "chart",
+          "index": 10,
+          "bbox": [
+            0.192,
+            0.723,
+            0.892,
+            0.92
+          ],
+          "content": [
+            {
+              "type": "chart_caption",
+              "index": 9,
+              "bbox": [
+                0.21,
+                0.672,
+                0.877,
+                0.713
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Thống kê số lượng máy tính sử dụng hệ điều hành Windows 7 tại một số đơn vị"
+                }
+              ]
+            },
+            {
+              "type": "chart_body",
+              "index": 10,
+              "bbox": [
+                0.192,
+                0.723,
+                0.892,
+                0.92
+              ],
+              "content": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 5,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.54,
+            0.044,
+            0.555,
+            0.058
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "6"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.136,
+            0.084,
+            0.908,
+            0.162
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "BHXH các tỉnh, thành phố: Gia Lai, Hưng Yên, Hậu Giang, Bình Phước, Lai Châu, Vĩnh Phúc, Hà Nội, Hà Giang, Tuyên Quang, Điện Biên còn có máy tính sử dụng hệ điều hành Windows 7. Thông tin về các đơn vị có máy tính sử dụng hệ điều hành Windows 7 tại Phụ lục 5."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.135,
+            0.164,
+            0.909,
+            0.357
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Hệ thống giám sát của Trung tâm điều hành hệ thống thông tin ngành BHXH Việt Nam đã ghi nhận các bản vá chưa được cập nhật gây mất an toàn thông tin tồn tại trên nhiều máy tính đã kết nối, chia sẻ thông tin, ảnh hưởng trên diện rộng, đặc biệt có một số lỗ hổng đã và đang được các nhóm tấn công lợi dụng để thực hiện các cuộc tấn công APT với tổng số 1.746 máy tính chưa cập nhật đầy đủ các bản vá, 160 máy tính sử dụng Windows 7. Nhằm đảm bảo an toàn hệ thống, đề nghị đầu mối chuyên trách về công nghệ thông tin, an toàn thông tin tại các đơn vị phối hợp với các lực lượng ứng cứu sự cố thực hiện rà soát, xác định và tiến hành “Vá” các lỗ hổng trên hệ thống, đặc biệt là các lỗ hổng, điểm yếu hệ điều hành tại Phụ lục 6."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.135,
+            0.359,
+            0.909,
+            0.533
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Hằng ngày, Trung tâm CNTT thực hiện gửi thông tin từ Hệ thống giám sát sự cố an toàn thông tin mạng cảnh báo đến địa chỉ thư điện tử công vụ của lãnh đạo phụ trách, cán bộ chuyên trách về công nghệ thông tin, an toàn thông tin để hỗ trợ phòng CNTT và bộ phận chuyên trách về ứng cứu sự cố tại các đơn vị sớm nhận biết được tình hình lây nhiễm mã độc, hoạt động của mạng máy tính ma (botnet). Thông tin từ hệ thống giám sát được sử dụng để đánh giá hiệu quả công tác phòng, chống mã độc đang triển khai tại các đơn vị. Trường hợp có thay đổi địa chỉ thư điện tử lãnh đạo phụ trách, cán bộ chuyên trách về công nghệ thông tin, an toàn thông tin cần thông báo về Trung tâm CNTT để bổ sung, cập nhật."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.136,
+            0.535,
+            0.909,
+            0.613
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Trung tâm CNTT đề nghị các đơn vị thực hiện đầy đủ các giải pháp kỹ thuật đảm bảo ATTT, bảo vệ BMNN trên không gian mạng, triển khai hệ thống hạ tầng thông tin (mạng nội bộ, mạng wifi…) theo đúng thiết kế và quy hoạch của Ngành./."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.157,
+            0.637,
+            0.253,
+            0.654
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Nơi nhận:",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.623,
+            0.635,
+            0.804,
+            0.656
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "KT. GIÁM ĐỐC",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.157,
+            0.655,
+            0.255,
+            0.67
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Như trên;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.157,
+            0.67,
+            0.449,
+            0.687
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- PTGĐ Phạm Lương Sơn (để b/c);"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.621,
+            0.656,
+            0.807,
+            0.676
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "PHÓ GIÁM ĐỐC",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.157,
+            0.687,
+            0.328,
+            0.703
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Giám đốc (để b/c);"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.157,
+            0.703,
+            0.48,
+            0.721
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Văn phòng, các đơn vị sự nghiệp trực"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.157,
+            0.72,
+            0.308,
+            0.736
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "thuộc BHXHVN;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.157,
+            0.735,
+            0.398,
+            0.752
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- BHXH các tỉnh, thành phố;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.158,
+            0.752,
+            0.334,
+            0.769
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Các Phó Giám đốc;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 15,
+          "bbox": [
+            0.157,
+            0.769,
+            0.357,
+            0.785
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Các Phòng trực thuộc;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 16,
+          "bbox": [
+            0.157,
+            0.786,
+            0.305,
+            0.802
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Lưu: VT, HTA;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 17,
+          "bbox": [
+            0.651,
+            0.771,
+            0.778,
+            0.79
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Lê Vũ Toàn",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 6,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.541,
+            0.044,
+            0.554,
+            0.059
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "7"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 3,
+          "bbox": [
+            0.14,
+            0.161,
+            0.906,
+            0.904
+          ],
+          "content": [
+            {
+              "type": "table_caption",
+              "index": 1,
+              "bbox": [
+                0.473,
+                0.085,
+                0.573,
+                0.105
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Phụ lục 1"
+                }
+              ]
+            },
+            {
+              "type": "table_caption",
+              "index": 2,
+              "bbox": [
+                0.163,
+                0.11,
+                0.883,
+                0.133
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Danh sách đơn vị có địa chỉ IP trong mạng nội bộ kết nối máy chủ CnC"
+                }
+              ]
+            },
+            {
+              "type": "table_body",
+              "index": 3,
+              "bbox": [
+                0.14,
+                0.161,
+                0.906,
+                0.904
+              ],
+              "content": "<table><tbody><tr><td>Số TT</td><td>Mã tỉnh</td><td>Tên đơn vị</td><td>Số lượng IP LAN kết nối</td><td>Số lượng IP CnC kết nối</td><td>Số lượt kết nối CnC</td></tr><tr><td>1</td><td>G24.001</td><td>Hà Nội</td><td>294</td><td>216</td><td>19.417</td></tr><tr><td>2</td><td>G24.002</td><td>Hà Giang</td><td>22</td><td>20</td><td>11.268</td></tr><tr><td>3</td><td>G24.004</td><td>Cao Bằng</td><td>4</td><td>5</td><td>337</td></tr><tr><td>4</td><td>G24.006</td><td>Bắc Kạn</td><td>9</td><td>11</td><td>2.308</td></tr><tr><td>5</td><td>G24.008</td><td>Tuyên Quang</td><td>0</td><td>0</td><td>0</td></tr><tr><td>6</td><td>G24.010</td><td>Lào Cai</td><td>5</td><td>3</td><td>90</td></tr><tr><td>7</td><td>G24.011</td><td>Điện Biên</td><td>2</td><td>4</td><td>667</td></tr><tr><td>8</td><td>G24.012</td><td>Lai Châu</td><td>5</td><td>10</td><td>6.308</td></tr><tr><td>9</td><td>G24.014</td><td>Sơn La</td><td>7</td><td>14</td><td>494</td></tr><tr><td>10</td><td>G24.015</td><td>Yên Bái</td><td>2</td><td>3</td><td>311</td></tr><tr><td>11</td><td>G24.017</td><td>Hòa Bình</td><td>8</td><td>11</td><td>1.251</td></tr><tr><td>12</td><td>G24.019</td><td>Thái Nguyên</td><td>5</td><td>5</td><td>632</td></tr><tr><td>13</td><td>G24.020</td><td>Lạng Sơn</td><td>10</td><td>20</td><td>134.941</td></tr><tr><td>14</td><td>G24.022</td><td>Quảng Ninh</td><td>112</td><td>59</td><td>31.587</td></tr><tr><td>15</td><td>G24.024</td><td>Bắc Giang</td><td>18</td><td>13</td><td>2.964</td></tr><tr><td>16</td><td>G24.025</td><td>Phú Thọ</td><td>36</td><td>111</td><td>2.050</td></tr><tr><td>17</td><td>G24.026</td><td>Vĩnh Phúc</td><td>10</td><td>33</td><td>2.605</td></tr><tr><td>18</td><td>G24.027</td><td>Bắc Ninh</td><td>10</td><td>103</td><td>90.334</td></tr><tr><td>19</td><td>G24.030</td><td>Hải Dương</td><td>7</td><td>10</td><td>1.222</td></tr><tr><td>20</td><td>G24.031</td><td>Hải Phòng</td><td>17</td><td>38</td><td>2.941</td></tr><tr><td>21</td><td>G24.033</td><td>Hưng Yên</td><td>17</td><td>30</td><td>39.651</td></tr><tr><td>22</td><td>G24.034</td><td>Thái Bình</td><td>8</td><td>79</td><td>813</td></tr><tr><td>23</td><td>G24.035</td><td>Hà Nam</td><td>3</td><td>4</td><td>817</td></tr><tr><td>24</td><td>G24.036</td><td>Nam Định</td><td>6</td><td>6</td><td>690</td></tr><tr><td>25</td><td>G24.037</td><td>Ninh Bình</td><td>16</td><td>25</td><td>22.284</td></tr><tr><td>26</td><td>G24.038</td><td>Thanh Hoá</td><td>18</td><td>24</td><td>6.859</td></tr><tr><td>27</td><td>G24.040</td><td>Nghệ An</td><td>9</td><td>10</td><td>1.061</td></tr><tr><td>28</td><td>G24.042</td><td>Hà Tĩnh</td><td>7</td><td>5</td><td>90</td></tr><tr><td>29</td><td>G24.044</td><td>Quảng Bình</td><td>4</td><td>8</td><td>1.522</td></tr><tr><td>30</td><td>G24.045</td><td>Quảng Trị</td><td>36</td><td>37</td><td>21.565</td></tr><tr><td>31</td><td>G24.046</td><td>Thừa Thiên Huế</td><td>9</td><td>13</td><td>1.273</td></tr><tr><td>32</td><td>G24.048</td><td>Đà Nẵng</td><td>1</td><td>1</td><td>30</td></tr></tbody></table>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 7,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.541,
+            0.044,
+            0.554,
+            0.058
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "8"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 1,
+          "bbox": [
+            0.14,
+            0.083,
+            0.906,
+            0.764
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 1,
+              "bbox": [
+                0.14,
+                0.083,
+                0.906,
+                0.764
+              ],
+              "content": "<table><tbody><tr><td>33</td><td>G24.049</td><td>Quảng Nam</td><td>16</td><td>72</td><td>7.240</td></tr><tr><td>34</td><td>G24.051</td><td>Quảng Ngãi</td><td>5</td><td>9</td><td>1.300</td></tr><tr><td>35</td><td>G24.052</td><td>Bình Định</td><td>10</td><td>18</td><td>2.811</td></tr><tr><td>36</td><td>G24.054</td><td>Phú Yên</td><td>4</td><td>9</td><td>1.203</td></tr><tr><td>37</td><td>G24.056</td><td>Khánh Hòa</td><td>6</td><td>11</td><td>1.982</td></tr><tr><td>38</td><td>G24.058</td><td>Ninh Thuận</td><td>14</td><td>39</td><td>10.294</td></tr><tr><td>39</td><td>G24.060</td><td>Bình Thuận</td><td>10</td><td>23</td><td>2.913</td></tr><tr><td>40</td><td>G24.062</td><td>Kon Tum</td><td>5</td><td>9</td><td>3.169</td></tr><tr><td>41</td><td>G24.064</td><td>Gia Lai</td><td>14</td><td>56</td><td>5.248</td></tr><tr><td>42</td><td>G24.066</td><td>Đăk Lăk</td><td>22</td><td>41</td><td>9.169</td></tr><tr><td>43</td><td>G24.067</td><td>Đăk Nông</td><td>4</td><td>4</td><td>885</td></tr><tr><td>44</td><td>G24.068</td><td>Lâm Đồng</td><td>8</td><td>7</td><td>1.604</td></tr><tr><td>45</td><td>G24.070</td><td>Bình Phước</td><td>5</td><td>8</td><td>2.279</td></tr><tr><td>46</td><td>G24.072</td><td>Tây Ninh</td><td>10</td><td>21</td><td>3.039</td></tr><tr><td>47</td><td>G24.074</td><td>Bình Dương</td><td>12</td><td>12</td><td>1.579</td></tr><tr><td>48</td><td>G24.075</td><td>Đồng Nai</td><td>12</td><td>17</td><td>3.043</td></tr><tr><td>49</td><td>G24.077</td><td>Bà Rịa - Vũng Tàu</td><td>2</td><td>5</td><td>1.010</td></tr><tr><td>50</td><td>G24.079</td><td>TP. Hồ Chí Minh</td><td>72</td><td>80</td><td>16.941</td></tr><tr><td>51</td><td>G24.080</td><td>Long An</td><td>23</td><td>59</td><td>20.890</td></tr><tr><td>52</td><td>G24.082</td><td>Tiền Giang</td><td>14</td><td>14</td><td>903</td></tr><tr><td>53</td><td>G24.083</td><td>Bến Tre</td><td>7</td><td>15</td><td>3.129</td></tr><tr><td>54</td><td>G24.084</td><td>Trà Vinh</td><td>6</td><td>28</td><td>4.090</td></tr><tr><td>55</td><td>G24.086</td><td>Vĩnh Long</td><td>4</td><td>16</td><td>4.441</td></tr><tr><td>56</td><td>G24.087</td><td>Đồng Tháp</td><td>8</td><td>10</td><td>446</td></tr><tr><td>57</td><td>G24.089</td><td>An Giang</td><td>11</td><td>22</td><td>4.030</td></tr><tr><td>58</td><td>G24.091</td><td>Kiên Giang</td><td>15</td><td>16</td><td>1.787</td></tr><tr><td>59</td><td>G24.092</td><td>Cần Thơ</td><td>5</td><td>8</td><td>1.543</td></tr><tr><td>60</td><td>G24.093</td><td>Hậu Giang</td><td>6</td><td>6</td><td>993</td></tr><tr><td>61</td><td>G24.094</td><td>Sóc Trăng</td><td>9</td><td>12</td><td>1.920</td></tr><tr><td>62</td><td>G24.095</td><td>Bạc Liêu</td><td>10</td><td>23</td><td>5.123</td></tr><tr><td>63</td><td>G24.096</td><td>Cà Mau</td><td>8</td><td>19</td><td>3.488</td></tr></tbody></table>"
+            }
+          ],
+          "continues_prev": true
+        }
+      ]
+    },
+    {
+      "page_idx": 8,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 1,
+          "bbox": [
+            0.541,
+            0.043,
+            0.554,
+            0.058
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "9"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 3,
+          "bbox": [
+            0.128,
+            0.187,
+            0.954,
+            0.904
+          ],
+          "content": [
+            {
+              "type": "table_caption",
+              "index": 0,
+              "bbox": [
+                0.473,
+                0.084,
+                0.574,
+                0.105
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Phụ lục 2"
+                }
+              ]
+            },
+            {
+              "type": "table_caption",
+              "index": 2,
+              "bbox": [
+                0.273,
+                0.11,
+                0.774,
+                0.158
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Danh sách đơn vị có địa chỉ IP trong mạng nội bộ có kết nối mã độc spyware và virus"
+                }
+              ]
+            },
+            {
+              "type": "table_body",
+              "index": 3,
+              "bbox": [
+                0.128,
+                0.187,
+                0.954,
+                0.904
+              ],
+              "content": "<table><tbody><tr><td>Số TT</td><td>Mã tỉnh</td><td>Tên đơn vị</td><td>Số lượng IP LAN kết nối spyware</td><td>Số lượt kết nối spyware</td><td>Số lượng IP LAN kết nối virus</td><td>Số lượt kết nối virus</td></tr><tr><td>1</td><td>G24.001</td><td>Hà Nội</td><td>17</td><td>3.258</td><td>0</td><td>0</td></tr><tr><td>2</td><td>G24.002</td><td>Hà Giang</td><td>38</td><td>100.432</td><td>4</td><td>284</td></tr><tr><td>3</td><td>G24.004</td><td>Cao Bằng</td><td>9</td><td>38.194</td><td>2</td><td>42</td></tr><tr><td>4</td><td>G24.006</td><td>Bắc Kạn</td><td>2</td><td>44</td><td>0</td><td>0</td></tr><tr><td>5</td><td>G24.008</td><td>Tuyên Quang</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>6</td><td>G24.010</td><td>Lào Cai</td><td>4</td><td>15.090</td><td>0</td><td>0</td></tr><tr><td>7</td><td>G24.011</td><td>Điện Biên</td><td>9</td><td>50</td><td>0</td><td>0</td></tr><tr><td>8</td><td>G24.012</td><td>Lai Châu</td><td>3</td><td>6</td><td>0</td><td>0</td></tr><tr><td>9</td><td>G24.014</td><td>Sơn La</td><td>16</td><td>3.936</td><td>8</td><td>30</td></tr><tr><td>10</td><td>G24.015</td><td>Yên Bái</td><td>4</td><td>1.026</td><td>0</td><td>0</td></tr><tr><td>11</td><td>G24.017</td><td>Hòa Bình</td><td>2</td><td>38</td><td>0</td><td>0</td></tr><tr><td>12</td><td>G24.019</td><td>Thái Nguyên</td><td>7</td><td>3.718</td><td>0</td><td>0</td></tr><tr><td>13</td><td>G24.020</td><td>Lạng Sơn</td><td>1</td><td>2</td><td>0</td><td>0</td></tr><tr><td>14</td><td>G24.022</td><td>Quảng Ninh</td><td>59</td><td>17.214</td><td>0</td><td>0</td></tr><tr><td>15</td><td>G24.024</td><td>Bắc Giang</td><td>9</td><td>836</td><td>0</td><td>0</td></tr><tr><td>16</td><td>G24.025</td><td>Phú Thọ</td><td>7</td><td>2.660</td><td>0</td><td>0</td></tr><tr><td>17</td><td>G24.026</td><td>Vĩnh Phúc</td><td>5</td><td>9.862</td><td>0</td><td>0</td></tr><tr><td>18</td><td>G24.027</td><td>Bắc Ninh</td><td>14</td><td>2.874</td><td>0</td><td>0</td></tr><tr><td>19</td><td>G24.030</td><td>Hải Dương</td><td>15</td><td>1.562</td><td>0</td><td>0</td></tr><tr><td>20</td><td>G24.031</td><td>Hải Phòng</td><td>7</td><td>2.284</td><td>0</td><td>0</td></tr><tr><td>21</td><td>G24.033</td><td>Hưng Yên</td><td>9</td><td>102.192</td><td>0</td><td>0</td></tr><tr><td>22</td><td>G24.034</td><td>Thái Bình</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>23</td><td>G24.035</td><td>Hà Nam</td><td>3</td><td>54</td><td>0</td><td>0</td></tr><tr><td>24</td><td>G24.036</td><td>Nam Định</td><td>4</td><td>136</td><td>0</td><td>0</td></tr><tr><td>25</td><td>G24.037</td><td>Ninh Bình</td><td>15</td><td>97.994</td><td>0</td><td>0</td></tr><tr><td>26</td><td>G24.038</td><td>Thanh Hoá</td><td>43</td><td>25.996</td><td>0</td><td>0</td></tr><tr><td>27</td><td>G24.040</td><td>Nghệ An</td><td>3</td><td>192</td><td>0</td><td>0</td></tr><tr><td>28</td><td>G24.042</td><td>Hà Tĩnh</td><td>39</td><td>4.786</td><td>1</td><td>8</td></tr><tr><td>29</td><td>G24.044</td><td>Quảng Bình</td><td>8</td><td>21.736</td><td>0</td><td>0</td></tr><tr><td>30</td><td>G24.045</td><td>Quảng Trị</td><td>5</td><td>62</td><td>0</td><td>0</td></tr></tbody></table>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 9,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.536,
+            0.044,
+            0.56,
+            0.058
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "10"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 1,
+          "bbox": [
+            0.128,
+            0.083,
+            0.955,
+            0.808
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 1,
+              "bbox": [
+                0.128,
+                0.083,
+                0.955,
+                0.808
+              ],
+              "content": "<table><tbody><tr><td>31</td><td>G24.046</td><td>Thừa Thiên Huế</td><td>10</td><td>64.234</td><td>0</td><td>0</td></tr><tr><td>32</td><td>G24.048</td><td>Đà Nẵng</td><td>24</td><td>1.332</td><td>0</td><td>0</td></tr><tr><td>33</td><td>G24.049</td><td>Quảng Nam</td><td>22</td><td>694</td><td>0</td><td>0</td></tr><tr><td>34</td><td>G24.051</td><td>Quảng Ngãi</td><td>9</td><td>96</td><td>0</td><td>0</td></tr><tr><td>35</td><td>G24.052</td><td>Bình Định</td><td>2</td><td>1.048</td><td>0</td><td>0</td></tr><tr><td>36</td><td>G24.054</td><td>Phú Yên</td><td>1</td><td>4</td><td>0</td><td>0</td></tr><tr><td>37</td><td>G24.056</td><td>Khánh Hòa</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>38</td><td>G24.058</td><td>Ninh Thuận</td><td>1</td><td>66</td><td>0</td><td>0</td></tr><tr><td>39</td><td>G24.060</td><td>Bình Thuận</td><td>5</td><td>36</td><td>0</td><td>0</td></tr><tr><td>40</td><td>G24.062</td><td>Kon Tum</td><td>22</td><td>53.336</td><td>0</td><td>0</td></tr><tr><td>41</td><td>G24.064</td><td>Gia Lai</td><td>14</td><td>51.384</td><td>0</td><td>0</td></tr><tr><td>42</td><td>G24.066</td><td>Đăk Lăk</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>43</td><td>G24.067</td><td>Đăk Nông</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>44</td><td>G24.068</td><td>Lâm Đồng</td><td>16</td><td>114.838</td><td>0</td><td>0</td></tr><tr><td>45</td><td>G24.070</td><td>Bình Phước</td><td>2</td><td>8</td><td>0</td><td>0</td></tr><tr><td>46</td><td>G24.072</td><td>Tây Ninh</td><td>4</td><td>398</td><td>0</td><td>0</td></tr><tr><td>47</td><td>G24.074</td><td>Bình Dương</td><td>2</td><td>342</td><td>0</td><td>0</td></tr><tr><td>48</td><td>G24.075</td><td>Đồng Nai</td><td>5</td><td>56</td><td>1</td><td>4</td></tr><tr><td>49</td><td>G24.077</td><td>Bà Rịa - Vũng Tàu</td><td>9</td><td>416</td><td>0</td><td>0</td></tr><tr><td>50</td><td>G24.079</td><td>TP. Hồ Chí Minh</td><td>86</td><td>4.018</td><td>4</td><td>20</td></tr><tr><td>51</td><td>G24.080</td><td>Long An</td><td>5</td><td>18</td><td>0</td><td>0</td></tr><tr><td>52</td><td>G24.082</td><td>Tiền Giang</td><td>4</td><td>132</td><td>0</td><td>0</td></tr><tr><td>53</td><td>G24.083</td><td>Bến Tre</td><td>4</td><td>16</td><td>0</td><td>0</td></tr><tr><td>54</td><td>G24.084</td><td>Trà Vinh</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>55</td><td>G24.086</td><td>Vĩnh Long</td><td>4</td><td>66</td><td>0</td><td>0</td></tr><tr><td>56</td><td>G24.087</td><td>Đồng Tháp</td><td>3</td><td>28</td><td>0</td><td>0</td></tr><tr><td>57</td><td>G24.089</td><td>An Giang</td><td>21</td><td>398</td><td>0</td><td>0</td></tr><tr><td>58</td><td>G24.091</td><td>Kiên Giang</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>59</td><td>G24.092</td><td>Cần Thơ</td><td>12</td><td>6.442</td><td>0</td><td>0</td></tr><tr><td>60</td><td>G24.093</td><td>Hậu Giang</td><td>3</td><td>52</td><td>0</td><td>0</td></tr><tr><td>61</td><td>G24.094</td><td>Sóc Trăng</td><td>2</td><td>16</td><td>0</td><td>0</td></tr><tr><td>62</td><td>G24.095</td><td>Bạc Liêu</td><td>1</td><td>2</td><td>0</td><td>0</td></tr><tr><td>63</td><td>G24.096</td><td>Cà Mau</td><td>12</td><td>39.732</td><td>1</td><td>2</td></tr></tbody></table>"
+            }
+          ],
+          "continues_prev": true
+        }
+      ]
+    },
+    {
+      "page_idx": 10,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.508,
+            0.061,
+            0.525,
+            0.083
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "11"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 3,
+          "bbox": [
+            0.083,
+            0.25,
+            0.901,
+            0.894
+          ],
+          "content": [
+            {
+              "type": "table_caption",
+              "index": 1,
+              "bbox": [
+                0.464,
+                0.143,
+                0.536,
+                0.172
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Phụ lục 3"
+                }
+              ]
+            },
+            {
+              "type": "table_caption",
+              "index": 2,
+              "bbox": [
+                0.24,
+                0.177,
+                0.759,
+                0.212
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Thống kê số lượng máy tính nhiễm mã độc được phát hiện tại các đơn vị"
+                }
+              ]
+            },
+            {
+              "type": "table_body",
+              "index": 3,
+              "bbox": [
+                0.083,
+                0.25,
+                0.901,
+                0.894
+              ],
+              "content": "<table><tbody><tr><td>Số TT</td><td>Mã tỉnh</td><td>Tên đơn vị</td><td>Tổng số bản quyền</td><td>Số lượng máy tính bị mất kết nối</td><td>Số lượng máy đã bật tính năng bảo vệ thời gian thực</td><td>Số lượng máy tính phát hiện mã độc</td><td>Số lượng mã độc đã phát hiện</td></tr><tr><td>1</td><td>G24.001</td><td>Hà Nội</td><td>1440</td><td>91</td><td>1048</td><td>78</td><td>36</td></tr><tr><td>2</td><td>G24.002</td><td>Hà Giang</td><td>239</td><td>16</td><td>264</td><td>5</td><td>5</td></tr><tr><td>3</td><td>G24.004</td><td>Cao Bằng</td><td>262</td><td>5</td><td>216</td><td>13</td><td>13</td></tr><tr><td>4</td><td>G24.006</td><td>Bắc Kạn</td><td>213</td><td>5</td><td>152</td><td>4</td><td>4</td></tr><tr><td>5</td><td>G24.008</td><td>Tuyên Quang</td><td>265</td><td>10</td><td>212</td><td>5</td><td>4</td></tr><tr><td>6</td><td>G24.010</td><td>Lào Cai</td><td>258</td><td>10</td><td>225</td><td>12</td><td>7</td></tr><tr><td>7</td><td>G24.011</td><td>Điện Biên</td><td>217</td><td>2</td><td>217</td><td>4</td><td>3</td></tr><tr><td>8</td><td>G24.012</td><td>Lai Châu</td><td>172</td><td>3</td><td>150</td><td>9</td><td>9</td></tr><tr><td>9</td><td>G24.014</td><td>Sơn La</td><td>250</td><td>5</td><td>229</td><td>14</td><td>9</td></tr><tr><td>10</td><td>G24.015</td><td>Yên Bái</td><td>257</td><td>12</td><td>156</td><td>2</td><td>2</td></tr><tr><td>11</td><td>G24.017</td><td>Hòa Bình</td><td>269</td><td>19</td><td>271</td><td>3</td><td>3</td></tr><tr><td>12</td><td>G24.019</td><td>Thái Nguyên</td><td>309</td><td>22</td><td>192</td><td>0</td><td>0</td></tr><tr><td>13</td><td>G24.020</td><td>Lạng Sơn</td><td>215</td><td>4</td><td>91</td><td>21</td><td>9</td></tr><tr><td>14</td><td>G24.022</td><td>Quảng Ninh</td><td>389</td><td>8</td><td>217</td><td>39</td><td>10</td></tr><tr><td>15</td><td>G24.024</td><td>Bắc Giang</td><td>283</td><td>8</td><td>192</td><td>12</td><td>10</td></tr><tr><td>16</td><td>G24.025</td><td>Phú Thọ</td><td>337</td><td>11</td><td>135</td><td>14</td><td>5</td></tr><tr><td>17</td><td>G24.026</td><td>Vĩnh Phúc</td><td>274</td><td>3</td><td>236</td><td>14</td><td>11</td></tr><tr><td>18</td><td>G24.027</td><td>Bắc Ninh</td><td>246</td><td>12</td><td>213</td><td>8</td><td>6</td></tr></tbody></table>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 11,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.508,
+            0.062,
+            0.526,
+            0.082
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "12"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 1,
+          "bbox": [
+            0.082,
+            0.14,
+            0.903,
+            0.887
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 1,
+              "bbox": [
+                0.082,
+                0.14,
+                0.903,
+                0.887
+              ],
+              "content": "<table><tbody><tr><td>19</td><td>G24.030</td><td>Hải Dương</td><td>365</td><td>22</td><td>361</td><td>36</td><td>21</td></tr><tr><td>20</td><td>G24.031</td><td>Hải Phòng</td><td>463</td><td>8</td><td>154</td><td>23</td><td>11</td></tr><tr><td>21</td><td>G24.033</td><td>Hưng Yên</td><td>255</td><td>1</td><td>76</td><td>18</td><td>15</td></tr><tr><td>22</td><td>G24.034</td><td>Thái Bình</td><td>326</td><td>10</td><td>233</td><td>30</td><td>15</td></tr><tr><td>23</td><td>G24.035</td><td>Hà Nam</td><td>250</td><td>11</td><td>212</td><td>11</td><td>8</td></tr><tr><td>24</td><td>G24.036</td><td>Nam Định</td><td>270</td><td>7</td><td>246</td><td>12</td><td>11</td></tr><tr><td>25</td><td>G24.037</td><td>Ninh Bình</td><td>266</td><td>5</td><td>134</td><td>13</td><td>9</td></tr><tr><td>26</td><td>G24.038</td><td>Thanh Hoá</td><td>568</td><td>6</td><td>371</td><td>32</td><td>23</td></tr><tr><td>27</td><td>G24.040</td><td>Nghệ An</td><td>538</td><td>23</td><td>469</td><td>94</td><td>37</td></tr><tr><td>28</td><td>G24.042</td><td>Hà Tĩnh</td><td>310</td><td>74</td><td>269</td><td>6</td><td>6</td></tr><tr><td>29</td><td>G24.044</td><td>Quảng Bình</td><td>256</td><td>4</td><td>147</td><td>5</td><td>4</td></tr><tr><td>30</td><td>G24.045</td><td>Quảng Trị</td><td>253</td><td>5</td><td>183</td><td>4</td><td>4</td></tr><tr><td>31</td><td>G24.046</td><td>Thừa Thiên Huế</td><td>269</td><td>7</td><td>147</td><td>3</td><td>3</td></tr><tr><td>32</td><td>G24.048</td><td>Đà Nẵng</td><td>191</td><td>2</td><td>240</td><td>48</td><td>29</td></tr><tr><td>33</td><td>G24.049</td><td>Quảng Nam</td><td>369</td><td>51</td><td>157</td><td>4</td><td>4</td></tr><tr><td>34</td><td>G24.051</td><td>Quảng Ngãi</td><td>295</td><td>13</td><td>281</td><td>12</td><td>7</td></tr><tr><td>35</td><td>G24.052</td><td>Bình Định</td><td>265</td><td>5</td><td>220</td><td>12</td><td>10</td></tr><tr><td>36</td><td>G24.054</td><td>Phú Yên</td><td>223</td><td>14</td><td>151</td><td>8</td><td>8</td></tr><tr><td>37</td><td>G24.056</td><td>Khánh Hòa</td><td>217</td><td>65</td><td>240</td><td>7</td><td>7</td></tr><tr><td>38</td><td>G24.058</td><td>Ninh Thuận</td><td>177</td><td>3</td><td>180</td><td>7</td><td>5</td></tr><tr><td>39</td><td>G24.060</td><td>Bình Thuận</td><td>226</td><td>5</td><td>229</td><td>11</td><td>7</td></tr><tr><td>40</td><td>G24.062</td><td>Kon Tum</td><td>218</td><td>36</td><td>86</td><td>6</td><td>6</td></tr><tr><td>41</td><td>G24.064</td><td>Gia Lai</td><td>294</td><td>3</td><td>168</td><td>5</td><td>5</td></tr><tr><td>42</td><td>G24.066</td><td>Đăk Lăk</td><td>314</td><td>6</td><td>245</td><td>18</td><td>10</td></tr></tbody></table>"
+            }
+          ],
+          "continues_prev": true
+        }
+      ]
+    },
+    {
+      "page_idx": 12,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.508,
+            0.062,
+            0.526,
+            0.082
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "13"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 1,
+          "bbox": [
+            0.082,
+            0.141,
+            0.903,
+            0.794
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 1,
+              "bbox": [
+                0.082,
+                0.141,
+                0.903,
+                0.794
+              ],
+              "content": "<table><tbody><tr><td>43</td><td>G24.067</td><td>Đăk Nông</td><td>175</td><td>68</td><td>98</td><td>0</td><td>0</td></tr><tr><td>44</td><td>G24.068</td><td>Lâm Đồng</td><td>248</td><td>5</td><td>197</td><td>10</td><td>6</td></tr><tr><td>45</td><td>G24.070</td><td>Bình Phước</td><td>215</td><td>8</td><td>198</td><td>10</td><td>10</td></tr><tr><td>46</td><td>G24.072</td><td>Tây Ninh</td><td>209</td><td>3</td><td>178</td><td>3</td><td>3</td></tr><tr><td>47</td><td>G24.074</td><td>Bình Dương</td><td>405</td><td>16</td><td>426</td><td>9</td><td>7</td></tr><tr><td>48</td><td>G24.075</td><td>Đồng Nai</td><td>438</td><td>12</td><td>164</td><td>10</td><td>6</td></tr><tr><td>49</td><td>G24.077</td><td>Bà Rịa - Vũng Tàu</td><td>242</td><td>9</td><td>217</td><td>28</td><td>11</td></tr><tr><td>50</td><td>G24.079</td><td>TP. Hồ Chí Minh</td><td>1315</td><td>70</td><td>915</td><td>88</td><td>37</td></tr><tr><td>51</td><td>G24.080</td><td>Long An</td><td>343</td><td>19</td><td>298</td><td>134</td><td>25</td></tr><tr><td>52</td><td>G24.082</td><td>Tiền Giang</td><td>225</td><td>16</td><td>229</td><td>28</td><td>18</td></tr><tr><td>53</td><td>G24.083</td><td>Bến Tre</td><td>221</td><td>8</td><td>184</td><td>12</td><td>12</td></tr><tr><td>54</td><td>G24.084</td><td>Trà Vinh</td><td>235</td><td>4</td><td>220</td><td>9</td><td>9</td></tr><tr><td>55</td><td>G24.086</td><td>Vĩnh Long</td><td>195</td><td>18</td><td>157</td><td>10</td><td>7</td></tr><tr><td>56</td><td>G24.087</td><td>Đồng Tháp</td><td>262</td><td>10</td><td>269</td><td>6</td><td>6</td></tr><tr><td>57</td><td>G24.089</td><td>An Giang</td><td>282</td><td>14</td><td>206</td><td>13</td><td>8</td></tr><tr><td>58</td><td>G24.091</td><td>Kiên Giang</td><td>253</td><td>2</td><td>221</td><td>2</td><td>2</td></tr><tr><td>59</td><td>G24.092</td><td>Cần Thơ</td><td>215</td><td>6</td><td>167</td><td>18</td><td>8</td></tr><tr><td>60</td><td>G24.093</td><td>Hậu Giang</td><td>181</td><td>3</td><td>145</td><td>11</td><td>6</td></tr><tr><td>61</td><td>G24.094</td><td>Sóc Trăng</td><td>233</td><td>9</td><td>215</td><td>10</td><td>8</td></tr><tr><td>62</td><td>G24.095</td><td>Bạc Liêu</td><td>220</td><td>6</td><td>180</td><td>5</td><td>4</td></tr><tr><td>63</td><td>G24.096</td><td>Cà Mau</td><td>204</td><td>8</td><td>119</td><td>7</td><td>3</td></tr></tbody></table>"
+            }
+          ],
+          "continues_prev": true
+        }
+      ]
+    },
+    {
+      "page_idx": 13,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.508,
+            0.062,
+            0.526,
+            0.082
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "14"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 3,
+          "bbox": [
+            0.083,
+            0.251,
+            0.919,
+            0.876
+          ],
+          "content": [
+            {
+              "type": "table_caption",
+              "index": 1,
+              "bbox": [
+                0.463,
+                0.143,
+                0.537,
+                0.172
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Phụ lục 4"
+                }
+              ]
+            },
+            {
+              "type": "table_caption",
+              "index": 2,
+              "bbox": [
+                0.092,
+                0.177,
+                0.908,
+                0.212
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Thống kê số lượng máy tính chạy tiến trình nghi ngờ mã độc (MD5/SHA256) và domain độc hại/lừa đảo trên EDR"
+                }
+              ]
+            },
+            {
+              "type": "table_body",
+              "index": 3,
+              "bbox": [
+                0.083,
+                0.251,
+                0.919,
+                0.876
+              ],
+              "content": "<table><tbody><tr><td>Số TT</td><td>Mã tỉnh</td><td>Tên đơn vị</td><td>Số máy tính bị mất kết nối</td><td>Số lượng máy tính có cảnh báo tiến trình mã độc (MD5/SHA256)</td><td>Số tiến trình nghi ngờ là mã độc (MD5/SHA256)</td><td>Số lượt cảnh báo</td><td>Số lượng máy tính có kết nối domain độc hại/lừa đảo</td><td>Số lượng domain độc hại/lừa đảo</td><td>Số lượt cảnh báo</td></tr><tr><td>1</td><td>G24.001</td><td>Hà Nội</td><td>45</td><td>7</td><td>0</td><td>236</td><td>1</td><td>1</td><td>1</td></tr><tr><td>2</td><td>G24.002</td><td>Hà Giang</td><td>3</td><td>0</td><td>0</td><td>0</td><td>1</td><td>1</td><td>2</td></tr><tr><td>3</td><td>G24.004</td><td>Cao Bằng</td><td>3</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>4</td><td>G24.006</td><td>Bắc Kạn</td><td>2</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>5</td><td>G24.008</td><td>Tuyên Quang</td><td>3</td><td>0</td><td>2</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>6</td><td>G24.010</td><td>Lào Cai</td><td>4</td><td>3</td><td>0</td><td>68</td><td>0</td><td>0</td><td>0</td></tr><tr><td>7</td><td>G24.011</td><td>Điện Biên</td><td>3</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>8</td><td>G24.012</td><td>Lai Châu</td><td>6</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>9</td><td>G24.014</td><td>Sơn La</td><td>40</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>10</td><td>G24.015</td><td>Yên Bái</td><td>3</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>11</td><td>G24.017</td><td>Hòa Bình</td><td>11</td><td>0</td><td>1</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>12</td><td>G24.019</td><td>Thái Nguyên</td><td>7</td><td>2</td><td>1</td><td>7079</td><td>1</td><td>1</td><td>1</td></tr><tr><td>13</td><td>G24.020</td><td>Lạng Sơn</td><td>6</td><td>1</td><td>4</td><td>109407</td><td>1</td><td>1</td><td>26</td></tr><tr><td>14</td><td>G24.022</td><td>Quảng Ninh</td><td>3</td><td>8</td><td>0</td><td>32994</td><td>0</td><td>0</td><td>0</td></tr><tr><td>15</td><td>G24.024</td><td>Bắc Giang</td><td>17</td><td>0</td><td>3</td><td>0</td><td>2</td><td>1</td><td>2</td></tr><tr><td>16</td><td>G24.025</td><td>Phú Thọ</td><td>9</td><td>14</td><td>0</td><td>44413</td><td>1</td><td>2</td><td>26</td></tr><tr><td>17</td><td>G24.026</td><td>Vĩnh Phúc</td><td>3</td><td>0</td><td>0</td><td>0</td><td>1</td><td>1</td><td>1</td></tr><tr><td>18</td><td>G24.027</td><td>Bắc Ninh</td><td>6</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr></tbody></table>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 14,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.508,
+            0.062,
+            0.526,
+            0.082
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "15"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 1,
+          "bbox": [
+            0.082,
+            0.138,
+            0.92,
+            0.898
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 1,
+              "bbox": [
+                0.082,
+                0.138,
+                0.92,
+                0.898
+              ],
+              "content": "<table><tbody><tr><td>19</td><td>G24.030</td><td>Hải Dương</td><td>13</td><td>0</td><td>0</td><td>0</td><td>3</td><td>3</td><td>13</td></tr><tr><td>20</td><td>G24.031</td><td>Hải Phòng</td><td>2</td><td>0</td><td>1</td><td>0</td><td>1</td><td>1</td><td>1</td></tr><tr><td>21</td><td>G24.033</td><td>Hưng Yên</td><td>3</td><td>1</td><td>0</td><td>1</td><td>1</td><td>1</td><td>1</td></tr><tr><td>22</td><td>G24.034</td><td>Thái Bình</td><td>55</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>23</td><td>G24.035</td><td>Hà Nam</td><td>3</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>24</td><td>G24.036</td><td>Nam Định</td><td>3</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>25</td><td>G24.037</td><td>Ninh Bình</td><td>5</td><td>0</td><td>0</td><td>0</td><td>1</td><td>1</td><td>1</td></tr><tr><td>26</td><td>G24.038</td><td>Thanh Hóa</td><td>13</td><td>0</td><td>0</td><td>0</td><td>2</td><td>3</td><td>42</td></tr><tr><td>27</td><td>G24.040</td><td>Nghệ An</td><td>16</td><td>0</td><td>1</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>28</td><td>G24.042</td><td>Hà Tĩnh</td><td>4</td><td>1</td><td>0</td><td>135</td><td>0</td><td>0</td><td>0</td></tr><tr><td>29</td><td>G24.044</td><td>Quảng Bình</td><td>5</td><td>0</td><td>0</td><td>0</td><td>1</td><td>1</td><td>1</td></tr><tr><td>30</td><td>G24.045</td><td>Quảng Trị</td><td>5</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>31</td><td>G24.046</td><td>Thừa Thiên Huế</td><td>6</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>32</td><td>G24.048</td><td>Đà Nẵng</td><td>0</td><td>0</td><td>1</td><td>0</td><td>3</td><td>2</td><td>3</td></tr><tr><td>33</td><td>G24.049</td><td>Quảng Nam</td><td>3</td><td>1</td><td>0</td><td>57</td><td>1</td><td>1</td><td>1</td></tr><tr><td>34</td><td>G24.051</td><td>Quảng Ngãi</td><td>6</td><td>0</td><td>0</td><td>0</td><td>1</td><td>1</td><td>1</td></tr><tr><td>35</td><td>G24.052</td><td>Bình Định</td><td>3</td><td>0</td><td>1</td><td>0</td><td>1</td><td>1</td><td>2</td></tr><tr><td>36</td><td>G24.054</td><td>Phú Yên</td><td>1</td><td>1</td><td>0</td><td>9914</td><td>0</td><td>0</td><td>0</td></tr><tr><td>37</td><td>G24.056</td><td>Khánh Hòa</td><td>5</td><td>0</td><td>0</td><td>0</td><td>2</td><td>1</td><td>2</td></tr><tr><td>38</td><td>G24.058</td><td>Ninh Thuận</td><td>8</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>39</td><td>G24.060</td><td>Bình Thuận</td><td>2</td><td>0</td><td>0</td><td>0</td><td>1</td><td>1</td><td>2</td></tr><tr><td>40</td><td>G24.062</td><td>Kon Tum</td><td>1</td><td>0</td><td>1</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>41</td><td>G24.064</td><td>Gia Lai</td><td>1</td><td>1</td><td>0</td><td>10</td><td>2</td><td>1</td><td>2</td></tr><tr><td>42</td><td>G24.066</td><td>Đắk Lắk</td><td>5</td><td>0</td><td>0</td><td>0</td><td>1</td><td>1</td><td>1</td></tr><tr><td>43</td><td>G24.067</td><td>Đắk Nông</td><td>3</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>44</td><td>G24.068</td><td>Lâm Đồng</td><td>3</td><td>0</td><td>0</td><td>0</td><td>2</td><td>1</td><td>2</td></tr></tbody></table>"
+            }
+          ],
+          "continues_prev": true
+        }
+      ]
+    },
+    {
+      "page_idx": 15,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.508,
+            0.062,
+            0.527,
+            0.082
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "16"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 1,
+          "bbox": [
+            0.083,
+            0.138,
+            0.92,
+            0.695
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 1,
+              "bbox": [
+                0.083,
+                0.138,
+                0.92,
+                0.695
+              ],
+              "content": "<table><tbody><tr><td>45</td><td>G24.070</td><td>Bình Phước</td><td>3</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>46</td><td>G24.072</td><td>Tây Ninh</td><td>8</td><td>0</td><td>0</td><td>0</td><td>1</td><td>1</td><td>1</td></tr><tr><td>47</td><td>G24.074</td><td>Bình Dương</td><td>13</td><td>0</td><td>1</td><td>0</td><td>2</td><td>1</td><td>3</td></tr><tr><td>48</td><td>G24.075</td><td>Đồng Nai</td><td>2</td><td>1</td><td>1</td><td>2902</td><td>1</td><td>1</td><td>1</td></tr><tr><td>49</td><td>G24.077</td><td>Bà Rịa - Vũng Tàu</td><td>5</td><td>1</td><td>3</td><td>1</td><td>0</td><td>0</td><td>0</td></tr><tr><td>50</td><td>G24.079</td><td>TP. Hồ Chí Minh</td><td>24</td><td>3</td><td>2</td><td>2776</td><td>2</td><td>1</td><td>2</td></tr><tr><td>51</td><td>G24.080</td><td>Long An</td><td>2</td><td>2</td><td>0</td><td>2</td><td>1</td><td>1</td><td>2</td></tr><tr><td>52</td><td>G24.082</td><td>Tiền Giang</td><td>1</td><td>0</td><td>0</td><td>0</td><td>2</td><td>1</td><td>2</td></tr><tr><td>53</td><td>G24.083</td><td>Bến Tre</td><td>3</td><td>0</td><td>0</td><td>0</td><td>1</td><td>1</td><td>1</td></tr><tr><td>54</td><td>G24.084</td><td>Trà Vinh</td><td>6</td><td>0</td><td>1</td><td>0</td><td>1</td><td>1</td><td>1</td></tr><tr><td>55</td><td>G24.086</td><td>Vĩnh Long</td><td>5</td><td>1</td><td>0</td><td>31</td><td>0</td><td>0</td><td>0</td></tr><tr><td>56</td><td>G24.087</td><td>Đồng Tháp</td><td>3</td><td>0</td><td>0</td><td>0</td><td>1</td><td>1</td><td>2</td></tr><tr><td>57</td><td>G24.089</td><td>An Giang</td><td>4</td><td>0</td><td>0</td><td>0</td><td>1</td><td>1</td><td>1</td></tr><tr><td>58</td><td>G24.091</td><td>Kiên Giang</td><td>5</td><td>0</td><td>0</td><td>0</td><td>2</td><td>2</td><td>4</td></tr><tr><td>59</td><td>G24.092</td><td>Cần Thơ</td><td>1</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>60</td><td>G24.093</td><td>Hậu Giang</td><td>1</td><td>0</td><td>0</td><td>0</td><td>2</td><td>1</td><td>2</td></tr><tr><td>61</td><td>G24.094</td><td>Sóc Trăng</td><td>4</td><td>0</td><td>0</td><td>0</td><td>1</td><td>1</td><td>1</td></tr><tr><td>62</td><td>G24.095</td><td>Bạc Liêu</td><td>4</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td>63</td><td>G24.096</td><td>Cà Mau</td><td>2</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr></tbody></table>"
+            }
+          ],
+          "continues_prev": true
+        }
+      ]
+    },
+    {
+      "page_idx": 16,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.536,
+            0.043,
+            0.56,
+            0.059
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "17"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 3,
+          "bbox": [
+            0.099,
+            0.161,
+            0.947,
+            0.853
+          ],
+          "content": [
+            {
+              "type": "table_caption",
+              "index": 1,
+              "bbox": [
+                0.473,
+                0.085,
+                0.576,
+                0.104
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Phụ lục 5"
+                }
+              ]
+            },
+            {
+              "type": "table_caption",
+              "index": 2,
+              "bbox": [
+                0.165,
+                0.109,
+                0.883,
+                0.133
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Thống kê sử dụng phần mềm quản lý và cập nhật bản vá tại các đơn vị"
+                }
+              ]
+            },
+            {
+              "type": "table_body",
+              "index": 3,
+              "bbox": [
+                0.099,
+                0.161,
+                0.947,
+                0.853
+              ],
+              "content": "<table><tbody><tr><td>Số TT</td><td>Mã định danh</td><td>Tên đơn vị</td><td>Tổng số máy tính<sup>3</sup></td><td>Số máy tính cài đặt<sup>4</sup></td><td>Số máy tính mất kết nối</td><td>Số máy tính chưa cập nhật bản vá</td><td>Số máy tính sử dụng HĐH Windows 7</td></tr><tr><td>1</td><td>G24.001</td><td>Hà Nội</td><td>1586</td><td>673</td><td>7</td><td>31</td><td>4</td></tr><tr><td>2</td><td>G24.002</td><td>Hà Giang</td><td>247</td><td>227</td><td>21</td><td>22</td><td>3</td></tr><tr><td>3</td><td>G24.004</td><td>Cao Bằng</td><td>353</td><td>224</td><td>18</td><td>13</td><td>0</td></tr><tr><td>4</td><td>G24.006</td><td>Bắc Kạn</td><td>246</td><td>170</td><td>4</td><td>21</td><td>0</td></tr><tr><td>5</td><td>G24.008</td><td>Tuyên Quang</td><td>228</td><td>202</td><td>7</td><td>30</td><td>2</td></tr><tr><td>6</td><td>G24.010</td><td>Lào Cai</td><td>241</td><td>229</td><td>10</td><td>6</td><td>1</td></tr><tr><td>7</td><td>G24.011</td><td>Điện Biên</td><td>125</td><td>234</td><td>9</td><td>104</td><td>2</td></tr><tr><td>8</td><td>G24.012</td><td>Lai Châu</td><td>192</td><td>186</td><td>23</td><td>44</td><td>8</td></tr><tr><td>9</td><td>G24.014</td><td>Sơn La</td><td>342</td><td>329</td><td>30</td><td>32</td><td>0</td></tr><tr><td>10</td><td>G24.015</td><td>Yên Bái</td><td>263</td><td>167</td><td>14</td><td>19</td><td>0</td></tr><tr><td>11</td><td>G24.017</td><td>Hòa Bình</td><td>337</td><td>292</td><td>19</td><td>13</td><td>0</td></tr><tr><td>12</td><td>G24.019</td><td>Thái Nguyên</td><td>374</td><td>184</td><td>42</td><td>30</td><td>1</td></tr><tr><td>13</td><td>G24.020</td><td>Lạng Sơn</td><td>234</td><td>205</td><td>26</td><td>16</td><td>0</td></tr><tr><td>14</td><td>G24.022</td><td>Quảng Ninh</td><td>283</td><td>235</td><td>32</td><td>29</td><td>0</td></tr><tr><td>15</td><td>G24.024</td><td>Bắc Giang</td><td>261</td><td>224</td><td>12</td><td>22</td><td>1</td></tr><tr><td>16</td><td>G24.025</td><td>Phú Thọ</td><td>348</td><td>174</td><td>29</td><td>13</td><td>0</td></tr><tr><td>17</td><td>G24.026</td><td>Vĩnh Phúc</td><td>266</td><td>207</td><td>5</td><td>104</td><td>8</td></tr><tr><td>18</td><td>G24.027</td><td>Bắc Ninh</td><td>240</td><td>149</td><td>2</td><td>7</td><td>0</td></tr><tr><td>19</td><td>G24.030</td><td>Hải Dương</td><td>444</td><td>343</td><td>1</td><td>35</td><td>0</td></tr><tr><td>20</td><td>G24.031</td><td>Hải Phòng</td><td>480</td><td>291</td><td>35</td><td>23</td><td>0</td></tr><tr><td>21</td><td>G24.033</td><td>Hưng Yên</td><td>238</td><td>160</td><td>10</td><td>30</td><td>31</td></tr><tr><td>22</td><td>G24.034</td><td>Thái Bình</td><td>334</td><td>288</td><td>35</td><td>7</td><td>0</td></tr><tr><td>23</td><td>G24.035</td><td>Hà Nam</td><td>254</td><td>232</td><td>13</td><td>18</td><td>0</td></tr><tr><td>24</td><td>G24.036</td><td>Nam Định</td><td>292</td><td>267</td><td>26</td><td>14</td><td>0</td></tr><tr><td>25</td><td>G24.037</td><td>Ninh Bình</td><td>230</td><td>204</td><td>21</td><td>7</td><td>0</td></tr><tr><td>26</td><td>G24.038</td><td>Thanh Hóa</td><td>563</td><td>401</td><td>26</td><td>30</td><td>0</td></tr><tr><td>27</td><td>G24.040</td><td>Nghệ An</td><td>555</td><td>468</td><td>6</td><td>12</td><td>0</td></tr><tr><td>28</td><td>G24.042</td><td>Hà Tĩnh</td><td>292</td><td>245</td><td>56</td><td>14</td><td>0</td></tr><tr><td>29</td><td>G24.044</td><td>Quảng Bình</td><td>259</td><td>229</td><td>17</td><td>14</td><td>0</td></tr><tr><td>30</td><td>G24.045</td><td>Quảng Trị</td><td>267</td><td>214</td><td>12</td><td>16</td><td>0</td></tr><tr><td>31</td><td>G24.046</td><td>Thừa Thiên Huế</td><td>273</td><td>206</td><td>34</td><td>15</td><td>0</td></tr></tbody></table>"
+            },
+            {
+              "type": "table_footnote",
+              "index": 4,
+              "bbox": [
+                0.185,
+                0.872,
+                0.527,
+                0.889
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "3 Số liệu tổng hợp trên phần mềm quản lý thiết bị"
+                }
+              ]
+            },
+            {
+              "type": "table_footnote",
+              "index": 5,
+              "bbox": [
+                0.137,
+                0.888,
+                0.908,
+                0.917
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "4 Số liệu tổng hợp trên hệ thống quản trị tập trung của Ngành. Thông tin liên hệ hỗ trợ: Trần Thái Sơn: 0904881993, Hotline NOC: 0984391786"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 17,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.536,
+            0.044,
+            0.56,
+            0.058
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "18"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 1,
+          "bbox": [
+            0.099,
+            0.083,
+            0.948,
+            0.742
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 1,
+              "bbox": [
+                0.099,
+                0.083,
+                0.948,
+                0.742
+              ],
+              "content": "<table><tbody><tr><td>32</td><td>G24.048</td><td>Đà Nẵng</td><td>297</td><td>244</td><td>31</td><td>8</td><td>1</td></tr><tr><td>33</td><td>G24.049</td><td>Quảng Nam</td><td>362</td><td>346</td><td>64</td><td>10</td><td>0</td></tr><tr><td>34</td><td>G24.051</td><td>Quảng Ngãi</td><td>289</td><td>280</td><td>23</td><td>90</td><td>1</td></tr><tr><td>35</td><td>G24.052</td><td>Bình Định</td><td>241</td><td>192</td><td>2</td><td>28</td><td>0</td></tr><tr><td>36</td><td>G24.054</td><td>Phú Yên</td><td>231</td><td>178</td><td>28</td><td>15</td><td>0</td></tr><tr><td>37</td><td>G24.056</td><td>Khánh Hòa</td><td>227</td><td>258</td><td>9</td><td>26</td><td>0</td></tr><tr><td>38</td><td>G24.058</td><td>Ninh Thuận</td><td>185</td><td>172</td><td>19</td><td>26</td><td>0</td></tr><tr><td>39</td><td>G24.060</td><td>Bình Thuận</td><td>230</td><td>214</td><td>10</td><td>27</td><td>1</td></tr><tr><td>40</td><td>G24.062</td><td>Kon Tum</td><td>226</td><td>182</td><td>9</td><td>21</td><td>1</td></tr><tr><td>41</td><td>G24.064</td><td>Gia Lai</td><td>354</td><td>158</td><td>12</td><td>51</td><td>58</td></tr><tr><td>42</td><td>G24.066</td><td>Đắk Lắk</td><td>319</td><td>294</td><td>26</td><td>14</td><td>0</td></tr><tr><td>43</td><td>G24.067</td><td>Đắk Nông</td><td>198</td><td>164</td><td>23</td><td>13</td><td>0</td></tr><tr><td>44</td><td>G24.068</td><td>Lâm Đồng</td><td>246</td><td>202</td><td>12</td><td>25</td><td>2</td></tr><tr><td>45</td><td>G24.070</td><td>Bình Phước</td><td>227</td><td>200</td><td>21</td><td>91</td><td>9</td></tr><tr><td>46</td><td>G24.072</td><td>Tây Ninh</td><td>211</td><td>222</td><td>19</td><td>22</td><td>0</td></tr><tr><td>47</td><td>G24.074</td><td>Bình Dương</td><td>343</td><td>406</td><td>47</td><td>17</td><td>0</td></tr><tr><td>48</td><td>G24.075</td><td>Đồng Nai</td><td>416</td><td>324</td><td>25</td><td>13</td><td>0</td></tr><tr><td>49</td><td>G24.077</td><td>Bà Rịa - Vũng Tàu</td><td>240</td><td>211</td><td>20</td><td>16</td><td>0</td></tr><tr><td>50</td><td>G24.079</td><td>TP. Hồ Chí Minh</td><td>1421</td><td>1045</td><td>115</td><td>5</td><td>0</td></tr><tr><td>51</td><td>G24.080</td><td>Long An</td><td>281</td><td>280</td><td>34</td><td>28</td><td>0</td></tr><tr><td>52</td><td>G24.082</td><td>Tiền Giang</td><td>246</td><td>216</td><td>14</td><td>5</td><td>0</td></tr><tr><td>53</td><td>G24.083</td><td>Bến Tre</td><td>226</td><td>182</td><td>22</td><td>86</td><td>0</td></tr><tr><td>54</td><td>G24.084</td><td>Trà Vinh</td><td>207</td><td>209</td><td>0</td><td>21</td><td>0</td></tr><tr><td>55</td><td>G24.086</td><td>Vĩnh Long</td><td>188</td><td>122</td><td>17</td><td>44</td><td>2</td></tr><tr><td>56</td><td>G24.087</td><td>Đồng Tháp</td><td>255</td><td>250</td><td>19</td><td>29</td><td>1</td></tr><tr><td>57</td><td>G24.089</td><td>An Giang</td><td>256</td><td>189</td><td>17</td><td>6</td><td>0</td></tr><tr><td>58</td><td>G24.091</td><td>Kiên Giang</td><td>224</td><td>236</td><td>14</td><td>38</td><td>2</td></tr><tr><td>59</td><td>G24.092</td><td>Cần Thơ</td><td>168</td><td>180</td><td>26</td><td>22</td><td>0</td></tr><tr><td>60</td><td>G24.093</td><td>Hậu Giang</td><td>173</td><td>160</td><td>2</td><td>19</td><td>20</td></tr><tr><td>61</td><td>G24.094</td><td>Sóc Trăng</td><td>224</td><td>215</td><td>12</td><td>77</td><td>0</td></tr><tr><td>62</td><td>G24.095</td><td>Bạc Liêu</td><td>198</td><td>176</td><td>9</td><td>54</td><td>0</td></tr><tr><td>63</td><td>G24.096</td><td>Cà Mau</td><td>168</td><td>206</td><td>42</td><td>8</td><td>1</td></tr></tbody></table>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 18,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.508,
+            0.062,
+            0.525,
+            0.082
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "19"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 3,
+          "bbox": [
+            0.083,
+            0.229,
+            0.918,
+            0.881
+          ],
+          "content": [
+            {
+              "type": "table_caption",
+              "index": 1,
+              "bbox": [
+                0.464,
+                0.119,
+                0.536,
+                0.148
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Phụ lục 6"
+                }
+              ]
+            },
+            {
+              "type": "table_caption",
+              "index": 2,
+              "bbox": [
+                0.222,
+                0.154,
+                0.777,
+                0.187
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Danh sách điểm yếu, lỗ hổng hệ điều hành Windows 10 đã có bản vá cập nhật"
+                }
+              ]
+            },
+            {
+              "type": "table_body",
+              "index": 3,
+              "bbox": [
+                0.083,
+                0.229,
+                0.918,
+                0.881
+              ],
+              "content": "<table><tbody><tr><td>Số TT</td><td>Mã bản vá</td><td>Mức độ</td><td>Thông tin chi tiết về bản vá</td></tr><tr><td>1</td><td>MS21-AUG12</td><td>Critical</td><td>2021-08 Servicing Stack Update for Windows 10 Version 21H1 for x64-based Systems (KB5005260)</td></tr><tr><td>2</td><td>MS22-JAN3</td><td>Critical</td><td>2022-01 Cumulative Update for Windows 10 Version 21H1 for x64-based Systems (KB5009543) (CVE-2021-22947) (CVE-2021-22947) (CVE-2022-21919) (CVE-2022-21836) (CVE-2022-21874)</td></tr><tr><td>3</td><td>MS22-JAN3</td><td>Critical</td><td>2022-01 Cumulative Update for Windows 10 Version 20H2 for x64-based Systems (KB5009543) (CVE-2021-22947) (CVE-2021-22947) (CVE-2022-21919) (CVE-2022-21836) (CVE-2022-21874)</td></tr><tr><td>4</td><td>MS21-AUG12</td><td>Critical</td><td>2021-08 Servicing Stack Update for Windows 10 Version 2004 for x64-based Systems (KB5005260)</td></tr><tr><td>5</td><td>MS21-DEC3</td><td>Critical</td><td>2021-12 Cumulative Update for Windows 10 Version 2004 for x64-based Systems (KB5008212) (CVE-2021-43240) (CVE-2021-41333) (CVE-2021-43883) (CVE-2021-43893)</td></tr><tr><td>6</td><td>MS20-NOV12</td><td>Critical</td><td>2020-11 Servicing Stack Update for Windows 10 Version 1903 for x64-based Systems (KB4586863)</td></tr><tr><td>7</td><td>MS20-DEC3</td><td>Critical</td><td>2020-12 Cumulative Update for Windows 10 Version 1903 for x64-based Systems (KB4592449)</td></tr><tr><td>8</td><td>MS22-JAN3</td><td>Critical</td><td>2022-01 Cumulative Update for Windows 10 Version 21H2 for x64-based Systems (KB5009543) (CVE-2021-22947) (CVE-2021-22947) (CVE-2022-21919) (CVE-2022-21836) (CVE-2022-21874)</td></tr><tr><td>9</td><td>MS21-DEC3</td><td>Critical</td><td>2021-12 Cumulative Update for Windows 10 Version 21H1 for x64-based Systems (KB5008212) (CVE-2021-43240) (CVE-2021-41333) (CVE-2021-43883) (CVE-2021-43893)</td></tr><tr><td>10</td><td>MS21-AUG12</td><td>Critical</td><td>2021-08 Servicing Stack Update for Windows 10 Version 20H2 for x64-based Systems (KB5005260)</td></tr><tr><td>11</td><td>MS21-AUG12</td><td>Critical</td><td>2021-08 Servicing Stack Update for Windows 10 Version 1809 for x64-based Systems (KB5005112)</td></tr><tr><td>12</td><td>MS22-JAN3</td><td>Critical</td><td>2022-01 Cumulative Update for Windows 10 Version 1809 for x64-based Systems (KB5009557) (CVE-2021-22947) (CVE-2021-22947) (CVE-2022-21919) (CVE-2022-21836) (CVE-2022-21839) (CVE-2022-21874)</td></tr><tr><td>13</td><td>MS21-AUG12</td><td>Critical</td><td>2021-08 Servicing Stack Update for Windows 10 Version 2004 for x86-based Systems (KB5005260)</td></tr><tr><td>14</td><td>MS21-DEC3</td><td>Critical</td><td>2021-12 Cumulative Update for Windows 10 Version 2004 for x86-based Systems (KB5008212) (CVE-2021-43240) (CVE-2021-41333) (CVE-2021-43883) (CVE-2021-43893)</td></tr><tr><td>15</td><td>MS20-JUL12</td><td>Critical</td><td>2020-07 Servicing Stack Update for Windows 10 Version 1709 for x64-based Systems (KB4565553)</td></tr></tbody></table>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 19,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.507,
+            0.062,
+            0.526,
+            0.082
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "20"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 1,
+          "bbox": [
+            0.082,
+            0.117,
+            0.918,
+            0.885
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 1,
+              "bbox": [
+                0.082,
+                0.117,
+                0.918,
+                0.885
+              ],
+              "content": "<table><tbody><tr><td>16</td><td>MS20-OCT3</td><td>Critical</td><td>2020-10 Cumulative Update for Windows 10 Version 1709 for x64-based Systems (KB4580328) (CVE-2020-16898)</td></tr><tr><td>17</td><td>MS21-NOV3</td><td>Critical</td><td>2021-11 Cumulative Update for Windows 10 Version 2004 for x64-based Systems (KB5007186) (CVE-2021-41371) (CVE-2021-38631)</td></tr><tr><td>18</td><td>MS21-DEC3</td><td>Critical</td><td>2021-12 Cumulative Update for Windows 10 Version 21H2 for x64-based Systems (KB5008212) (CVE-2021-43240) (CVE-2021-41333) (CVE-2021-43883) (CVE-2021-43893)</td></tr><tr><td>19</td><td>MS21-AUG12</td><td>Critical</td><td>2021-08 Servicing Stack Update for Windows 10 Version 20H2 for x86-based Systems (KB5005260)</td></tr><tr><td>20</td><td>MS22-JAN3</td><td>Critical</td><td>2022-01 Cumulative Update for Windows 10 Version 20H2 for x86-based Systems (KB5009543) (CVE-2021-22947) (CVE-2021-22947) (CVE-2022-21919) (CVE-2022-21836) (CVE-2022-21874)</td></tr><tr><td>21</td><td>MS21-NOV3</td><td>Critical</td><td>2021-11 Cumulative Update for Windows 10 Version 20H2 for x64-based Systems (KB5007186) (CVE-2021-41371) (CVE-2021-38631)</td></tr><tr><td>22</td><td>MS20-NOV12</td><td>Critical</td><td>2020-11 Servicing Stack Update for Windows 10 Version 1903 for x86-based Systems (KB4586863)</td></tr><tr><td>23</td><td>MS20-DEC3</td><td>Critical</td><td>2020-12 Cumulative Update for Windows 10 Version 1903 for x86-based Systems (KB4592449)</td></tr><tr><td>24</td><td>MS21-DEC3</td><td>Critical</td><td>2021-12 Cumulative Update for Windows 10 Version 20H2 for x64-based Systems (KB5008212) (CVE-2021-43240) (CVE-2021-41333) (CVE-2021-43883) (CVE-2021-43893)</td></tr><tr><td>25</td><td>MS21-NOV3</td><td>Critical</td><td>2021-11 Cumulative Update for Windows 10 Version 21H1 for x64-based Systems (KB5007186) (CVE-2021-41371) (CVE-2021-38631)</td></tr><tr><td>26</td><td>MS21-OCT3</td><td>Critical</td><td>2021-10 Cumulative Update for Windows 10 Version 2004 for x64-based Systems (KB5006670) (CVE-2021-40449) (CVE-2021-40469) (CVE-2021-41335) (CVE-2021-41338)</td></tr><tr><td>27</td><td>MS21-OCT3</td><td>Critical</td><td>2021-10 Cumulative Update for Windows 10 Version 20H2 for x64-based Systems (KB5006670) (CVE-2021-40449) (CVE-2021-40469) (CVE-2021-41335) (CVE-2021-41338)</td></tr><tr><td>28</td><td>MS21-OCT3</td><td>Critical</td><td>2021-10 Cumulative Update for Windows 10 Version 21H1 for x64-based Systems (KB5006670) (CVE-2021-40449) (CVE-2021-40469) (CVE-2021-41335) (CVE-2021-41338)</td></tr><tr><td>29</td><td>MS21-OCT3</td><td>Critical</td><td>2021-10 Cumulative Update for Windows 10 Version 1809 for x64-based Systems (KB5006672) (CVE-2021-40449) (CVE-2021-40469) (CVE-2021-41335) (CVE-2021-41338)</td></tr><tr><td>30</td><td>MS21-NOV3</td><td>Critical</td><td>2021-11 Cumulative Update for Windows 10 Version 1809 for x64-based Systems (KB5007206) (CVE-2021-41371) (CVE-2021-38631)</td></tr><tr><td>31</td><td>MS21-NOV3</td><td>Critical</td><td>2021-11 Cumulative Update for Windows 10 Version 20H2 for x86-based Systems (KB5007186) (CVE-2021-41371) (CVE-2021-38631)</td></tr></tbody></table>"
+            }
+          ],
+          "continues_prev": true
+        }
+      ]
+    },
+    {
+      "page_idx": 20,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.507,
+            0.062,
+            0.525,
+            0.082
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "21"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 1,
+          "bbox": [
+            0.083,
+            0.117,
+            0.918,
+            0.629
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 1,
+              "bbox": [
+                0.083,
+                0.117,
+                0.918,
+                0.629
+              ],
+              "content": "<table><tbody><tr><td>32</td><td>MS22-JAN3</td><td>Critical</td><td>2022-01 Cumulative Update for Windows 10 Version 21H2 for x86-based Systems (KB5009543) (CVE-2021-22947) (CVE-2021-22947) (CVE-2022-21919) (CVE-2022-21836) (CVE-2022-21874)</td></tr><tr><td>33</td><td>MS21-DEC3</td><td>Critical</td><td>2021-12 Cumulative Update for Windows 10 Version 20H2 for x86-based Systems (KB5008212) (CVE-2021-43240) (CVE-2021-41333) (CVE-2021-43883) (CVE-2021-43893)</td></tr><tr><td>34</td><td>MS22-JAN3</td><td>Critical</td><td>2022-01 Cumulative Update for Windows 10 Version 1607 for x64-based Systems (KB5009546) (CVE-2022-21919) (CVE-2022-21836) (CVE-2022-21874)</td></tr><tr><td>35</td><td>MS22-JAN3</td><td>Critical</td><td>2022-01 Cumulative Update for Windows 10 Version 1909 for x64-based Systems (KB5009545) (CVE-2021-22947) (CVE-2021-22947) (CVE-2022-21919) (CVE-2022-21836) (CVE-2022-21874)</td></tr><tr><td>36</td><td>MS21-SEP12</td><td>Critical</td><td>2021-09 Servicing Stack Update for Windows 10 Version 1607 for x64-based Systems (KB5005698)</td></tr><tr><td>37</td><td>MS21-DEC3</td><td>Critical</td><td>2021-12 Cumulative Update for Windows 10 Version 21H2 for x86-based Systems (KB5008212) (CVE-2021-43240) (CVE-2021-41333) (CVE-2021-43883) (CVE-2021-43893)</td></tr><tr><td>38</td><td>MS21-DEC3</td><td>Critical</td><td>2021-12 Cumulative Update for Windows 10 Version 1809 for x64-based Systems (KB5008218) (CVE-2021-43883) (CVE-2021-43893)</td></tr><tr><td>39</td><td>MS21-MAY12</td><td>Critical</td><td>2021-05 Servicing Stack Update for Windows 10 Version 1803 for x64-based Systems (KB5003364)</td></tr><tr><td>40</td><td>MS21-MAY3</td><td>Critical</td><td>2021-05 Cumulative Update for Windows 10 Version 1803 for x64-based Systems (KB5003174)</td></tr><tr><td>41</td><td>MS21-AUG12</td><td>Critical</td><td>2021-08 Servicing Stack Update for Windows 10 Version 1909 for x64-based Systems (KB5005412)</td></tr><tr><td>42</td><td>MS21-AUG12</td><td>Critical</td><td>2021-08 Servicing Stack Update for Windows 10 Version 21H1 for x86-based Systems (KB5005260)</td></tr><tr><td>43</td><td>MS21-OCT3</td><td>Critical</td><td>2021-10 Cumulative Update for Windows 10 Version 21H1 for x86-based Systems (KB5006670) (CVE-2021-40449) (CVE-2021-40469) (CVE-2021-41335) (CVE-2021-41338)</td></tr></tbody></table>"
+            }
+          ],
+          "continues_prev": true
+        }
+      ]
+    }
+  ],
+  "is_full_document": true,
+  "schema": "docvortex.middle",
+  "schema_version": "2.0"
+}

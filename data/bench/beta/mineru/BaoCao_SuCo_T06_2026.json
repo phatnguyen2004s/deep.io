@@ -1,0 +1,308 @@
+{
+  "metadata": {
+    "file_suffix": "pdf",
+    "producer": {
+      "name": "mineru",
+      "version": "4.2.3"
+    },
+    "document": {
+      "authors": [
+        "python-docx"
+      ],
+      "languages": [
+        "en-US"
+      ],
+      "created_at": "2026-11-18T19:24:22+07:00",
+      "modified_at": "2026-11-18T19:24:22+07:00",
+      "creator_application": "Writer",
+      "producer_application": "LibreOffice 26.8.2.2 (AARCH64)",
+      "page_count": 2,
+      "page_count_kind": "physical"
+    }
+  },
+  "extensions": {
+    "mineru": {
+      "tier": "basic",
+      "parse_mode": "txt"
+    },
+    "docvortex_layout": {
+      "version": 1,
+      "pages": [
+        {
+          "page_idx": 0,
+          "width_pt": 612.0,
+          "height_pt": 792.0
+        },
+        {
+          "page_idx": 1,
+          "width_pt": 612.0,
+          "height_pt": 792.0
+        }
+      ]
+    }
+  },
+  "pages": [
+    {
+      "page_idx": 0,
+      "blocks": [
+        {
+          "type": "doc_title",
+          "index": 0,
+          "bbox": [
+            0.098,
+            0.064,
+            0.818,
+            0.141
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "BÁO CÁO SỰ CỐ AN NINH MẠNG THÁNG 6/2026"
+            }
+          ],
+          "level": 1
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.096,
+            0.175,
+            0.89,
+            0.217
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Dữ liệu mẫu phục vụ thử nghiệm hệ thống deep.io. Mọi số liệu, tên người, mã CVE và địa chỉ trong tài liệu là giả lập."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 2,
+          "bbox": [
+            0.098,
+            0.244,
+            0.229,
+            0.266
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1. Tổng quan"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.096,
+            0.271,
+            0.869,
+            0.312
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Trong tháng 6/2026, Trung tâm giám sát an ninh ghi nhận 1.469 cảnh báo, trong đó 264 cảnh báo được xác nhận là sự cố. Tỷ lệ cảnh báo giả là 82,0%."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.098,
+            0.324,
+            0.577,
+            0.345
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Thời gian xử lý trung bình một sự cố trong tháng là 50 phút."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 5,
+          "bbox": [
+            0.097,
+            0.372,
+            0.466,
+            0.394
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2. Thống kê sự cố theo loại và mức độ"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.097,
+            0.399,
+            0.709,
+            0.42
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Bảng 1. Số vụ phát hiện và đã xử lý theo loại sự cố và mức độ, tháng 6/2026."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 7,
+          "bbox": [
+            0.146,
+            0.43,
+            0.852,
+            0.575
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 7,
+              "bbox": [
+                0.146,
+                0.43,
+                0.852,
+                0.575
+              ],
+              "content": "<table><tbody><tr><td rowspan=\"2\">Loại sự cố</td><td colspan=\"2\">Mức Cao</td><td colspan=\"2\">Mức Trung bình</td><td colspan=\"2\">Mức Thấp</td><td rowspan=\"2\">Tổng phát hiện</td></tr><tr><td>Phát hiện</td><td>Đã xử lý</td><td>Phát hiện</td><td>Đã xử lý</td><td>Phát hiện</td><td>Đã xử lý</td></tr><tr><td>Truy cập trái phép</td><td>13</td><td>13</td><td>4</td><td>2</td><td>12</td><td>9</td><td>29</td></tr><tr><td>Lừa đảo phishing</td><td>22</td><td>21</td><td>14</td><td>12</td><td>23</td><td>21</td><td>59</td></tr><tr><td>Tấn công DDoS</td><td>27</td><td>27</td><td>25</td><td>24</td><td>27</td><td>25</td><td>79</td></tr><tr><td>Rò rỉ dữ liệu</td><td>28</td><td>25</td><td>17</td><td>16</td><td>19</td><td>18</td><td>64</td></tr><tr><td>Dò quét cổng</td><td>4</td><td>3</td><td>14</td><td>11</td><td>15</td><td>15</td><td>33</td></tr><tr><td>Tổng</td><td>94</td><td>89</td><td>74</td><td>65</td><td>96</td><td>88</td><td>264</td></tr></tbody></table>"
+            },
+            {
+              "type": "table_footnote",
+              "index": 8,
+              "bbox": [
+                0.098,
+                0.576,
+                0.634,
+                0.595
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Các vụ chưa xử lý xong được chuyển sang theo dõi ở tháng kế tiếp."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 1,
+      "blocks": [
+        {
+          "type": "paragraph_title",
+          "index": 0,
+          "bbox": [
+            0.098,
+            0.068,
+            0.2,
+            0.089
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3. Biểu đồ"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "chart",
+          "index": 1,
+          "bbox": [
+            0.102,
+            0.096,
+            0.793,
+            0.4
+          ],
+          "content": [
+            {
+              "type": "chart_body",
+              "index": 1,
+              "bbox": [
+                0.102,
+                0.096,
+                0.793,
+                0.4
+              ],
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "chart",
+          "index": 3,
+          "bbox": [
+            0.1,
+            0.449,
+            0.795,
+            0.753
+          ],
+          "content": [
+            {
+              "type": "chart_caption",
+              "index": 2,
+              "bbox": [
+                0.098,
+                0.415,
+                0.528,
+                0.435
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Hình 1. Số vụ phát hiện theo loại sự cố, tháng 6/2026."
+                }
+              ]
+            },
+            {
+              "type": "chart_body",
+              "index": 3,
+              "bbox": [
+                0.1,
+                0.449,
+                0.795,
+                0.753
+              ],
+              "content": ""
+            },
+            {
+              "type": "chart_caption",
+              "index": 4,
+              "bbox": [
+                0.097,
+                0.766,
+                0.544,
+                0.788
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Hình 2. Tỷ lệ sự cố theo nguồn phát hiện, tháng 6/2026."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "is_full_document": true,
+  "schema": "docvortex.middle",
+  "schema_version": "2.0"
+}

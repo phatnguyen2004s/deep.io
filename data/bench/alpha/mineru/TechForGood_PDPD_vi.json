@@ -1,0 +1,1040 @@
+{
+  "metadata": {
+    "file_suffix": "pdf",
+    "producer": {
+      "name": "mineru",
+      "version": "4.2.3"
+    },
+    "document": {
+      "title": "Vietnam’s Personal Data Protection Decree (Vietnamese)",
+      "page_count": 7,
+      "page_count_kind": "physical"
+    }
+  },
+  "extensions": {
+    "mineru": {
+      "tier": "basic",
+      "parse_mode": "txt"
+    },
+    "docvortex_layout": {
+      "version": 1,
+      "pages": [
+        {
+          "page_idx": 0,
+          "width_pt": 612.0,
+          "height_pt": 792.0
+        },
+        {
+          "page_idx": 1,
+          "width_pt": 612.0,
+          "height_pt": 792.0
+        },
+        {
+          "page_idx": 2,
+          "width_pt": 612.0,
+          "height_pt": 792.0
+        },
+        {
+          "page_idx": 3,
+          "width_pt": 612.0,
+          "height_pt": 792.0
+        },
+        {
+          "page_idx": 4,
+          "width_pt": 612.0,
+          "height_pt": 792.0
+        },
+        {
+          "page_idx": 5,
+          "width_pt": 612.0,
+          "height_pt": 792.0
+        },
+        {
+          "page_idx": 6,
+          "width_pt": 612.0,
+          "height_pt": 792.0
+        }
+      ]
+    }
+  },
+  "pages": [
+    {
+      "page_idx": 0,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.118,
+            0.049,
+            0.245,
+            0.091
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "RR TECH FORR INSTITUTE"
+            }
+          ]
+        },
+        {
+          "type": "header",
+          "index": 1,
+          "bbox": [
+            0.662,
+            0.079,
+            0.886,
+            0.108
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3 Media Close, Singapore 138498 w: techforgoodinstitute.org"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.111,
+            0.136,
+            0.885,
+            0.19
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Nghị định về bảo vệ dữ liệu cá nhân của Việt Nam sau thời gian dài chờ đợi: Những điểm nổi bật và một số thách thức",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.111,
+            0.24,
+            0.887,
+            0.317
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Tiến sĩ Nguyễn Minh Thảo từ Viện Nghiên cứu quản lý kinh tế Trung ương (CIEM) - Việt Nam, đánh giá thực trạng bảo vệ dữ liệu cá nhân tại Việt Nam; phân tích chi tiết văn bản pháp lý đầu tiên về bảo vệ dữ liệu cá nhân (Nghị định số 13/2023/NĐ-CP) và những thách thức chính đi kèm.",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 4,
+          "bbox": [
+            0.118,
+            0.334,
+            0.691,
+            0.627
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 4,
+              "bbox": [
+                0.118,
+                0.334,
+                0.691,
+                0.627
+              ],
+              "content": ""
+            },
+            {
+              "type": "image_caption",
+              "index": 5,
+              "bbox": [
+                0.114,
+                0.649,
+                0.818,
+                0.669
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Tiến sĩ Nguyễn Minh Thảo, Viện Nghiên cứu quản lý kinh tế Trung ương (CIEM), Việt Nam"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.111,
+            0.719,
+            0.886,
+            0.837
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Việt Nam là một trong số các quốc gia có tốc độ phát triển và tỷ lệ sử dụng Internet cao nhất trên thế giới. Tính đến năm 2023, số lượng người dùng Internet tại Việt Nam đã đạt "
+            },
+            {
+              "type": "hyperlink",
+              "url": "https://www.vnetwork.vn/vi/news/internet-viet-nam-2023-so-lieu-moi-nhat-va-xu-huong-phat-trien",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "77,93 triệu người, chiếm 79,1% tổng dân số. Số lượng người dùng mạng xã hội cũng đạt 70 triệu người, tương đương 71% tổng dân số"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": ". Tuy nhiên, khi công nghệ phát triển nhanh chóng, nhu cầu bảo vệ dữ liệu cá nhân theo đó cũng tăng theo. Điều này đặt ra yêu cầu vô cùng quan trọng đối với Chính phủ về việc bảo vệ dữ liệu cá nhân của công dân để ngăn chặn các hành vi xâm phạm trái phép."
+            }
+          ]
+        },
+        {
+          "type": "footer",
+          "index": 7,
+          "bbox": [
+            0.112,
+            0.897,
+            0.885,
+            0.943
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The Tech For Good Institute is a non-profit organisation on a mission to raise understanding of issues and inform policy so that the promise of technology and the digital economy may be leveraged to advance inclusive, equitable and sustainable growth. The Institute is founded by Grab, Southeast Asia’s leading superapp."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 1,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.118,
+            0.05,
+            0.244,
+            0.09
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "TECH FOR GOOD INSTITUTE"
+            }
+          ]
+        },
+        {
+          "type": "header",
+          "index": 1,
+          "bbox": [
+            0.662,
+            0.079,
+            0.886,
+            0.109
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3 Media Close, Singapore 138498 w: techforgoodinstitute.org"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.111,
+            0.158,
+            0.888,
+            0.295
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Trước khi Nghị định số 13/2023/NĐ-CP được ban hành, hệ thống pháp luật Việt Nam chưa có định nghĩa thống nhất về dữ liệu cá nhân. Nhiều văn bản pháp lý sử dụng những định nghĩa, thuật ngữ khác nhau về dữ liệu cá nhân, trong khi các quy định liên quan đến bảo vệ dữ liệu cá nhân còn thiếu nhất quán. Điều này dẫn đến tình trạng trùng lặp, chồng chéo, tản mác, khó áp dụng và thực thi hiệu quả các quy định pháp luật về bảo vệ dữ liệu cá nhân. Theo thông tin báo cáo từ "
+            },
+            {
+              "type": "hyperlink",
+              "url": "https://vnexpress.net/hai-phan-ba-dan-so-bi-thu-thap-du-lieu-ca-nhan-tren-mang-4497462.html",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Bộ Công an (MPS)"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": ", hơn hai phần ba dân số của Việt Nam bị thu thập dữ liệu cá nhân trên mạng với nhiều hình thức và mức độ; và việc thu thập, mua bán dữ liệu cá nhân ngày càng gia tăng."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 3,
+          "bbox": [
+            0.112,
+            0.309,
+            0.612,
+            0.328
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Phân tích chi tiết Nghị định số 13/2023/NĐ-CP của Việt Nam"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.111,
+            0.344,
+            0.888,
+            0.479
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Ngày 17 tháng 4 năm 2023, Chính phủ Việt Nam ban hành Nghị định bảo vệ dữ liệu cá nhân. Đây là một trong những nỗ lực thực hiện "
+            },
+            {
+              "type": "hyperlink",
+              "url": "https://www.vietnam-briefing.com/news/vietnams-digital-transformation-plan-through-2025.html/",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Chương trình chuyển đổi số quốc gia"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": " nhằm đẩy nhanh quá trình chuyển đổi số, góp phần nâng cao hiệu quả kinh doanh và năng lực cạnh tranh của đất nước. Theo đó, Nghị định sẽ có hiệu lực từ ngày 01 tháng 7 năm 2023 và Cục An ninh mạng và phòng chống tội phạm sử dụng công nghệ cao thuộc Bộ Công an là cơ quan chuyên trách, có thẩm quyền rà soát, đánh giá, thanh tra, kiểm tra việc tuân thủ các quy định về bảo vệ dữ liệu cá nhân."
+            }
+          ]
+        },
+        {
+          "type": "footer",
+          "index": 5,
+          "bbox": [
+            0.112,
+            0.898,
+            0.885,
+            0.942
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The Tech For Good Institute is a non-profit organisation on a mission to raise understanding of issues and inform policy so that the promise of technology and the digital economy may be leveraged to advance inclusive, equitable and sustainable growth. The Institute is founded by Grab, Southeast Asia’s leading superapp."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 2,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.118,
+            0.05,
+            0.244,
+            0.09
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "TECH FOR GOOD INSTITUTE"
+            }
+          ]
+        },
+        {
+          "type": "header",
+          "index": 1,
+          "bbox": [
+            0.662,
+            0.079,
+            0.885,
+            0.109
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3 Media Close, Singapore 138498 w: techforgoodinstitute.org"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.113,
+            0.122,
+            0.675,
+            0.142
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Dưới đây là một số quy định quan trọng, đáng chú ý của Nghị định này."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.121,
+            0.179,
+            0.451,
+            0.2
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Định nghĩa và phân loại dữ liệu cá nhân",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.119,
+            0.242,
+            0.874,
+            0.304
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Nghị định này đưa ra khái niệm chung, thống nhất về dữ liệu cá nhân; được nhận diện trong cả môi trường vật chất truyền thống và môi trường điện tử; góp phần tạo một cách hiểu chung, thống nhất giữa các thuật ngữ tương đồng đang tồn tại trong các văn bản pháp luật khác nhau."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.119,
+            0.316,
+            0.874,
+            0.456
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Ngoài ra, Nghị định còn phân "
+            },
+            {
+              "type": "hyperlink",
+              "url": "https://www.tilleke.com/insights/a-closer-look-at-vietnams-first-ever-personal-data-protection-decree/",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "dữ liệu cá nhân thành hai loại"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": " – dữ liệu cá nhân cơ bản và dữ liệu cá nhân nhạy cảm. Dữ liệu cá nhân cơ bản bao gồm tên, ngày sinh, giới tính, quốc tịch, số điện thoại, số định danh, tình trạng hôn nhân, v.v. Trong khi đó, dữ liệu cá nhân nhạy cảm mang tính riêng tư hơn và nếu bị xâm phạm, có khả năng gây ảnh hưởng xấu đến quyền và lợi ích hợp pháp của cá nhân. Dữ liệu này bao gồm tình trạng sức khỏe, hồ sơ bệnh án, thông tin khách hàng của tổ chức tín dụng, dữ liệu vị trí, v.v. Với cách phân loại này, dữ liệu cá nhân nhạy cảm sẽ được quản lý và bảo vệ chặt chẽ hơn so với trước đây."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.121,
+            0.466,
+            0.872,
+            0.509
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Cuối cùng, Chính phủ nghiêm cấm bán dữ liệu cá nhân, dù là cơ bản hay nhạy cảm, dưới mọi hình thức trừ trường hợp luật pháp có quy định khác. [4]"
+            }
+          ]
+        },
+        {
+          "type": "footer",
+          "index": 7,
+          "bbox": [
+            0.113,
+            0.898,
+            0.885,
+            0.942
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The Tech For Good Institute is a non-profit organisation on a mission to raise understanding of issues and inform policy so that the promise of technology and the digital economy may be leveraged to advance inclusive, equitable and sustainable growth. The Institute is founded by Grab, Southeast Asia’s leading superapp."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 3,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.118,
+            0.05,
+            0.245,
+            0.09
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "RR TECH FORR INSTITUTE"
+            }
+          ]
+        },
+        {
+          "type": "header",
+          "index": 1,
+          "bbox": [
+            0.662,
+            0.079,
+            0.886,
+            0.109
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3 Media Close, Singapore 138498 w: techforgoodinstitute.org"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 2,
+          "bbox": [
+            0.115,
+            0.157,
+            0.879,
+            0.536
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 2,
+              "bbox": [
+                0.115,
+                0.157,
+                0.879,
+                0.536
+              ],
+              "content": "<table><tr><td>Khái nim v các bên chu s qun lý trong quá trình x lý d liu</td></tr><tr><td>Đ tăng cưng trách nhim ca các doanh nghip trong vic kim soát và x lý d liu, Ngh đnh nay quy đnh trách nhim ca các bên theo bn nhóm: Bên kim soát d liu cá nhân (“Bên kim soát”): t chc hoc cá nhân quyt đnh mc</td></tr><tr><td>1. đích và phương tin x lý d liu II. Bên x lý d liu cá nhân (“Bên x lý”): t chc hoc cá nhân thc hin vic x lý thay</td></tr><tr><td>mt cho Bên kim soát III. Bên kim soát và x lý d liêu cá nhân (“Bên kim soát và x lý”): t chc hoăc cá nhân thc hin đồng thi c hai vai trò kim soát và x lý d liu</td></tr><tr><td>IV. Bên th ba: t chc, cá nhân đưc phép x lý d liu cá nhân ngoài Ch th d liu, Bên kim soát, Bên x lý hoc Bên kim soát và x lý</td></tr><tr><td>Ngh đnh cng yêu cu c Bên kim soát và Bên x lý d liu phi lưu gi H sơ đánh giá tác đng x lý d liu cá nhân do h thc hin; đồng thi thưng xuyên cp nht khi có s thay đi v ni dung h so.</td></tr></table>"
+            }
+          ]
+        },
+        {
+          "type": "footer",
+          "index": 3,
+          "bbox": [
+            0.113,
+            0.898,
+            0.885,
+            0.942
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The Tech For Good Institute is a non-profit organisation on a mission to raise understanding of issues and inform policy so that the promise of technology and the digital economy may be leveraged to advance inclusive, equitable and sustainable growth. The Institute is founded by Grab, Southeast Asia’s leading superapp."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 4,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.118,
+            0.05,
+            0.245,
+            0.091
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "RR TECH FORR INSTITUTE"
+            }
+          ]
+        },
+        {
+          "type": "header",
+          "index": 1,
+          "bbox": [
+            0.662,
+            0.079,
+            0.886,
+            0.109
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3 Media Close, Singapore 138498 w: techforgoodinstitute.org"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 2,
+          "bbox": [
+            0.121,
+            0.177,
+            0.347,
+            0.201
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Quyền của Chủ thể dữ liệu"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.119,
+            0.241,
+            0.874,
+            0.304
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Nghị định này quy định đầy đủ các quyền cơ bản của cá nhân với tư cách là Chủ thể dữ liệu và đặt ra những yêu cầu kỹ thuật, pháp lý cho doanh nghiệp về việc kiểm soát và xử lý dữ liệu của công dân Việt Nam."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.118,
+            0.314,
+            0.875,
+            0.415
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Nghị định này quy định 11 quyền của chủ thể dữ liệu. Cụ thể là: (1) Quyền được biết; (2) Quyền đồng ý; (3) Quyền truy cập; (4) Quyền rút lại sự đồng ý; (5) Quyền xóa dữ liệu cá nhân; (6) Quyền hạn chế xử lý dữ liệu; (7) Quyền cung cấp dữ liệu cá nhân; (8) Quyền phản đối việc xử lý dữ liệu; (9) Quyền khiếu nại, tố cáo, khởi kiện; (10) Quyền yêu cầu bồi thường thiệt hại; và (11) Quyền tự bảo vệ."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 5,
+          "bbox": [
+            0.122,
+            0.512,
+            0.438,
+            0.535
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Chuyển dữ liệu cá nhân ra nước ngoài"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.119,
+            0.576,
+            0.874,
+            0.679
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Trong trường hợp cần chuyển dữ liệu cá nhân của công dân Việt Nam ra nước ngoài, Bên chuyển dữ liệu cá nhân phải lập Hồ sơ đánh giá tác động của việc chuyển dữ liệu cá nhân ra nước ngoài (“Hồ sơ TIA”) trước khi thực hiện chuyển dữ liệu cá nhân ra khỏi lãnh thổ Việt Nam. Hồ sơ TIA bản chính gửi tới Bộ Công an (Cục An ninh mạng và phòng, chống tội phạm sử dụng công nghệ cao) trong thời gian 60 ngày kể từ ngày xử lý dữ liệu cá nhân."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.119,
+            0.688,
+            0.874,
+            0.751
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Bên chuyển dữ liệu phải thông báo với Bộ Công an thông tin về việc chuyển dữ liệu và chi tiết liên lạc của tổ chức, cá nhân phụ trách bằng văn bản sau khi việc chuyển dữ liệu diễn ra thành công."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.119,
+            0.761,
+            0.872,
+            0.805
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Hồ sơ đánh giá tác động chuyển dữ liệu cá nhân ra nước ngoài cũng cần được cập nhật và phải luôn có sẵn để phục vụ hoạt động kiểm tra, đánh giá của Bộ Công an."
+            }
+          ]
+        },
+        {
+          "type": "footer",
+          "index": 9,
+          "bbox": [
+            0.112,
+            0.897,
+            0.885,
+            0.943
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The Tech For Good Institute is a non-profit organisation on a mission to raise understanding of issues and inform policy so that the promise of technology and the digital economy may be leveraged to advance inclusive, equitable and sustainable growth. The Institute is founded by Grab, Southeast Asia’s leading superapp."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 5,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.118,
+            0.05,
+            0.244,
+            0.09
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "TECH FOR GOOD INSTITUTE"
+            }
+          ]
+        },
+        {
+          "type": "header",
+          "index": 1,
+          "bbox": [
+            0.662,
+            0.079,
+            0.885,
+            0.109
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3 Media Close, Singapore 138498 w: techforgoodinstitute.org"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.122,
+            0.179,
+            0.849,
+            0.201
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Thời gian miễn trừ đối với Doanh nghiệp siêu nhỏ, nhỏ, vừa và doanh nghiệp khởi nghiệp",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.119,
+            0.244,
+            0.854,
+            0.324
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Doanh nghiệp siêu nhỏ, doanh nghiệp nhỏ, doanh nghiệp vừa và doanh nghiệp khởi nghiệp có quyền lựa chọn miễn trừ quy định về chỉ định cá nhân và bộ phận bảo vệ dữ liệu cá nhân trong thời gian 2 năm đầu kể từ ngày thành lập doanh nghiệp, trừ các doanh nghiệp trực tiếp kinh doanh hoạt động xử lý dữ liệu cá nhân."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 4,
+          "bbox": [
+            0.112,
+            0.395,
+            0.716,
+            0.415
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Một số thách thức chính trong triển khai Nghị định bảo vệ dữ liệu cá nhân"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.111,
+            0.43,
+            0.879,
+            0.625
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1. Tích hợp các phương án kỹ thuật đáp ứng các yêu cầu mới về kiểm soát và xử lý dữ liệu vào quy trình hiện có doanh nghiệp –",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " Các doanh nghiệp lớn thường có sẵn hệ thống tuân thủ quy định về bảo vệ dữ liệu quốc tế nên việc thực hiện Nghị định tương đối thuận lợi. Tuy vậy, các doanh nghiệp vừa và nhỏ, dù là Bên kiểm soát dữ liệu hay Bên xử lý dữ liệu, sẽ đối mặt với những thách thức về kỹ thuật trong quy trình để đáp ứng yêu cầu của quy định mới này. Các doanh nghiệp nhỏ và vừa sẽ phải đánh giá và hoàn thiện lại toàn bộ quy trình của mình để đáp ứng các yêu cầu mới về quản lý dữ liệu cá nhân. Trong một khoảng thời gian ngắn, họ có thể không dễ dàng đủ năng lực và nguồn lực điều chỉnh kỹ thuật để đáp ứng tất cả các yêu cầu về quản lý dữ liệu cá nhân, nhất là những yêu cầu về đảm bảo quyền của Chủ thể dữ liệu hay lập Hồ sơ đánh giá tác động xử lý dữ liệu, chuyển dữ liệu cá nhân."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.111,
+            0.64,
+            0.872,
+            0.739
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2. Lưu giữ thông tin dữ liệu cá nhân –",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " Nghị định này quy định rằng Chủ thể dữ liệu có quyền “xóa hoặc yêu cầu xóa dữ liệu cá nhân của mình” hoặc “yêu cầu hạn chế xử lý dữ liệu cá nhân của mình”. Hiện nay, các doanh nghiệp (ví dụ: hãng hàng không và khách sạn) phải được cung cấp các thông tin để cung cấp dịch vụ, trong đó có những dữ liệu cá nhân. Quy định nêu trên sẽ là thách thức vô cùng lớn đối với hệ thống xử lý thông tin của các doanh nghiệp này."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.111,
+            0.753,
+            0.887,
+            0.851
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3. Năng lực chuyển đổi của các cơ quan Chính phủ và yêu cầu về đảm bảo tính độc lập, công bằng trong kiểm tra, giám sát dữ liệu –",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " Chính phủ cũng sẽ phải đối mặt với những áp lực và thách thức trong quản lý nhà nước. Theo đó, các cơ quan của Chính phủ phải nhanh chóng ứng dụng các giải pháp kỹ thuật để đáp ứng những yêu cầu quản lý mới về rà soát, kiểm tra và đánh giá dữ liệu; theo dõi và xử lý các vi phạm về bảo vệ dữ liệu cá nhân. Ngoài ra, bản thân các cơ"
+            }
+          ]
+        },
+        {
+          "type": "footer",
+          "index": 8,
+          "bbox": [
+            0.112,
+            0.897,
+            0.885,
+            0.942
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The Tech For Good Institute is a non-profit organisation on a mission to raise understanding of issues and inform policy so that the promise of technology and the digital economy may be leveraged to advance inclusive, equitable and sustainable growth. The Institute is founded by Grab, Southeast Asia’s leading superapp."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 6,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.118,
+            0.05,
+            0.244,
+            0.09
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "TECH FOR GOOD INSTITUTE"
+            }
+          ]
+        },
+        {
+          "type": "header",
+          "index": 1,
+          "bbox": [
+            0.662,
+            0.079,
+            0.885,
+            0.108
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3 Media Close, Singapore 138498 w: techforgoodinstitute.org"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.111,
+            0.123,
+            0.887,
+            0.201
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "quan Chính phủ cũng là đối tượng chịu sự kiểm tra, giám sát về bảo vệ dữ liệu cá nhân, do đó Cục An ninh mạng và phòng, chống tội phạm sử dụng công nghệ cao (thuộc Bộ Công an) là cơ quan chuyên trách bảo vệ dữ liệu cá nhân cần phải duy trì tính độc lập, khách quan, công bằng trong hoạt động của mình."
+            }
+          ],
+          "continues_prev": true
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.111,
+            0.215,
+            0.888,
+            0.352
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Tóm lại, bảo vệ dữ liệu cá nhân là một trong những yếu tố then chốt để thiết lập niềm tin cho người dân về các dịch vụ trực tuyến và khuyến khích họ tham gia vào quá trình chuyển đổi số. Việc Chính phủ Việt Nam ban hành Nghị định số 13/2013/NĐ-CP là một bước tiến quan trọng về hoàn thiện khung pháp lý để đáp ứng nhu cầu bảo vệ dữ liệu cá nhân. Tuy nhiên, để đảm bảo hiệu lực, hiệu quả thực thi Nghị định này, Bộ Công an cần sớm ban hành các văn bản hướng dẫn và các kế hoạch hành động cụ thể. Đây sẽ là tiền đề cho quá trình xây dựng Luật bảo vệ dữ liệu cá nhân trong tương lai."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.112,
+            0.401,
+            0.872,
+            0.48
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Tiến sĩ Nguyễn Minh Thảo là Trưởng ban Nghiên cứu môi trường kinh doanh và năng lực cạnh tranh thuộc Viện Nghiên cứu quản lý kinh tế Trung ương (CIEM), Việt Nam. Bà là chuyên gia về môi trường kinh doanh và về chuyển đổi số. Bà cũng là thành viên chủ chốt tham gia soạn thảo Chiến lược quốc gia về Cách mạng công nghiệp lần thứ tư đến năm 2030 của Việt Nam."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.111,
+            0.497,
+            0.861,
+            0.536
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Các quan điểm và khuyến nghị được trình bày trong bài viết này là của riêng tác giả và không nhất thiết phản ánh quan điểm và lập trường của Tech for Good Institute."
+            }
+          ]
+        },
+        {
+          "type": "footer",
+          "index": 6,
+          "bbox": [
+            0.112,
+            0.898,
+            0.885,
+            0.942
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "The Tech For Good Institute is a non-profit organisation on a mission to raise understanding of issues and inform policy so that the promise of technology and the digital economy may be leveraged to advance inclusive, equitable and sustainable growth. The Institute is founded by Grab, Southeast Asia’s leading superapp."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "is_full_document": true,
+  "schema": "docvortex.middle",
+  "schema_version": "2.0"
+}

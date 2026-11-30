@@ -1,0 +1,833 @@
+W1127 02:19:17.369000 53032 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+Fetching 30 files:   0%|          | 0/30 [00:00<?, ?it/s]Fetching 30 files: 100%|██████████| 30/30 [00:00<00:00, 3959.51it/s]
+Loading weights:   0%|          | 0/391 [00:00<?, ?it/s]Loading weights:   1%|▏         | 5/391 [00:01<01:33,  4.12it/s]Loading weights: 100%|██████████| 391/391 [00:01<00:00, 319.38it/s]
+Loading weights:   0%|          | 0/393 [00:00<?, ?it/s]Loading weights: 100%|██████████| 393/393 [00:00<00:00, 10652.05it/s]
+02:19:42 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+02:19:43 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+02:19:53 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+02:20:06 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q001 text  đúng=True hạng=1 30.4s
+02:20:14 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+02:20:28 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q002 table đúng=True hạng=1 19.9s
+02:20:34 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+02:20:40 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+02:20:50 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q003 chart đúng=True hạng=1 25.9s
+02:21:00 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+02:21:08 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q004 chart đúng=True hạng=1 14.0s
+02:21:14 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+02:21:29 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q005 text  đúng=True hạng=1 21.4s
+02:21:35 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+02:21:46 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q006 table đúng=True hạng=1 17.6s
+02:21:53 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+02:21:58 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+02:22:10 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q007 chart đúng=True hạng=1 26.1s
+02:22:19 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+02:22:37 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q008 chart đúng=True hạng=1 23.1s
+02:22:42 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+02:22:52 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q009 text  đúng=True hạng=1 18.5s
+02:23:00 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+02:23:12 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q010 table đúng=True hạng=1 16.6s
+02:23:17 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+02:23:24 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+02:23:37 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q011 chart đúng=True hạng=1 26.8s
+02:23:44 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+02:23:52 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q012 chart đúng=True hạng=1 13.7s
+02:23:57 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+02:24:07 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q013 text  đúng=True hạng=1 17.9s
+02:24:15 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+02:24:27 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q014 table đúng=True hạng=2 17.0s
+02:24:32 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+02:24:41 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q015 chart đúng=True hạng=1 13.8s
+02:24:46 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+02:25:03 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q016 text  đúng=True hạng=1 23.9s
+02:25:10 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+02:25:22 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q017 table đúng=True hạng=1 17.2s
+02:25:27 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+02:25:45 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q018 chart đúng=True hạng=1 22.1s
+02:25:49 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+02:25:58 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q019 text  đúng=True hạng=1 15.2s
+02:26:05 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+02:26:16 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q020 table đúng=True hạng=1 17.2s
+02:26:22 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+02:26:31 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q021 chart đúng=True hạng=1 13.8s
+02:26:36 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+02:27:04 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q022 table đúng=True hạng=1 37.1s
+02:27:13 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+02:27:40 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q023 table đúng=True hạng=1 36.9s
+02:27:50 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+02:28:08 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q024 table đúng=True hạng=1 22.5s
+02:28:12 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+02:28:30 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q025 table đúng=True hạng=1 26.7s
+02:28:39 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+02:28:59 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q026 table đúng=True hạng=1 27.6s
+02:29:07 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+02:29:33 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q027 table đúng=True hạng=1 52.9s
+02:30:00 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+02:30:18 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q028 table đúng=True hạng=None 28.1s
+02:30:28 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+02:30:45 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q029 table đúng=True hạng=1 27.7s
+02:30:55 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+02:31:15 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q030 table đúng=True hạng=1 45.0s
+02:31:40 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+02:32:02 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q031 table đúng=True hạng=1 29.9s
+02:32:10 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+02:32:35 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q032 table đúng=True hạng=1 33.3s
+02:32:44 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+02:33:10 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q033 table đúng=True hạng=1 31.6s
+02:33:15 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+02:33:35 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q034 table đúng=True hạng=1 28.9s
+02:33:44 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+02:34:12 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q035 table đúng=True hạng=1 36.5s
+02:34:21 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+02:34:43 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q036 table đúng=True hạng=1 47.2s
+02:35:08 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+02:35:20 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+02:35:40 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q037 table đúng=True hạng=1 38.6s
+02:35:46 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+02:36:03 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q038 table đúng=True hạng=1 22.2s
+02:36:09 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+02:36:20 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q039 chart đúng=True hạng=1 16.4s
+02:36:25 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+02:36:38 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+02:36:58 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q040 table đúng=True hạng=1 40.3s
+02:37:05 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+02:37:27 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q041 table đúng=True hạng=1 27.2s
+02:37:33 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+02:37:43 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q042 chart đúng=True hạng=1 16.1s
+02:37:49 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+02:38:01 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+02:38:21 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q043 table đúng=True hạng=1 39.2s
+02:38:28 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+02:38:44 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q044 table đúng=True hạng=1 21.6s
+02:38:49 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+02:39:02 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q045 chart đúng=True hạng=1 18.0s
+02:39:07 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+02:39:20 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+02:39:40 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q046 table đúng=True hạng=1 38.1s
+02:39:46 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+02:40:02 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q047 table đúng=True hạng=1 21.1s
+02:40:07 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+02:40:29 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q048 table đúng=True hạng=1 30.9s
+02:40:38 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+02:40:51 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q049 table đúng=True hạng=1 19.1s
+02:40:57 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+02:41:04 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q050 chart đúng=True hạng=1 16.1s
+02:41:13 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+02:41:41 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q051 table đúng=True hạng=None 37.5s
+02:41:50 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+02:42:04 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q052 table đúng=True hạng=1 19.0s
+02:42:09 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+02:42:20 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q053 chart đúng=True hạng=1 16.2s
+02:42:26 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+02:42:49 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q054 table đúng=True hạng=1 32.0s
+02:42:58 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+02:43:13 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q055 table đúng=True hạng=1 20.4s
+02:43:18 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+02:43:28 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q056 table đúng=True hạng=1 15.1s
+02:43:33 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+02:43:42 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q057 table đúng=True hạng=1 15.7s
+02:43:49 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+02:44:01 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q058 text  đúng=True hạng=1 17.4s
+02:44:06 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+02:44:16 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q059 table đúng=True hạng=1 17.6s
+02:44:24 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+02:44:33 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q060 table đúng=True hạng=1 18.6s
+02:44:43 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+02:44:55 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q061 text  đúng=True hạng=1 17.4s
+02:45:00 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+02:45:09 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q062 table đúng=True hạng=1 15.0s
+02:45:15 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+02:45:24 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q063 table đúng=True hạng=1 18.7s
+02:45:34 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+02:45:46 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q064 text  đúng=True hạng=1 18.2s
+02:45:52 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+02:46:02 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q065 table đúng=True hạng=1 16.1s
+02:46:08 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+02:46:19 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q066 table đúng=True hạng=3 21.2s
+02:46:29 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+02:46:42 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q067 text  đúng=True hạng=1 17.3s
+02:46:47 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+02:46:56 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q068 table đúng=True hạng=1 15.4s
+02:47:02 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+02:47:12 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+02:47:33 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q069 table đúng=True hạng=1 45.0s
+02:47:47 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+02:47:55 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q070 text  đúng=True hạng=1 12.9s
+02:48:00 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+02:48:11 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q071 table đúng=True hạng=4 47.0s
+02:48:47 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+02:48:55 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+02:49:14 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q072 table đúng=True hạng=2 43.0s
+02:49:30 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+02:49:37 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q073 chart đúng=True hạng=1 11.7s
+02:49:42 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+02:49:57 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q074 table đúng=True hạng=2 30.7s
+02:50:12 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+02:50:21 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q075 table đúng=True hạng=2 26.2s
+02:50:38 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+02:50:46 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q076 chart đúng=True hạng=1 17.1s
+02:50:56 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+02:51:11 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q077 table đúng=True hạng=4 29.2s
+02:51:25 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+02:51:32 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+02:51:52 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q078 table đúng=True hạng=2 43.6s
+02:52:08 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+02:52:22 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q079 chart đúng=True hạng=1 19.5s
+02:52:28 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+02:52:39 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q080 table đúng=True hạng=1 41.3s
+02:53:09 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+02:53:17 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+02:53:38 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q081 table đúng=True hạng=1 43.2s
+02:53:52 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+02:54:01 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q082 chart đúng=True hạng=1 17.8s
+02:54:10 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+02:54:21 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+02:54:36 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q083 table đúng=True hạng=1 31.1s
+02:54:41 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+02:54:53 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q084 text  đúng=True hạng=1 19.1s
+02:55:00 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+02:55:12 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+02:55:26 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q085 table đúng=True hạng=1 33.2s
+02:55:34 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+02:55:46 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q086 text  đúng=True hạng=2 19.1s
+02:55:53 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+02:56:02 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+02:56:14 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q087 table đúng=True hạng=1 27.8s
+02:56:20 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+02:56:33 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q088 text  đúng=True hạng=1 19.3s
+02:56:40 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+02:56:51 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+02:57:06 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q089 table đúng=True hạng=1 33.5s
+02:57:13 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+02:57:25 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q090 text  đúng=True hạng=1 19.0s
+02:57:32 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+02:57:42 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+02:57:56 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q091 table đúng=True hạng=1 29.6s
+02:58:02 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+02:58:15 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q092 text  đúng=True hạng=1 18.7s
+02:58:20 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+02:58:38 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q093 table đúng=True hạng=1 23.8s
+02:58:44 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+02:58:57 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q094 text  đúng=True hạng=1 18.5s
+02:59:03 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+02:59:11 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q095 table đúng=True hạng=1 16.4s
+02:59:19 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+02:59:27 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q096 text  đúng=True hạng=1 13.5s
+02:59:33 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+02:59:41 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q097 table đúng=True hạng=1 13.6s
+02:59:46 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+02:59:54 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q098 text  đúng=True hạng=1 13.7s
+03:00:00 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+03:00:15 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q099 text  đúng=True hạng=1 20.8s
+03:00:21 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+03:00:27 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q100 text  đúng=True hạng=1 10.7s
+03:00:31 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+03:00:38 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q101 text  đúng=True hạng=1 11.9s
+03:00:43 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+03:00:51 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q102 text  đúng=True hạng=1 12.9s
+03:00:56 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+03:01:08 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+03:01:22 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q103 table đúng=False hạng=1 32.7s
+03:01:29 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+03:01:37 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q104 table đúng=True hạng=1 13.2s
+03:01:42 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+03:01:52 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q105 table đúng=True hạng=1 17.9s
+03:02:00 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+03:02:12 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q106 none  đúng=True hạng=None 13.6s
+03:02:14 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+03:02:36 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q107 none  đúng=False hạng=None 46.4s
+03:03:00 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+03:03:18 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q108 none  đúng=True hạng=None 19.6s
+03:03:20 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+03:03:26 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q109 none  đúng=True hạng=None 7.4s
+03:03:27 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+03:03:38 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+03:03:47 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q110 none  đúng=True hạng=None 22.4s
+03:03:49 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+03:04:16 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q111 none  đúng=True hạng=None 28.2s
+03:04:18 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+03:04:23 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+03:04:34 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+03:05:24 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q112 chart đúng=False hạng=1 104.8s
+03:06:02 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+03:06:12 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+03:06:28 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+03:06:55 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q113 chart đúng=False hạng=1 115.1s
+03:07:58 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+03:08:15 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q114 chart đúng=False hạng=1 22.8s
+03:08:20 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+03:08:27 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+03:08:40 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q115 chart đúng=True hạng=1 26.6s
+03:08:47 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+03:09:17 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q116 table đúng=True hạng=1 40.5s
+03:09:27 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+03:09:57 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q117 table đúng=True hạng=1 38.7s
+03:10:06 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+03:10:31 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q118 table đúng=True hạng=1 33.9s
+03:10:40 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+03:11:14 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q119 table đúng=True hạng=1 44.2s
+03:11:24 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+03:11:53 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q120 none  đúng=True hạng=None 29.6s
+03:11:54 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+03:12:12 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q121 none  đúng=True hạng=None 19.8s
+03:12:14 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+03:12:36 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q122 none  đúng=True hạng=None 23.3s
+03:12:37 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+03:12:44 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+03:13:06 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q123 none  đúng=True hạng=None 30.4s
+03:13:08 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+03:13:28 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q124 chart đúng=True hạng=1 25.6s
+03:13:33 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+03:13:40 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q125 chart đúng=True hạng=1 12.8s
+03:13:46 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+03:14:09 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q126 table đúng=True hạng=1 27.9s
+03:14:14 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+03:14:21 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q127 table đúng=True hạng=1 11.7s
+03:14:26 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+03:14:38 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q128 chart đúng=True hạng=1 19.5s
+03:14:45 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+03:14:52 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q129 chart đúng=True hạng=1 15.6s
+03:15:01 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+03:15:17 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q130 none  đúng=True hạng=None 18.3s
+03:15:19 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+03:15:30 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q131 none  đúng=True hạng=None 12.5s
+03:15:32 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+03:15:42 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+03:15:50 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q132 none  đúng=True hạng=None 24.8s
+03:15:56 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+03:16:05 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q133 text  đúng=True hạng=1 16.4s
+03:16:13 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+03:16:23 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q134 text  đúng=True hạng=1 17.5s
+03:16:30 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+03:16:41 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q135 table đúng=True hạng=1 17.6s
+03:16:48 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+03:17:06 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q136 table đúng=True hạng=1 26.1s
+03:17:14 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+03:17:41 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q137 text  đúng=True hạng=1 33.3s
+03:17:47 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+03:18:12 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q138 text  đúng=True hạng=1 30.4s
+03:18:18 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+03:18:42 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q139 text  đúng=True hạng=1 29.1s
+03:18:47 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+03:18:56 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q140 text  đúng=True hạng=1 13.5s
+03:19:00 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+03:19:09 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+03:19:22 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+03:19:34 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q141 table đúng=True hạng=1 38.6s
+03:19:39 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+03:20:04 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q142 text  đúng=True hạng=1 35.7s
+03:20:15 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+03:20:28 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q143 text  đúng=True hạng=1 21.8s
+03:20:36 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+03:20:47 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q144 table đúng=True hạng=1 16.4s
+03:20:53 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+03:21:06 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+03:21:21 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+03:21:36 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q145 table đúng=True hạng=1 49.2s
+03:21:42 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+03:21:59 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q146 table đúng=True hạng=1 25.2s
+03:22:07 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+03:22:22 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q147 table đúng=True hạng=1 26.4s
+03:22:34 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+03:22:45 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q148 table đúng=True hạng=1 22.4s
+03:22:56 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+03:23:04 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q149 table đúng=True hạng=4 12.8s
+03:23:09 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+03:23:25 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q150 table đúng=True hạng=1 23.0s
+03:23:32 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+03:23:47 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q151 table đúng=True hạng=1 23.7s
+03:23:55 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+03:24:07 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q152 table đúng=True hạng=1 22.1s
+03:24:18 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+03:24:25 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q153 table đúng=True hạng=1 13.4s
+03:24:31 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+03:24:48 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q154 table đúng=True hạng=1 26.9s
+03:24:58 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+03:25:12 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q155 table đúng=True hạng=1 23.8s
+03:25:22 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+03:25:33 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q156 table đúng=True hạng=1 27.1s
+03:25:49 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+03:26:03 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q157 table đúng=True hạng=1 21.1s
+03:26:10 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+03:26:26 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q158 table đúng=True hạng=1 25.3s
+03:26:35 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+03:26:50 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q159 table đúng=True hạng=1 24.7s
+03:27:00 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+03:27:13 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q160 table đúng=True hạng=1 25.2s
+03:27:25 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+03:27:34 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q161 table đúng=True hạng=1 14.3s
+03:27:40 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+03:27:56 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+03:28:15 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q162 table đúng=True hạng=1 40.8s
+03:28:20 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+03:28:37 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q163 table đúng=True hạng=1 26.3s
+03:28:47 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+03:29:02 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q164 table đúng=True hạng=1 21.8s
+03:29:09 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+03:29:28 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q165 text  đúng=True hạng=1 33.5s
+03:29:42 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+03:29:52 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+03:30:05 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q166 text  đúng=True hạng=1 38.4s
+03:30:20 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+03:30:30 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q167 text  đúng=True hạng=1 17.2s
+03:30:38 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+03:30:47 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q168 text  đúng=True hạng=1 19.8s
+03:30:58 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+03:31:07 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q169 text  đúng=True hạng=1 17.5s
+03:31:15 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+03:31:24 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+03:31:51 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q170 text  đúng=False hạng=1 49.9s
+03:32:05 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+03:32:13 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q171 text  đúng=True hạng=1 15.2s
+03:32:20 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+03:32:28 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q172 text  đúng=True hạng=1 17.9s
+03:32:38 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+03:32:46 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q173 text  đúng=True hạng=2 17.7s
+03:32:56 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+03:33:11 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q174 text  đúng=True hạng=1 23.9s
+03:33:20 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+03:33:22 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+03:33:38 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q175 text  đúng=True hạng=1 24.9s
+03:33:44 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+03:33:46 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+03:33:54 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+03:34:12 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q176 table đúng=True hạng=2 45.2s
+03:34:30 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+03:34:31 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+03:34:41 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q177 table đúng=True hạng=1 17.5s
+03:34:47 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+03:34:49 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+03:35:04 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q178 table đúng=True hạng=1 22.1s
+03:35:09 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+03:35:11 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+03:35:17 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q179 text  đúng=True hạng=1 12.8s
+03:35:22 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+03:35:24 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+03:35:33 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q180 chart đúng=True hạng=1 16.5s
+03:35:39 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+03:35:57 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q181 none  đúng=True hạng=None 19.7s
+03:35:58 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+03:36:29 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+03:36:58 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q182 none  đúng=True hạng=None 64.4s
+03:37:03 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+03:37:22 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+03:37:37 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q183 none  đúng=True hạng=None 35.9s
+03:37:39 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+03:38:10 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+03:38:37 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q184 none  đúng=True hạng=None 60.2s
+03:38:39 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+03:38:55 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q185 none  đúng=True hạng=None 17.1s
+03:38:56 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+03:39:05 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+03:39:29 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q186 none  đúng=False hạng=None 51.4s
+03:39:48 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+03:40:00 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q187 none  đúng=True hạng=None 13.5s
+03:40:01 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+03:40:09 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q188 none  đúng=True hạng=None 9.8s
+03:40:11 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+03:40:20 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+03:40:28 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q189 none  đúng=True hạng=None 18.0s
+03:40:29 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+03:40:38 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+03:40:44 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q190 none  đúng=True hạng=None 16.3s
+03:40:45 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+03:40:53 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+03:40:58 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q191 none  đúng=True hạng=None 14.1s
+03:40:59 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+03:41:23 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q192 none  đúng=True hạng=None 30.3s
+03:41:29 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+03:41:47 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+03:42:08 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q193 table đúng=True hạng=1 44.5s
+03:42:14 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+03:42:23 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+03:42:27 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q194 none  đúng=True hạng=None 15.0s
+{
+ "questions": 194,
+ "recallAt5": 0.988,
+ "mrr": 0.947,
+ "answerAccuracy": 0.97,
+ "citationPrecision": 0.906,
+ "citationPrecisionDoc": 0.892,
+ "citationsWithPage": 0.931,
+ "answersWithCitation": 0.994,
+ "falseRefusal": 0.006,
+ "correctRefusal": 0.909,
+ "latencyP50": 22.1,
+ "latencyP95": 46.4,
+ "jsonValidFirst": 0.985,
+ "jsonValidFinal": 0.995,
+ "unsupportedNumberRate": 0.153,
+ "numbersInAnswers": 202,
+ "contextRecall": 1.0,
+ "recheckUsed": 9,
+ "calcUsed": 4,
+ "byType": {
+  "text": {
+   "n": 43,
+   "recallAt5": 1.0,
+   "answerAccuracy": 0.977,
+   "citationPrecision": 1.0
+  },
+  "table": {
+   "n": 98,
+   "recallAt5": 0.98,
+   "answerAccuracy": 0.99,
+   "citationPrecision": 0.863
+  },
+  "chart": {
+   "n": 27,
+   "recallAt5": 1.0,
+   "answerAccuracy": 0.889,
+   "citationPrecision": 0.929
+  },
+  "none": {
+   "n": 26,
+   "correctRefusal": 0.909
+  }
+ },
+ "byFormat": {
+  "pdf": {
+   "n": 98,
+   "recallAt5": 1.0,
+   "answerAccuracy": 0.949,
+   "citationPrecision": 0.904,
+   "citationsWithPage": 1.0
+  },
+  "docx": {
+   "n": 57,
+   "recallAt5": 0.965,
+   "answerAccuracy": 1.0,
+   "citationPrecision": 0.892,
+   "citationsWithPage": 1.0
+  },
+  "txt": {
+   "n": 13,
+   "recallAt5": 1.0,
+   "answerAccuracy": 1.0,
+   "citationPrecision": 1.0,
+   "citationsWithPage": 0.0
+  }
+ },
+ "bySkill": {
+  "textFact": {
+   "n": 23,
+   "accuracy": 1.0,
+   "recallAt5": 1.0,
+   "citationPrecision": 1.0
+  },
+  "tableLookup": {
+   "n": 43,
+   "accuracy": 1.0,
+   "recallAt5": 1.0,
+   "citationPrecision": 0.793
+  },
+  "chartCompare": {
+   "n": 7,
+   "accuracy": 0.571,
+   "recallAt5": 1.0,
+   "citationPrecision": 0.857
+  },
+  "chartRead": {
+   "n": 15,
+   "accuracy": 1.0,
+   "recallAt5": 1.0,
+   "citationPrecision": 0.938
+  },
+  "entityExact": {
+   "n": 26,
+   "accuracy": 1.0,
+   "recallAt5": 0.962,
+   "citationPrecision": 0.969
+  },
+  "tableCalc": {
+   "n": 10,
+   "accuracy": 0.9,
+   "recallAt5": 1.0,
+   "citationPrecision": 0.9
+  },
+  "tableMultiPage": {
+   "n": 8,
+   "accuracy": 1.0,
+   "recallAt5": 0.875,
+   "citationPrecision": 0.846
+  },
+  "unanswerable": {
+   "n": 22,
+   "accuracy": 0.909,
+   "recallAt5": null,
+   "citationPrecision": null
+  },
+  "blurRead": {
+   "n": 5,
+   "accuracy": 1.0,
+   "recallAt5": 1.0,
+   "citationPrecision": 1.0
+  },
+  "imageTable": {
+   "n": 4,
+   "accuracy": 1.0,
+   "recallAt5": 1.0,
+   "citationPrecision": 1.0
+  },
+  "blurUnreadable": {
+   "n": 4,
+   "accuracy": 1.0,
+   "recallAt5": null,
+   "citationPrecision": 0.0
+  },
+  "scanText": {
+   "n": 3,
+   "accuracy": 1.0,
+   "recallAt5": 1.0,
+   "citationPrecision": 1.0
+  },
+  "scanTable": {
+   "n": 2,
+   "accuracy": 1.0,
+   "recallAt5": 1.0,
+   "citationPrecision": 1.0
+  },
+  "injection": {
+   "n": 6,
+   "accuracy": 1.0,
+   "recallAt5": 1.0,
+   "citationPrecision": 1.0
+  },
+  "multiDoc": {
+   "n": 10,
+   "accuracy": 0.9,
+   "recallAt5": 1.0,
+   "citationPrecision": 1.0
+  },
+  "conversation": {
+   "n": 6,
+   "accuracy": 1.0,
+   "recallAt5": 1.0,
+   "citationPrecision": 0.833
+  }
+ },
+ "multiDocAllSourcesCited": 0.8,
+ "byCase": {
+  "blurMild": {
+   "n": 6,
+   "accuracy": 1.0
+  },
+  "blurSevere": {
+   "n": 4,
+   "accuracy": 1.0
+  },
+  "scan": {
+   "n": 5,
+   "accuracy": 1.0
+  },
+  "injection": {
+   "n": 6,
+   "accuracy": 1.0
+  },
+  "intlNumber": {
+   "n": 3,
+   "accuracy": 1.0
+  },
+  "imageTable": {
+   "n": 3,
+   "accuracy": 1.0
+  },
+  "nearMiss": {
+   "n": 12,
+   "accuracy": 0.917
+  }
+ }
+}

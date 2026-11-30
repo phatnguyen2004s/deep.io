@@ -1,0 +1,1995 @@
+{
+  "metadata": {
+    "file_suffix": "pdf",
+    "producer": {
+      "name": "mineru",
+      "version": "4.2.3"
+    },
+    "document": {
+      "title": "PowerPoint Presentation",
+      "authors": [
+        "dungnm"
+      ],
+      "languages": [
+        "en-US"
+      ],
+      "created_at": "2024-12-04T15:29:16+07:00",
+      "modified_at": "2024-12-04T15:29:16+07:00",
+      "creator_application": "Microsoft® PowerPoint® 2016",
+      "producer_application": "Microsoft® PowerPoint® 2016",
+      "page_count": 10,
+      "page_count_kind": "physical"
+    }
+  },
+  "extensions": {
+    "mineru": {
+      "tier": "basic",
+      "parse_mode": "txt"
+    },
+    "docvortex_layout": {
+      "version": 1,
+      "pages": [
+        {
+          "page_idx": 0,
+          "width_pt": 720.0,
+          "height_pt": 405.0
+        },
+        {
+          "page_idx": 1,
+          "width_pt": 720.0,
+          "height_pt": 405.0
+        },
+        {
+          "page_idx": 2,
+          "width_pt": 720.0,
+          "height_pt": 405.0
+        },
+        {
+          "page_idx": 3,
+          "width_pt": 720.0,
+          "height_pt": 405.0
+        },
+        {
+          "page_idx": 4,
+          "width_pt": 720.0,
+          "height_pt": 405.0
+        },
+        {
+          "page_idx": 5,
+          "width_pt": 720.0,
+          "height_pt": 405.0
+        },
+        {
+          "page_idx": 6,
+          "width_pt": 720.0,
+          "height_pt": 405.0
+        },
+        {
+          "page_idx": 7,
+          "width_pt": 720.0,
+          "height_pt": 405.0
+        },
+        {
+          "page_idx": 8,
+          "width_pt": 720.0,
+          "height_pt": 405.0
+        },
+        {
+          "page_idx": 9,
+          "width_pt": 720.0,
+          "height_pt": 405.0
+        }
+      ]
+    }
+  },
+  "pages": [
+    {
+      "page_idx": 0,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.013,
+            0.022,
+            0.245,
+            0.186
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "CUC AN TOÀN THÔNG TIN AUTHORITY OF INFORMATION SECURITY"
+            }
+          ]
+        },
+        {
+          "type": "header",
+          "index": 1,
+          "bbox": [
+            0.666,
+            0.05,
+            0.974,
+            0.148
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Năm 2024 Năm chống lừa đảo trực tuyến"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 2,
+          "bbox": [
+            0.208,
+            0.347,
+            0.791,
+            0.53
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Góc nhìn toàn cảnh an toàn thông tin năm 2024"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.638,
+            0.682,
+            0.921,
+            0.854
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Cần Thơ, ngày 05/12/2024 Phạm Tuấn An Cục An toàn thông tin",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 1,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.013,
+            0.022,
+            0.244,
+            0.187
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "CUC AN TOÀN THÔNG TIN AUTHORITY OF INFORMATION SECURITY"
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 1,
+          "bbox": [
+            0.036,
+            0.267,
+            0.371,
+            0.899
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 1,
+              "bbox": [
+                0.036,
+                0.267,
+                0.371,
+                0.899
+              ],
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 2,
+          "bbox": [
+            0.574,
+            0.18,
+            0.711,
+            0.236
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "NỘI DUNG"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.455,
+            0.34,
+            0.749,
+            0.394
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1 TÌNH HÌNH ATTTM 2024",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.472,
+            0.531,
+            0.88,
+            0.588
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2 HIỆN TRẠNG ATTT CỦA BỘ TN&MT",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.459,
+            0.722,
+            0.766,
+            0.777
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3 ĐỊNH HƯỚNG NĂM 2025",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 6,
+          "bbox": [
+            0.901,
+            0.951,
+            0.982,
+            0.982
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Trang 01/10"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 2,
+      "blocks": [
+        {
+          "type": "paragraph_title",
+          "index": 0,
+          "bbox": [
+            0.021,
+            0.064,
+            0.717,
+            0.128
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "CHỈ SỐ AN TOÀN THÔNG TIN MẠNG TOÀN CẦU GCI 2024"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.052,
+            0.172,
+            0.435,
+            0.26
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "KẾT QUẢ XẾP HẠNG TRONG TƯƠNG LAI, ĐƯỢC HÌNH THÀNH TỪ HÀNH ĐỘNG HIỆN TẠI",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 2,
+          "bbox": [
+            0.048,
+            0.157,
+            0.976,
+            0.95
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 2,
+              "bbox": [
+                0.048,
+                0.157,
+                0.976,
+                0.95
+              ],
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "footer",
+          "index": 3,
+          "bbox": [
+            0.007,
+            0.908,
+            0.047,
+            0.989
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "大"
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 4,
+          "bbox": [
+            0.9,
+            0.949,
+            0.983,
+            0.983
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Trang 03/10"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 3,
+      "blocks": [
+        {
+          "type": "paragraph_title",
+          "index": 0,
+          "bbox": [
+            0.015,
+            0.052,
+            0.622,
+            0.113
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "TÌNH HÌNH AN TOÀN THÔNG TIN MẠNG NĂM 2024"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.527,
+            0.179,
+            0.811,
+            0.234
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Lừa đảo trực tuyến gia tăng.",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.504,
+            0.252,
+            0.954,
+            0.308
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Tấn công mạng quy mô lớn, chuyên nghiệp.",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "footer",
+          "index": 3,
+          "bbox": [
+            0.006,
+            0.907,
+            0.046,
+            0.989
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "大"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.504,
+            0.326,
+            0.852,
+            0.38
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Phần mềm mã độc, ransomware.",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.504,
+            0.402,
+            0.943,
+            0.456
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "An toàn dữ liệu, xâm phạm quyền riêng tư.",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.504,
+            0.474,
+            0.959,
+            0.53
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Thiếu tuân thủ quy định pháp luật về ATTTM.",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.507,
+            0.548,
+            0.893,
+            0.602
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Thiếu hụt nguồn lực bảo đảm ATTTM.",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 8,
+          "bbox": [
+            0.252,
+            0.735,
+            0.344,
+            0.778
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "NGUY CƠ"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.227,
+            0.817,
+            0.422,
+            0.975
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2025:",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " - 3.000 cuộc tấn công/giây. - 12 mã độc/giây. - 70 lỗ hổng/điểm yếu mới/ngày."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 10,
+          "bbox": [
+            0.461,
+            0.732,
+            0.575,
+            0.782
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "ĐỐI TƯỢNG"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.456,
+            0.814,
+            0.605,
+            0.932
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Đối tượng bị tấn công: "
+            },
+            {
+              "type": "text",
+              "content": "- 2025:",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " gấp 2,7 lần 2020. "
+            },
+            {
+              "type": "text",
+              "content": "- 2030:",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " gấp 7,5 lần 2020."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 12,
+          "bbox": [
+            0.691,
+            0.725,
+            0.81,
+            0.775
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "CÔNG NGHỆ"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.679,
+            0.812,
+            0.891,
+            0.947
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Lượng tử:",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " 100% ứng dụng mật mã phi đối xứng có thể bị phá vỡ. "
+            },
+            {
+              "type": "text",
+              "content": "- AI:",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " dần thay thế con người. AI lĩnh vực ATTT đạt 38,2 tỉ $ năm 2026"
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 14,
+          "bbox": [
+            0.901,
+            0.95,
+            0.982,
+            0.983
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Trang 04/10"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 4,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.015,
+            0.004,
+            0.822,
+            0.15
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "CHỈ ĐẠO CỦA THỦ THƯỚNG CHÍNH PHỦ Chỉ thị số 09/CT-TTg (1) ATTT là bắt buộc, chiếm tối thiểu 10% kinh phí CĐS, CNTT; Công điện 33/CĐ-TTg (2) Hoàn thành phê duyệt cấp độ (9/2024) và triển khai đầy đủ phương án ATTT (12/2024) cho 100% HTTT;(3) Tuân thủ quy định, quy trình ứng cứu sự cố, khôi phục hoạt động HTTT và chia sẻ kinh nghiệm, bài học."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.042,
+            0.258,
+            0.54,
+            0.301
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "(1) ATTT là bắt buộc, chiếm tối thiểu 10% kinh phí CĐS, CNTT;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.042,
+            0.324,
+            0.87,
+            0.367
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "(2) Hoàn thành phê duyệt cấp độ (9/2024) và triển khai đầy đủ phương án ATTT (12/2024) cho 100% HTTT;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.042,
+            0.391,
+            0.866,
+            0.432
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "(3) Tuân thủ quy định, quy trình ứng cứu sự cố, khôi phục hoạt động HTTT và chia sẻ kinh nghiệm, bài học."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.036,
+            0.493,
+            0.417,
+            0.556
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Đ đy mnh công tác tuân thů quy đnh pháp lut và tăng cưòng bo đm an toàn h thông thông tin theo cp đ, Th tưóng Chính ph yêu cu:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.036,
+            0.567,
+            0.419,
+            0.766
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1. B trưng, Thú trưng cơ quan ngang b, cơ quan thuc Chính ph; Ch tich Úy ban nhân dân các tinh, thành ph trc thuc trung ưong; Chù tch Hi đng qun tri, Hi đng thành viên, Tng Giám đc các tp đoàn, tông công ty nhà nưc, ngân hàng thưong mi nhà nưc, Ngân hàng Phát trin Vit Nam, Ngâ hàng Chính sách xã hi, Ngân hàng Hp tác xã Vit Nam và t chc tín dng, ti chính nhà nưc khác trên toàn quc tp trung chi đo thc hin đng b các gii pháp sau đây:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.037,
+            0.776,
+            0.42,
+            0.917
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "a) Trc tip chi đo và ph trách công tác bo đm an toàn thông tin tr png hot đng ca cơ quan, đa phưong mình; chu trách nhim trưc Thu tương Chính ph và pháp lut nu các đơn v thuc phm vi qun lý không tuân th các quy đinh ca pháp luât v bo đm an toàn h thng thông tin theo cp đ hoc đê xy ra mt an toàn thông tin, l lρt thông tin, dū liu cá nhân, bí mt nhà nưc."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.492,
+            0.492,
+            0.897,
+            0.672
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "d) T chc rà soát, thng kê, câp nht danh mc h thông thông tin thuc pham vi qun lý bo đm 100% h thng thông tin t cp đ 1 đn cp đ5 (nu có) đang vân hành phi đươc phê duyt cp đ an toàn h thông thông in châm nht trong tháng 9 năm 2024 và trin khai đy đ phương án bo đm an toàn thông tin theo h sơ đ xut cp đ đưc phê duyt chm nht trong tháng 12 năm 2024."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.494,
+            0.72,
+            0.895,
+            0.867
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "h) Đnh k t chc hot đng thanh tra, kim tra, đánh giá tuân th các quy đnh, giám sát vic thc hin công tác bo đm an toàn thông tin theo cp đ trong phm vi qun lý, ti thiu 01 ln/01 năm. Báo cáo kt qu thc hin v B Thông tin và Truyn thôngtrưóc ngày 25 tháng 12 hàng năm đ tng hp, báo cáo Thú tuóng Chính phú."
+            }
+          ]
+        },
+        {
+          "type": "header",
+          "index": 9,
+          "bbox": [
+            0.909,
+            0.007,
+            0.969,
+            0.124
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "大"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 5,
+      "blocks": [
+        {
+          "type": "text",
+          "index": 0,
+          "bbox": [
+            0.011,
+            0.023,
+            0.891,
+            0.062
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "CHỈ ĐẠO CỦA THỦ THƯỚNG CHÍNH PHỦCông văn số 2516/BTTTT-CATTT ngày 27/6/2024 của Bộ trưởng B.TTTT gửi Bộ trưởng các bộ:",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " "
+            },
+            {
+              "type": "text",
+              "content": "Từ THỰC TIỄN rút ra NHẬN THỨC MỚI",
+              "styles": [
+                "bold",
+                "underline"
+              ]
+            },
+            {
+              "type": "text",
+              "content": ":"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.017,
+            0.083,
+            0.759,
+            0.21
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "(2) Hoàn thành phê duyệt cấp độ (/2024) và triển khai đầy đủ phương án ATTT (12/2024) cho 1=> HTTT có thể bị tấn công mạng, xảy ra sự cố bất cứ kỳ lúc nào, để chủ động bảo vệ HTTT an toàn (3) Tuân thủ quy định, quy trình ứng cứu sự cố, khôi phục hoạt động HTTT và chia sẻ kinh nghiệtuyệt đối là bất khả thi và vô cùng tốn kém. Vì vậy, B.TTTT hướng dẫn "
+            },
+            {
+              "type": "text",
+              "content": "06",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " giải pháp và trong đó có "
+            },
+            {
+              "type": "text",
+              "content": "02 trọng tâm",
+              "styles": [
+                "bold",
+                "underline"
+              ]
+            },
+            {
+              "type": "text",
+              "content": ":"
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 2,
+          "bbox": [
+            0.909,
+            0.008,
+            0.968,
+            0.124
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 2,
+              "bbox": [
+                0.909,
+                0.008,
+                0.968,
+                0.124
+              ],
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.03,
+            0.301,
+            0.29,
+            0.409
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Định kỳ thực hiện sao lưu dữ liệu ngoại tuyến (offline).",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " Sao lưu theo nguyên tắc 3-2-1"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.028,
+            0.469,
+            0.277,
+            0.607
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Triển khai giải pháp để sẵn sàng phục hồi nhanh.",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " Đưa HTTT trở lại hoạt động bình thường trong vòng 24h"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.029,
+            0.71,
+            0.32,
+            0.885
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Triển kahi các giải pháp, đặc biệt là giám sát ATTT.",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " Sớm phát hiện nguy cơ tấn công với 3 giai đoạn (1)xâm nhập HT; (2) nằm gián điệp trong hệ thống; (3) khởi tạo quá trình phá hoại hệ thống."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 6,
+          "bbox": [
+            0.3,
+            0.284,
+            0.673,
+            0.835
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 6,
+              "bbox": [
+                0.3,
+                0.284,
+                0.673,
+                0.835
+              ],
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.684,
+            0.285,
+            0.956,
+            0.395
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Phân tách, kiểm soát truy cập giữa các vùng mạng.",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " Chuyển đổi sang hư ớng dùng các nền tảng, ứng dụng."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.684,
+            0.476,
+            0.982,
+            0.682
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Giám sát, quản lý tài khoản quan trọng, quản trị HT bằng xác thực 2 lớp.",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " Giảm thiểu thiệt hại trong trường hợp kẻ tấn c ông có được mật khẩu của tài khoản quả n trị nhưng cũng không thể chiếm quyền điều khiển HT"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.683,
+            0.776,
+            0.956,
+            0.947
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Rà soát, khắc phục các lỗi cơ bản",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " Bộ TT&TT khuyến nghị lưu ý, khắc phục 14 lỗi cơ bản thường mắc phải để giải thiểu nguy cơ mất an toàn HTTT"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 6,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.013,
+            0.046,
+            0.578,
+            0.106
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "HIỆN TRẠNG PHÊ DUYỆT HSĐXCĐ BỘ TN&MT"
+            }
+          ]
+        },
+        {
+          "type": "header",
+          "index": 1,
+          "bbox": [
+            0.909,
+            0.007,
+            0.969,
+            0.123
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "大"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.011,
+            0.169,
+            0.853,
+            0.232
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "101 HTTTSố lượng HTTT: 01 HTTT cấp độ 4 chưa được vận hành (Quản lý đất đai MPLIS)",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.022,
+            0.252,
+            0.614,
+            0.318
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "39% (39 HTTT/100 HTTT đang hoạt động)Tỷ lệ phê duyệt HSĐXCĐ:",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.023,
+            0.34,
+            0.928,
+            0.407
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Tỷ lệ triển khai đầy đủ phương án bảo đảm ATHTTT theo cấp độ: 28% (28 HTTT/100 HTTT đang hoạt động)",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.298,
+            0.414,
+            0.917,
+            0.46
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Khẩn trương Phê duyệt và triển khai đầy đủ phướng án bảo đảm ATTT",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.305,
+            0.462,
+            0.488,
+            0.5
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "❑ Phương án về quản lý"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.305,
+            0.498,
+            0.493,
+            0.534
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "❑ Phương án về kỹ thuật"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.266,
+            0.537,
+            0.708,
+            0.58
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "V "
+            },
+            {
+              "type": "text",
+              "content": "Bảo đảm an toàn thông tin theo mô hình 4 lớp",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 9,
+          "bbox": [
+            0.026,
+            0.604,
+            0.139,
+            0.665
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "ĐỀ NGHỊ"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.31,
+            0.586,
+            0.562,
+            0.622
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "❑ Giám sát, bảo vệ chuyên nghiệp"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.31,
+            0.62,
+            0.523,
+            0.657
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "❑ Định kỳ kiểm tra, đánh giá"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 12,
+          "bbox": [
+            0.269,
+            0.671,
+            0.907,
+            0.716
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Triển khai phương án sao lưu dự phòng và sẵn sàng phục hồi nhanh"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.314,
+            0.712,
+            0.474,
+            0.743
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "❑ Sao lưu theo 3-2-1"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.314,
+            0.743,
+            0.676,
+            0.782
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "❑ Xây dựng phương án phục hồi nhanh trong 24h"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 15,
+          "bbox": [
+            0.31,
+            0.805,
+            0.487,
+            0.85
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Diễn tập thực chiến"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 16,
+          "bbox": [
+            0.312,
+            0.851,
+            0.787,
+            0.891
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "❑ HTTT cấp độ 3 tối thiểu tổ chức diễn tập thực chiến 01 lần/ năm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 7,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.003,
+            0.0,
+            0.132,
+            0.237
+          ],
+          "content": []
+        },
+        {
+          "type": "header",
+          "index": 1,
+          "bbox": [
+            0.143,
+            0.076,
+            0.616,
+            0.13
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "NGÀNH TÀI NGUYÊN VÀ MÔI TRƯỜNG"
+            }
+          ]
+        },
+        {
+          "type": "header",
+          "index": 2,
+          "bbox": [
+            0.91,
+            0.008,
+            0.968,
+            0.123
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "大"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 3,
+          "bbox": [
+            0.059,
+            0.269,
+            0.353,
+            0.326
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Kinh doanh có điều kiện"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.042,
+            0.345,
+            0.364,
+            0.38
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Kinh doanh dịch vụ tư vấn điều tra, đánh giá đất đai"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.042,
+            0.396,
+            0.269,
+            0.431
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Kinh doanh dịch vụ xác định giá đất"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.046,
+            0.457,
+            0.272,
+            0.492
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Kinh doanh dịch vụ xác định giá đất"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.044,
+            0.521,
+            0.501,
+            0.584
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Kinh doanh dịch vụ khai thác, sử dụng tài nguyên nước, xả nước thải vào nguồn nước"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.045,
+            0.608,
+            0.512,
+            0.672
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Kinh doanh dịch vụ điều tra cơ bản, tư vấn lập quy hoạch, đề án, báo cáo tài nguyên nước"
+            }
+          ]
+        },
+        {
+          "type": "header",
+          "index": 9,
+          "bbox": [
+            0.533,
+            0.206,
+            0.683,
+            0.231
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Điu 9. Tiêu chí xác đnh cp đ 3"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.532,
+            0.237,
+            0.899,
+            0.263
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "H thng thông tin cp đ 3 là h thng thông tin có mt trong các tiêu chí c th như sau:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.533,
+            0.27,
+            0.929,
+            0.316
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1. H thng thông tin x lý thông tin bí mt nhà nưc hoc h thng phc v quc phòng, an ninh khi bi phá hoi s làm tn hi ti quc phòng, an ninh quc gia."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.533,
+            0.323,
+            0.918,
+            0.348
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2. H thng thông tin phc v ngưi dân, doanh nghip thuc mt trong các loi hình như sau:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.533,
+            0.354,
+            0.929,
+            0.379
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "a) Cung cp thông tin và dch v công trc tuyn t mc đ 3 tr lên theo quy đnh ca pháp lut;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.534,
+            0.385,
+            0.861,
+            0.411
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "b) Cung cp dch v trc tuyn thuc danh Mc dch v kinh doanh có Điu kin;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 15,
+          "bbox": [
+            0.533,
+            0.417,
+            0.935,
+            0.462
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "c) Cung cp dch v trc tuyn khác có x lý thông tin riêng, thông tin cá nhân ca t 10.000 ngưi s dng tr lên."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 16,
+          "bbox": [
+            0.532,
+            0.468,
+            0.934,
+            0.516
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3. H thng cơ s h tàng thông tin dùng chung phc v hot đng ca các cơ quan, t chc trong phm vi mt ngành, mt tīnh hoc mt s tinh."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 17,
+          "bbox": [
+            0.525,
+            0.58,
+            0.93,
+            0.887
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "i Lưu ý: Căn c quy đnh ti mc 25 Phų lc IV Lut đu tư năm 2020 và khon 2 Đim b khon 2 Điu 9 Ngh đnh 85/2016/NĐ-CP, các h thông thông tin cung cp dch v chng khoán cn trin khai bo đm an toàn h thng thông tin theo cp đ quy đnh ti Ngh đnh s 85/2016/NĐ-CP ngày 01/7/2016 cůa Chinh phů v bo đm an toàn h thông thông tin theo cp đ và Thông tu 12/2022/tt-btttt ngày 12/8/2022 ca B trung B Thông tin và Truyn thông. Vic không trin khai bo đm an toàn h thng thông tin theo cp đ là vi phm quy đnh pháp lut và b x pht hành chinh theo Điu 88 và Điu 89 Ngh đnh s 15/2020/NĐ-CP ngày 03/02/2020 ca Chinh ph quy đnh x pht vi phm hành chinh trong lĩnh vc buu chinh, viên thông, tân sô vô tuyên đin, công ngh thông tin và giao dch đin t."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 8,
+      "blocks": [
+        {
+          "type": "footer",
+          "index": 0,
+          "bbox": [
+            0.9,
+            0.951,
+            0.983,
+            0.982
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Trang 07/10"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 1,
+          "bbox": [
+            0.021,
+            0.033,
+            0.262,
+            0.091
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "MỤC TIÊU NĂM 2025"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "paragraph_title",
+          "index": 2,
+          "bbox": [
+            0.021,
+            0.151,
+            0.759,
+            0.283
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "KHÔNG GIAN MẠNG QUỐC GIA ĐƯỢC ĐẢM BẢO AN TOÀN. DUY TRÌ NIỀM TIN SỐ - KHÔNG GIAN MẠNG VĂN MINH, LÀNH MẠNH"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "paragraph_title",
+          "index": 3,
+          "bbox": [
+            0.032,
+            0.359,
+            0.192,
+            0.404
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "MỤC TIÊU CỤ THỂ:"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.034,
+            0.417,
+            0.643,
+            0.494
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1 Duy trì thứ hạng của Việt Nam trong top 20 về Chỉ số an toàn, an ninh mạng theo đánh giá của Liên minh Viễn thông quốc tế (Chỉ số GCI)."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.033,
+            0.504,
+            0.643,
+            0.581
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2 "
+            },
+            {
+              "type": "text",
+              "content": "Đôn đốc, giám sát",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " việc tuân thủ quy định pháp luật về cấp độ ATHTTT và bảo đảm ATTT thực chất theo mô hình 4 lớp."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.034,
+            0.594,
+            0.643,
+            0.671
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3 Bảo vệ cơ sở hạ tầng thông tin trong 11 lĩnh vực quan trọng, các "
+            },
+            {
+              "type": "text",
+              "content": "sự kiện quan trọng của quốc gia",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.033,
+            0.695,
+            0.655,
+            0.747
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "4 Thanh tra, kiểm tra các cơ quan, doanh nghiệp tuân thủ quy định về ATTT",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 8,
+          "bbox": [
+            0.676,
+            0.676,
+            0.996,
+            0.944
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 8,
+              "bbox": [
+                0.676,
+                0.676,
+                0.996,
+                0.944
+              ],
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "footer",
+          "index": 9,
+          "bbox": [
+            0.005,
+            0.907,
+            0.046,
+            0.988
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "大"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 9,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.013,
+            0.022,
+            0.245,
+            0.186
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "CUC AN TOÀN THÔNG TIN AUTHORITY OF INFORMATION SECURITY"
+            }
+          ]
+        },
+        {
+          "type": "header",
+          "index": 1,
+          "bbox": [
+            0.666,
+            0.051,
+            0.974,
+            0.147
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Năm 2024 Năm chống lừa đảo trực tuyến"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.098,
+            0.414,
+            0.368,
+            0.536
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Trân trọng cảm ơn Quý vị đã lắng nghe !"
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 3,
+          "bbox": [
+            0.429,
+            0.335,
+            0.993,
+            0.993
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 3,
+              "bbox": [
+                0.429,
+                0.335,
+                0.993,
+                0.993
+              ],
+              "content": ""
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "is_full_document": true,
+  "schema": "docvortex.middle",
+  "schema_version": "2.0"
+}

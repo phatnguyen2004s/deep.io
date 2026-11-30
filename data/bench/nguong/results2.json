@@ -1,0 +1,269 @@
+{
+ "gate": {
+  "Hiện tại": {
+   "lost": 0,
+   "gain": 0,
+   "ansOk": 258,
+   "refOk": 41,
+   "nAns": 293,
+   "nRef": 48,
+   "lostIoc": 0
+  },
+  "Bạn · trung vị": {
+   "lost": 14,
+   "gain": 2,
+   "ansOk": 244,
+   "refOk": 43,
+   "nAns": 293,
+   "nRef": 48,
+   "lostIoc": 12
+  },
+  "Bạn · trung bình": {
+   "lost": 12,
+   "gain": 2,
+   "ansOk": 246,
+   "refOk": 43,
+   "nAns": 293,
+   "nRef": 48,
+   "lostIoc": 11
+  },
+  "Bạn · Q3": {
+   "lost": 33,
+   "gain": 3,
+   "ansOk": 225,
+   "refOk": 44,
+   "nAns": 293,
+   "nRef": 48,
+   "lostIoc": 12
+  },
+  "Cohere · trung bình": {
+   "lost": 21,
+   "gain": 3,
+   "ansOk": 237,
+   "refOk": 44,
+   "nAns": 293,
+   "nRef": 48,
+   "lostIoc": 12
+  },
+  "Gợi ý": {
+   "lost": 4,
+   "gain": 0,
+   "ansOk": 254,
+   "refOk": 41,
+   "nAns": 293,
+   "nRef": 48,
+   "lostIoc": 4
+  }
+ },
+ "chunk": {
+  "Hiện tại": {
+   "retN": 291,
+   "goldN": 291,
+   "lostGold": 0,
+   "nonN": 2080,
+   "cut": 0,
+   "kept": 2709,
+   "badN": 41,
+   "badCut": 0,
+   "nQ": 341
+  },
+  "Bạn · trung vị": {
+   "retN": 276,
+   "goldN": 291,
+   "lostGold": 15,
+   "nonN": 2080,
+   "cut": 1027,
+   "kept": 1517,
+   "badN": 41,
+   "badCut": 16,
+   "nQ": 341
+  },
+  "Bạn · trung bình": {
+   "retN": 280,
+   "goldN": 291,
+   "lostGold": 11,
+   "nonN": 2080,
+   "cut": 896,
+   "kept": 1672,
+   "badN": 41,
+   "badCut": 15,
+   "nQ": 341
+  },
+  "Bạn · Q3": {
+   "retN": 268,
+   "goldN": 291,
+   "lostGold": 23,
+   "nonN": 2080,
+   "cut": 1526,
+   "kept": 940,
+   "badN": 41,
+   "badCut": 22,
+   "nQ": 341
+  },
+  "Cohere · trung bình": {
+   "retN": 269,
+   "goldN": 291,
+   "lostGold": 22,
+   "nonN": 2080,
+   "cut": 1389,
+   "kept": 1089,
+   "badN": 41,
+   "badCut": 22,
+   "nQ": 341
+  },
+  "Gợi ý · tuyệt đối": {
+   "retN": 288,
+   "goldN": 291,
+   "lostGold": 3,
+   "nonN": 2080,
+   "cut": 332,
+   "kept": 2332,
+   "badN": 41,
+   "badCut": 6,
+   "nQ": 341
+  },
+  "Gợi ý · tương đối": {
+   "retN": 288,
+   "goldN": 291,
+   "lostGold": 3,
+   "nonN": 2080,
+   "cut": 812,
+   "kept": 1768,
+   "badN": 41,
+   "badCut": 2,
+   "nQ": 341
+  }
+ },
+ "fitAll": {
+  "Bạn · trung vị": 0.76841,
+  "Bạn · trung bình": 0.63966475,
+  "Bạn · Q3": 0.9531000000000001,
+  "Cohere · trung bình": 0.910128,
+  "Gợi ý · t1": 0.034,
+  "Gợi ý · t2": 0.026,
+  "Gợi ý · r": 0.497
+ },
+ "info": {
+  "neg": 360,
+  "negKept": 360,
+  "q1": 0.35106750000000003,
+  "q3": 0.9531000000000001
+ },
+ "foldRange": {
+  "Bạn · trung vị": [
+   0.768042,
+   0.7303550000000001,
+   0.8033250000000001
+  ],
+  "Bạn · trung bình": [
+   0.6397590394868371,
+   0.6115188965517241,
+   0.6619635036496351
+  ],
+  "Bạn · Q3": [
+   0.950344,
+   0.93096,
+   0.96027
+  ],
+  "Cohere · trung bình": [
+   0.9230075,
+   0.88020875,
+   0.94698475
+  ],
+  "Gợi ý · t1": [
+   0.0766,
+   0.034,
+   0.225
+  ],
+  "Gợi ý · t2": [
+   0.1,
+   0.026,
+   0.221
+  ],
+  "Gợi ý · r": [
+   0.6038,
+   0.497,
+   0.675
+  ]
+ },
+ "refFail": [
+  [
+   "a138",
+   0.995,
+   "Tháng 02/2022, hệ thống giám sát ngành BHXH ghi nhận bao nhiêu IP của các đơn vị kết nối t"
+  ],
+  [
+   "a140",
+   0.999,
+   "Thông tư 12/2022/TT-BTTTT hết hiệu lực từ ngày nào?"
+  ],
+  [
+   "a141",
+   0.982,
+   "Theo RFC 9116, tệp security.txt được phép có dung lượng tối đa bao nhiêu kilobyte?"
+  ],
+  [
+   "a144",
+   0.998,
+   "Theo phụ lục 1, BHXH tỉnh Lạng Sơn có bao nhiêu lượt kết nối tới máy chủ CnC trong tháng 0"
+  ],
+  [
+   "a147",
+   0.602,
+   "Theo NIST SP 800-61 Revision 3, thời hạn tối đa để báo cáo sự cố cho cơ quan quản lý Việt "
+  ],
+  [
+   "q107",
+   0.063,
+   "Trung tâm có bao nhiêu nhân sự trực ca đêm cố định?"
+  ],
+  [
+   "q186",
+   0.912,
+   "Bản tin tình báo mối đe doạ số 5/2026 ghi nhận hoạt động của nhóm tấn công nào?"
+  ]
+ ],
+ "badCites": [
+  0.02827,
+  0.02827,
+  0.02827,
+  0.03091,
+  0.03091,
+  0.03091,
+  0.03253,
+  0.03253,
+  0.03253,
+  0.22593,
+  0.24817,
+  0.39164,
+  0.45708,
+  0.45708,
+  0.55685,
+  0.75958,
+  0.77848,
+  0.80317,
+  0.80348,
+  0.94024,
+  0.94024,
+  0.94024,
+  0.95938,
+  0.97496,
+  0.97797,
+  0.98127,
+  0.98487,
+  0.98555,
+  0.98742,
+  0.98893,
+  0.98959,
+  0.99416,
+  0.99416,
+  0.99468,
+  0.9961,
+  0.99698,
+  0.99766,
+  0.9986,
+  0.99885,
+  0.9995,
+  0.99963
+ ]
+}

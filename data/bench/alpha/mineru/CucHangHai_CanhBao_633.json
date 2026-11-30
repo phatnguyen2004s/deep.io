@@ -1,0 +1,804 @@
+{
+  "metadata": {
+    "file_suffix": "pdf",
+    "producer": {
+      "name": "mineru",
+      "version": "4.2.3"
+    },
+    "document": {
+      "authors": [
+        "Phu Khanh"
+      ],
+      "languages": [
+        "en"
+      ],
+      "created_at": "2025-02-17T11:28:12+07:00",
+      "modified_at": "2025-02-18T16:28:45+07:00",
+      "creator_application": "Microsoft® Word for Microsoft 365",
+      "producer_application": "VGCACrypto 1.0.11 ©2014 VGCA - Ban Co yeu Chinh phu; modified using iTextSharp™ 5.5.9 ©2000-2016 iText Group NV (AGPL-version)",
+      "page_count": 7,
+      "page_count_kind": "physical"
+    }
+  },
+  "extensions": {
+    "mineru": {
+      "tier": "basic",
+      "parse_mode": "txt"
+    },
+    "docvortex_layout": {
+      "version": 1,
+      "pages": [
+        {
+          "page_idx": 0,
+          "width_pt": 595.3200073242188,
+          "height_pt": 841.9199829101562
+        },
+        {
+          "page_idx": 1,
+          "width_pt": 595.3200073242188,
+          "height_pt": 841.9199829101562
+        },
+        {
+          "page_idx": 2,
+          "width_pt": 595.5599975585938,
+          "height_pt": 842.0399780273438
+        },
+        {
+          "page_idx": 3,
+          "width_pt": 595.5599975585938,
+          "height_pt": 842.0399780273438
+        },
+        {
+          "page_idx": 4,
+          "width_pt": 595.5599975585938,
+          "height_pt": 842.0399780273438
+        },
+        {
+          "page_idx": 5,
+          "width_pt": 595.5599975585938,
+          "height_pt": 842.0399780273438
+        },
+        {
+          "page_idx": 6,
+          "width_pt": 595.5599975585938,
+          "height_pt": 842.0399780273438
+        }
+      ]
+    }
+  },
+  "pages": [
+    {
+      "page_idx": 0,
+      "blocks": [
+        {
+          "type": "paragraph_title",
+          "index": 0,
+          "bbox": [
+            0.17,
+            0.065,
+            0.417,
+            0.1
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "BỘ GIAO THÔNG VẬN TẢI CỤC HÀNG HẢI VIỆT NAM"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "doc_title",
+          "index": 1,
+          "bbox": [
+            0.47,
+            0.065,
+            0.933,
+            0.107
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc"
+            }
+          ],
+          "level": 1
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.149,
+            0.116,
+            0.437,
+            0.167
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Số: /CHHVN-KHCNMT V/v cảnh báo lỗ hổng bảo mật tháng 02 năm 2025."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.53,
+            0.118,
+            0.907,
+            0.139
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Hà Nội, ngày tháng 02 năm 2025"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.198,
+            0.189,
+            0.297,
+            0.209
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Kính gửi:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.319,
+            0.222,
+            0.553,
+            0.242
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Các đơn vị trực thuộc;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.318,
+            0.241,
+            0.904,
+            0.263
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Công ty TNHH MTV Thông tin điện tử hàng hải Việt Nam."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.135,
+            0.289,
+            0.911,
+            0.509
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Cục Hàng hải Việt Nam nhận được thông tin cảnh báo về nguy cơ tấn công mạng liên quan tới các lỗ hổng bảo mật trong các sản phẩm của Microsoft (Windows và các thành phần của Windows, Office và các thành phần của Office, Hyper-V, SharePoint Server, .NET và Visual Studio, Azure, BitLocker, Remote Desktop Services và Windows Virtual Trusted Platform Module) và các sản phẩm khác (Palo Alto Networks PAN-OS, Mitel MiCollab, Router hãng Four-Faith mẫu F3x24 và F3x36, Cleo Harmony, VLTrader, LexiCom, Apache MINA, Apache Struts, Apache Tomcat, FortiClientEMS, ColdFusion). Các lỗ hổng bảo mật này cho phép đối tượng tấn công thực thi mã từ xa (Thông tin chi tiết tại phụ lục kèm theo)."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.136,
+            0.516,
+            0.909,
+            0.603
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Để bảo đảm an toàn thông tin mạng cho Hệ thống công nghệ thông tin của Cục Hàng hải Việt Nam và các đơn vị trực thuộc, Cục Hàng hải Việt Nam yêu cầu Công ty TNHH MTV Thông tin điện tử hàng hải Việt Nam và các đơn vị trực thuộc chủ động thực hiện các biện pháp sau:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.135,
+            0.604,
+            0.91,
+            0.713
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1. Kiểm tra, rà soát hệ thống thông tin đang sử dụng có khả năng bị ảnh hưởng bởi các lỗ hổng an toàn thông tin nêu trên; và thực hiện cập nhật bản vá kịp thời để tránh nguy cơ bị tấn công. Chủ động theo dõi các thông tin liên quan đến các chiến dịch tấn công mạng để thực hiện ngăn chặn nhằm tránh nguy cơ bị tấn công."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.136,
+            0.714,
+            0.91,
+            0.803
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2. Tăng cường giám sát và sẵn sàng phương án xử lý khi phát hiện có dấu hiệu bị khai thác, tấn công mạng; đồng thời thường xuyên theo dõi kênh cảnh báo của các cơ quan chức năng và các tổ chức về an toàn thông tin, an ninh mạng để phát hiện kịp thời các nguy cơ tấn công mạng."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.135,
+            0.808,
+            0.911,
+            0.92
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Trường hợp cần thiết, liên hệ với Trung tâm Công nghệ thông tin - Bộ Giao thông vận tải (ông Dương Đình Trung - số điện thoại 0985366388), Phòng Khoa học - Công nghệ và Môi trường, Cục Hàng hải Việt Nam (ông Bùi Ngọc Thi - số điện thoại 0374596606) và các cơ quan chức năng về an toàn thông tin, an ninh mạng để được hỗ trợ xử lý."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 1,
+      "blocks": [
+        {
+          "type": "text",
+          "index": 0,
+          "bbox": [
+            0.184,
+            0.095,
+            0.812,
+            0.118
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Cục Hàng hải Việt Nam yêu cầu các đơn vị triển khai thực hiện./."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.137,
+            0.125,
+            0.236,
+            0.143
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Nơi nhận:",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.138,
+            0.142,
+            0.233,
+            0.157
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Như trên;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.598,
+            0.124,
+            0.82,
+            0.145
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "KT. CỤC TRƯỞNG",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.137,
+            0.156,
+            0.312,
+            0.173
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Cục trưởng (để b/c);"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.596,
+            0.144,
+            0.823,
+            0.166
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "PHÓ CỤC TRƯỞNG",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.137,
+            0.171,
+            0.317,
+            0.189
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Lưu: VT, KHCNMT."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.629,
+            0.257,
+            0.791,
+            0.283
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Nguyễn Hoàng",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 2,
+      "blocks": [
+        {
+          "type": "paragraph_title",
+          "index": 0,
+          "bbox": [
+            0.483,
+            0.068,
+            0.565,
+            0.088
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Phụ lục"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "paragraph_title",
+          "index": 1,
+          "bbox": [
+            0.219,
+            0.091,
+            0.827,
+            0.113
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "THÔNG TIN VỀ CÁC LỖ HỔNG AN TOÀN THÔNG TIN"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "paragraph_title",
+          "index": 2,
+          "bbox": [
+            0.192,
+            0.119,
+            0.434,
+            0.14
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1.Thông tin các lỗ hổng"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "table",
+          "index": 3,
+          "bbox": [
+            0.14,
+            0.144,
+            0.93,
+            0.848
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 3,
+              "bbox": [
+                0.14,
+                0.144,
+                0.93,
+                0.848
+              ],
+              "content": "<table><tbody><tr><td>STT</td><td>CVE</td><td>Mô tả</td><td>Link tham khảo</td></tr><tr><td>1</td><td>CVE-2025-21333CVE-2025-21334CVE-2025-21335</td><td>- Điểm CVSS: 7.8 (Cao). - Mô tả: Lỗ hổng trong Windows Hyper-V NT Kernel Integration VSP cho phép đối tượng tấn công thực hiện leo thang đặc quyền. Lỗ hổng hiện đang bị khai thác trong thực tế. - Ảnh hưởng: Windows 10, Windows 11, Windows Server 2025.</td><td>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2025-21333 https://msrc.microsoft.com/update-guide/vulnerability/CVE-2025-21334 https://msrc.microsoft.com/update-guide/vulnerability/CVE-2025-21335</td></tr><tr><td>2</td><td>CVE-2025-21298</td><td>- Điểm CVSS: 9.8 (Nghiêm trọng). - Mô tả: Lỗ hổng trong Windows OLE cho phép đối tượng tấn công thực thi mã từ xa. - Ảnh hưởng: Windows 10, Windows 11, Windows Server 2008, 2012, 2016, 2019, 2022, 2025.</td><td>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2025-21298</td></tr><tr><td>3</td><td>CVE-2025-21297CVE-2025-21309</td><td>- Điểm CVSS: 8.1 (Nghiêm trọng). - Mô tả: Lỗ hổng trong Windows Remote Desktop Services cho phép đối tượng tấn công thực thi mã từ xa. - Ảnh hưởng: Windows Server 2012, 2016, 2019, 2022, 2025.</td><td>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2025-21297 https://msrc.microsoft.com/update-guide/vulnerability/CVE-2025-21309</td></tr><tr><td>4</td><td>CVE-2025-21308</td><td>- Điểm CVSS: 6.5 (Cao). - Mô tả: Lỗ hổng trong Windows Themes cho phép đối tượng tấn công thực hiện tấn công giả mạo (spoofing). Thông tin chi tiết về lỗ hổng đã được công bố công khai. - Ảnh hưởng: Windows 10, Windows 11, Windows Server 2012, 2016, 2019, 2022, 2025.</td><td>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2025-21308</td></tr><tr><td>5</td><td>CVE-2025-21186CVE-2025-21366CVE-2025-21395</td><td>- Điểm CVSS: 7.8 (Cao). - Mô tả: Lỗ hổng trong Microsoft Access cho phép đối tượng tấn công thực thi mã từ xa. Thông tin chi tiết về lỗ hổng đã được công bố công khai. - Ảnh hưởng: Microsoft Access 2016, Microsoft Office LTSC 2021, 2024, Microsoft 365 Apps for Enterprise, Microsoft Office 2019.</td><td>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2025-21186 https://msrc.microsoft.com/update-guide/vulnerability/CVE-2025-21366 https://msrc.microsoft.com/update-guide/vulnerability/CVE-2025-21395</td></tr></tbody></table>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 3,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.515,
+            0.044,
+            0.531,
+            0.058
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 1,
+          "bbox": [
+            0.14,
+            0.066,
+            0.929,
+            0.913
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 1,
+              "bbox": [
+                0.14,
+                0.066,
+                0.929,
+                0.913
+              ],
+              "content": "<table><tbody><tr><td>STT</td><td>CVE</td><td>Mô tả</td><td>Link tham khảo</td></tr><tr><td>6</td><td>CVE-2025-21275</td><td>- Điểm CVSS: 7.8 (Cao). - Mô tả: Lỗ hổng trong Windows App Package Installer cho phép đối tượng tấn công thực hiện leo thang đặc quyền. Thông tin chi tiết về lỗ hổng đã được công bố công khai. - Ảnh hưởng: Windows 10, Windows 11, Windows Server 2022, 2025.</td><td>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2025-21275</td></tr><tr><td>7</td><td>CVE-2025-21311</td><td>- Điểm CVSS: 9.8 (Nghiêm trọng). - Mô tả: Lỗ hổng trong Windows NTLM V1 cho phép đối tượng tấn công thực hiện leo thang đặc quyền. - Ảnh hưởng: Windows 11, Windows Server2022, 2025.</td><td>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2025-21311</td></tr><tr><td>8</td><td>CVE-2025-21354CVE-2025-21362</td><td>- Điểm CVSS: 7.8 (Cao). - Mô tả: Lỗ hổng trong Microsoft Excel cho phép đối tượng tấn công thực thi mã từ xa. - Ảnh hưởng: Microsoft Office LTSC 2021, 2024, Microsoft 365 Apps for Enterprise, Microsoft Office 2019, Office Online Server.</td><td>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2025-21354 https://msrc.microsoft.com/update-guide/vulnerability/CVE-2025-21362</td></tr><tr><td>9</td><td>CVE-2025-21402</td><td>- Điểm CVSS: 7.8 (Cao). - Mô tả: Lỗ hổng trong Microsoft Office OneNote cho phép đối tượng tấn công thực thi mã từ xa. - Ảnh hưởng: Microsoft Office LTSC 2021, 2024, Microsoft OneNote.</td><td>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2025-21402</td></tr><tr><td>10</td><td>CVE-2025-21365</td><td>- Điểm CVSS: 7.8 (Cao). - Mô tả: Lỗ hổng trong Microsoft Office cho phép đối tượng tấn công thực thi mã từ xa. - Ảnh hưởng: Microsoft Office LTSC 2024, Microsoft 365 Apps for Enterprise.</td><td>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2025-21365</td></tr><tr><td>11</td><td>CVE-2025-21345CVE-2025-21356</td><td>- Điểm CVSS: 7.8 (Cao). - Mô tả: Lỗ hổng trong Microsoft Office Visio cho phép đối tượng tấn công thực thi mã từ xa. - Ảnh hưởng: Microsoft Office LTSC 2021, 2024, Microsoft 365 Apps for Enterprise, Microsoft Office 2019.</td><td>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2025-21345</td></tr><tr><td>12</td><td>CVE-2025-21363</td><td>- Điểm CVSS: 7.8 (Cao). - Mô tả: Lỗ hổng trong Microsoft Word cho phép đối tượng tấn công thực thi mã từ xa. - Ảnh hưởng: Microsoft Office LTSC 2021, 2024, Microsoft 365 Apps for Enterprise.</td><td>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2025-21363</td></tr></tbody></table>"
+            }
+          ],
+          "continues_prev": true
+        }
+      ]
+    },
+    {
+      "page_idx": 4,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.516,
+            0.044,
+            0.531,
+            0.059
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 1,
+          "bbox": [
+            0.14,
+            0.066,
+            0.929,
+            0.859
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 1,
+              "bbox": [
+                0.14,
+                0.066,
+                0.929,
+                0.859
+              ],
+              "content": "<table><tbody><tr><td>STT</td><td>CVE</td><td>Mô tả</td><td>Link tham khảo</td></tr><tr><td>13</td><td>CVE-2025-21357CVE-2025-21361</td><td>- Điểm CVSS: 7.8 (Cao). - Mô tả: Lỗ hổng trong Microsoft Outlook cho phép đối tượng tấn công thực thi mã từ xa. - Ảnh hưởng: Microsoft Office LTSC 2021, 2024, Microsoft 365 Apps for Enterprise, Microsoft Office 2019, Microsoft Outlook2016.</td><td>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2025-21357 https://msrc.microsoft.com/update-guide/vulnerability/CVE-2025-21361</td></tr><tr><td>14</td><td>CVE-2025-21344CVE-2025-21348</td><td>- Điểm CVSS: 7.8 (Cao). - Mô tả: Lỗ hổng trong SharePoint Server cho phép đối tượng tấn công thực thi mã từ xa. - Ảnh hưởng: Microsoft SharePoint Server Subscription Edition, Microsoft SharePoint Server 2019, Microsoft SharePoint Enterprise Server 2016.</td><td>https://msrc.microsoft.com/update-guide/vulnerability/CVE-2025-21344 https://msrc.microsoft.com/update-guide/vulnerability/CVE-2025-21348</td></tr><tr><td>15</td><td>CVE-2024-3393</td><td>- Điểm CVSS: Chưa xác định. - Mô tả: Lỗ hổng cho phép đối tượng tấn công thực hiện tấn công từ chối dịch vụ. - Ảnh hưởng: Palo Alto Networks PAN-OS. - Lỗ hổng chưa có mã khai thác và đang bị khai thác trong thực tế.</td><td>https://nvd.nist.gov/vuln/detail/CVE-2024-3393</td></tr><tr><td>16</td><td>CVE-2024-41713</td><td>- Điểm CVSS: 7.5 (Cao). - Mô tả: Lỗ hổng cho phép đối tượng tấn công truy cập và thực hiện các hành vi trái phép. - Ảnh hưởng: Mitel MiCollab. - Lỗ hổng đã có mã khai thác và đang bị khai thác trong thực tế.</td><td>https://nvd.nist.gov/vuln/detail/CVE-2024-41713</td></tr><tr><td>17</td><td>CVE-2024-12856</td><td>- Điểm CVSS: 7.2 (Cao). - Mô tả: Lỗ hổng cho phép đối tượng tấn công thực thi mã từ xa. - Ảnh hưởng: Router hãng Four-Faith mẫu F3x24 và F3x36. - Lỗ hổng chưa có mã khai thác và đang bị khai thác trong thực tế.</td><td>https://nvd.nist.gov/vuln/detail/CVE-2024-12856</td></tr><tr><td>18</td><td>CVE-2018-0802</td><td>- Điểm CVSS: 7.8 (Cao). - Mô tả: Lỗ hổng cho phép đối tượng tấn công thực thi mã từ xa. - Ảnh hưởng: Microsoft Office 2007, 2010, 2016.- Lỗ hổng đã có mã khai thác và đang bị khai thác trong thực tế.</td><td>https://nvd.nist.gov/vuln/detail/CVE-2018-0802</td></tr></tbody></table>"
+            }
+          ],
+          "continues_prev": true
+        }
+      ]
+    },
+    {
+      "page_idx": 5,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.516,
+            0.044,
+            0.531,
+            0.058
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "4"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 1,
+          "bbox": [
+            0.14,
+            0.066,
+            0.93,
+            0.912
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 1,
+              "bbox": [
+                0.14,
+                0.066,
+                0.93,
+                0.912
+              ],
+              "content": "<table><tbody><tr><td>STT</td><td>CVE</td><td>Mô tả</td><td>Link tham khảo</td></tr><tr><td>19</td><td>CVE-2024-49138</td><td>- Điểm CVSS: 7.8 (Cao). - Mô tả: Lỗ hổng cho phép đối tượng tấn công thực hiện tấn công leo thang đặc quyền. - Ảnh hưởng: Microsoft Windows 10, Windows 11, Windows Server 2008, 2012, 2016, 2019, 2022, 2025.- Lỗ hổng chưa có mã khai thác và đang bị khai thác trong thực tế.</td><td>https://nvd.nist.gov/vuln/detail/CVE-2024-49138</td></tr><tr><td>20</td><td>CVE-2024-50623</td><td>- Điểm CVSS: 9.8 (Nghiêm trọng). - Mô tả: Lỗ hổng cho phép đối tượng tấn công thực thi mã từ xa. - Ảnh hưởng: Cleo Harmony, VLTrader, LexiCom. - Lỗ hổng đã có mã khai thác và đang bị khai thác trong thực tế.</td><td>https://nvd.nist.gov/vuln/detail/CVE-2024-50623</td></tr><tr><td>21</td><td>CVE-2024-52046</td><td>- Điểm CVSS: 10.0 (Nghiêm trọng). - Mô tả: Lỗ hổng cho phép đối tượng tấn công thực thi mã từ xa. - Ảnh hưởng: Apache MINA. - Lỗ hổng chưa có mã khai thác và chưa bị khai thác trong thực tế.</td><td>https://nvd.nist.gov/vuln/detail/CVE-2024-52046</td></tr><tr><td>22</td><td>CVE-2024-53677</td><td>- Điểm CVSS: 9.5 (Nghiêm trọng). - Mô tả: Lỗ hổng cho phép đối tượng tấn công thực thi mã từ xa. - Ảnh hưởng: Apache Struts. - Lỗ hổng đã có mã khai thác và đang bị khai thác trong thực tế.</td><td>https://nvd.nist.gov/vuln/detail/CVE-2024-53677</td></tr><tr><td>23</td><td>CVE-2024-56337</td><td>- Điểm CVSS: Chưa xác định. - Mô tả: Lỗ hổng cho phép đối tượng tấn công truy cập và thực thi các hành vi trái phép. - Ảnh hưởng: Apache Tomcat. - Lỗ hổng chưa có mã khai thác và đang bị khai thác trong thực tế.</td><td>https://nvd.nist.gov/vuln/detail/CVE-2024-56337</td></tr><tr><td>24</td><td>CVE-2023-48788</td><td>- Điểm CVSS: 9.8 (Nghiêm trọng). - Mô tả: Lỗ hổng cho phép đối tượng tấn công thực thi mã từ xa. - Ảnh hưởng: FortiClientEMS. - Lỗ hổng đã có mã khai thác và đang bị khai thác trong thực tế.</td><td>https://nvd.nist.gov/vuln/detail/CVE-2023-48788</td></tr><tr><td>25</td><td>CVE-2024-35250</td><td>- Điểm CVSS: 7.8 (Cao). - Mô tả: Lỗ hổng cho phép đối tượng tấn công thực hiện tấn công leo thang đặc quyền.</td><td>https://nvd.nist.gov/vuln/detail/CVE-2024-35250</td></tr></tbody></table>"
+            }
+          ],
+          "continues_prev": true
+        }
+      ]
+    },
+    {
+      "page_idx": 6,
+      "blocks": [
+        {
+          "type": "table",
+          "index": 1,
+          "bbox": [
+            0.141,
+            0.065,
+            0.929,
+            0.304
+          ],
+          "content": [
+            {
+              "type": "table_caption",
+              "index": 0,
+              "bbox": [
+                0.516,
+                0.044,
+                0.531,
+                0.058
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "5"
+                }
+              ]
+            },
+            {
+              "type": "table_body",
+              "index": 1,
+              "bbox": [
+                0.141,
+                0.065,
+                0.929,
+                0.304
+              ],
+              "content": "<table><tbody><tr><td>STT</td><td>CVE</td><td>Mô tả</td><td>Link tham khảo</td></tr><tr><td></td><td></td><td>- Ảnh hưởng: Microsoft Windows 10, Windows 11, Windows Server 2008, 2012, 2016, 2019, 2022.- Lỗ hổng đã có mã khai thác và đang bị khai thác trong thực tế.</td><td></td></tr><tr><td>26</td><td>CVE-2024-20767</td><td>- Điểm CVSS: 7.4 (Cao). - Mô tả: Lỗ hổng cho phép đối tượng tấn công truy cập và thực hiện các hành vi trái phép. - Ảnh hưởng: ColdFusion. - Lỗ hổng đã có mã khai thác và đang bị khai thác trong thực tế.</td><td>https://nvd.nist.gov/vuln/detail/CVE-2024-20767</td></tr></tbody></table>"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 2,
+          "bbox": [
+            0.186,
+            0.311,
+            0.44,
+            0.331
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2. Hướng dẫn khắc phục"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.128,
+            0.331,
+            0.907,
+            0.37
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Tăng cường giám sát và sẵn sàng phương án xử lý khi phát hiện có dấu hiệu bị khai thác, tấn công mạng."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.129,
+            0.369,
+            0.908,
+            0.427
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Thường xuyên theo dõi kênh cảnh báo của các cơ quan chức năng và các tổ chức về an toàn thông tin, an ninh mạng để phát hiện kịp thời các nguy cơ tấn công mạng."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.128,
+            0.426,
+            0.909,
+            0.486
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Kiểm tra, rà soát, xác định máy tính sử dụng hệ điều hành Windows có khả năng bị ảnh hưởng. Biện pháp tốt nhất để khắc phục là cập nhật bản vá cho các lỗ hổng an toàn thông tin nêu trên theo hướng dẫn của hãng."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 6,
+          "bbox": [
+            0.185,
+            0.491,
+            0.407,
+            0.51
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3. Tài liệu tham khảo"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.185,
+            0.517,
+            0.578,
+            0.537
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "https://msrc.microsoft.com/update-guide/"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.138,
+            0.543,
+            0.836,
+            0.583
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "https:"
+            },
+            {
+              "type": "hyperlink",
+              "url": "http://www.zerodayinitiative.com/blog/2025/1/14/the-january-2025-",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "//www.zerodayinitiative.com/blog/2025/1/14/the-january-2025-"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": "security-update-review"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "is_full_document": true,
+  "schema": "docvortex.middle",
+  "schema_version": "2.0"
+}

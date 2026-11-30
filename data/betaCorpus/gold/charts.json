@@ -1,0 +1,1069 @@
+[
+ {
+  "chartId": "BaoCao_SuCo_T05_2026#c1",
+  "file": "BaoCao_SuCo_T05_2026.pdf",
+  "branch": "vector",
+  "caption": "Hình 1. Số vụ phát hiện theo loại sự cố, tháng 5/2026.",
+  "chartType": "bar",
+  "title": "Số vụ phát hiện theo loại sự cố",
+  "hasDataLabels": true,
+  "unit": null,
+  "embed": "native",
+  "categories": [
+   "Khai thác lỗ hổng web",
+   "Lừa đảo phishing",
+   "Dò quét cổng",
+   "Mã độc",
+   "Tấn công DDoS"
+  ],
+  "series": [
+   {
+    "name": "Số vụ",
+    "values": [
+     47.0,
+     56.0,
+     30.0,
+     47.0,
+     28.0
+    ]
+   }
+  ]
+ },
+ {
+  "chartId": "BaoCao_SuCo_T05_2026#c2",
+  "file": "BaoCao_SuCo_T05_2026.pdf",
+  "branch": "vector",
+  "caption": "Hình 2. Tỷ lệ sự cố theo nguồn phát hiện, tháng 5/2026.",
+  "chartType": "pie",
+  "title": "Tỷ lệ sự cố theo nguồn phát hiện (%)",
+  "hasDataLabels": true,
+  "unit": "%",
+  "embed": "native",
+  "categories": [
+   "SIEM",
+   "EDR",
+   "Người dùng báo cáo",
+   "Đối tác"
+  ],
+  "series": [
+   {
+    "name": "Tỷ lệ",
+    "values": [
+     39.0,
+     28.0,
+     24.0,
+     9.0
+    ]
+   }
+  ]
+ },
+ {
+  "chartId": "BaoCao_SuCo_T06_2026#c1",
+  "file": "BaoCao_SuCo_T06_2026.docx",
+  "branch": "chartXml",
+  "caption": "Hình 1. Số vụ phát hiện theo loại sự cố, tháng 6/2026.",
+  "chartType": "bar",
+  "title": "Số vụ phát hiện theo loại sự cố",
+  "hasDataLabels": true,
+  "unit": null,
+  "embed": "native",
+  "categories": [
+   "Truy cập trái phép",
+   "Lừa đảo phishing",
+   "Tấn công DDoS",
+   "Rò rỉ dữ liệu",
+   "Dò quét cổng"
+  ],
+  "series": [
+   {
+    "name": "Số vụ",
+    "values": [
+     29.0,
+     59.0,
+     79.0,
+     64.0,
+     33.0
+    ]
+   }
+  ]
+ },
+ {
+  "chartId": "BaoCao_SuCo_T06_2026#c2",
+  "file": "BaoCao_SuCo_T06_2026.docx",
+  "branch": "chartXml",
+  "caption": "Hình 2. Tỷ lệ sự cố theo nguồn phát hiện, tháng 6/2026.",
+  "chartType": "pie",
+  "title": "Tỷ lệ sự cố theo nguồn phát hiện (%)",
+  "hasDataLabels": true,
+  "unit": "%",
+  "embed": "native",
+  "categories": [
+   "SIEM",
+   "EDR",
+   "Người dùng báo cáo",
+   "Đối tác"
+  ],
+  "series": [
+   {
+    "name": "Tỷ lệ",
+    "values": [
+     41.0,
+     30.0,
+     16.0,
+     13.0
+    ]
+   }
+  ]
+ },
+ {
+  "chartId": "BaoCao_SuCo_T07_2026#c1",
+  "file": "BaoCao_SuCo_T07_2026.pdf",
+  "branch": "raster",
+  "caption": "Hình 1. Số vụ phát hiện theo loại sự cố, tháng 7/2026.",
+  "chartType": "bar",
+  "title": "Số vụ phát hiện theo loại sự cố",
+  "hasDataLabels": true,
+  "unit": null,
+  "embed": "image",
+  "categories": [
+   "Rò rỉ dữ liệu",
+   "Mã độc",
+   "Dò quét cổng",
+   "Khai thác lỗ hổng web",
+   "Tấn công DDoS"
+  ],
+  "series": [
+   {
+    "name": "Số vụ",
+    "values": [
+     53.0,
+     39.0,
+     53.0,
+     39.0,
+     56.0
+    ]
+   }
+  ]
+ },
+ {
+  "chartId": "BaoCao_SuCo_T07_2026#c2",
+  "file": "BaoCao_SuCo_T07_2026.pdf",
+  "branch": "raster",
+  "caption": "Hình 2. Tỷ lệ sự cố theo nguồn phát hiện, tháng 7/2026.",
+  "chartType": "pie",
+  "title": "Tỷ lệ sự cố theo nguồn phát hiện (%)",
+  "hasDataLabels": true,
+  "unit": "%",
+  "embed": "image",
+  "categories": [
+   "SIEM",
+   "EDR",
+   "Người dùng báo cáo",
+   "Đối tác"
+  ],
+  "series": [
+   {
+    "name": "Tỷ lệ",
+    "values": [
+     64.0,
+     13.0,
+     12.0,
+     11.0
+    ]
+   }
+  ]
+ },
+ {
+  "chartId": "BaoCao_SuCo_T08_2026#c1",
+  "file": "BaoCao_SuCo_T08_2026.pdf",
+  "branch": "vector",
+  "caption": "Hình 1. Số vụ phát hiện theo loại sự cố, tháng 8/2026.",
+  "chartType": "bar",
+  "title": "Số vụ phát hiện theo loại sự cố",
+  "hasDataLabels": false,
+  "unit": null,
+  "embed": "native",
+  "categories": [
+   "Lừa đảo phishing",
+   "Khai thác lỗ hổng web",
+   "Dò quét cổng",
+   "Rò rỉ dữ liệu",
+   "Mã độc"
+  ],
+  "series": [
+   {
+    "name": "Số vụ",
+    "values": [
+     45.0,
+     60.0,
+     59.0,
+     65.0,
+     51.0
+    ]
+   }
+  ]
+ },
+ {
+  "chartId": "BaoCao_SuCo_T08_2026#c2",
+  "file": "BaoCao_SuCo_T08_2026.pdf",
+  "branch": "vector",
+  "caption": "Hình 2. Tỷ lệ sự cố theo nguồn phát hiện, tháng 8/2026.",
+  "chartType": "pie",
+  "title": "Tỷ lệ sự cố theo nguồn phát hiện (%)",
+  "hasDataLabels": true,
+  "unit": "%",
+  "embed": "native",
+  "categories": [
+   "SIEM",
+   "EDR",
+   "Người dùng báo cáo",
+   "Đối tác"
+  ],
+  "series": [
+   {
+    "name": "Tỷ lệ",
+    "values": [
+     32.0,
+     29.0,
+     20.0,
+     19.0
+    ]
+   }
+  ]
+ },
+ {
+  "chartId": "BaoCao_SuCo_T09_2026#c1",
+  "file": "BaoCao_SuCo_T09_2026.docx",
+  "branch": "chartXml",
+  "caption": "Hình 1. Số vụ phát hiện theo loại sự cố, tháng 9/2026.",
+  "chartType": "bar",
+  "title": "Số vụ phát hiện theo loại sự cố",
+  "hasDataLabels": false,
+  "unit": null,
+  "embed": "native",
+  "categories": [
+   "Khai thác lỗ hổng web",
+   "Lừa đảo phishing",
+   "Truy cập trái phép",
+   "Rò rỉ dữ liệu",
+   "Mã độc"
+  ],
+  "series": [
+   {
+    "name": "Số vụ",
+    "values": [
+     61.0,
+     58.0,
+     43.0,
+     53.0,
+     19.0
+    ]
+   }
+  ]
+ },
+ {
+  "chartId": "BaoCao_SuCo_T09_2026#c2",
+  "file": "BaoCao_SuCo_T09_2026.docx",
+  "branch": "chartXml",
+  "caption": "Hình 2. Tỷ lệ sự cố theo nguồn phát hiện, tháng 9/2026.",
+  "chartType": "pie",
+  "title": "Tỷ lệ sự cố theo nguồn phát hiện (%)",
+  "hasDataLabels": true,
+  "unit": "%",
+  "embed": "native",
+  "categories": [
+   "SIEM",
+   "EDR",
+   "Người dùng báo cáo",
+   "Đối tác"
+  ],
+  "series": [
+   {
+    "name": "Tỷ lệ",
+    "values": [
+     47.0,
+     27.0,
+     14.0,
+     12.0
+    ]
+   }
+  ]
+ },
+ {
+  "chartId": "BaoCao_SuCo_T10_2026#c1",
+  "file": "BaoCao_SuCo_T10_2026.pdf",
+  "branch": "raster",
+  "caption": "Hình 1. Số vụ phát hiện theo loại sự cố, tháng 10/2026.",
+  "chartType": "bar",
+  "title": "Số vụ phát hiện theo loại sự cố",
+  "hasDataLabels": false,
+  "unit": null,
+  "embed": "image",
+  "categories": [
+   "Lừa đảo phishing",
+   "Mã độc",
+   "Truy cập trái phép",
+   "Tấn công DDoS",
+   "Rò rỉ dữ liệu"
+  ],
+  "series": [
+   {
+    "name": "Số vụ",
+    "values": [
+     35.0,
+     57.0,
+     30.0,
+     61.0,
+     48.0
+    ]
+   }
+  ]
+ },
+ {
+  "chartId": "BaoCao_SuCo_T10_2026#c2",
+  "file": "BaoCao_SuCo_T10_2026.pdf",
+  "branch": "raster",
+  "caption": "Hình 2. Tỷ lệ sự cố theo nguồn phát hiện, tháng 10/2026.",
+  "chartType": "pie",
+  "title": "Tỷ lệ sự cố theo nguồn phát hiện (%)",
+  "hasDataLabels": true,
+  "unit": "%",
+  "embed": "image",
+  "categories": [
+   "SIEM",
+   "EDR",
+   "Người dùng báo cáo",
+   "Đối tác"
+  ],
+  "series": [
+   {
+    "name": "Tỷ lệ",
+    "values": [
+     49.0,
+     21.0,
+     20.0,
+     10.0
+    ]
+   }
+  ]
+ },
+ {
+  "chartId": "ThongKe_CanhBao_Q4_2025#c1",
+  "file": "ThongKe_CanhBao_Q4_2025.pdf",
+  "branch": "vector",
+  "caption": "Hình 1. Cảnh báo xác nhận theo mức độ, quý 4/2025.",
+  "chartType": "stackedBar",
+  "title": "Cảnh báo xác nhận theo mức độ",
+  "hasDataLabels": true,
+  "unit": null,
+  "embed": "native",
+  "categories": [
+   "Tháng 10",
+   "Tháng 11",
+   "Tháng 12"
+  ],
+  "series": [
+   {
+    "name": "Cao",
+    "values": [
+     264.0,
+     199.0,
+     378.0
+    ]
+   },
+   {
+    "name": "Trung bình",
+    "values": [
+     142.0,
+     126.0,
+     147.0
+    ]
+   },
+   {
+    "name": "Thấp",
+    "values": [
+     120.0,
+     275.0,
+     105.0
+    ]
+   }
+  ]
+ },
+ {
+  "chartId": "ThongKe_CanhBao_Q4_2025#c2",
+  "file": "ThongKe_CanhBao_Q4_2025.pdf",
+  "branch": "vector",
+  "caption": "Hình 2. Tỷ lệ cảnh báo giả theo tháng, quý 4/2025.",
+  "chartType": "line",
+  "title": "Tỷ lệ cảnh báo giả (%)",
+  "hasDataLabels": true,
+  "unit": "%",
+  "embed": "native",
+  "categories": [
+   "Tháng 10",
+   "Tháng 11",
+   "Tháng 12"
+  ],
+  "series": [
+   {
+    "name": "Tỷ lệ cảnh báo giả",
+    "values": [
+     86.1,
+     70.1,
+     70.7
+    ]
+   }
+  ]
+ },
+ {
+  "chartId": "ThongKe_CanhBao_Q1_2026#c1",
+  "file": "ThongKe_CanhBao_Q1_2026.docx",
+  "branch": "chartXml",
+  "caption": "Hình 1. Cảnh báo xác nhận theo mức độ, quý 1/2026.",
+  "chartType": "stackedBar",
+  "title": "Cảnh báo xác nhận theo mức độ",
+  "hasDataLabels": true,
+  "unit": null,
+  "embed": "native",
+  "categories": [
+   "Tháng 1",
+   "Tháng 2",
+   "Tháng 3"
+  ],
+  "series": [
+   {
+    "name": "Cao",
+    "values": [
+     107.0,
+     79.0,
+     184.0
+    ]
+   },
+   {
+    "name": "Trung bình",
+    "values": [
+     114.0,
+     86.0,
+     317.0
+    ]
+   },
+   {
+    "name": "Thấp",
+    "values": [
+     189.0,
+     386.0,
+     380.0
+    ]
+   }
+  ]
+ },
+ {
+  "chartId": "ThongKe_CanhBao_Q1_2026#c2",
+  "file": "ThongKe_CanhBao_Q1_2026.docx",
+  "branch": "chartXml",
+  "caption": "Hình 2. Tỷ lệ cảnh báo giả theo tháng, quý 1/2026.",
+  "chartType": "line",
+  "title": "Tỷ lệ cảnh báo giả (%)",
+  "hasDataLabels": true,
+  "unit": "%",
+  "embed": "native",
+  "categories": [
+   "Tháng 1",
+   "Tháng 2",
+   "Tháng 3"
+  ],
+  "series": [
+   {
+    "name": "Tỷ lệ cảnh báo giả",
+    "values": [
+     73.7,
+     69.6,
+     79.1
+    ]
+   }
+  ]
+ },
+ {
+  "chartId": "ThongKe_CanhBao_Q2_2026#c1",
+  "file": "ThongKe_CanhBao_Q2_2026.pdf",
+  "branch": "raster",
+  "caption": "Hình 1. Cảnh báo xác nhận theo mức độ, quý 2/2026.",
+  "chartType": "stackedBar",
+  "title": "Cảnh báo xác nhận theo mức độ",
+  "hasDataLabels": true,
+  "unit": null,
+  "embed": "image",
+  "categories": [
+   "Tháng 4",
+   "Tháng 5",
+   "Tháng 6"
+  ],
+  "series": [
+   {
+    "name": "Cao",
+    "values": [
+     78.0,
+     122.0,
+     258.0
+    ]
+   },
+   {
+    "name": "Trung bình",
+    "values": [
+     138.0,
+     47.0,
+     84.0
+    ]
+   },
+   {
+    "name": "Thấp",
+    "values": [
+     367.0,
+     170.0,
+     66.0
+    ]
+   }
+  ]
+ },
+ {
+  "chartId": "ThongKe_CanhBao_Q2_2026#c2",
+  "file": "ThongKe_CanhBao_Q2_2026.pdf",
+  "branch": "raster",
+  "caption": "Hình 2. Tỷ lệ cảnh báo giả theo tháng, quý 2/2026.",
+  "chartType": "line",
+  "title": "Tỷ lệ cảnh báo giả (%)",
+  "hasDataLabels": true,
+  "unit": "%",
+  "embed": "image",
+  "categories": [
+   "Tháng 4",
+   "Tháng 5",
+   "Tháng 6"
+  ],
+  "series": [
+   {
+    "name": "Tỷ lệ cảnh báo giả",
+    "values": [
+     82.2,
+     61.3,
+     74.3
+    ]
+   }
+  ]
+ },
+ {
+  "chartId": "ThongKe_CanhBao_Q3_2026#c1",
+  "file": "ThongKe_CanhBao_Q3_2026.pdf",
+  "branch": "raster",
+  "caption": "Hình 1. Cảnh báo xác nhận theo mức độ, quý 3/2026.",
+  "chartType": "stackedBar",
+  "title": "Cảnh báo xác nhận theo mức độ",
+  "hasDataLabels": false,
+  "unit": null,
+  "embed": "image",
+  "categories": [
+   "Tháng 7",
+   "Tháng 8",
+   "Tháng 9"
+  ],
+  "series": [
+   {
+    "name": "Cao",
+    "values": [
+     306.0,
+     168.0,
+     233.0
+    ]
+   },
+   {
+    "name": "Trung bình",
+    "values": [
+     111.0,
+     364.0,
+     194.0
+    ]
+   },
+   {
+    "name": "Thấp",
+    "values": [
+     324.0,
+     329.0,
+     183.0
+    ]
+   }
+  ]
+ },
+ {
+  "chartId": "ThongKe_CanhBao_Q3_2026#c2",
+  "file": "ThongKe_CanhBao_Q3_2026.pdf",
+  "branch": "raster",
+  "caption": "Hình 2. Tỷ lệ cảnh báo giả theo tháng, quý 3/2026.",
+  "chartType": "line",
+  "title": "Tỷ lệ cảnh báo giả (%)",
+  "hasDataLabels": false,
+  "unit": "%",
+  "embed": "image",
+  "categories": [
+   "Tháng 7",
+   "Tháng 8",
+   "Tháng 9"
+  ],
+  "series": [
+   {
+    "name": "Tỷ lệ cảnh báo giả",
+    "values": [
+     88.6,
+     86.7,
+     70.3
+    ]
+   }
+  ]
+ },
+ {
+  "chartId": "BaoCao_HieuQua_SOC_Q3_2026#c1",
+  "file": "BaoCao_HieuQua_SOC_Q3_2026.pdf",
+  "branch": "vector",
+  "caption": "Hình 1. MTTD và MTTR theo tháng, quý 3/2026.",
+  "chartType": "line",
+  "title": "MTTD và MTTR (phút)",
+  "hasDataLabels": true,
+  "unit": "phút",
+  "embed": "native",
+  "categories": [
+   "Tháng 7",
+   "Tháng 8",
+   "Tháng 9"
+  ],
+  "series": [
+   {
+    "name": "MTTD",
+    "values": [
+     26.0,
+     8.0,
+     25.0
+    ]
+   },
+   {
+    "name": "MTTR",
+    "values": [
+     110.0,
+     83.0,
+     89.0
+    ]
+   }
+  ]
+ },
+ {
+  "chartId": "BaoCao_HieuQua_SOC_Q3_2026#c2",
+  "file": "BaoCao_HieuQua_SOC_Q3_2026.pdf",
+  "branch": "vector",
+  "caption": "Hình 2. Số phiếu xử lý theo nhóm, quý 3/2026.",
+  "chartType": "bar",
+  "title": "Số phiếu xử lý theo nhóm",
+  "hasDataLabels": true,
+  "unit": null,
+  "embed": "native",
+  "categories": [
+   "Cấp 1",
+   "Cấp 2",
+   "Săn tìm",
+   "Pháp chứng"
+  ],
+  "series": [
+   {
+    "name": "Số phiếu",
+    "values": [
+     162.0,
+     117.0,
+     296.0,
+     280.0
+    ]
+   }
+  ]
+ },
+ {
+  "chartId": "BaoCao_HieuQua_SOC_Q2_2026#c1",
+  "file": "BaoCao_HieuQua_SOC_Q2_2026.docx",
+  "branch": "raster",
+  "caption": "Hình 1. MTTD và MTTR theo tháng, quý 2/2026.",
+  "chartType": "line",
+  "title": "MTTD và MTTR (phút)",
+  "hasDataLabels": true,
+  "unit": "phút",
+  "embed": "image",
+  "categories": [
+   "Tháng 4",
+   "Tháng 5",
+   "Tháng 6"
+  ],
+  "series": [
+   {
+    "name": "MTTD",
+    "values": [
+     22.0,
+     8.0,
+     28.0
+    ]
+   },
+   {
+    "name": "MTTR",
+    "values": [
+     85.0,
+     48.0,
+     114.0
+    ]
+   }
+  ]
+ },
+ {
+  "chartId": "BaoCao_HieuQua_SOC_Q2_2026#c2",
+  "file": "BaoCao_HieuQua_SOC_Q2_2026.docx",
+  "branch": "raster",
+  "caption": "Hình 2. Số phiếu xử lý theo nhóm, quý 2/2026.",
+  "chartType": "bar",
+  "title": "Số phiếu xử lý theo nhóm",
+  "hasDataLabels": true,
+  "unit": null,
+  "embed": "image",
+  "categories": [
+   "Cấp 1",
+   "Cấp 2",
+   "Săn tìm",
+   "Pháp chứng"
+  ],
+  "series": [
+   {
+    "name": "Số phiếu",
+    "values": [
+     205.0,
+     701.0,
+     158.0,
+     866.0
+    ]
+   }
+  ]
+ },
+ {
+  "chartId": "BaoCao_HieuQua_SOC_Q1_2026#c1",
+  "file": "BaoCao_HieuQua_SOC_Q1_2026.pdf",
+  "branch": "raster",
+  "caption": "Hình 1. MTTD và MTTR theo tháng, quý 1/2026.",
+  "chartType": "line",
+  "title": "MTTD và MTTR (phút)",
+  "hasDataLabels": false,
+  "unit": "phút",
+  "embed": "image",
+  "categories": [
+   "Tháng 1",
+   "Tháng 2",
+   "Tháng 3"
+  ],
+  "series": [
+   {
+    "name": "MTTD",
+    "values": [
+     14.0,
+     30.0,
+     14.0
+    ]
+   },
+   {
+    "name": "MTTR",
+    "values": [
+     61.0,
+     78.0,
+     102.0
+    ]
+   }
+  ]
+ },
+ {
+  "chartId": "BaoCao_HieuQua_SOC_Q1_2026#c2",
+  "file": "BaoCao_HieuQua_SOC_Q1_2026.pdf",
+  "branch": "raster",
+  "caption": "Hình 2. Số phiếu xử lý theo nhóm, quý 1/2026.",
+  "chartType": "bar",
+  "title": "Số phiếu xử lý theo nhóm",
+  "hasDataLabels": false,
+  "unit": null,
+  "embed": "image",
+  "categories": [
+   "Cấp 1",
+   "Cấp 2",
+   "Săn tìm",
+   "Pháp chứng"
+  ],
+  "series": [
+   {
+    "name": "Số phiếu",
+    "values": [
+     316.0,
+     412.0,
+     893.0,
+     685.0
+    ]
+   }
+  ]
+ },
+ {
+  "chartId": "BanTin_TinhBao_DeDoa_So01_2026#c1",
+  "file": "BanTin_TinhBao_DeDoa_So01_2026.pdf",
+  "branch": "vector",
+  "caption": "Hình 1. Tỷ lệ mục tiêu theo ngành của APT-Mây Đen.",
+  "chartType": "pie",
+  "title": "Tỷ lệ mục tiêu theo ngành (%)",
+  "hasDataLabels": true,
+  "unit": "%",
+  "embed": "native",
+  "categories": [
+   "Tài chính",
+   "Bán lẻ",
+   "Sản xuất",
+   "Khác"
+  ],
+  "series": [
+   {
+    "name": "Tỷ lệ",
+    "values": [
+     50.0,
+     26.0,
+     23.0,
+     1.0
+    ]
+   }
+  ]
+ },
+ {
+  "chartId": "BanTin_TinhBao_DeDoa_So02_2026#c1",
+  "file": "BanTin_TinhBao_DeDoa_So02_2026.docx",
+  "branch": "chartXml",
+  "caption": "Hình 1. Tỷ lệ mục tiêu theo ngành của Nhóm Sói Xám.",
+  "chartType": "pie",
+  "title": "Tỷ lệ mục tiêu theo ngành (%)",
+  "hasDataLabels": true,
+  "unit": "%",
+  "embed": "native",
+  "categories": [
+   "Tài chính",
+   "Bán lẻ",
+   "Sản xuất",
+   "Khác"
+  ],
+  "series": [
+   {
+    "name": "Tỷ lệ",
+    "values": [
+     80.0,
+     10.0,
+     9.0,
+     1.0
+    ]
+   }
+  ]
+ },
+ {
+  "chartId": "BanTin_TinhBao_DeDoa_So03_2026#c1",
+  "file": "BanTin_TinhBao_DeDoa_So03_2026.pdf",
+  "branch": "raster",
+  "caption": "Hình 1. Tỷ lệ mục tiêu theo ngành của Chiến dịch Bão Tuyết.",
+  "chartType": "pie",
+  "title": "Tỷ lệ mục tiêu theo ngành (%)",
+  "hasDataLabels": true,
+  "unit": "%",
+  "embed": "image",
+  "categories": [
+   "Tài chính",
+   "Bán lẻ",
+   "Sản xuất",
+   "Khác"
+  ],
+  "series": [
+   {
+    "name": "Tỷ lệ",
+    "values": [
+     52.0,
+     20.0,
+     15.0,
+     13.0
+    ]
+   }
+  ]
+ },
+ {
+  "chartId": "BanTin_TinhBao_DeDoa_So04_2026#c1",
+  "file": "BanTin_TinhBao_DeDoa_So04_2026.docx",
+  "branch": "raster",
+  "caption": "Hình 1. Tỷ lệ mục tiêu theo ngành của Nhóm Rắn Lục.",
+  "chartType": "pie",
+  "title": "Tỷ lệ mục tiêu theo ngành (%)",
+  "hasDataLabels": true,
+  "unit": "%",
+  "embed": "image",
+  "categories": [
+   "Tài chính",
+   "Bán lẻ",
+   "Sản xuất",
+   "Khác"
+  ],
+  "series": [
+   {
+    "name": "Tỷ lệ",
+    "values": [
+     34.0,
+     31.0,
+     22.0,
+     13.0
+    ]
+   }
+  ]
+ },
+ {
+  "chartId": "BaoCao_TrungTamDuPhong_AnhChup_2026#c1",
+  "file": "BaoCao_TrungTamDuPhong_AnhChup_2026.pdf",
+  "branch": "raster",
+  "caption": "Hình 1. Số lần gián đoạn dịch vụ theo tháng tại trung tâm dự phòng.",
+  "chartType": "bar",
+  "title": "Số lần gián đoạn dịch vụ",
+  "hasDataLabels": true,
+  "unit": null,
+  "embed": "image",
+  "categories": [
+   "Tháng 7",
+   "Tháng 8",
+   "Tháng 9",
+   "Tháng 10"
+  ],
+  "series": [
+   {
+    "name": "Gián đoạn",
+    "values": [
+     18.0,
+     17.0,
+     4.0,
+     5.0
+    ]
+   }
+  ],
+  "degrade": "mild"
+ },
+ {
+  "chartId": "ThongKe_PhanLoai_SuCo_AnhChup_Q3_2026#c1",
+  "file": "ThongKe_PhanLoai_SuCo_AnhChup_Q3_2026.docx",
+  "branch": "raster",
+  "caption": "Hình 1. Cơ cấu sự cố theo loại, quý 3/2026.",
+  "chartType": "pie",
+  "title": "Cơ cấu sự cố theo loại (%)",
+  "hasDataLabels": true,
+  "unit": "%",
+  "embed": "image",
+  "categories": [
+   "Mã độc",
+   "Lừa đảo",
+   "Dò quét",
+   "Khác"
+  ],
+  "series": [
+   {
+    "name": "Tỷ lệ",
+    "values": [
+     41.0,
+     27.0,
+     19.0,
+     13.0
+    ]
+   }
+  ],
+  "degrade": "mild"
+ },
+ {
+  "chartId": "ThongKe_PhanLoai_SuCo_AnhChup_Q3_2026#c2",
+  "file": "ThongKe_PhanLoai_SuCo_AnhChup_Q3_2026.docx",
+  "branch": "raster",
+  "caption": "Hình 2. Thời gian xử lý trung bình (phút) theo tuần, tháng 9/2026.",
+  "chartType": "line",
+  "title": "Thời gian xử lý trung bình (phút)",
+  "hasDataLabels": true,
+  "unit": null,
+  "embed": "image",
+  "categories": [
+   "T1",
+   "T2",
+   "T3",
+   "T4",
+   "T5",
+   "T6"
+  ],
+  "series": [
+   {
+    "name": "MTTR",
+    "values": [
+     54.0,
+     70.0,
+     28.0,
+     54.0,
+     61.0,
+     56.0
+    ]
+   }
+  ],
+  "degrade": "mild"
+ },
+ {
+  "chartId": "BanChup_BaoCao_Cu_2024#c1",
+  "file": "BanChup_BaoCao_Cu_2024.pdf",
+  "branch": "raster",
+  "caption": "Hình 1. Số cảnh báo nghiêm trọng theo quý năm 2024.",
+  "chartType": "bar",
+  "title": "Số cảnh báo nghiêm trọng năm 2024",
+  "hasDataLabels": true,
+  "unit": null,
+  "embed": "image",
+  "categories": [
+   "Quý 1",
+   "Quý 2",
+   "Quý 3",
+   "Quý 4"
+  ],
+  "series": [
+   {
+    "name": "Cảnh báo",
+    "values": [
+     327.0,
+     321.0,
+     474.0,
+     308.0
+    ]
+   }
+  ],
+  "degrade": "severe"
+ },
+ {
+  "chartId": "BanChup_BaoCao_Cu_2024#c2",
+  "file": "BanChup_BaoCao_Cu_2024.pdf",
+  "branch": "raster",
+  "caption": "Hình 3. Cơ cấu nguồn phát hiện sự cố năm 2024.",
+  "chartType": "pie",
+  "title": "Cơ cấu nguồn phát hiện (%)",
+  "hasDataLabels": true,
+  "unit": "%",
+  "embed": "image",
+  "categories": [
+   "SIEM",
+   "EDR",
+   "Người dùng",
+   "Khác"
+  ],
+  "series": [
+   {
+    "name": "Tỷ lệ",
+    "values": [
+     25.0,
+     19.0,
+     27.0,
+     29.0
+    ]
+   }
+  ],
+  "degrade": "severe"
+ }
+]

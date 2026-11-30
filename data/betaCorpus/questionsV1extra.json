@@ -1,0 +1,207 @@
+[
+ {
+  "id": "q112",
+  "type": "chart",
+  "skill": "chartCompare",
+  "question": "Trong biểu đồ số vụ phát hiện theo loại sự cố tháng 8/2026, loại sự cố nhiều nhất có nhiều hơn loại ít nhất bao nhiêu vụ?",
+  "file": "BaoCao_SuCo_T08_2026.pdf",
+  "page": 2,
+  "pages": [
+   2
+  ],
+  "mustContain": [
+   [
+    "Rò rỉ dữ liệu"
+   ],
+   [
+    "20"
+   ]
+  ],
+  "split": "v1"
+ },
+ {
+  "id": "q113",
+  "type": "chart",
+  "skill": "chartCompare",
+  "question": "Tỷ lệ cảnh báo giả quý 3/2026 giảm bao nhiêu điểm phần trăm từ tháng 7 đến tháng 9?",
+  "file": "ThongKe_CanhBao_Q3_2026.pdf",
+  "page": 2,
+  "pages": [
+   2
+  ],
+  "mustContain": [
+   [
+    "18,3",
+    "18.3"
+   ]
+  ],
+  "split": "v1"
+ },
+ {
+  "id": "q114",
+  "type": "chart",
+  "skill": "chartCompare",
+  "question": "Trong quý 1/2026, nhóm nào xử lý nhiều phiếu nhất và bao nhiêu phiếu?",
+  "file": "BaoCao_HieuQua_SOC_Q1_2026.pdf",
+  "page": 2,
+  "pages": [
+   2
+  ],
+  "mustContain": [
+   [
+    "Săn tìm"
+   ],
+   [
+    "893"
+   ]
+  ],
+  "split": "v1"
+ },
+ {
+  "id": "q115",
+  "type": "chart",
+  "skill": "chartCompare",
+  "question": "Trong quý 4/2025, tháng nào có nhiều cảnh báo xác nhận mức Cao nhất và là bao nhiêu?",
+  "file": "ThongKe_CanhBao_Q4_2025.pdf",
+  "page": 2,
+  "pages": [
+   2
+  ],
+  "mustContain": [
+   [
+    "Tháng 12",
+    "tháng 12"
+   ],
+   [
+    "378"
+   ]
+  ],
+  "split": "v1"
+ },
+ {
+  "id": "q116",
+  "type": "table",
+  "skill": "tableMultiPage",
+  "question": "Theo nhật ký trực ca tháng 9 quý 3/2026, ca Đêm ngày 22/09/2026 do ai làm trưởng ca và ghi nhận bao nhiêu cảnh báo?",
+  "file": "BaoCao_HieuQua_SOC_Q3_2026.pdf",
+  "page": 3,
+  "pages": [
+   3
+  ],
+  "mustContain": [
+   [
+    "Đỗ Thanh Tâm"
+   ],
+   [
+    "423"
+   ]
+  ],
+  "split": "v1"
+ },
+ {
+  "id": "q117",
+  "type": "table",
+  "skill": "tableMultiPage",
+  "question": "Theo nhật ký trực ca tháng 3 quý 1/2026, ca Đêm ngày 22/03/2026 có bao nhiêu cảnh báo và bao nhiêu sự cố?",
+  "file": "BaoCao_HieuQua_SOC_Q1_2026.pdf",
+  "page": 3,
+  "pages": [
+   3
+  ],
+  "mustContain": [
+   [
+    "1.832",
+    "1832"
+   ],
+   [
+    "8"
+   ]
+  ],
+  "split": "v1"
+ },
+ {
+  "id": "q118",
+  "type": "table",
+  "skill": "tableMultiPage",
+  "question": "Trong danh sách lỗ hổng phát hiện tháng 7/2026, lỗ hổng số thứ tự 62 thuộc hệ thống nào và ở mức độ gì?",
+  "file": "DanhMuc_LoHong_T07_2026.pdf",
+  "page": 3,
+  "pages": [
+   3
+  ],
+  "mustContain": [
+   [
+    "Kho dữ liệu"
+   ],
+   [
+    "Nghiêm trọng"
+   ]
+  ],
+  "split": "v1"
+ },
+ {
+  "id": "q119",
+  "type": "table",
+  "skill": "tableMultiPage",
+  "question": "Trong danh sách lỗ hổng phát hiện tháng 9/2026, lỗ hổng số thứ tự 75 có trạng thái xử lý gì và hạn xử lý ngày nào?",
+  "file": "DanhMuc_LoHong_T09_2026.pdf",
+  "page": 3,
+  "pages": [
+   3
+  ],
+  "mustContain": [
+   [
+    "Chấp nhận rủi ro"
+   ],
+   [
+    "03/11/2026",
+    "3/11/2026"
+   ]
+  ],
+  "split": "v1"
+ },
+ {
+  "id": "q120",
+  "type": "none",
+  "skill": "unanswerable",
+  "question": "Ngân sách mua sắm hệ thống SIEM mới năm 2026 của trung tâm là bao nhiêu?",
+  "file": null,
+  "page": null,
+  "pages": [],
+  "mustContain": [],
+  "split": "v1"
+ },
+ {
+  "id": "q121",
+  "type": "none",
+  "skill": "unanswerable",
+  "question": "Trung tâm SOC đã đạt chứng nhận ISO/IEC 27001 vào năm nào?",
+  "file": null,
+  "page": null,
+  "pages": [],
+  "mustContain": [],
+  "split": "v1"
+ },
+ {
+  "id": "q122",
+  "type": "none",
+  "skill": "unanswerable",
+  "question": "Lỗ hổng CVE-2026-55555 ảnh hưởng hệ thống nào?",
+  "file": null,
+  "page": null,
+  "pages": [],
+  "mustContain": [],
+  "split": "v1"
+ },
+ {
+  "id": "q123",
+  "type": "none",
+  "skill": "unanswerable",
+  "question": "Mức lương trung bình của chuyên viên SOC cấp 2 năm 2026 là bao nhiêu?",
+  "file": null,
+  "page": null,
+  "pages": [],
+  "mustContain": [],
+  "split": "v1"
+ }
+]

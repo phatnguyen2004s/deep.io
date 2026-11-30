@@ -1,0 +1,111 @@
+{
+ "all": {
+  "n": 35,
+  "detected": 33,
+  "typeOk": 33,
+  "relaxedAccuracy": 0.941176,
+  "chartsAllCorrect": 32,
+  "points": 170,
+  "estimateShare": 0.1824
+ },
+ "byBranch": {
+  "chartXml": {
+   "n": 7,
+   "detected": 7,
+   "typeOk": 7,
+   "relaxedAccuracy": 1.0,
+   "chartsAllCorrect": 7,
+   "points": 34,
+   "estimateShare": 0.0
+  },
+  "vector": {
+   "n": 9,
+   "detected": 9,
+   "typeOk": 9,
+   "relaxedAccuracy": 1.0,
+   "chartsAllCorrect": 9,
+   "points": 44,
+   "estimateShare": 0.1136
+  },
+  "rasterLabeled": {
+   "n": 14,
+   "detected": 12,
+   "typeOk": 12,
+   "relaxedAccuracy": 0.876923,
+   "chartsAllCorrect": 12,
+   "points": 65,
+   "estimateShare": 0.0
+  },
+  "rasterUnlabeled": {
+   "n": 5,
+   "detected": 5,
+   "typeOk": 5,
+   "relaxedAccuracy": 0.925926,
+   "chartsAllCorrect": 4,
+   "points": 27,
+   "estimateShare": 0.963
+  }
+ },
+ "byType": {
+  "bar": {
+   "n": 11,
+   "detected": 10,
+   "typeOk": 10,
+   "relaxedAccuracy": 0.92,
+   "chartsAllCorrect": 10,
+   "points": 50,
+   "estimateShare": 0.28
+  },
+  "stackedBar": {
+   "n": 4,
+   "detected": 4,
+   "typeOk": 4,
+   "relaxedAccuracy": 1.0,
+   "chartsAllCorrect": 4,
+   "points": 36,
+   "estimateShare": 0.25
+  },
+  "line": {
+   "n": 8,
+   "detected": 8,
+   "typeOk": 8,
+   "relaxedAccuracy": 0.944444,
+   "chartsAllCorrect": 7,
+   "points": 36,
+   "estimateShare": 0.2222
+  },
+  "pie": {
+   "n": 12,
+   "detected": 11,
+   "typeOk": 11,
+   "relaxedAccuracy": 0.916667,
+   "chartsAllCorrect": 11,
+   "points": 48,
+   "estimateShare": 0.0
+  }
+ },
+ "confusion": {
+  "bar": {
+   "bar": 10,
+   "none": 1
+  },
+  "pie": {
+   "pie": 11,
+   "none": 1
+  },
+  "stackedBar": {
+   "stackedBar": 4
+  },
+  "line": {
+   "line": 8
+  }
+ },
+ "pieSumOk": {
+  "ok": 11,
+  "n": 11
+ },
+ "nonChartFigures": {
+  "n": 5,
+  "rejected": 4
+ }
+}

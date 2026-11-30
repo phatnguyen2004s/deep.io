@@ -1,0 +1,126 @@
+{
+ "all": {
+  "n": 30,
+  "detected": 30,
+  "typeOk": 30,
+  "relaxedAccuracy": 0.986486,
+  "chartsAllCorrect": 29,
+  "points": 148,
+  "estimateShare": 0.2095
+ },
+ "byBranch": {
+  "chartXml": {
+   "n": 7,
+   "detected": 7,
+   "typeOk": 7,
+   "relaxedAccuracy": 1.0,
+   "chartsAllCorrect": 7,
+   "points": 34,
+   "estimateShare": 0.0
+  },
+  "vector": {
+   "n": 9,
+   "detected": 9,
+   "typeOk": 9,
+   "relaxedAccuracy": 1.0,
+   "chartsAllCorrect": 9,
+   "points": 44,
+   "estimateShare": 0.1136
+  },
+  "rasterLabeled": {
+   "n": 9,
+   "detected": 9,
+   "typeOk": 9,
+   "relaxedAccuracy": 1.0,
+   "chartsAllCorrect": 9,
+   "points": 43,
+   "estimateShare": 0.0
+  },
+  "rasterUnlabeled": {
+   "n": 5,
+   "detected": 5,
+   "typeOk": 5,
+   "relaxedAccuracy": 0.925926,
+   "chartsAllCorrect": 4,
+   "points": 27,
+   "estimateShare": 0.963
+  }
+ },
+ "byType": {
+  "bar": {
+   "n": 9,
+   "detected": 9,
+   "typeOk": 9,
+   "relaxedAccuracy": 1.0,
+   "chartsAllCorrect": 9,
+   "points": 42,
+   "estimateShare": 0.3333
+  },
+  "stackedBar": {
+   "n": 4,
+   "detected": 4,
+   "typeOk": 4,
+   "relaxedAccuracy": 1.0,
+   "chartsAllCorrect": 4,
+   "points": 36,
+   "estimateShare": 0.25
+  },
+  "line": {
+   "n": 7,
+   "detected": 7,
+   "typeOk": 7,
+   "relaxedAccuracy": 0.933333,
+   "chartsAllCorrect": 6,
+   "points": 30,
+   "estimateShare": 0.2667
+  },
+  "pie": {
+   "n": 10,
+   "detected": 10,
+   "typeOk": 10,
+   "relaxedAccuracy": 1.0,
+   "chartsAllCorrect": 10,
+   "points": 40,
+   "estimateShare": 0.0
+  }
+ },
+ "confusion": {
+  "bar": {
+   "bar": 9
+  },
+  "pie": {
+   "pie": 10
+  },
+  "stackedBar": {
+   "stackedBar": 4
+  },
+  "line": {
+   "line": 7
+  }
+ },
+ "pieSumOk": {
+  "ok": 10,
+  "n": 10
+ },
+ "nonChartFigures": {
+  "n": 3,
+  "rejected": 3,
+  "rows": [
+   {
+    "figureId": "ChinhSach_MatKhau#f1",
+    "file": "ChinhSach_MatKhau.pdf",
+    "predicted": "figure"
+   },
+   {
+    "figureId": "QuyDinh_KiemSoat_TruyCap#f1",
+    "file": "QuyDinh_KiemSoat_TruyCap.pdf",
+    "predicted": "figure"
+   },
+   {
+    "figureId": "QuyDinh_SaoLuu#f1",
+    "file": "QuyDinh_SaoLuu.pdf",
+    "predicted": "figure"
+   }
+  ]
+ }
+}

@@ -1,0 +1,1804 @@
+{
+  "metadata": {
+    "file_suffix": "pdf",
+    "producer": {
+      "name": "mineru",
+      "version": "4.2.3"
+    },
+    "document": {
+      "title": "Dịch vụ Pháp lý liên quan đến Tuân thủ Quy định về Bảo vệ Dữ liệu Cá nhân",
+      "authors": [
+        "Pinsolle-Dubourg, Quentin (HCM-Intern)"
+      ],
+      "languages": [
+        "en-US"
+      ],
+      "created_at": "2024-04-01T14:39:31+07:00",
+      "modified_at": "2024-04-01T15:35:06+07:00",
+      "creator_application": "Microsoft® PowerPoint® for Microsoft 365",
+      "producer_application": "Microsoft® PowerPoint® for Microsoft 365",
+      "page_count": 4,
+      "page_count_kind": "physical"
+    }
+  },
+  "extensions": {
+    "mineru": {
+      "tier": "basic",
+      "parse_mode": "txt"
+    },
+    "docvortex_layout": {
+      "version": 1,
+      "pages": [
+        {
+          "page_idx": 0,
+          "width_pt": 540.0,
+          "height_pt": 780.0
+        },
+        {
+          "page_idx": 1,
+          "width_pt": 540.0,
+          "height_pt": 780.0
+        },
+        {
+          "page_idx": 2,
+          "width_pt": 540.0,
+          "height_pt": 780.0
+        },
+        {
+          "page_idx": 3,
+          "width_pt": 540.0,
+          "height_pt": 780.0
+        }
+      ]
+    }
+  },
+  "pages": [
+    {
+      "page_idx": 0,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.072,
+            0.042,
+            0.192,
+            0.111
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "KPMG Law"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 1,
+          "bbox": [
+            0.067,
+            0.18,
+            0.913,
+            0.402
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Dịch vụ pháp lý liên quan đến việc tuân thủ quy định về bảo vệ dữ liệu cá nhân"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.067,
+            0.415,
+            0.121,
+            0.433
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2024",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 3,
+          "bbox": [
+            0.071,
+            0.545,
+            0.93,
+            0.902
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 3,
+              "bbox": [
+                0.071,
+                0.545,
+                0.93,
+                0.902
+              ],
+              "content": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 1,
+      "blocks": [
+        {
+          "type": "doc_title",
+          "index": 0,
+          "bbox": [
+            0.047,
+            0.041,
+            0.788,
+            0.125
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Công ty Luật KPMG Việt Nam: Dịch vụ pháp lý về bảo vệ dữ liệu cá nhân"
+            }
+          ],
+          "level": 1
+        },
+        {
+          "type": "paragraph_title",
+          "index": 1,
+          "bbox": [
+            0.049,
+            0.143,
+            0.929,
+            0.197
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "LL Bảo vệ dữ liệu cá nhân là một vấn đề vô cùng quan trọng, và cần thiết đối với việc bảo vệ quyền lợi cá nhân trong thế giới công nghệ phát triển mạnh mẽ.”"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.046,
+            0.212,
+            0.912,
+            0.272
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Dữ liệu giờ đây được coi là một trong những tài sản quan trọng nhất của mỗi công ty. Chọn đúng đối tác tư vấn bảo mật dữ liệu là chìa khóa để mở ra tiềm năng của doanh nghiệp. Tại KPMG, chúng tôi tự hào mang đến một đội ngũ chuyên gia đa lĩnh vực, sẵn sàng hiểu và giải quyết các vấn đề pháp lý của bạn, đồng thời cung cấp giá trị gia tăng qua kinh nghiệm thực tế, kỹ năng kỹ thuật và chuyên môn sâu."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.047,
+            0.275,
+            0.925,
+            0.333
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Bảo vệ dữ liệu cá nhân không chỉ là trách nhiệm pháp lý mà còn phản ánh kỳ vọng của thị trường và người tiêu dùng. Dữ liệu chính là nền tảng quan trọng nhất của mọi doanh nghiệp trong kỷ nguyên số. Các chính phủ trên toàn thế giới đều nhận ra và đánh giá cao giá trị cũng như lợi ích từ dữ liệu, dẫn đến việc họ liên tục cập nhật và mở rộng khung pháp lý về bảo vệ dữ liệu cá nhân."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.046,
+            0.336,
+            0.926,
+            0.411
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Không nằm ngoài xu hướng toàn cầu, Chính phủ Việt Nam đã ban hành Nghị định số 13/2023/ND-CP về Bảo vệ dữ liệu cá nhân (Nghị định 13), là một bước tiến quan trọng. Công ty Luật KPMG Việt Nam đã sẵn sàng tham gia hỗ trợ doanh nghiệp của bạn đối mặt với những quy định pháp lý mới mẻ này. Với tư cách là một trong những nhà cung cấp dịch vụ pháp lý hàng đầu tại Việt Nam, chúng tôi mang đến cái nhìn sâu rộng và toàn diện về pháp luật Việt Nam và các chuẩn mực quốc tế. KPMG đồng hành cùng bạn, là đối tác đáng tin cậy trong mọi vấn đề bảo mật dữ liệu."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 5,
+          "bbox": [
+            0.05,
+            0.428,
+            0.164,
+            0.522
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 5,
+              "bbox": [
+                0.05,
+                0.428,
+                0.164,
+                0.522
+              ],
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.185,
+            0.464,
+            0.527,
+            0.512
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Richard Stapley-Oh",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " Luật sư Điều hành Công ty Luật KPMG Việt Nam và Cam-pu-chia"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.047,
+            0.593,
+            0.518,
+            0.64
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Công ty Luật TNHH KPMG",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.053,
+            0.667,
+            0.106,
+            0.734
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "曲"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.125,
+            0.669,
+            0.269,
+            0.752
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2015 Công ty được thành lập",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.126,
+            0.774,
+            0.223,
+            0.855
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "12 Partners/ Directors",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.298,
+            0.666,
+            0.398,
+            0.735
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "金"
+            }
+          ],
+          "continues_prev": true
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.414,
+            0.672,
+            0.525,
+            0.736
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "4 "
+            },
+            {
+              "type": "text",
+              "content": "Văn phòng",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.41,
+            0.78,
+            0.531,
+            0.864
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "100+ Chuyên gia",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " © 202"
+            },
+            {
+              "type": "text",
+              "content": "pháp lý",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 14,
+          "bbox": [
+            0.602,
+            0.665,
+            0.893,
+            0.691
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Các giải thưởng và công nhận"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 15,
+          "bbox": [
+            0.602,
+            0.695,
+            0.845,
+            0.732
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Technology, Media & Telecoms",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " • "
+            },
+            {
+              "type": "text",
+              "content": "Tier 2",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " - Legal 500, 2023"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 16,
+          "bbox": [
+            0.603,
+            0.737,
+            0.749,
+            0.755
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Banking & Finance",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 17,
+          "bbox": [
+            0.617,
+            0.757,
+            0.929,
+            0.773
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• "
+            },
+            {
+              "type": "text",
+              "content": "Band 3 - Chambers (Asia Pacific), 2023",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 18,
+          "bbox": [
+            0.617,
+            0.773,
+            0.811,
+            0.789
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• "
+            },
+            {
+              "type": "text",
+              "content": "Tier 3 - Legal 500, 2023",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 19,
+          "bbox": [
+            0.617,
+            0.789,
+            0.929,
+            0.804
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• "
+            },
+            {
+              "type": "text",
+              "content": "Recommended - Asialaw Profiles, 2023",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 20,
+          "bbox": [
+            0.616,
+            0.805,
+            0.93,
+            0.821
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• "
+            },
+            {
+              "type": "text",
+              "content": "Recommended - Asialaw Profiles, 2023",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 21,
+          "bbox": [
+            0.603,
+            0.825,
+            0.876,
+            0.861
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Labor & Employment",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " • "
+            },
+            {
+              "type": "text",
+              "content": "Notable - Asialaw Profiles, 2023",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 22,
+          "bbox": [
+            0.046,
+            0.887,
+            0.737,
+            0.943
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "“Đội ngũ chuyên gia nhiệt tình, luôn cung cấp "
+            },
+            {
+              "type": "text",
+              "content": "[Update year] [Select the right entity]",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": "những phân tích, góp ý hữu ích.”"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 23,
+          "bbox": [
+            0.047,
+            0.955,
+            0.831,
+            0.982
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Vietnamese one member limited liability companies and member firms of the KPMG global organization of independent Document Classification: KPM © 2024 Công ty TNHH KPMG, Công ty TNHH Thuế và Tư vấn KPMG, Công ty Luật TNHH KPMG, Công ty TNHH Dịch vụ KPMG, đều là công ty trách nhiệm hữu hạn một thành viên được member firms affiliated with KPMG International Limited, a private English company limited by guarantee. All rights reserved.thành lập tại Việt Nam và là công ty thành viên trong tổ chức toàn cầu của các công ty KPMG độc lập, liên kết với KPMG International Limited, một công ty trách nhiệm hữu hạn theo bảo lãnh được thành lập tại Vương Quốc Anh. Tất cả các quyền được bảo hộ."
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 24,
+          "bbox": [
+            0.935,
+            0.965,
+            0.948,
+            0.98
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 2,
+      "blocks": [
+        {
+          "type": "paragraph_title",
+          "index": 0,
+          "bbox": [
+            0.048,
+            0.039,
+            0.953,
+            0.085
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Quy trình tuân thủ quy định bảo về dữ liệu cá nhân"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "paragraph_title",
+          "index": 1,
+          "bbox": [
+            0.531,
+            0.11,
+            0.561,
+            0.134
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "03"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.157,
+            0.15,
+            0.187,
+            0.175
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "01",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 3,
+          "bbox": [
+            0.061,
+            0.185,
+            0.208,
+            0.255
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Nguyên tắc xử lý dữ liệu cá nhân"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.061,
+            0.26,
+            0.214,
+            0.274
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• Hợp pháp và Minh bạch"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.062,
+            0.275,
+            0.209,
+            0.297
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Giới hạn cho mục đích cụ thể"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.061,
+            0.299,
+            0.211,
+            0.321
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Thu thập vừa đủ để đạt được mục đích"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.061,
+            0.323,
+            0.206,
+            0.344
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Dữ liệu phải chính xác và được cập nhật"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.061,
+            0.346,
+            0.214,
+            0.378
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Sự toàn vẹn và bảo mật của dữ liệu phải được bảo vệ"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.061,
+            0.381,
+            0.21,
+            0.433
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Dữ liệu cá nhân chỉ được lưu trữ trong khoảng thời gian phù hợp với mục đích xử lý dữ liệu"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.308,
+            0.162,
+            0.338,
+            0.184
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "02",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 11,
+          "bbox": [
+            0.231,
+            0.197,
+            0.35,
+            0.244
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Thông báo xử lý dữ liệu"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.231,
+            0.248,
+            0.359,
+            0.293
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Phải được cung cấp cho chủ thể dữ liệu trước khi dữ liệu được xử lý."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 13,
+          "bbox": [
+            0.232,
+            0.309,
+            0.328,
+            0.359
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Biểu mẫu đồng ý"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.232,
+            0.362,
+            0.359,
+            0.407
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Phải được cung cấp cho chủ thể dữ liệu trước khi dữ liệu được xử lý."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 15,
+          "bbox": [
+            0.381,
+            0.149,
+            0.527,
+            0.197
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Hồ sơ Đánh giá tác động"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 16,
+          "bbox": [
+            0.381,
+            0.198,
+            0.578,
+            0.245
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Yêu cầu bắt buộc về hồ sơ nộp cho Cục An ninh mạng và Phòng chống tội phạm công nghệ cao thuộc Bộ Công an"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 17,
+          "bbox": [
+            0.381,
+            0.246,
+            0.569,
+            0.27
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Hồ sơ Đánh giá tác động xử lý dữ liệu"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 18,
+          "bbox": [
+            0.381,
+            0.272,
+            0.57,
+            0.296
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Hồ sơ Chuyển dữ liệu ra nước ngoài"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 19,
+          "bbox": [
+            0.532,
+            0.301,
+            0.561,
+            0.323
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "04",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 20,
+          "bbox": [
+            0.381,
+            0.32,
+            0.497,
+            0.344
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Thỏa thuận"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 21,
+          "bbox": [
+            0.381,
+            0.347,
+            0.531,
+            0.361
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Có 2 loại thỏa thuận chính:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 22,
+          "bbox": [
+            0.381,
+            0.363,
+            0.536,
+            0.375
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• Thỏa thuân xử lý dữ liệu"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 23,
+          "bbox": [
+            0.381,
+            0.377,
+            0.563,
+            0.399
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Thỏa thuận chuyển dữ liệu ra nước ngoài"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 24,
+          "bbox": [
+            0.381,
+            0.401,
+            0.567,
+            0.464
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Các thỏa thuận cần xác định: Vai trò và Nghĩa vụ của các bên trong các hoạt động xử lý dữ liệu; Mục đích xử lý dữ liệu; Các biện pháp bảo vệ dữ liệu; Điều khoản bồi thường và trách nhiệm."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 25,
+          "bbox": [
+            0.715,
+            0.161,
+            0.747,
+            0.186
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "05",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 26,
+          "bbox": [
+            0.605,
+            0.199,
+            0.755,
+            0.248
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Quyền của chủ thể dữ liệu"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 27,
+          "bbox": [
+            0.605,
+            0.251,
+            0.721,
+            0.265
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• Quyền được biết"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 28,
+          "bbox": [
+            0.605,
+            0.265,
+            0.737,
+            0.279
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• Quyền được đồng ý"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 29,
+          "bbox": [
+            0.605,
+            0.279,
+            0.743,
+            0.293
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• Quyền được truy cập"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 30,
+          "bbox": [
+            0.605,
+            0.293,
+            0.754,
+            0.306
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• Quyền rút lại sự đồng ý"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 31,
+          "bbox": [
+            0.605,
+            0.306,
+            0.728,
+            0.32
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• Quyền xóa dữ liệu"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 32,
+          "bbox": [
+            0.604,
+            0.321,
+            0.759,
+            0.343
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Quyền hạn chế xử lý dữ liệu"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 33,
+          "bbox": [
+            0.605,
+            0.344,
+            0.766,
+            0.367
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Quyền được cung cấp dữ liệu"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 34,
+          "bbox": [
+            0.605,
+            0.368,
+            0.715,
+            0.382
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• Quyền phản đối"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 35,
+          "bbox": [
+            0.604,
+            0.382,
+            0.758,
+            0.405
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Quyền khiếu nại, tố cáo, khởi kiện"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 36,
+          "bbox": [
+            0.605,
+            0.406,
+            0.73,
+            0.429
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Quyền yêu cầu bồi thường thiệt hại"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 37,
+          "bbox": [
+            0.604,
+            0.43,
+            0.719,
+            0.444
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• Quyền tự bảo vệ"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 38,
+          "bbox": [
+            0.883,
+            0.189,
+            0.915,
+            0.213
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "06",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 39,
+          "bbox": [
+            0.79,
+            0.229,
+            0.92,
+            0.276
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Nghĩa vụ báo cáo vi phạm"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 40,
+          "bbox": [
+            0.791,
+            0.28,
+            0.939,
+            0.395
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Bên kiểm soát hoặc Bên kiêm soát kiêm xử lý dữ liệu phải thông báo cho Bộ Công an về hành vi vi phạm dữ liệu cá nhân trong vòng 72 giờ sau khi vi phạm xảy ra. Nếu việc thông báo được thực hiện sau 72 giờ, lý do của việc thông báo muộn phải được cung cấp."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 41,
+          "bbox": [
+            0.055,
+            0.517,
+            0.95,
+            0.942
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 41,
+              "bbox": [
+                0.055,
+                0.517,
+                0.95,
+                0.942
+              ],
+              "content": "<table><tr><td>Rà soát hot đng và cơ chx lý d liu</td><td>Rà soát và tp hp thông tin v toàn b hot đng x lý d liu hin ti và phântích vai trò ca doanh nghip trong tùng hot đng, loi d liu cá nhân x lý, mcđích và hot đng x lý d liu, xc đnh bên x l d liu và bên th ba cũng nhưnghĩa v phi thc hin trong mi hot đng x lý.</td></tr><tr><td>Đánh giá vic tuân th tronghot đng x lý d liu</td><td>• Xác đnh các vn đ trong chính sách, quy trình và hot đng ca doanh nghipchưa hoàn toàn tuân th theo quy đnh pháp lut. Đánh giá ri ro liên quan đnnhng thiu sót này và đưa ra các khuyn ngh.</td></tr><tr><td>Thông báo x lý d liu vàbiu mu đng ý</td><td>Rà soát hoăc son mói các tài liuĐm bo thông báo đã có các thông tin bt buc theo lutĐm bo thông báo x lý d liu và biu mu đng ý có đnh dng đúng theo quyđnh pháp lut.</td></tr><tr><td>Hồ sơ đánh giá tác đng theoquy đnh ca pháp lut</td><td>Tp hp toàn b thông tin chi tit v các hot đng x lý d liu t giai đonThu thp các hp đng vi Bên x lý d liu và Bên th baSon tho h sơ đánh giá tác đng đ np cho cơ quan qun lý.</td></tr><tr><td>Hp đng x lý d liu/ Hpđng chuyn nhưng d liu</td><td>• Xác đnh các Bên X lý d liu và Bên th ba, bao gm c các bên  ngoài lnhthồ Vit NamRà soát loi hoc son tho hp đng mi vi điu khon xác đnh rõ vai trò vànghĩa v ca các bên.</td></tr><tr><td>Quyn ca ch th d liu</td><td>Kim tra và cp nht cơ ch bên trong và ngoài t chc đ đm bo thc hin cácyêu cu ca ch th d liu đúng theo thi hn lut đnh k tù thi đim nhn yêucu ca ch th d liu (c v ni dung và thit k quy trình)</td></tr><tr><td>Báo cáo khi có s c v dliu hoc hành vi xâm phmd liu</td><td>Kim tra và câp nhât cơ ch bên trong và ngoài t chc nhm đm bo viêc báocáo cho cơ quan qun lý trong 72 gi k tù thi đim xy ra s c hoc hành vixâm phm</td></tr><tr><td>Nâng cao hot đng x lý vàkim soát d liu trong ni b</td><td>Phát trin và cp nht chính sách/ quy ch ni b đ đm bo s tuân th ca toànb nhân viên trong công ty</td></tr></table>"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 42,
+          "bbox": [
+            0.512,
+            0.499,
+            0.731,
+            0.519
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Đề xuất của chúng tôi"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "footer",
+          "index": 43,
+          "bbox": [
+            0.047,
+            0.955,
+            0.831,
+            0.982
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "© 2024 Công ty TNHH KPMG, Công ty TNHH Thuế và Tư vấn KPMG, Công ty Luật TNHH KPMG, Công ty TNHH Dịch vụ KPMG, đều là công ty trách nhiệm hữu hạn một thành viên được thành lập tại Việt Nam và là công ty thành viên trong tổ chức toàn cầu của các công ty KPMG độc lập, liên kết với KPMG International Limited, một công ty trách nhiệm hữu hạn theo bảo lãnh được thành lập tại Vương Quốc Anh. Tất cả các quyền được bảo hộ."
+            }
+          ]
+        },
+        {
+          "type": "page_number",
+          "index": 44,
+          "bbox": [
+            0.934,
+            0.965,
+            0.95,
+            0.98
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 3,
+      "blocks": [
+        {
+          "type": "doc_title",
+          "index": 0,
+          "bbox": [
+            0.086,
+            0.04,
+            0.465,
+            0.085
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Liên hệ với chúng tôi"
+            }
+          ],
+          "level": 1
+        },
+        {
+          "type": "paragraph_title",
+          "index": 1,
+          "bbox": [
+            0.087,
+            0.141,
+            0.387,
+            0.159
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Công ty luật TNHH KPMG Việt Nam"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.085,
+            0.168,
+            0.399,
+            0.214
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Richard Stapley-Oh",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " Luật sư Điều hành Công ty Luật KPMG Việt Nam và Cam-pu-chia"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.086,
+            0.226,
+            0.233,
+            0.272
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Bùi Thị Thanh Ngọc",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " Luật sư Thành viên Dịch vụ pháp lý"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.085,
+            0.283,
+            0.491,
+            0.361
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Trần Bảo Trung",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " Chuyên gia bảo mật dữ liệu được chứng nhận của Châu Âu (CIPP/E) Phó giám đốc Dịch vụ pháp lý"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.086,
+            0.371,
+            0.27,
+            0.417
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Nguyễn Thị Hoàng Trang",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " Giám đốc Dịch vụ pháp lý"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.085,
+            0.428,
+            0.266,
+            0.475
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Nguyễn Thị Nhật Nguyệt",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " Giám đốc Dịch vụ pháp lý"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 7,
+          "bbox": [
+            0.597,
+            0.141,
+            0.679,
+            0.158
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Việt Nam"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "paragraph_title",
+          "index": 8,
+          "bbox": [
+            0.598,
+            0.169,
+            0.651,
+            0.184
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Hà Nội"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.597,
+            0.185,
+            0.898,
+            0.24
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "thTầng 46, Tòa tháp Keangnam Landmark 72,,   , Lô E6, Đường Phạm Hùng, Phường Mễ Trì, Quận Nam Từ Liêm, Hà Nội, Việt Nam T +84 (24) 3946 1600"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.597,
+            0.254,
+            0.853,
+            0.324
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Ho Chi Minh CTp. Hồ Chí Minh 10 Floor, Sun Wah Tower,Tầng 10, Tòa nhà Sun Wah, 115 Nguyen Hue, Ben Nghe, 115 Nguyễn Huệ, Phường Bến Nghé,,    y,Quận 1, Tp. Hồ Chí Minh, Việt Nam T +84 (28) 3821 92T +84 (28) 3821 9266"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.598,
+            0.338,
+            0.663,
+            0.353
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Unit D"
+            },
+            {
+              "type": "text",
+              "content": "Đà Nẵng",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.597,
+            0.353,
+            0.953,
+            0.395
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "74 Bach Dang, Hai Chau I, Hai Chau, Lô D3, Tầng 5, Tòa nhà Indochina Riverside Towers, Da Nang, Vietnam74 Bạch Đằng, Phường Hải Châu I, Quận Hải Châu, T +84 (236) 351 9051Tp. Đà Nẵng, Việt Nam"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.598,
+            0.393,
+            0.748,
+            0.408
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "T +84 (236) 351 9051"
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 14,
+          "bbox": [
+            0.598,
+            0.42,
+            0.78,
+            0.549
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 14,
+              "bbox": [
+                0.598,
+                0.42,
+                0.78,
+                0.549
+              ],
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 15,
+          "bbox": [
+            0.597,
+            0.558,
+            0.93,
+            0.59
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Quét mã QR để truy cập website:",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " kpmg.com.vn "
+            },
+            {
+              "type": "text",
+              "content": "Email:",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " info@kpmg.com.vn"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 16,
+          "bbox": [
+            0.597,
+            0.737,
+            0.947,
+            0.831
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Mọi thông tin trong tài liệu này đều là thông tin chung và không nhằm mục đích cung cấp tư vấn cho trường hợp cụ thể của bất kỳ tổ chức hay cá nhân nào. Mặc dù chúng tôi cố gắng cung cấp thông The information contained herein is of a general nature and is not tin chính xác và cập nhật nhất một cách có thể, chúng tôi không thể intended to address the circumstances of any particular individualđảm bảo rằng những thông tin này còn chính xác lúc người đọc or entity. Although we endeavour to provide accurate and timely nhận được hoặc sẽ duy trì tính chính xác này trong tương lai. Bất, cứ ai cũng không nên quyết định hành động dựa trên những thông accurate in the future. No one should act on such information tin trong tài liệu này nếu không có sự tư vấn phù hợp từ các chuyên without appropriate professional advice aftgia sau khi xem xét từng tình huống cụ thể."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 17,
+          "bbox": [
+            0.597,
+            0.832,
+            0.943,
+            0.905
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": ".© 2024 Công ty TNHH KPMG, Công ty TNHH Thuế và Tư vấn © 2023 KPMG Limited, KPMG Tax and Advisory Limited, KPMG KPMG, Công ty Luật TNHH KPMG, Công ty TNHH Dịch vụ KPMG, Law Limited, KPMG Services Company Limited, all Vietnamese đều là công ty trách nhiệm hữu hạn một thành viên được thành lập y p tại Việt Nam và là công ty thành viên trong tổ chức toàn cầu của ith KPMG I t ti l Li it d,  i t E li hcác công ty KPMG độc lập, liên kết với KPMG International Limited, limited by guarantee. All rights reserved.một công ty trách nhiệm hữu hạn theo bảo lãnh được thành lập tại Vương Quốc Anh. Tất cả các quyền được bảo hộ."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 18,
+          "bbox": [
+            0.597,
+            0.907,
+            0.945,
+            0.939
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "the independent member firms of the KPMG global organization.Tên và biểu tượng KPMG là nhãn hiệu thương mại được cấp phép sử dụng cho các công ty thành viên độc lập của tổ chức các công ty KPMG toàn cầu."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "is_full_document": true,
+  "schema": "docvortex.middle",
+  "schema_version": "2.0"
+}

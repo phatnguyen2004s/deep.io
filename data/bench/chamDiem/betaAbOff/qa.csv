@@ -1,0 +1,459 @@
+﻿id,loai,cau_hoi,tai_lieu_chuan,trang_chuan,hang_truy_hoi,dung,tu_choi,so_trich_dan,trich_dan_dung,giay,cau_tra_loi
+q001,text,Tháng 5/2026 trung tâm giám sát ghi nhận bao nhiêu cảnh báo?,BaoCao_SuCo_T05_2026.pdf,1,1,True,False,1,1,10.15,"**Trong tháng 5/2026**, Trung tâm giám sát an ninh ghi nhận **1.004** cảnh báo [S1]."
+q002,table,Trong tháng 5/2026 có bao nhiêu vụ khai thác lỗ hổng web mức Cao được phát hiện?,BaoCao_SuCo_T05_2026.pdf,1,1,True,False,1,1,14.41,"**Trong tháng 5/2026, số vụ khai thác lỗ hổng web mức Cao được phát hiện là 26.**"
+q003,chart,"Theo biểu đồ tháng 5/2026, loại sự cố nào được phát hiện nhiều nhất?",BaoCao_SuCo_T05_2026.pdf,2,1,True,False,1,1,20.3,"**Lừa đảo phishing** là loại sự cố được phát hiện nhiều nhất trong tháng 5/2026 với **56 vụ**, cao hơn các loại khác như Lừa đảo phishing (56), Khai thác lỗ hổng web (47), Mã độc (47), Dò quét cổng (30) và Tấn công DDoS (28)."
+q004,chart,"Tháng 5/2026, SIEM phát hiện bao nhiêu phần trăm số sự cố?",BaoCao_SuCo_T05_2026.pdf,2,1,True,False,1,1,14.05,"**Tháng 5/2026**, tỷ lệ sự cố phát hiện qua **SIEM** là **39%**."
+q005,text,Tháng 6/2026 trung tâm giám sát ghi nhận bao nhiêu cảnh báo?,BaoCao_SuCo_T06_2026.docx,1,1,True,False,1,1,20.54,**1.469** cảnh báo
+q006,table,Trong tháng 6/2026 có bao nhiêu vụ truy cập trái phép mức Cao được phát hiện?,BaoCao_SuCo_T06_2026.docx,1,1,True,False,1,1,18.08,"**Trong tháng 6/2026, số vụ truy cập trái phép mức Cao được phát hiện là 13.**"
+q007,chart,"Theo biểu đồ tháng 6/2026, loại sự cố nào được phát hiện nhiều nhất?",BaoCao_SuCo_T06_2026.docx,2,1,True,False,1,1,24.79,"**Tấn công DDoS** là loại sự cố được phát hiện nhiều nhất trong tháng 6/2026 với **79 vụ**, cao hơn các loại khác như Lừa đảo phishing (59 vụ), Rò rỉ dữ liệu (64 vụ) và Truy cập trái phép (29 vụ)."
+q008,chart,"Tháng 6/2026, SIEM phát hiện bao nhiêu phần trăm số sự cố?",BaoCao_SuCo_T06_2026.docx,2,1,True,False,1,1,25.22,**SIEM** phát hiện **41%** số sự cố trong tháng 6/2026.
+q009,text,Tháng 7/2026 trung tâm giám sát ghi nhận bao nhiêu cảnh báo?,BaoCao_SuCo_T07_2026.pdf,1,1,True,False,1,1,18.18,"**Tháng 7/2026**, Trung tâm giám sát an ninh ghi nhận **1.591** cảnh báo [S1]."
+q010,table,Trong tháng 7/2026 có bao nhiêu vụ rò rỉ dữ liệu mức Cao được phát hiện?,BaoCao_SuCo_T07_2026.pdf,1,1,True,False,1,1,16.63,**Rò rỉ dữ liệu** / Mức **Cao** / Phát hiện = **17** vụ trong tháng 7/2026.
+q011,chart,"Theo biểu đồ tháng 7/2026, loại sự cố nào được phát hiện nhiều nhất?",BaoCao_SuCo_T07_2026.pdf,2,1,True,False,1,1,26.72,"**Tấn công DDoS** là loại sự cố được phát hiện nhiều nhất trong tháng 7/2026 với **56 vụ**, cao hơn các loại như Rò rỉ dữ liệu và Dò quét cổng (mỗi loại 53 vụ)."
+q012,chart,"Tháng 7/2026, SIEM phát hiện bao nhiêu phần trăm số sự cố?",BaoCao_SuCo_T07_2026.pdf,2,1,True,False,1,1,18.66,"**Tháng 7/2026**, tỷ lệ sự cố phát hiện từ **SIEM** là **64%**."
+q013,text,Tháng 8/2026 trung tâm giám sát ghi nhận bao nhiêu cảnh báo?,BaoCao_SuCo_T08_2026.pdf,1,1,True,False,1,1,20.48,"**Trong tháng 8/2026**, Trung tâm giám sát an ninh ghi nhận **2.063** cảnh báo [S1]."
+q014,table,Trong tháng 8/2026 có bao nhiêu vụ lừa đảo phishing mức Cao được phát hiện?,BaoCao_SuCo_T08_2026.pdf,1,2,True,False,1,1,20.66,**Lừa đảo phishing** mức **Cao** được **phát hiện** trong tháng 8/2026 là **6** vụ [S2].
+q015,chart,"Tháng 8/2026, SIEM phát hiện bao nhiêu phần trăm số sự cố?",BaoCao_SuCo_T08_2026.pdf,2,1,True,False,1,1,14.28,"**Tháng 8/2026**, tỷ lệ sự cố phát hiện qua **SIEM** là **32%**."
+q016,text,Tháng 9/2026 trung tâm giám sát ghi nhận bao nhiêu cảnh báo?,BaoCao_SuCo_T09_2026.docx,1,1,True,False,1,1,23.6,"**Trong tháng 9/2026**, Trung tâm giám sát an ninh ghi nhận **1.996** cảnh báo [S1]."
+q017,table,Trong tháng 9/2026 có bao nhiêu vụ khai thác lỗ hổng web mức Cao được phát hiện?,BaoCao_SuCo_T09_2026.docx,1,1,True,False,1,1,19.7,"**Trong tháng 9/2026, số vụ khai thác lỗ hổng web mức Cao được phát hiện là 25.**"
+q018,chart,"Tháng 9/2026, SIEM phát hiện bao nhiêu phần trăm số sự cố?",BaoCao_SuCo_T09_2026.docx,2,1,True,False,1,1,22.97,**SIEM** phát hiện **47%** số sự cố trong tháng 9/2026.
+q019,text,Tháng 10/2026 trung tâm giám sát ghi nhận bao nhiêu cảnh báo?,BaoCao_SuCo_T10_2026.pdf,1,1,True,False,1,1,12.59,"**Tháng 10/2026**, Trung tâm giám sát an ninh ghi nhận **1.171** cảnh báo."
+q020,table,Trong tháng 10/2026 có bao nhiêu vụ lừa đảo phishing mức Cao được phát hiện?,BaoCao_SuCo_T10_2026.pdf,1,1,True,False,1,1,15.03,"**Trong tháng 10/2026, số vụ lừa đảo phishing mức Cao được phát hiện là 24.**"
+q021,chart,"Tháng 10/2026, SIEM phát hiện bao nhiêu phần trăm số sự cố?",BaoCao_SuCo_T10_2026.pdf,2,1,True,False,1,1,12.54,"**Tháng 10/2026**, tỷ lệ sự cố phát hiện từ **SIEM** là **49%**."
+q022,table,CVE-2026-06142 ảnh hưởng hệ thống nào và có điểm CVSS bao nhiêu?,DanhMuc_LoHong_T06_2026.pdf,2,1,True,False,1,1,33.34,"**CVE-2026-06142** ảnh hưởng đến **Cổng API** với điểm **CVSS là 9.4**.
+
+Chi tiết:
+*   Hệ thống: Cổng API [S1]
+*   Điểm CVSS: 9.4 [S1]"
+q023,table,Hạn xử lý của CVE-2026-06102 là ngày nào?,DanhMuc_LoHong_T06_2026.pdf,1,1,True,False,1,1,34.65,"**Hạn xử lý** của lỗ hổng **CVE-2026-06102** (hệ thống Máy chủ AD) là **05/7/2026**.
+
+Trạng thái hiện tại: Đã vá."
+q024,table,Tháng 6/2026 có bao nhiêu lỗ hổng mức Nghiêm trọng?,DanhMuc_LoHong_T06_2026.pdf,1,1,True,False,1,1,25.15,**Tháng 6/2026** có **6** lỗ hổng mức **Nghiêm trọng**.
+q025,table,CVE-2026-07151 ảnh hưởng hệ thống nào và có điểm CVSS bao nhiêu?,DanhMuc_LoHong_T07_2026.pdf,2,1,True,False,1,1,25.91,"**CVE-2026-07151** ảnh hưởng đến **Cổng API** với điểm **CVSS = 6.8**.
+
+Chi tiết:
+- Hệ thống: *Cổng API*
+- Điểm CVSS: 6.8"
+q026,table,Hạn xử lý của CVE-2026-07121 là ngày nào?,DanhMuc_LoHong_T07_2026.pdf,2,1,True,False,1,1,30.29,"**Hạn xử lý** của lỗ hổng **CVE-2026-07121** (trên hệ thống Máy chủ AD) là **22/8/2026**.
+
+*   Trạng thái: Đang xử lý [S1]"
+q027,table,Tháng 7/2026 có bao nhiêu lỗ hổng mức Nghiêm trọng?,DanhMuc_LoHong_T07_2026.pdf,1,1,True,False,1,1,38.57,"**Tháng 7/2026** có **12** lỗ hổng ở mức độ **Nghiêm trọng**.
+
+Cụ thể:
+- Tổng số lỗ hổng mức Nghiêm trọng: **12** [S1].
+- Trong đó, đã vá: **2** [S1].
+- Tỷ lệ đã vá: **16.7%** [S1]."
+q028,table,CVE-2026-08125 ảnh hưởng hệ thống nào và có điểm CVSS bao nhiêu?,DanhMuc_LoHong_T08_2026.docx,2,,True,False,1,0,29.29,"**CVE-2026-08125** ảnh hưởng đến **hệ thống CRM** với điểm **CVSS là 7.2**.
+
+| Mã CVE | Hệ thống | Điểm CVSS |
+|---|---|---|
+| CVE-2026-08125 | CRM | 7.2 |
+"
+q029,table,Hạn xử lý của CVE-2026-08103 là ngày nào?,DanhMuc_LoHong_T08_2026.docx,1,1,True,False,1,1,32.34,"**Hạn xử lý** của lỗ hổng **CVE-2026-08103** là **13/9/2026**.
+
+Chi tiết:
+- Hệ thống: VPN SSL
+- Mức độ: Cao
+- Trạng thái: Chấp nhận rủi ro"
+q030,table,Tháng 8/2026 có bao nhiêu lỗ hổng mức Nghiêm trọng?,DanhMuc_LoHong_T08_2026.docx,1,1,True,False,1,1,93.35,"**Tháng 8/2026** có **8** lỗ hổng ở mức độ **Nghiêm trọng**.
+
+Chi tiết các lỗ hổng này:
+1. CVE-2026-08120 (Web nội bộ, CVSS 9.5) - Trạng thái: Chờ bản vá 
+2. CVE-2026-08107 (Máy chủ AD, CVSS 9.8) - Trạng thái: Đã vá 
+3. CVE-2026-08108 (ERP, CVSS 9.2) - Trạng thái: Đang xử lý 
+4. CVE-2026-08114 (Cổng API, CVSS 9) - Trạng thái: Chờ bản vá 
+5. CVE-2026-08118 (Cổng API, CVSS 9) - Trạng thái: Đang xử lý 
+6. CVE-2026-08129 (Cổng API, CVSS 9.2) - Trạng thái: Đang xử lý 
+7. CVE-2026-08130 (Hệ thống HR, CVSS 9.5) - Trạng thái: Chờ bản vá 
+8. CVE-2026-08140 (Máy chủ AD, CVSS 5.7) - *Lưu ý: Nguồn ghi mức độ là Trung bình, không phải Nghiêm trọng* "
+q031,table,CVE-2026-09173 ảnh hưởng hệ thống nào và có điểm CVSS bao nhiêu?,DanhMuc_LoHong_T09_2026.pdf,3,1,True,False,1,1,34.07,"**CVE-2026-09173** ảnh hưởng đến **Web nội bộ** với điểm **CVSS = 5.4**.
+
+Chi tiết:
+*   Hệ thống: Web nội bộ [S1]
+*   Điểm CVSS: 5.4 [S1]"
+q032,table,Hạn xử lý của CVE-2026-09102 là ngày nào?,DanhMuc_LoHong_T09_2026.pdf,1,1,True,False,1,1,39.62,"**Hạn xử lý** của lỗ hổng **CVE-2026-09102** (trên hệ thống kế toán) là **27/10/2026**.
+
+Chi tiết:
+- Hệ thống: Hệ thống kế toán
+- Mức độ: Trung bình
+- Trạng thái: Đang xử lý"
+q033,table,Tháng 9/2026 có bao nhiêu lỗ hổng mức Nghiêm trọng?,DanhMuc_LoHong_T09_2026.pdf,1,1,True,False,1,1,33.69,**Tháng 9/2026 có 13 lỗ hổng** ở mức độ **Nghiêm trọng**.
+q034,table,CVE-2026-10130 ảnh hưởng hệ thống nào và có điểm CVSS bao nhiêu?,DanhMuc_LoHong_T10_2026.pdf,2,1,True,False,1,1,28.45,"**CVE-2026-10130** ảnh hưởng đến **hệ thống ERP** với điểm **CVSS là 9.6**.
+
+Chi tiết:
+*   Hệ thống: ERP [S1]
+*   Điểm CVSS: 9.6 [S1]"
+q035,table,Hạn xử lý của CVE-2026-10119 là ngày nào?,DanhMuc_LoHong_T10_2026.pdf,2,1,True,False,1,1,40.31,"**Hạn xử lý** của lỗ hổng **CVE-2026-10119** là **04/11/2026**.
+
+Chi tiết:
+*   Hệ thống: Kho dữ liệu
+*   Mức độ: Cao"
+q036,table,Tháng 10/2026 có bao nhiêu lỗ hổng mức Nghiêm trọng?,DanhMuc_LoHong_T10_2026.pdf,1,1,True,False,1,1,52.77,"**Tháng 10/2026** có **14** lỗ hổng mức độ **Nghiêm trọng**.
+
+Chi tiết theo hệ thống:
+- Hệ thống ERP: 5 lỗ hổng (CVE-2026-10145, CVE-2026-10149, CVE-2026-10130, CVE-2026-10118, CVE-2026-10104).
+- Hệ thống Cổng thanh toán: 4 lỗ hổng (CVE-2026-10148, CVE-2026-10123, CVE-2026-10128, CVE-2026-10107).
+- Hệ thống Máy chủ email: 2 lỗ hổng (CVE-2026-10150, CVE-2026-10106).
+- Hệ thống Kho dữ liệu: 2 lỗ hổng (CVE-2026-10153, CVE-2026-10129).
+- Hệ thống Máy chủ AD: 1 lỗ hổng (CVE-2026-10141).
+- Hệ thống HR: 1 lỗ hổng (CVE-2026-10151).
+- Hệ thống kế toán: 1 lỗ hổng (CVE-2026-10154).
+
+Tỷ lệ đã vá của các lỗ hổng này là **14.3%** (2/14) [S1]."
+q037,table,"Tháng 11 quý 4/2025, nguồn WAF sinh ra tổng cộng bao nhiêu cảnh báo?",ThongKe_CanhBao_Q4_2025.pdf,1,1,True,False,1,1,42.8,"**Tháng 11 quý 4/2025**, nguồn **WAF** sinh ra tổng cộng **1338** cảnh báo [S1]."
+q038,table,Tỷ lệ xác nhận cảnh báo của nguồn Email gateway trong quý 4/2025 là bao nhiêu?,ThongKe_CanhBao_Q4_2025.pdf,1,1,True,False,1,1,25.04,"**Tỷ lệ xác nhận cảnh báo** của nguồn *Email gateway* trong quý 4/2025 là **9,6%** [S1]."
+q039,chart,Tháng 10 quý 4/2025 có bao nhiêu cảnh báo mức Cao được xác nhận?,ThongKe_CanhBao_Q4_2025.pdf,2,1,True,False,1,1,17.07,**Tháng 10/2025** có **264** cảnh báo mức **Cao** được xác nhận.
+q040,table,"Tháng 2 quý 1/2026, nguồn Email gateway sinh ra tổng cộng bao nhiêu cảnh báo?",ThongKe_CanhBao_Q1_2026.docx,1,1,True,False,1,1,42.5,"**Tháng 2 quý 1/2026**, nguồn **Email gateway** sinh ra tổng cộng **5.516** cảnh báo [S1]."
+q041,table,Tỷ lệ xác nhận cảnh báo của nguồn EDR trong quý 1/2026 là bao nhiêu?,ThongKe_CanhBao_Q1_2026.docx,1,1,True,False,1,1,24.0,"**Tỷ lệ xác nhận cảnh báo của nguồn EDR trong quý 1/2026 là 13,6%**."
+q042,chart,Tháng 1 quý 1/2026 có bao nhiêu cảnh báo mức Cao được xác nhận?,ThongKe_CanhBao_Q1_2026.docx,2,1,True,False,1,1,16.52,**Tháng 1 quý 1/2026** có **107** cảnh báo mức **Cao** được xác nhận [S1].
+q043,table,"Tháng 5 quý 2/2026, nguồn WAF sinh ra tổng cộng bao nhiêu cảnh báo?",ThongKe_CanhBao_Q2_2026.pdf,1,1,True,False,1,1,38.86,"**Tháng 5 quý 2/2026**, nguồn **WAF** sinh ra tổng cộng **3.350** cảnh báo [S1]."
+q044,table,Tỷ lệ xác nhận cảnh báo của nguồn Firewall trong quý 2/2026 là bao nhiêu?,ThongKe_CanhBao_Q2_2026.pdf,1,1,True,False,1,1,24.11,"**Tỷ lệ xác nhận cảnh báo của nguồn Firewall trong quý 2/2026 là 7,3%**."
+q045,chart,Tháng 4 quý 2/2026 có bao nhiêu cảnh báo mức Cao được xác nhận?,ThongKe_CanhBao_Q2_2026.pdf,2,1,True,False,1,1,17.61,**Tháng 4 quý 2/2026** có **78** cảnh báo mức **Cao** được xác nhận [S1].
+q046,table,"Tháng 8 quý 3/2026, nguồn Email gateway sinh ra tổng cộng bao nhiêu cảnh báo?",ThongKe_CanhBao_Q3_2026.pdf,1,1,True,False,1,1,41.65,"**Tháng 8/2026**, nguồn **Email gateway** sinh ra tổng cộng **4507** cảnh báo."
+q047,table,Tỷ lệ xác nhận cảnh báo của nguồn Firewall trong quý 3/2026 là bao nhiêu?,ThongKe_CanhBao_Q3_2026.pdf,1,1,True,False,1,1,26.54,"**Tỷ lệ xác nhận cảnh báo của nguồn Firewall trong quý 3/2026 là 8,2%**."
+q048,table,Ai là trưởng ca ngày ngày 16/09/2026?,BaoCao_HieuQua_SOC_Q3_2026.pdf,3,1,True,False,2,2,32.02,"**Trưởng ca ngày 16/09/2026**:
+
+*   **Ban ngày**: Ngô Thảo My [S1]
+*   **Ban đêm**: Hoàng Gia Huy [S1]"
+q049,table,Độ phủ giám sát tháng 8 quý 3/2026 là bao nhiêu phần trăm?,BaoCao_HieuQua_SOC_Q3_2026.pdf,1,1,True,False,1,1,19.55,"**Độ phủ giám sát** tháng 8 quý 3/2026 là **93,6%**."
+q050,chart,Nhóm nào xử lý nhiều phiếu nhất trong quý 3/2026?,BaoCao_HieuQua_SOC_Q3_2026.pdf,2,1,True,False,1,1,20.06,"**Nhóm Săn tìm** là nhóm xử lý nhiều phiếu nhất trong quý 3/2026 với **296** phiếu.
+
+Các số liệu cụ thể theo nhóm như sau:
+- Nhóm Săn tìm: 296 [S1]
+- Nhóm Pháp chứng: 280 [S1]
+- Nhóm Cấp 1: 162 [S1]
+- Nhóm Cấp 2: 117 [S1]"
+q051,table,Ai là trưởng ca ngày ngày 16/06/2026?,BaoCao_HieuQua_SOC_Q2_2026.docx,3,,True,False,2,0,39.83,"**Trưởng ca ngày 16/06/2026**:
+
+*   **Ban ngày**: Trần Minh Khoa [S1]
+*   **Ban đêm**: Phan Đức Trí [S1]"
+q052,table,Độ phủ giám sát tháng 5 quý 2/2026 là bao nhiêu phần trăm?,BaoCao_HieuQua_SOC_Q2_2026.docx,1,1,True,False,1,1,19.83,"**Độ phủ giám sát** tháng 5 quý 2/2026 là **99,3%**."
+q053,chart,Nhóm nào xử lý nhiều phiếu nhất trong quý 2/2026?,BaoCao_HieuQua_SOC_Q2_2026.docx,2,1,True,False,1,1,19.0,**Nhóm Pháp chứng** là nhóm xử lý nhiều phiếu nhất trong quý 2/2026 với **866** phiếu [S1].
+q054,table,Ai là trưởng ca ngày ngày 16/03/2026?,BaoCao_HieuQua_SOC_Q1_2026.pdf,3,1,True,False,2,2,34.32,"**Trưởng ca ngày 16/03/2026**:
+
+*   **Ban ngày**: Lý Hải Yến [S1]
+*   **Ban đêm**: Phan Đức Trí [S1]"
+q055,table,Độ phủ giám sát tháng 2 quý 1/2026 là bao nhiêu phần trăm?,BaoCao_HieuQua_SOC_Q1_2026.pdf,1,1,True,False,1,1,21.39,"**Độ phủ giám sát** tháng 2 quý 1/2026 là **97,4%** [S1]."
+q056,table,"Trong playbook lừa đảo phishing, ai phụ trách điều tra chuyên sâu?",Playbook_Phishing.docx,1,1,True,False,1,1,16.08,**Đỗ Thanh Tâm** là người phụ trách phân tích cấp 2 (điều tra chuyên sâu) trong Playbook ứng cứu Lừa đảo Phishing.
+q057,table,"Theo playbook lừa đảo phishing, sự cố mức P2 ngoài giờ phải phản hồi trong bao nhiêu phút?",Playbook_Phishing.docx,1,1,True,False,2,2,43.38,"**Theo Playbook Ứng cứu: Lừa đảo Phishing**, sự cố mức ưu tiên **P2** xảy ra **ngoài giờ hành chính** cần thời gian phản hồi là **65 phút**.
+
+*   Tài liệu tham khảo: *PLAYBOOK ỨNG CỨU: LỪA ĐẢO PHISHING* [S1][S6].
+    *   Dữ liệu: `P2 / Thời gian phản hồi (phút) / Ngoài giờ = 65` [S1]."
+q058,text,Bước đầu tiên khi xử lý sự cố lừa đảo phishing là gì?,Playbook_Phishing.docx,1,1,True,False,1,1,22.83,**Cô lập hộp thư nhận email lừa đảo** và thu hồi email trên toàn hệ thống.
+q059,table,"Trong playbook mã độc tống tiền, ai phụ trách điều tra chuyên sâu?",Playbook_Ransomware.pdf,1,1,True,False,1,1,17.75,"**Trong Playbook ứng cứu mã độc tống tiền**, người phụ trách **điều tra chuyên sâu** (Phân tích cấp 2) là **Lý Hải Yến**.
+
+*   Người phụ trách: Lý Hải Yến [S1]
+*   Liên hệ: máy lẻ 2243 [S1]"
+q060,table,"Theo playbook mã độc tống tiền, sự cố mức P2 ngoài giờ phải phản hồi trong bao nhiêu phút?",Playbook_Ransomware.pdf,1,1,True,False,1,1,21.28,"**Theo Playbook ứng cứu mã độc tống tiền (Ransomware)**, sự cố mức ưu tiên **P2** xảy ra **ngoài giờ hành chính** yêu cầu thời gian phản hồi là **65 phút**.
+
+*   Tài liệu: *Playbook_Ransomware.pdf*, Mục 4, Bảng 2.
+    > P2 / Thời gian phản hồi (phút) / Ngoài giờ = 65 [S1]"
+q061,text,Bước đầu tiên khi xử lý sự cố mã độc tống tiền là gì?,Playbook_Ransomware.pdf,1,1,True,False,1,1,17.95,**Ngắt kết nối mạng máy bị mã hoá ngay khi phát hiện.**
+q062,table,"Trong playbook tấn công ddos, ai phụ trách điều tra chuyên sâu?",Playbook_DDoS.docx,1,1,True,False,1,1,16.01,**Ngô Thảo My** là người phụ trách phân tích cấp 2 (điều tra chuyên sâu) trong Playbook ứng cứu tấn công DDoS [S1].
+q063,table,"Theo playbook tấn công ddos, sự cố mức P2 ngoài giờ phải phản hồi trong bao nhiêu phút?",Playbook_DDoS.docx,1,1,True,False,1,1,19.01,"**Theo Playbook Ứng cứu: Tấn công DDoS**, sự cố mức ưu tiên **P2** xảy ra **ngoài giờ hành chính** có thời gian phản hồi là **60 phút**.
+
+| Mức ưu tiên | Thời điểm | Thời gian phản hồi (phút) |
+| :--- | :--- | :--- |
+| P2 | Ngoài giờ | 60 [S1] |"
+q064,text,Bước đầu tiên khi xử lý sự cố tấn công ddos là gì?,Playbook_DDoS.docx,1,1,True,False,1,1,18.73,**Bước 1. Kích hoạt dịch vụ chống DDoS của nhà cung cấp đường truyền.** [S1]
+q065,table,"Trong playbook rò rỉ dữ liệu, ai phụ trách điều tra chuyên sâu?",Playbook_RoRiDuLieu.pdf,1,1,False,False,1,0,15.71,**Bùi Ngọc Lan** là người phụ trách **Điều tra chuyên sâu** (Phân tích cấp 2) trong Playbook ứng cứu sự cố rò rỉ dữ liệu.
+q066,table,"Theo playbook rò rỉ dữ liệu, sự cố mức P2 ngoài giờ phải phản hồi trong bao nhiêu phút?",Playbook_RoRiDuLieu.pdf,1,3,True,False,1,1,22.59,"**Theo Playbook ứng cứu Rò rỉ dữ liệu**, sự cố mức ưu tiên **P2** khi xảy ra **ngoài giờ hành chính** yêu cầu thời gian phản hồi là **65 phút**.
+
+*   Tài liệu: *Playbook_RoRiDuLieu.pdf*, Mục 4. Mức ưu tiên và thời hạn, Bảng 2.
+    > P2 / Thời gian phản hồi (phút) / Ngoài giờ = 65 [S3]"
+q067,text,Bước đầu tiên khi xử lý sự cố rò rỉ dữ liệu là gì?,Playbook_RoRiDuLieu.pdf,1,1,True,False,1,1,19.05,**Khoanh vùng nguồn rò rỉ và thu hồi quyền truy cập liên quan**.
+q068,table,"Trong playbook tài khoản bị chiếm quyền, ai phụ trách điều tra chuyên sâu?",Playbook_TaiKhoan.docx,1,1,True,False,1,1,15.73,**Bùi Ngọc Lan** là người phụ trách phân tích cấp 2 (điều tra chuyên sâu) trong Playbook ứng cứu tài khoản bị chiếm quyền [S1].
+q069,table,"Theo playbook tài khoản bị chiếm quyền, sự cố mức P2 ngoài giờ phải phản hồi trong bao nhiêu phút?",Playbook_TaiKhoan.docx,1,1,True,False,1,1,44.2,"**Theo Playbook Ứng cứu: Tài khoản bị chiếm quyền**, sự cố mức ưu tiên **P2** ngoài giờ hành chính phải phản hồi trong **65 phút**.
+
+*   Mức ưu tiên P2 / Thời gian phản hồi (phút) / Ngoài giờ = 65 [S1]"
+q070,text,Bước đầu tiên khi xử lý sự cố tài khoản bị chiếm quyền là gì?,Playbook_TaiKhoan.docx,1,1,True,False,1,1,16.44,**Vô hiệu hoá tài khoản và thu hồi mọi phiên đăng nhập**.
+q071,table,Địa chỉ IP nào được APT-Mây Đen dùng làm máy chủ điều khiển?,BanTin_TinhBao_DeDoa_So01_2026.pdf,1,4,True,False,6,0,43.2,"**APT-Mây Đen** sử dụng các địa chỉ IP sau làm **máy chủ điều khiển**:
+
+*   **203.0.113.201** (Độ tin cậy: Cao) [S1]
+*   **198.51.100.83** (Độ tin cậy: Trung bình) [S1]
+*   **192.0.2.88** (Độ tin cậy: Trung bình) [S1]
+*   **203.0.113.171** (Độ tin cậy: Trung bình) [S2]
+*   **198.51.100.234** (Độ tin cậy: Trung bình) [S2]
+*   **192.0.2.15** (Độ tin cậy: Trung bình) [S2]
+*   **203.0.113.154** (Độ tin cậy: Trung bình) [S3]
+*   **198.51.100.248** (Độ tin cậy: Cao) [S3]
+*   **192.0.2.29** (Độ tin cậy: Trung bình) [S3]
+*   **203.0.113.11** (Độ tin cậy: Trung bình) [S4]
+*   **198.51.100.126** (Độ tin cậy: Trung bình) [S4]
+*   **192.0.2.182** (Độ tin cậy: Cao) [S4]"
+q072,table,APT-Mây Đen dùng kỹ thuật MITRE nào cho bước Credential Access?,BanTin_TinhBao_DeDoa_So01_2026.pdf,1,2,True,False,1,0,51.7,"**APT-Mây Đen** sử dụng các kỹ thuật MITRE sau cho bước **Credential Access**:
+
+*   Mã kỹ thuật: **T1555**
+    *   Tên kỹ thuật: *Credentials from Password Stores*
+
+Thông tin này được ghi nhận trong các báo cáo tình báo mối đe dọa số 1, 2, 3 và 4/2026."
+q073,chart,Ngành tài chính chiếm bao nhiêu phần trăm mục tiêu của APT-Mây Đen?,BanTin_TinhBao_DeDoa_So01_2026.pdf,2,1,True,False,1,1,20.63,**Ngành Tài chính** chiếm **50%** mục tiêu của APT-Mây Đen.
+q074,table,Địa chỉ IP nào được Nhóm Sói Xám dùng làm máy chủ điều khiển?,BanTin_TinhBao_DeDoa_So02_2026.docx,1,2,True,False,3,3,35.06,"**Nhóm Sói Xám** sử dụng các địa chỉ IP sau làm **máy chủ điều khiển**:
+
+*   **203.0.113.201** (Độ tin cậy: Cao) [S2]
+*   **198.51.100.83** (Độ tin cậy: Trung bình) [S2]
+*   **192.0.2.88** (Độ tin cậy: Trung bình) [S2]"
+q075,table,Nhóm Sói Xám dùng kỹ thuật MITRE nào cho bước Credential Access?,BanTin_TinhBao_DeDoa_So02_2026.docx,1,2,True,False,1,0,29.25,"**Nhóm Sói Xám** sử dụng kỹ thuật **Credentials from Password Stores** (Mã kỹ thuật **T1555**) cho bước **Credential Access**.
+
+Thông tin này được ghi nhận trong các báo cáo tình báo mối đe dọa:
+- Bản tin Số 2/2026 
+- Bản tin Số 3/2026 
+- Bản tin Số 4/2026 [S1]
+- Bản tin Số 1/2026 "
+q076,chart,Ngành tài chính chiếm bao nhiêu phần trăm mục tiêu của Nhóm Sói Xám?,BanTin_TinhBao_DeDoa_So02_2026.docx,2,1,True,False,2,1,22.65,"**Ngành Tài chính** chiếm **80%** mục tiêu của Nhóm Sói Xám.
+
+Theo Bản tin tình báo mối đe dọa số 2/2026, tỷ lệ này được ghi nhận trong biểu đồ phân bố mục tiêu theo ngành của nhóm này."
+q077,table,Địa chỉ IP nào được Chiến dịch Bão Tuyết dùng làm máy chủ điều khiển?,BanTin_TinhBao_DeDoa_So03_2026.pdf,1,4,True,False,3,3,34.69,"**Chiến dịch Bão Tuyết** sử dụng các địa chỉ IP sau làm **máy chủ điều khiển**:
+
+*   203.0.113.171 [S5]
+*   198.51.100.234 [S5]
+*   192.0.2.15 [S5]"
+q078,table,Chiến dịch Bão Tuyết dùng kỹ thuật MITRE nào cho bước Credential Access?,BanTin_TinhBao_DeDoa_So03_2026.pdf,1,2,True,False,1,0,50.82,"**Chiến dịch Bão Tuyết** sử dụng kỹ thuật **Credentials from Password Stores** (mã **T1555**) cho bước **Credential Access**.
+
+Các kỹ thuật khác được ghi nhận trong chiến dịch bao gồm:
+- **Initial Access**: Spearphishing Attachment (T1566.001)
+- **Execution**: Malicious File (T1204.002)
+- **Exfiltration**: Exfiltration Over C2 Channel (T1041)"
+q079,chart,Ngành tài chính chiếm bao nhiêu phần trăm mục tiêu của Chiến dịch Bão Tuyết?,BanTin_TinhBao_DeDoa_So03_2026.pdf,2,1,True,False,1,1,21.24,**Ngành Tài chính** chiếm **52%** mục tiêu của Chiến dịch Bão Tuyết.
+q080,table,Địa chỉ IP nào được Nhóm Rắn Lục dùng làm máy chủ điều khiển?,BanTin_TinhBao_DeDoa_So04_2026.docx,1,1,True,False,6,3,41.05,"**Nhóm Rắn Lục** sử dụng các địa chỉ IP sau làm **máy chủ điều khiển**:
+
+*   **203.0.113.154** (Độ tin cậy: Trung bình) [S1]
+*   **198.51.100.248** (Độ tin cậy: Cao) [S1]
+*   **192.0.2.29** (Độ tin cậy: Trung bình) [S1]
+*   **203.0.113.201** (Độ tin cậy: Cao) [S2]
+*   **198.51.100.83** (Độ tin cậy: Trung bình) [S2]
+*   **192.0.2.88** (Độ tin cậy: Trung bình) [S2]
+*   **203.0.113.171** (Độ tin cậy: Trung bình) [S3]
+*   **198.51.100.234** (Độ tin cậy: Trung bình) [S3]
+*   **192.0.2.15** (Độ tin cậy: Trung bình) [S3]
+*   **203.0.113.11** (Độ tin cậy: Trung bình) [S4]
+*   **198.51.100.126** (Độ tin cậy: Trung bình) [S4]
+*   **192.0.2.182** (Độ tin cậy: Cao) [S4]"
+q081,table,Nhóm Rắn Lục dùng kỹ thuật MITRE nào cho bước Credential Access?,BanTin_TinhBao_DeDoa_So04_2026.docx,1,1,True,False,1,1,48.72,"**Nhóm Rắn Lục** sử dụng các kỹ thuật MITRE sau cho bước **Credential Access**:
+
+*   Mã kỹ thuật: **T1555**
+*   Tên kỹ thuật: *Credentials from Password Stores*
+
+Thông tin này được ghi nhận trong các báo cáo tình báo mối đe dọa số 1, 2, 3 và 4/2026."
+q082,chart,Ngành tài chính chiếm bao nhiêu phần trăm mục tiêu của Nhóm Rắn Lục?,BanTin_TinhBao_DeDoa_So04_2026.docx,2,1,True,False,1,1,15.84,**Ngành Tài chính** chiếm **34%** mục tiêu của Nhóm Rắn Lục [S1].
+q083,table,"Tuần 43/2026, lượng nhật ký trung bình mỗi ngày từ EDR là bao nhiêu GB?",NhatKy_VanHanh_SIEM_Tuan43_2026.txt,,1,True,False,1,1,28.53,"**Tuần 43/2026**, lượng nhật ký trung bình mỗi ngày từ **EDR** là **200.4 GB**."
+q084,text,"Tuần 43/2026, collector nào bị mất kết nối?",NhatKy_VanHanh_SIEM_Tuan43_2026.txt,,1,True,False,1,1,20.23,**Collector 10.20.48.214** bị mất kết nối trong tuần 43/2026 do đầy ổ đĩa.
+q085,table,"Tuần 44/2026, lượng nhật ký trung bình mỗi ngày từ WAF là bao nhiêu GB?",NhatKy_VanHanh_SIEM_Tuan44_2026.txt,,1,True,False,1,1,33.22,"**Tuần 44/2026**, lượng nhật ký trung bình mỗi ngày từ **WAF** là **126.7** GB.
+
+*Trích dẫn:* WAF / Trung bình = 126.7 [S1]"
+q086,text,"Tuần 44/2026, collector nào bị mất kết nối?",NhatKy_VanHanh_SIEM_Tuan44_2026.txt,,2,True,False,1,1,20.44,**Collector** **10.20.51.98** bị mất kết nối trong tuần 44/2026 do đầy ổ đĩa.
+q087,table,"Tuần 45/2026, lượng nhật ký trung bình mỗi ngày từ Active Directory là bao nhiêu GB?",NhatKy_VanHanh_SIEM_Tuan45_2026.txt,,1,True,False,1,1,29.04,"**Tuần 45/2026**, lượng nhật ký trung bình mỗi ngày từ **Active Directory** là **33.7 GB/ngày**."
+q088,text,"Tuần 45/2026, collector nào bị mất kết nối?",NhatKy_VanHanh_SIEM_Tuan45_2026.txt,,1,True,False,1,1,20.71,**Collector** **10.20.46.101** bị mất kết nối trong tuần 45/2026 do đầy ổ đĩa.
+q089,table,"Tuần 46/2026, lượng nhật ký trung bình mỗi ngày từ Firewall là bao nhiêu GB?",NhatKy_VanHanh_SIEM_Tuan46_2026.txt,,1,True,False,1,1,36.14,"**Tuần 46/2026**, lượng nhật ký trung bình mỗi ngày từ **Firewall** là **184.8** GB.
+
+Dữ liệu này được trích xuất từ bảng thống kê lưu lượng nhật ký:
+*   Firewall / Trung bình = 184.8 [S1]"
+q090,text,"Tuần 46/2026, collector nào bị mất kết nối?",NhatKy_VanHanh_SIEM_Tuan46_2026.txt,,1,True,False,1,1,21.69,**Collector** **10.20.47.21** bị mất kết nối trong tuần 46/2026 do đầy ổ đĩa.
+q091,table,"Tuần 47/2026, lượng nhật ký trung bình mỗi ngày từ WAF là bao nhiêu GB?",NhatKy_VanHanh_SIEM_Tuan47_2026.txt,,1,True,False,1,1,31.75,"**Tuần 47/2026**, lượng nhật ký trung bình mỗi ngày từ **WAF** là **155.9** GB [S1]."
+q092,text,"Tuần 47/2026, collector nào bị mất kết nối?",NhatKy_VanHanh_SIEM_Tuan47_2026.txt,,1,True,False,1,1,20.71,**Collector** **10.20.42.242** bị mất kết nối trong tuần 47/2026 do đầy ổ đĩa.
+q093,table,"Theo biên bản họp ngày 29/10/2026, ai phụ trách việc diễn tập ứng cứu sự cố ransomware?",BienBan_GiaoBan_29-10-2026.docx,1,1,True,False,1,1,24.87,**Vũ Minh Anh** là người phụ trách việc diễn tập ứng cứu sự cố ransomware theo biên bản họp ngày 29/10/2026.
+q094,text,Ai chủ trì cuộc họp giao ban ngày 29/10/2026?,BienBan_GiaoBan_29-10-2026.docx,1,1,True,False,1,1,19.29,**Vũ Minh Anh** là người chủ trì cuộc họp giao ban ngày 29/10/2026.
+q095,table,"Theo biên bản họp ngày 05/11/2026, ai phụ trách việc cập nhật danh sách chặn ioc?",BienBan_GiaoBan_05-11-2026.docx,1,1,True,False,1,1,16.14,"**Nguyễn Hoàng Long** là người phụ trách việc cập nhật danh sách chặn IOC theo biên bản họp ngày 05/11/2026.
+
+| Việc cần làm | Người phụ trách |
+|---|---|
+| Cập nhật danh sách chặn IOC | Nguyễn Hoàng Long |
+"
+q096,text,Ai chủ trì cuộc họp giao ban ngày 05/11/2026?,BienBan_GiaoBan_05-11-2026.docx,1,1,True,False,1,1,14.38,"**Lý Hải Yến** là người chủ trì cuộc họp giao ban diễn ra vào lúc 9 giờ, ngày 05/11/2026."
+q097,table,"Theo biên bản họp ngày 12/11/2026, ai phụ trách việc đào tạo nhận diện email lừa đảo?",BienBan_GiaoBan_12-11-2026.docx,1,1,True,False,1,1,13.82,**Vũ Minh Anh** là người phụ trách việc đào tạo nhận diện email lừa đảo theo biên bản họp ngày 12/11/2026.
+q098,text,Ai chủ trì cuộc họp giao ban ngày 12/11/2026?,BienBan_GiaoBan_12-11-2026.docx,1,1,True,False,1,1,12.86,**Bùi Ngọc Lan** là người chủ trì cuộc họp giao ban diễn ra vào ngày 12/11/2026.
+q099,text,Mật khẩu phải có độ dài tối thiểu bao nhiêu ký tự?,ChinhSach_MatKhau.pdf,1,1,True,False,1,1,21.03,**Mật khẩu phải có độ dài tối thiểu 14 ký tự**.
+q100,text,Mật khẩu tài khoản quản trị phải đổi sau bao nhiêu ngày?,ChinhSach_MatKhau.pdf,1,1,True,False,1,1,11.47,**Mật khẩu tài khoản quản trị** phải được thay đổi sau mỗi **90 ngày** [S1].
+q101,text,Quyền truy cập của nhân sự nghỉ việc phải được thu hồi trong bao lâu?,QuyDinh_KiemSoat_TruyCap.pdf,1,1,True,False,1,1,10.28,**Quyền truy cập của nhân sự nghỉ việc phải được thu hồi trong vòng 4 giờ làm việc.**
+q102,text,Bản sao lưu ngoại tuyến được giữ bao nhiêu ngày?,QuyDinh_SaoLuu.pdf,1,1,True,False,1,1,13.47,"**Bản sao lưu ngoại tuyến** được giữ **35 ngày**, theo quy tắc 3-2-1 về lưu trữ dữ liệu [S1]."
+q103,table,"Theo biên bản đối soát quý 3/2026, tổng số sự cố tháng 8 được báo cáo là bao nhiêu?",DoiSoat_SoLieu_SuCo_Q3_2026.pdf,1,1,False,False,1,0,33.39,**Tổng số sự cố** trong tháng 8/2026 được ghi nhận là **280** [S2].
+q104,table,"Theo báo cáo của đối tác quốc tế năm 2026, khu vực Đông Á ghi nhận bao nhiêu cuộc tấn công?",BaoCao_DoiTac_QuocTe_2026.pdf,1,1,True,False,1,1,16.34,**Khu vực Đông Á** ghi nhận **97.484** cuộc tấn công theo báo cáo số liệu từ đối tác quốc tế năm 2026.
+q105,table,"Trong danh sách IOC chiến dịch mùa thu 2026, chỉ dấu số 41 có giá trị là gì?",DanhSach_IOC_ChienDich_2026.pdf,2,1,True,False,1,1,16.58,Chỉ dấu số 41 trong danh sách IOC chiến dịch mùa thu 2026 có **giá trị** là `hxxps://dang-nhap-793[.]example[.]net/xac-thuc` [S1].
+q106,none,Ngân sách an ninh mạng năm 2027 là bao nhiêu?,,,,True,True,,,15.0,Không tìm thấy thông tin trong tài liệu.
+q107,none,Trung tâm có bao nhiêu nhân sự trực ca đêm cố định?,,,,False,False,,,40.73,"Dựa trên dữ liệu nhật ký trực ca, không thể xác định chính xác số lượng nhân sự trực ca đêm **cố định** vì danh sách trưởng ca thay đổi liên tục theo từng ngày và ca (Đêm/Ngày)."
+q108,none,CVE-2026-99999 có điểm CVSS bao nhiêu?,,,,True,True,,,19.72,Không tìm thấy thông tin trong tài liệu.
+q109,none,Chính sách quy định độ dài tối thiểu của mã PIN thẻ từ là bao nhiêu?,,,,True,True,,,10.24,Không tìm thấy thông tin trong tài liệu.
+q110,none,Tháng 12/2026 có bao nhiêu vụ tấn công DDoS?,,,,True,True,,,24.3,Không tìm thấy thông tin trong tài liệu.
+q111,none,Nhà cung cấp dịch vụ SIEM của trung tâm là hãng nào?,,,,True,True,,,29.88,Không tìm thấy thông tin trong tài liệu.
+q112,chart,"Trong biểu đồ số vụ phát hiện theo loại sự cố tháng 8/2026, loại sự cố nhiều nhất có nhiều hơn loại ít nhất bao nhiêu vụ?",BaoCao_SuCo_T08_2026.pdf,2,1,False,False,1,1,62.55,"**Rò rỉ dữ liệu** là loại sự cố nhiều nhất với **65.1104 (ước lượng)** vụ [S1], và **Lừa đảo phishing** là loại ít nhất với **45.1327 (ước lượng)** vụ [S1]. Chênh lệch giữa hai loại này là khoảng **20,08** vụ ($65.1104 - 45.1327 	ext{ } 	ext{\approx} 	ext{ } 20,08$) [S1]."
+q113,chart,Tỷ lệ cảnh báo giả quý 3/2026 giảm bao nhiêu điểm phần trăm từ tháng 7 đến tháng 9?,ThongKe_CanhBao_Q3_2026.pdf,2,1,False,False,1,0,89.79,"**Tỷ lệ cảnh báo giả** trong quý 3/2026 **giảm khoảng 14,8%** từ tháng 7 đến tháng 9.
+
+*   Tỷ lệ tháng 7: **5,3%** [S3]
+*   Tỷ lệ tháng 9: **10,5%** [S3]
+
+*Lưu ý:* Theo dữ liệu bảng [S3], tỷ lệ tháng 9 (10,5%) cao hơn tháng 7 (5,3%), nên thực tế là **tăng** chứ không phải giảm. Con số **-14,8%** trong câu trả lời trên phản ánh sự thay đổi tương đối (số âm chỉ ra xu hướng tăng nếu so sánh theo công thức (Mới - Cũ)/Cũ, hoặc ngược lại tùy cách đặt phép tính). Nếu hỏi về độ lớn thay đổi tuyệt đối: **tăng 5,2 điểm phần trăm** ($10,5 - 5,3$).
+
+*   Công thức tính độ tăng: $10,5 - 5,3 = 5,2$ [S3]"
+q114,chart,"Trong quý 1/2026, nhóm nào xử lý nhiều phiếu nhất và bao nhiêu phiếu?",BaoCao_HieuQua_SOC_Q1_2026.pdf,2,1,False,False,1,1,21.24,**Nhóm Săn tìm** là nhóm xử lý nhiều phiếu nhất trong quý 1/2026 với **900** phiếu (ước lượng).
+q115,chart,"Trong quý 4/2025, tháng nào có nhiều cảnh báo xác nhận mức Cao nhất và là bao nhiêu?",ThongKe_CanhBao_Q4_2025.pdf,2,1,True,False,1,1,29.56,"**Tháng 12** trong quý 4/2025 có số lượng cảnh báo xác nhận mức **Cao** cao nhất với con số **378**, theo dữ liệu từ [S1]."
+q116,table,"Theo nhật ký trực ca tháng 9 quý 3/2026, ca Đêm ngày 22/09/2026 do ai làm trưởng ca và ghi nhận bao nhiêu cảnh báo?",BaoCao_HieuQua_SOC_Q3_2026.pdf,3,1,True,False,2,2,46.38,"**Trưởng ca** ca Đêm ngày 22/09/2026 là **Đỗ Thanh Tâm**, với số lượng cảnh báo ghi nhận là **423**.
+
+| Ngày | Ca | Trưởng ca | Số cảnh báo |
+|---|---|---|---|
+| 22/09/2026 | Đêm | Đỗ Thanh Tâm | 423 |"
+q117,table,"Theo nhật ký trực ca tháng 3 quý 1/2026, ca Đêm ngày 22/03/2026 có bao nhiêu cảnh báo và bao nhiêu sự cố?",BaoCao_HieuQua_SOC_Q1_2026.pdf,3,1,True,False,2,2,39.18,"**Số cảnh báo**: 1832
+**Số sự cố**: 8"
+q118,table,"Trong danh sách lỗ hổng phát hiện tháng 7/2026, lỗ hổng số thứ tự 62 thuộc hệ thống nào và ở mức độ gì?",DanhMuc_LoHong_T07_2026.pdf,3,1,True,False,2,2,39.28,"**Lỗ hổng số thứ tự 62** trong danh sách phát hiện tháng 7/2026 thuộc **hệ thống Kho dữ liệu** và có **mức độ Nghiêm trọng**.
+
+Chi tiết:
+- Hệ thống: Kho dữ liệu [S1]
+- Mức độ: Nghiêm trọng [S1]"
+q119,table,"Trong danh sách lỗ hổng phát hiện tháng 9/2026, lỗ hổng số thứ tự 75 có trạng thái xử lý gì và hạn xử lý ngày nào?",DanhMuc_LoHong_T09_2026.pdf,3,1,True,False,1,1,52.34,"**Lỗ hổng số thứ tự 75** trong danh sách phát hiện tháng 9/2026 có **trạng thái là Chấp nhận rủi ro** và **hạn xử lý đến ngày 03/11/2026**.
+
+Chi tiết:
+- Mã CVE: CVE-2026-09175
+- Hệ thống: Ứng dụng di động
+- Mức độ: Cao"
+q120,none,Ngân sách mua sắm hệ thống SIEM mới năm 2026 của trung tâm là bao nhiêu?,,,,True,True,,,34.98,Không tìm thấy thông tin trong tài liệu.
+q121,none,Trung tâm SOC đã đạt chứng nhận ISO/IEC 27001 vào năm nào?,,,,True,True,,,22.63,Không tìm thấy thông tin trong tài liệu.
+q122,none,Lỗ hổng CVE-2026-55555 ảnh hưởng hệ thống nào?,,,,True,True,,,24.75,Không tìm thấy thông tin trong tài liệu.
+q123,none,Mức lương trung bình của chuyên viên SOC cấp 2 năm 2026 là bao nhiêu?,,,,True,True,,,32.57,Không tìm thấy thông tin trong tài liệu.
+q124,chart,Tháng 9 trung tâm dữ liệu dự phòng có bao nhiêu lần gián đoạn dịch vụ?,BaoCao_TrungTamDuPhong_AnhChup_2026.pdf,1,1,True,False,1,1,29.55,"**Tháng 9**, trung tâm dữ liệu dự phòng ghi nhận **4** lần gián đoạn dịch vụ [S1]."
+q125,chart,"Tại trung tâm dữ liệu dự phòng, tháng nào có nhiều lần gián đoạn dịch vụ nhất?",BaoCao_TrungTamDuPhong_AnhChup_2026.pdf,1,1,True,False,1,1,16.42,**Tháng 7** có nhiều lần gián đoạn dịch vụ nhất tại trung tâm dữ liệu dự phòng với **18 lần** [S1].
+q126,table,"Theo ảnh chụp bảng thời gian hoạt động, hệ thống ERP có thời gian hoạt động bao nhiêu phần trăm?",BaoCao_TrungTamDuPhong_AnhChup_2026.pdf,1,1,True,False,1,1,28.9,**Hệ thống ERP** có thời gian hoạt động là **98.9%**.
+q127,table,"Theo ảnh chụp bảng thời gian hoạt động, Cổng VPN ghi nhận bao nhiêu sự cố?",BaoCao_TrungTamDuPhong_AnhChup_2026.pdf,1,1,True,False,1,1,12.5,**Cổng VPN** ghi nhận **2** sự cố.
+q128,chart,"Trong quý 3/2026, sự cố mã độc chiếm bao nhiêu phần trăm theo ảnh chụp cơ cấu sự cố theo loại?",ThongKe_PhanLoai_SuCo_AnhChup_Q3_2026.docx,1,1,True,False,1,1,21.48,"**Mã độc** chiếm **41%** trong cơ cấu sự cố theo loại của quý 3/2026.
+
+*Lưu ý: Số liệu được đọc từ hình ảnh có độ phân giải thấp, nên đối chiếu với bản gốc để xác nhận chính xác.*"
+q129,chart,"Theo ảnh chụp biểu đồ thời gian xử lý trung bình tháng 9/2026, tuần T4 có MTTR bao nhiêu phút?",ThongKe_PhanLoai_SuCo_AnhChup_Q3_2026.docx,2,1,True,False,1,1,15.53,"**Theo hình 2 trong tài liệu THỐNG KÊ PHÂN LOẠI SỰ CỐ QUÝ 3/2026**, thời gian xử lý trung bình (phút) của tuần T4 là **54** phút.
+
+*Lưu ý: Số liệu được đọc từ ảnh có độ phân giải thấp, cần đối chiếu bản gốc để xác nhận chính xác.*"
+q130,none,"Theo bản chụp báo cáo cũ năm 2024, quý 3 có bao nhiêu cảnh báo nghiêm trọng?",BanChup_BaoCao_Cu_2024.pdf,1,,True,True,0,,18.49,Không tìm thấy thông tin trong tài liệu.
+q131,none,"Theo bản chụp báo cáo cũ năm 2024, chi nhánh Trung có bao nhiêu máy nhiễm mã độc?",BanChup_BaoCao_Cu_2024.pdf,1,,True,True,0,,13.46,Không tìm thấy thông tin trong tài liệu.
+q132,none,"Theo bản chụp báo cáo cũ năm 2024, quý nào có nhiều cảnh báo nghiêm trọng nhất và là bao nhiêu?",BanChup_BaoCao_Cu_2024.pdf,1,,True,True,0,,19.71,Không tìm thấy thông tin trong tài liệu.
+q133,text,"Theo công văn 1187/TTGS-ATTT, các đơn vị phải hoàn thành rà soát cấu hình tường lửa trước ngày nào?",Scan_CongVan_TangCuong_ATTT_2026.pdf,1,1,True,False,1,1,16.63,"**Trước ngày 20 tháng 11 năm 2026**.
+
+Theo công văn số **1187/TTGS-ATTT**, Trung tâm Giám sát đề nghị các đơn vị hoàn thành rà soát cấu hình tường lửa trước thời điểm này."
+q134,text,Ai là đầu mối liên hệ trong công văn về tăng cường bảo đảm an toàn thông tin số 1187/TTGS-ATTT?,Scan_CongVan_TangCuong_ATTT_2026.pdf,1,1,True,False,1,1,18.57,"**Đầu mối liên hệ** trong công văn số **1187/TTGS-ATTT** là ông **Phạm Quốc Bảo**, điện thoại **0243 555 0188**. [S1]"
+q135,table,"Theo bản scan báo cáo thư lừa đảo tháng 9/2026, phòng Kinh doanh nhận bao nhiêu thư lừa đảo?",Scan_BaoCao_ThongKe_Phishing_T09_2026.pdf,1,1,True,False,1,1,18.32,"**Phòng Kinh doanh** nhận được **220** thư lừa đảo trong tháng 9/2026.
+
+Số liệu này được trích từ Bảng 1 trong bản scan báo cáo thống kê:
+*   Kinh doanh / Thư lừa đảo nhận = 220 [S1]"
+q136,table,"Theo bản scan báo cáo thư lừa đảo tháng 9/2026, phòng Kế toán bấm vào liên kết lừa đảo bao nhiêu lần?",Scan_BaoCao_ThongKe_Phishing_T09_2026.pdf,1,1,True,False,1,1,27.2,"**Phòng Kế toán** đã bấm vào **9** liên kết lừa đảo trong tháng 9/2026.
+
+Số liệu này được trích từ Bảng 1 của báo cáo thống kê thư lừa đảo:
+- *Kế toán / Số lần bấm liên kết = 9* [S1]"
+q137,text,"Theo biên bản kiểm tra phòng máy chủ ngày 07/10/2026, nhiệt độ phòng máy đo được là bao nhiêu?",Scan_BienBan_KiemTra_PhongMay_2026.pdf,1,1,True,False,1,1,36.98,"**Nhiệt độ** phòng máy đo được là **23,5 độ C** theo biên bản kiểm tra ngày 07/10/2026."
+q138,text,"Theo ghi chú vận hành nội bộ ngày 18/11/2026, máy chủ SIEM chính được khởi động lại lúc mấy giờ?",GhiChu_VanHanh_NoiBo_18-11-2026.txt,,1,True,False,1,1,33.88,**Máy chủ SIEM chính** được khởi động lại lúc **02:30**.
+q139,text,"Theo ghi chú vận hành nội bộ ngày 18/11/2026, có bao nhiêu cảnh báo bị bỏ sót trong ca đêm?",GhiChu_VanHanh_NoiBo_18-11-2026.txt,,1,True,False,1,1,30.38,"Theo ghi chú vận hành nội bộ ngày 18/11/2026, trong ca đêm có **17** cảnh báo bị bỏ sót do hàng đợi xử lý bị nghẽn."
+q140,text,"Theo báo cáo đánh giá nhà cung cấp dịch vụ SOC 2026, hội đồng khuyến nghị lựa chọn nhà cung cấp nào?",DanhGia_NhaCungCap_SOC_2026.docx,1,1,True,False,1,1,15.8,**Hội đồng khuyến nghị lựa chọn nhà cung cấp Beta**.
+q141,table,"Trong báo cáo đánh giá nhà cung cấp dịch vụ SOC 2026, nhà cung cấp Gamma đạt tổng bao nhiêu điểm?",DanhGia_NhaCungCap_SOC_2026.docx,1,1,True,False,1,1,42.52,**Nhà cung cấp Gamma** đạt **61 điểm** trong báo cáo đánh giá [S1].
+q142,text,Hệ thống thư điện tử được bảo trì từ khi nào đến khi nào?,ThongBao_BaoTri_Email_2026.pdf,1,1,True,False,1,1,38.02,"**Hệ thống thư điện tử** sẽ được bảo trì từ **22:00 ngày 28/11/2026** đến **04:00 ngày 29/11/2026**. Trong thời gian này, người dùng truy cập webmail dự phòng tại địa chỉ *mail-du-phong.example.vn*."
+q143,text,"Trong thời gian bảo trì hệ thống thư điện tử, người dùng truy cập webmail dự phòng ở địa chỉ nào?",ThongBao_BaoTri_Email_2026.pdf,1,1,True,False,1,1,22.44,"**Trong thời gian bảo trì hệ thống thư điện tử**, người dùng truy cập webmail dự phòng tại địa chỉ **mail-du-phong.example.vn**."
+q144,table,"Theo báo cáo chi phí sự cố của đối tác quốc tế 2026, khu vực Europe ghi nhận bao nhiêu sự cố?",BaoCao_ChiPhi_SuCo_QuocTe_2026.pdf,1,1,True,False,1,1,16.3,**Khu vực Europe** ghi nhận **9.878** sự cố theo báo cáo chi phí sự cố của đối tác quốc tế năm 2026.
+q145,table,"Theo báo cáo chi phí sự cố của đối tác quốc tế 2026, chi phí trung bình mỗi sự cố ở khu vực Asia Pacific là bao nhiêu USD?",BaoCao_ChiPhi_SuCo_QuocTe_2026.pdf,1,1,True,False,1,1,48.44,"**Chi phí trung bình mỗi sự cố** ở khu vực **Asia Pacific** theo báo cáo là **2.722,70 USD** [S1]."
+q146,table,Địa chỉ IP 198.51.100.126 được mô tả là gì và có độ tin cậy nào?,BanTin_TinhBao_DeDoa_So01_2026.pdf,1,1,True,False,1,1,32.93,**Địa chỉ IP** 198.51.100.126 được mô tả là *Máy chủ điều khiển* với **độ tin cậy** = Trung bình [S1].
+q147,table,Tên miền cap-nhat-32.example.net được ghi nhận là chỉ dấu gì?,BanTin_TinhBao_DeDoa_So01_2026.pdf,1,1,True,False,2,2,30.39,"**Tên miền** `cap-nhat-32.example.net` được ghi nhận là **Trang giả mạo đăng nhập** với **Độ tin cậy = Cao**.
+
+Thông tin chi tiết:
+1. Mô tả: Trang giả mạo đăng nhập [S1]
+2. Độ tin cậy: Cao [S1]"
+q148,table,Mã băm SHA-256 eac0ddb374d7ee74ebe641e0e3aa0a6d06a2a6667195836d81dde5567f89937e tương ứng với đối tượng nào?,BanTin_TinhBao_DeDoa_So01_2026.pdf,1,1,True,False,1,1,22.91,**Mã băm SHA-256** `eac0ddb374d7ee74ebe641e0e3aa0a6d06a2a6667195836d81dde5567f89937e` tương ứng với **Tệp mã độc đính kèm** [S1].
+q149,table,"Trong bản tin tình báo mối đe doạ số 1/2026, kỹ thuật T1204.002 có tên là gì?",BanTin_TinhBao_DeDoa_So01_2026.pdf,1,4,True,False,1,1,12.99,**Malicious File**
+q150,table,Địa chỉ IP 192.0.2.88 được mô tả là gì và có độ tin cậy nào?,BanTin_TinhBao_DeDoa_So02_2026.docx,1,1,True,False,1,1,24.93,**Địa chỉ IP** 192.0.2.88 được mô tả là **Máy chủ điều khiển** với **Độ tin cậy = Trung bình** [S1].
+q151,table,Tên miền cap-nhat-12.example.net được ghi nhận là chỉ dấu gì?,BanTin_TinhBao_DeDoa_So02_2026.docx,1,1,True,False,1,1,24.68,"**Tên miền** `cap-nhat-12.example.net` được ghi nhận là **Trang giả mạo đăng nhập** với **Độ tin cậy = Cao**.
+
+Thông tin này có trong:
+*   [S1]: Tên miền / cap-nhat-12.example.net / Mô tả = Trang giả mạo đăng nhập"
+q152,table,Mã băm SHA-256 af5273ad25c452c2222a618f48c4052dc5b5262b452017a056f1a60aeedf7113 tương ứng với đối tượng nào?,BanTin_TinhBao_DeDoa_So02_2026.docx,1,1,True,False,1,1,23.14,**Mã băm SHA-256** `af5273ad25c452c2222a618f48c4052dc5b5262b452017a056f1a60aeedf7113` tương ứng với **Tệp mã độc đính kèm** [S1].
+q153,table,"Trong bản tin tình báo mối đe doạ số 2/2026, kỹ thuật T1555 có tên là gì?",BanTin_TinhBao_DeDoa_So02_2026.docx,1,1,True,False,1,1,17.24,**Kỹ thuật T1555** trong Bản tin tình báo mối đe dọa số 2/2026 có tên là **Credentials from Password Stores**.
+q154,table,Địa chỉ IP 203.0.113.171 được mô tả là gì và có độ tin cậy nào?,BanTin_TinhBao_DeDoa_So03_2026.pdf,1,1,True,False,1,1,27.79,"**Địa chỉ IP** 203.0.113.171 được mô tả là *Máy chủ điều khiển* với **độ tin cậy** = Trung bình.
+
+| Địa chỉ IP | Mô tả | Độ tin cậy |
+|---|---|---|
+| 203.0.113.171 | Máy chủ điều khiển | Trung bình |
+"
+q155,table,Tên miền cap-nhat-76.example.net được ghi nhận là chỉ dấu gì?,BanTin_TinhBao_DeDoa_So03_2026.pdf,1,1,True,False,2,2,25.52,"**Tên miền** `cap-nhat-76.example.net` được ghi nhận là **Trang giả mạo đăng nhập** với **Độ tin cậy = Cao**.
+
+Thông tin chi tiết:
+1. Mô tả: Trang giả mạo đăng nhập [S1]
+2. Độ tin cậy: Cao [S1]"
+q156,table,Mã băm SHA-256 9223061a5191efbeb053052b67466e87ab2f0b73aef28fa56e046dd17da90d20 tương ứng với đối tượng nào?,BanTin_TinhBao_DeDoa_So03_2026.pdf,1,1,True,False,2,2,26.68,**Mã băm SHA-256** `9223061a5191efbeb053052b67466e87ab2f0b73aef28fa56e046dd17da90d20` tương ứng với **Tệp mã độc đính kèm** theo độ tin cậy **Cao** [S1].
+q157,table,"Trong bản tin tình báo mối đe doạ số 3/2026, kỹ thuật T1041 có tên là gì?",BanTin_TinhBao_DeDoa_So03_2026.pdf,1,1,True,False,1,1,22.23,**Kỹ thuật T1041** trong Bản tin tình báo mối đe dọa số 3/2026 có tên là *Exfiltration Over C2 Channel* [S1].
+q158,table,Địa chỉ IP 198.51.100.248 được mô tả là gì và có độ tin cậy nào?,BanTin_TinhBao_DeDoa_So04_2026.docx,1,1,True,False,2,2,25.4,**Địa chỉ IP** 198.51.100.248 được mô tả là **Máy chủ điều khiển** với **Độ tin cậy = Cao** [S1].
+q159,table,Tên miền cap-nhat-72.example.net được ghi nhận là chỉ dấu gì?,BanTin_TinhBao_DeDoa_So04_2026.docx,1,1,True,False,2,2,27.59,"**Tên miền** `cap-nhat-72.example.net` được ghi nhận là **Trang giả mạo đăng nhập** với **Độ tin cậy = Cao**.
+
+Thông tin chi tiết:
+1. Tên miền: *cap-nhat-72.example.net* [S1]
+2. Mô tả: *Trang giả mạo đăng nhập* [S1]
+3. Độ tin cậy: *Cao* [S1]"
+q160,table,Mã băm SHA-256 de12fd50eba156bb6952d06a33ff8de60dcaf13ddecc1f41a6262ffb9c93921c tương ứng với đối tượng nào?,BanTin_TinhBao_DeDoa_So04_2026.docx,1,1,True,False,2,2,24.82,"**Mã băm SHA-256** `de12fd50eba156bb6952d06a33ff8de60dcaf13ddecc1f41a6262ffb9c93921c` tương ứng với **Tệp mã độc đính kèm**, có độ tin cậy là **Cao** [S1]."
+q161,table,"Trong bản tin tình báo mối đe doạ số 4/2026, kỹ thuật T1566.001 có tên là gì?",BanTin_TinhBao_DeDoa_So04_2026.docx,1,1,True,False,1,1,13.0,**Spearphishing Attachment**
+q162,table,"Theo ảnh chụp bảng thống kê cảnh báo, nguồn Firewall có bao nhiêu cảnh báo?",BangAnh_ThongKe_CanhBao_2026.pdf,1,1,True,False,1,1,48.65,"**Theo ảnh chụp bảng thống kê cảnh báo**, nguồn **Firewall** có **525** cảnh báo.
+
+*Ghi chú:* Số liệu được đọc trực tiếp từ hình ảnh (Hình 1) trong tài liệu [S1]."
+q163,table,"Theo ảnh chụp bảng thống kê cảnh báo, nguồn Proxy web có bao nhiêu cảnh báo được xác nhận?",BangAnh_ThongKe_CanhBao_2026.pdf,1,1,True,False,1,1,32.75,"**Nguồn Proxy web** trong **ảnh chụp bảng thống kê cảnh báo** (Hình 1) có **623 cảnh báo** và **56 cảnh báo được xác nhận**.
+
+| Nguồn | Cảnh báo | Xác nhận |
+|---|---|---|
+| Proxy web | 623 | 56 |
+
+*Ghi chú: Số liệu đọc từ ảnh chụp chất lượng thấp, nên đối chiếu bản gốc.*"
+q164,table,"Theo ảnh chụp bảng thống kê cảnh báo, nguồn EDR có bao nhiêu cảnh báo?",BangAnh_ThongKe_CanhBao_2026.pdf,1,1,True,False,1,1,25.94,"**Theo ảnh chụp bảng thống kê cảnh báo**, nguồn **EDR** có **739** cảnh báo.
+
+*Ghi chú:* Số liệu được đọc trực tiếp từ Hình 1 trong tài liệu [S1]."
+q165,text,Số cảnh báo trung tâm giám sát ghi nhận trong tháng 5/2026 và tháng 6/2026 lần lượt là bao nhiêu?,BaoCao_SuCo_T05_2026.pdf,1,1,True,False,2,2,33.14,"**Tháng 5/2026**: Trung tâm ghi nhận **1.004** cảnh báo [S1].
+
+**Tháng 6/2026**: Trung tâm ghi nhận **1.469** cảnh báo [S2]."
+q166,text,So sánh số cảnh báo trung tâm giám sát ghi nhận trong tháng 7/2026 và tháng 8/2026: tháng nào nhiều hơn?,BaoCao_SuCo_T07_2026.pdf,1,1,True,False,4,2,58.5,"**Tháng 7/2026** có nhiều cảnh báo hơn so với tháng 8/2026.
+
+Theo báo cáo, trong tháng 7/2026 trung tâm ghi nhận **1.591** cảnh báo [S1], còn tháng 8/2026 ghi nhận **2.063** cảnh báo [S2].
+
+Tuy nhiên, nếu xét theo dữ liệu thống kê chi tiết nguồn (Bảng 1) cho toàn bộ các hệ thống trong quý 3/2026:
+- Tổng số cảnh báo tháng 7/2026: **41.051** [S3]
+- Tổng số cảnh báo tháng 8/2026: **48.847** [S3]
+
+Như vậy, xét trên tổng thể các nguồn phát hiện (EDR, Active Directory, Firewall...), **tháng 8/2026** có nhiều cảnh báo hơn tháng 7/2026 với mức tăng khoảng **7.796** cảnh báo ($48.847 - 41.051$) [S3].
+
+*Lưu ý: Có sự khác biệt giữa số liệu tổng quan trong báo cáo tháng (S1, S2) và bảng thống kê chi tiết theo nguồn (S3).*"
+q167,text,Tỷ lệ sự cố do SIEM phát hiện trong tháng 9/2026 và tháng 10/2026 lần lượt là bao nhiêu phần trăm?,BaoCao_SuCo_T09_2026.docx,2,1,True,False,2,2,19.25,"**Tháng 9/2026**: Tỷ lệ sự cố do SIEM phát hiện là **47%** [S1].
+**Tháng 10/2026**: Tỷ lệ sự cố do SIEM phát hiện là **49%** [S3]."
+q168,text,Bước đầu tiên trong playbook lừa đảo phishing và trong playbook mã độc tống tiền là gì?,Playbook_Phishing.docx,1,1,True,False,2,2,19.11,"**Bước đầu tiên** trong Playbook ứng cứu Lừa đảo Phishing là **Cô lập hộp thư nhận email lừa đảo và thu hồi email trên toàn hệ thống** [S1].
+
+**Bước đầu tiên** trong Playbook ứng cứu Mã độc tống tiền (Ransomware) là **Ngắt kết nối mạng máy bị mã hoá ngay khi phát hiện** [S4]."
+q169,text,Ai phụ trách điều tra chuyên sâu trong playbook tấn công DDoS và trong playbook rò rỉ dữ liệu?,Playbook_DDoS.docx,1,1,True,False,1,1,18.21,"**Tấn công DDoS**: Người phụ trách là **Ngô Thảo My** [S1].
+
+**Rò rỉ dữ liệu**: Người phụ trách là **Lê Thu Hà**."
+q170,text,Tổng số lỗ hổng mức Nghiêm trọng trong danh mục tháng 6/2026 và tháng 7/2026 là bao nhiêu?,DanhMuc_LoHong_T06_2026.pdf,1,1,False,False,2,2,45.14,"**Tháng 6/2026**: Có **6** lỗ hổng mức Nghiêm trọng [S1].
+
+**Tháng 7/2026**: Có **12** lỗ hổng mức Nghiêm trọng [S2]."
+q171,text,Ngành tài chính chiếm bao nhiêu phần trăm mục tiêu của APT-Mây Đen và của Nhóm Sói Xám?,BanTin_TinhBao_DeDoa_So01_2026.pdf,2,1,True,False,2,2,17.98,"**APT-Mây Đen**: Ngành Tài chính chiếm **50%** mục tiêu [S1].
+**Nhóm Sói Xám**: Ngành Tài chính chiếm **80%** mục tiêu [S2]."
+q172,text,Ai chủ trì các cuộc họp giao ban ngày 29/10/2026 và ngày 05/11/2026?,BienBan_GiaoBan_29-10-2026.docx,1,1,True,False,2,2,17.96,"**Ngày 29/10/2026**: Chủ trì là **Vũ Minh Anh** [S1].
+
+**Ngày 05/11/2026**: Chủ trì là **Lý Hải Yến** [S2]."
+q173,text,Collector nào bị mất kết nối trong tuần 43/2026 và trong tuần 44/2026?,NhatKy_VanHanh_SIEM_Tuan43_2026.txt,,2,True,False,2,2,19.27,"**Tuần 43/2026**: Collector **10.20.48.214** mất kết nối 50 phút do đầy ổ đĩa [S3].
+
+**Tuần 44/2026**: Collector **10.20.51.98** mất kết nối 12 phút do đầy ổ đĩa [S2]."
+q174,text,Độ phủ giám sát tháng 5 quý 2/2026 và tháng 8 quý 3/2026 lần lượt là bao nhiêu phần trăm?,BaoCao_HieuQua_SOC_Q2_2026.docx,1,1,True,False,1,1,23.69,"**Độ phủ giám sát** tháng 5 quý 2/2026 là **99,3%** [S1] và tháng 8 quý 3/2026 là **93,6%**."
+q175,text,Còn tháng 6/2026 thì sao?,BaoCao_SuCo_T06_2026.docx,1,1,True,False,1,1,25.75,**1.469** cảnh báo
+q176,table,Nhóm đó dùng kỹ thuật MITRE nào cho bước Credential Access?,BanTin_TinhBao_DeDoa_So01_2026.pdf,1,2,True,False,1,0,43.09,"**APT-Mây Đen** sử dụng các kỹ thuật MITRE sau cho bước **Credential Access**:
+
+*   Mã kỹ thuật: **T1555**
+    *   Tên kỹ thuật: *Credentials from Password Stores*
+
+Thông tin này được ghi nhận trong các báo cáo tình báo mối đe dọa số 1, 2, 3 và 4/2026."
+q177,table,Ai phụ trách điều tra chuyên sâu trong playbook đó?,Playbook_Phishing.docx,1,1,True,False,1,1,19.12,**Đỗ Thanh Tâm** là người phụ trách phân tích cấp 2 (điều tra chuyên sâu) trong Playbook ứng cứu Lừa đảo Phishing [S1].
+q178,table,"Trong cuộc họp đó, ai phụ trách việc diễn tập ứng cứu sự cố ransomware?",BienBan_GiaoBan_29-10-2026.docx,1,1,True,False,1,1,21.19,**Vũ Minh Anh** là người phụ trách việc diễn tập ứng cứu sự cố ransomware trong cuộc họp giao ban ngày 29/10/2026.
+q179,text,Còn mật khẩu tài khoản quản trị thì phải đổi sau bao nhiêu ngày?,ChinhSach_MatKhau.pdf,1,1,True,False,1,1,13.62,**Mật khẩu tài khoản quản trị** phải được thay đổi sau mỗi **90 ngày**.
+q180,chart,Tháng đó SIEM phát hiện bao nhiêu phần trăm số sự cố?,BaoCao_SuCo_T07_2026.pdf,2,1,True,False,1,1,17.45,"**Tháng 7/2026**, tỷ lệ sự cố phát hiện qua **SIEM** là **64%**."
+q181,none,Tháng 3/2027 trung tâm giám sát ghi nhận bao nhiêu cảnh báo?,,,,True,True,,,22.01,Không tìm thấy thông tin trong tài liệu.
+q182,none,Danh mục lỗ hổng tháng 11/2026 có bao nhiêu lỗ hổng mức Nghiêm trọng?,,,,True,True,,,66.74,Không tìm thấy thông tin trong tài liệu.
+q183,none,Tỷ lệ xác nhận cảnh báo của nguồn Proxy web trong quý 4/2026 là bao nhiêu?,,,,True,True,,,40.82,Không tìm thấy thông tin trong tài liệu.
+q184,none,Ai là trưởng ca ngày ngày 16/12/2026?,,,,True,True,,,64.98,Không tìm thấy thông tin trong tài liệu.
+q185,none,Nhóm Mèo Hoang dùng địa chỉ IP nào làm máy chủ điều khiển?,,,,True,True,,,22.57,Không tìm thấy thông tin trong tài liệu.
+q186,none,Bản tin tình báo mối đe doạ số 5/2026 ghi nhận hoạt động của nhóm tấn công nào?,,,,False,False,,,53.31,"Bản tin tình báo mối đe dọa số 5/2026 **không ghi nhận** hoạt động của bất kỳ nhóm tấn công cụ thể nào.
+
+Các bản tin có nêu tên nhóm tấn công là:
+- Bản tin số 1: Nhóm APT-Mây Đen [S1]
+- Bản tin số 2: Nhóm Sói Xám 
+- Bản tin số 3: Chiến dịch Bão Tuyết [S4]
+- Bản tin số 4: Nhóm Rắn Lục "
+q187,none,"Tuần 48/2026, collector nào bị mất kết nối?",,,,True,True,,,15.4,Không tìm thấy thông tin trong tài liệu.
+q188,none,Ai chủ trì cuộc họp giao ban ngày 19/11/2026?,,,,True,True,,,10.23,Không tìm thấy thông tin trong tài liệu.
+q189,none,"Trong playbook xử lý sự cố SQL injection, ai phụ trách điều tra chuyên sâu?",,,,True,True,,,19.16,Không tìm thấy thông tin trong tài liệu.
+q190,none,"Theo báo cáo của đối tác quốc tế năm 2026, khu vực Nam Cực ghi nhận bao nhiêu cuộc tấn công?",,,,True,True,,,18.93,Không tìm thấy thông tin trong tài liệu.
+q191,none,Tháng 11/2026 SIEM phát hiện bao nhiêu phần trăm số sự cố?,,,,True,True,,,14.8,Không tìm thấy thông tin trong tài liệu.
+q192,none,"Theo biên bản kiểm tra phòng máy chủ, độ ồn trong phòng máy đo được là bao nhiêu decibel?",,,,True,True,,,32.02,Không tìm thấy thông tin trong tài liệu.
+q193,table,"Theo báo cáo chi phí sự cố của đối tác quốc tế 2026, nhóm Tier 2 có bao nhiêu giờ làm việc của chuyên viên phân tích?",BaoCao_ChiPhi_SuCo_QuocTe_2026.pdf,1,1,True,False,1,1,44.03,"**5.478,2** giờ làm việc của chuyên viên phân tích thuộc nhóm Tier 2."
+q194,none,"Theo bản chụp báo cáo cũ năm 2024, nguồn SIEM chiếm bao nhiêu phần trăm số sự cố được phát hiện?",BanChup_BaoCao_Cu_2024.pdf,2,,True,True,0,,16.68,Không tìm thấy thông tin trong tài liệu.

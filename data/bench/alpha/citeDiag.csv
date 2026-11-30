@@ -1,0 +1,32 @@
+﻿id,loai,tai_lieu,trang_chuan,trang_trich,trang_co_cau_trich,nhom,khau,ly_do,cau_trich
+a001,text,NCSC_BCT_03_2024.pdf,[2],3,[3],otherPassage,Truy hồi và sinh,"Câu trích có thật nhưng nằm ở trang khác, không chứa đáp án","Trong tháng 3/2024, hệ thống của NCSC đã phát hiện hơn 100 website giả mạo thương hiệu với mục đích lừa đảo được phát tán trên không gian mạng."
+a006,text,DongNai_SCT_BC08_2024.pdf,[4],1,[1],otherPassage,Truy hồi và sinh,"Câu trích có thật nhưng nằm ở trang khác, không chứa đáp án","Trong tháng 8/2024, hệ thống giám sát, cảnh báo sớm rủi ro của Trung tâm Giám sát an toàn không gian mạng quốc gia (NCSC), Cục An toàn thông tin đã ghi nhận hàn"
+a021,text,BHXH_QD_CapDo_VssID.pdf,"[2, 3]",1,[2],pageSpan,Gắn trích dẫn,"Đoạn trải nhiều trang; trích dẫn lấy trang đầu, câu trích nằm ở trang khác",Cấp độ an toàn hệ thống thông tin đề xuất: Cấp độ 3
+a022,text,BHXH_ViewFile.pdf,"[1, 4]",3,[4],pageSpan,Gắn trích dẫn,"Đoạn trải nhiều trang; trích dẫn lấy trang đầu, câu trích nằm ở trang khác","Đội ứng cứu sự cố ATTT mạng ngành BHXH Việt Nam (sau đây gọi là Đội ứng cứu sự cố) là công chức, viên chức và lao động hợp đồng làm công tác ATTT mạng theo Quyế"
+a023,text,BHXH_ViewFile.pdf,[4],3,[4],pageSpan,Gắn trích dẫn,"Đoạn trải nhiều trang; trích dẫn lấy trang đầu, câu trích nằm ở trang khác",Thường trực Ban Chỉ đạo ứng cứu khẩn cấp sự cố ATTT mạng ngành BHXH Việt Nam (sau đây gọi là Thường trực Ban Chỉ đạo) là Phó Tổng Giám đốc BHXH Việt Nam phụ trá
+a025,table,CucHangHai_CanhBao_633.pdf,"[3, 4]",6,[3],tableCell,Gắn trích dẫn,"Câu trích là ô bảng; trang lấy theo ô khớp đầu tiên, không phải ô chứa đáp án","2 / CVE = CVE- 2025- 21298
+2 / Mô tả = - Điểm CVSS: 9.8 (Nghiêm trọng). - Mô tả: Lỗ hổng trong Windows OLE cho phép đối tượng tấn công thực thi mã từ xa. - Ảnh "
+a029,text,DeCuong_Luat_ANM_CTU.pdf,[1],38,[38],otherPassage,Truy hồi và sinh,"Câu trích có thật nhưng nằm ở trang khác, không chứa đáp án","Chương VII quy định về Điều khoản thi hành (Điều 43). Theo đó, Luật an ninh mạng có hiệu lực thi hành từ ngày 01 tháng 01 năm 2019."
+a035,text,VCCI_2024_tr1-50.pdf,[12],11,[11],goldIncomplete,Gold,Trang được trích cũng chứa đáp án; gold chỉ ghi một trang,Identify - nhận thức nguy cơ. (Mục III)
+a038,table,AnGiang_PL1_ChiTieu_2024.pdf,"[2, 11]",35,[],paraphrase,Sinh,Câu trích không khớp nguyên văn với tài liệu,"06 / Đánh giá = Chưa đạt (năm 2024 đạt tỷ lệ 71,8%) | 06 / Chỉ tiêu = Tỷ lệ giải quyết hồ sơ thủ tục hành chính được trực tuyến đạt 80%"
+a040,text,KhanhHoa_KH_UngPho_ATTT_2026.pdf,[4],3,[],paraphrase,Sinh,Câu trích không khớp nguyên văn với tài liệu,"Đơn vị vận hành hệ thống thông tin tự chủ trì đánh giá, kiểm tra hệ thống thông tin định kỳ 06 tháng (trước ngày 10 tháng 6), 01 năm (trước ngày 05 tháng 12)."
+a044,text,NgheAn_65_870392.pdf,"[4, 5]",3,[4],pageSpan,Gắn trích dẫn,"Đoạn trải nhiều trang; trích dẫn lấy trang đầu, câu trích nằm ở trang khác","Kiểm tra việc tuân thủ yêu cầu: 03 bản sao, 02 phương tiện lưu trữ khác nhau, ít nhất 01 bản sao ghi trên vật mạng tin không thể ghi đè, sử dụng kỹ thuật cách l"
+a045,text,NinhBinh_KH112_2024.pdf,[2],1,[2],pageSpan,Gắn trích dẫn,"Đoạn trải nhiều trang; trích dẫn lấy trang đầu, câu trích nằm ở trang khác",Căn cứ Chỉ thị số 09/CT-TTg ngày 23/02/2024 của Thủ tướng Chính phủ về tuân thủ quy định pháp luật và tăng cường bảo đảm an toàn hệ thống thông tin theo cấp độ;
+a046,text,QD742_BTTTT_2022.pdf,[2],1,[1],otherPassage,Truy hồi và sinh,"Câu trích có thật nhưng nằm ở trang khác, không chứa đáp án",Điều 1. Ban hành kèm theo Quyết định này Yêu cầu an toàn cơ bản đối với Phần mềm nội bộ.
+a047,table,QD742_BTTTT_2022.pdf,"[3, 6]",2,[3],pageSpan,Gắn trích dẫn,"Đoạn trải nhiều trang; trích dẫn lấy trang đầu, câu trích nằm ở trang khác","Có chức năng cho phép lưu trữ có mã hóa thông tin xác thực hệ thống sử dụng thuật toán hash từ SHA-256, SHA-512, SHA-3 và các thuật toán tương đương"
+a050,text,ThachQuang_KH_UngCuu_ATTT_2025.pdf,[2],1,[2],pageSpan,Gắn trích dẫn,"Đoạn trải nhiều trang; trích dẫn lấy trang đầu, câu trích nằm ở trang khác","tận dụng sự phối hợp, hỗ trợ của Cơ quan điều phối quốc gia về ứng cứu sự cố (Trung tâm An ninh mạng quốc gia - Bộ Công an)"
+a051,text,ThanhHoa_DT_VBDTPT_2026.pdf,"[5, 6]",3,[3],otherPassage,Truy hồi và sinh,"Câu trích có thật nhưng nằm ở trang khác, không chứa đáp án","Rà soát đánh giá tình hình, công tác phòng ngừa sự cố trong thời gian qua, xác định những lĩnh vực trọng tâm, trọng điểm, có nguy cơ cao, từ đó tập trung triển "
+a056,text,SBV_331375.docx,"[6, 25]",5,[],noPdf,Định dạng,Tài liệu không phải PDF; trang lấy từ bản dựng PDF của DOCX,"Đơn vị thực hiện việc lập danh sách của tất cả các tài sản công nghệ thông tin, rà soát và cập nhật danh sách này tối thiểu một năm một lần."
+a057,text,SBV_331375.docx,[4],3,[],noPdf,Định dạng,Tài liệu không phải PDF; trang lấy từ bản dựng PDF của DOCX,Hệ thống thông tin cấp độ 1 là hệ thống thông tin phục vụ hoạt động nội bộ của đơn vị và chỉ xử lý thông tin công cộng.
+a058,text,NIST_CSF_2.0.pdf,"[8, 9, 20, 21]",31,[31],goldIncomplete,Gold,Trang được trích cũng chứa đáp án; gold chỉ ghi một trang,"There are six CSF Functions: Govern, Identify, Protect, Detect, Respond, and Recover."
+a066,text,ENISA_ThreatLandscape_2024_tr1-60.pdf,"[1, 7]",5,[5],goldIncomplete,Gold,Trang được trích cũng chứa đáp án; gold chỉ ghi một trang,Reporting over the course of 2023 and 2024
+a083,table,BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf,"[15, 16]",4,[4],otherPassage,Truy hồi và sinh,"Câu trích có thật nhưng nằm ở trang khác, không chứa đáp án","Hệ thống tường lửa chống virus được phát tán qua thư điện tử của Ngành đã ghi nhận, ngăn chặn số lượng lớn thư điện tử phát hiện có virus: 134 thư điện tử có vi"
+a083,table,BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf,"[15, 16]",10,"[8, 10, 13, 16, 18]",otherPassage,Truy hồi và sinh,"Câu trích có thật nhưng nằm ở trang khác, không chứa đáp án","61 / Mã tỉnh = G24.094
+61 / Tên đơn vị = Sóc Trăng
+61 / Số lượng IP LAN kết nối spyware = 2
+61 / Số lượt kết nối spyware = 16
+61 / Số lượng IP LAN kết nối virus"
+a085,table,BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf,"[14, 15]",11,"[7, 9, 11, 14, 17]",otherPassage,Truy hồi và sinh,"Câu trích có thật nhưng nằm ở trang khác, không chứa đáp án","16 / Mã tỉnh = G24.025
+16 / Tên đơn vị = Phú Thọ
+16 / Tổng số bản quyền = 337
+16 / Số lượng máy tính bị mất kết nối = 11"

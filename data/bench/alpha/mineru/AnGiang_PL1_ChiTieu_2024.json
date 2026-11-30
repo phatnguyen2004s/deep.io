@@ -1,0 +1,1454 @@
+{
+  "metadata": {
+    "file_suffix": "pdf",
+    "producer": {
+      "name": "mineru",
+      "version": "4.2.3"
+    },
+    "document": {
+      "title": "Microsoft Word - Phu-luc_danh-gia-ket-qua-2024_KH_UBND_xu-ly_40-TTr-SKHCN.docx",
+      "authors": [
+        "Nguyen Tran"
+      ],
+      "languages": [
+        "en-US"
+      ],
+      "created_at": "2025-08-23T09:07:30+07:00",
+      "modified_at": "2025-08-25T13:54:31+07:00",
+      "creator_application": "Microsoft® Word 2010",
+      "producer_application": "Microsoft® Word 2010; modified using iTextSharp™ 5.5.9 ©2000-2016 iText Group NV (AGPL-version)",
+      "page_count": 36,
+      "page_count_kind": "physical"
+    }
+  },
+  "extensions": {
+    "mineru": {
+      "tier": "basic",
+      "parse_mode": "txt"
+    },
+    "docvortex_layout": {
+      "version": 1,
+      "pages": [
+        {
+          "page_idx": 0,
+          "width_pt": 841.9199829101562,
+          "height_pt": 595.3200073242188
+        },
+        {
+          "page_idx": 1,
+          "width_pt": 841.9199829101562,
+          "height_pt": 595.3200073242188
+        },
+        {
+          "page_idx": 2,
+          "width_pt": 841.9199829101562,
+          "height_pt": 595.3200073242188
+        },
+        {
+          "page_idx": 3,
+          "width_pt": 841.9199829101562,
+          "height_pt": 595.3200073242188
+        },
+        {
+          "page_idx": 4,
+          "width_pt": 841.9199829101562,
+          "height_pt": 595.3200073242188
+        },
+        {
+          "page_idx": 5,
+          "width_pt": 841.9199829101562,
+          "height_pt": 595.3200073242188
+        },
+        {
+          "page_idx": 6,
+          "width_pt": 841.9199829101562,
+          "height_pt": 595.3200073242188
+        },
+        {
+          "page_idx": 7,
+          "width_pt": 841.9199829101562,
+          "height_pt": 595.3200073242188
+        },
+        {
+          "page_idx": 8,
+          "width_pt": 841.9199829101562,
+          "height_pt": 595.3200073242188
+        },
+        {
+          "page_idx": 9,
+          "width_pt": 841.9199829101562,
+          "height_pt": 595.3200073242188
+        },
+        {
+          "page_idx": 10,
+          "width_pt": 841.9199829101562,
+          "height_pt": 595.3200073242188
+        },
+        {
+          "page_idx": 11,
+          "width_pt": 841.9199829101562,
+          "height_pt": 595.3200073242188
+        },
+        {
+          "page_idx": 12,
+          "width_pt": 841.9199829101562,
+          "height_pt": 595.3200073242188
+        },
+        {
+          "page_idx": 13,
+          "width_pt": 841.9199829101562,
+          "height_pt": 595.3200073242188
+        },
+        {
+          "page_idx": 14,
+          "width_pt": 841.9199829101562,
+          "height_pt": 595.3200073242188
+        },
+        {
+          "page_idx": 15,
+          "width_pt": 841.9199829101562,
+          "height_pt": 595.3200073242188
+        },
+        {
+          "page_idx": 16,
+          "width_pt": 841.9199829101562,
+          "height_pt": 595.3200073242188
+        },
+        {
+          "page_idx": 17,
+          "width_pt": 841.9199829101562,
+          "height_pt": 595.3200073242188
+        },
+        {
+          "page_idx": 18,
+          "width_pt": 841.9199829101562,
+          "height_pt": 595.3200073242188
+        },
+        {
+          "page_idx": 19,
+          "width_pt": 841.9199829101562,
+          "height_pt": 595.3200073242188
+        },
+        {
+          "page_idx": 20,
+          "width_pt": 841.9199829101562,
+          "height_pt": 595.3200073242188
+        },
+        {
+          "page_idx": 21,
+          "width_pt": 841.9199829101562,
+          "height_pt": 595.3200073242188
+        },
+        {
+          "page_idx": 22,
+          "width_pt": 841.9199829101562,
+          "height_pt": 595.3200073242188
+        },
+        {
+          "page_idx": 23,
+          "width_pt": 841.9199829101562,
+          "height_pt": 595.3200073242188
+        },
+        {
+          "page_idx": 24,
+          "width_pt": 841.9199829101562,
+          "height_pt": 595.3200073242188
+        },
+        {
+          "page_idx": 25,
+          "width_pt": 841.9199829101562,
+          "height_pt": 595.3200073242188
+        },
+        {
+          "page_idx": 26,
+          "width_pt": 841.9199829101562,
+          "height_pt": 595.3200073242188
+        },
+        {
+          "page_idx": 27,
+          "width_pt": 841.9199829101562,
+          "height_pt": 595.3200073242188
+        },
+        {
+          "page_idx": 28,
+          "width_pt": 841.9199829101562,
+          "height_pt": 595.3200073242188
+        },
+        {
+          "page_idx": 29,
+          "width_pt": 841.9199829101562,
+          "height_pt": 595.3200073242188
+        },
+        {
+          "page_idx": 30,
+          "width_pt": 841.9199829101562,
+          "height_pt": 595.3200073242188
+        },
+        {
+          "page_idx": 31,
+          "width_pt": 841.9199829101562,
+          "height_pt": 595.3200073242188
+        },
+        {
+          "page_idx": 32,
+          "width_pt": 841.9199829101562,
+          "height_pt": 595.3200073242188
+        },
+        {
+          "page_idx": 33,
+          "width_pt": 841.9199829101562,
+          "height_pt": 595.3200073242188
+        },
+        {
+          "page_idx": 34,
+          "width_pt": 841.9199829101562,
+          "height_pt": 595.3200073242188
+        },
+        {
+          "page_idx": 35,
+          "width_pt": 841.9199829101562,
+          "height_pt": 595.3200073242188
+        }
+      ]
+    }
+  },
+  "pages": [
+    {
+      "page_idx": 0,
+      "blocks": [
+        {
+          "type": "doc_title",
+          "index": 0,
+          "bbox": [
+            0.246,
+            0.143,
+            0.753,
+            0.198
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Phụ lục I ĐÁNH GIÁ HIỆN TRẠNG THỰC HIỆN CÁC CHỈ TIÊU NĂM 2024"
+            }
+          ],
+          "level": 1
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.178,
+            0.195,
+            0.846,
+            0.225
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "(Kèm theo Kế hoạch số /KH-UBND ngày tháng năm 2025 của Ủy ban nhân dân tỉnh An Giang)"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 2,
+          "bbox": [
+            0.086,
+            0.262,
+            0.24,
+            0.292
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "I. TỈNH AN GIANG"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "table",
+          "index": 4,
+          "bbox": [
+            0.049,
+            0.369,
+            0.949,
+            0.858
+          ],
+          "content": [
+            {
+              "type": "table_caption",
+              "index": 3,
+              "bbox": [
+                0.053,
+                0.304,
+                0.946,
+                0.365
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "1. Nhiệm vụ, mục tiêu theo Chương trình số 553/CTr-UBND ngày 09/9/2021 của Ủy ban nhân dân tỉnh về An Giang về Chuyển đổi số tỉnh An Giang giai đoạn 2021 – 2025, định hướng đến năm 2030:"
+                }
+              ]
+            },
+            {
+              "type": "table_body",
+              "index": 4,
+              "bbox": [
+                0.049,
+                0.369,
+                0.949,
+                0.858
+              ],
+              "content": "<table><tbody><tr><td>STT</td><td>Nội dung</td><td>Mục tiêu đến2025</td><td>Mục tiêu đến2030</td><td>Kết quả thực hiện</td><td>Đánh giá kết quả</td><td>Ghi chú</td></tr><tr><td>I</td><td>Phát triển Chính quyền số</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td rowspan=\"3\">1</td><td rowspan=\"3\">Người dân, doanh nghiệp hài lòng với các dịch vụ số của Chính quyền số tỉnh An Giang cung cấp</td><td rowspan=\"3\">80%</td><td rowspan=\"3\">90%</td><td rowspan=\"3\">- Tỷ lệ hài lòng trong tiếp nhận, giải quyết thủ tục hành chính là 97,14%. - Tỷ lệ hài lòng trong phản ánh, kiến nghị là 98%</td><td rowspan=\"3\">Đạt</td><td>Số liệu ghi nhận từ kết quả đánh giá Bộ chỉ số phục vụ người dân và doanh nghiệp trên Cổng dịch vụ công quốc gia (https://dichvucong.gov.vn/p/ho</td></tr><tr><td>me/dvc-index-tinhthanhpho-</td></tr><tr><td>mucdohailong.html)</td></tr><tr><td>2</td><td>Hoạt động kiểm tra của cơ quan quản lý nhà nước được thực hiện thông qua môi trường số và hệ thống thông tin của cơ quan quản lý</td><td>50%</td><td>70%</td><td>100%(Kiểm tra, công bố thông tin, tình hình gửi nhận văn bản điện tử điện tử trên hệ thống quản lý văn bản, điều hành tỉnh; tình hình tiếp nhận, xử lý hồ sơ TTHC trên Hệ thống thông tin giải</td><td>Đạt</td><td></td></tr></tbody></table>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 1,
+      "blocks": [
+        {
+          "type": "table",
+          "index": 0,
+          "bbox": [
+            0.048,
+            0.14,
+            0.951,
+            0.862
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 0,
+              "bbox": [
+                0.048,
+                0.14,
+                0.951,
+                0.862
+              ],
+              "content": "<table><tbody><tr><td></td><td></td><td></td><td></td><td>quyết TTHC tỉnh; công bố, công khai công chức giải quyết hồ sơ TTHC chậm, trễ hạn)</td><td></td><td></td></tr><tr><td>3</td><td>Người dân và doanh nghiệp tham gia hệ thống thông tin Chính phủ điện tử được xác thực định danh điện tử thông suốt và hợp nhất trên tất cả các hệ thống thông tin của các cấp chính quyền từ trung ương đến địa phương</td><td>40%</td><td>60%</td><td>100%(đối với người dân có tài khoản trên Cổng dịch vụ công quốc gia, Hệ thống thông tin giải quyết TTHC tỉnh)</td><td>Đạt</td><td></td></tr><tr><td>4</td><td>Dịch vụ công (đủ điều kiện) cung cấp trực tuyến mức độ 4 (toàn trình)</td><td>100%</td><td>100%</td><td>100%</td><td>Đạt</td><td></td></tr><tr><td>5</td><td>Hồ sơ (thủ tục hành chính) giải quyết trực tuyến</td><td>50%</td><td>60%</td><td>88,18%(605.172/686.283)</td><td>Đạt</td><td></td></tr><tr><td>6</td><td>Thông tin của người dân được tự động nhập vào biểu mẫu trực tuyến</td><td>60%</td><td>100%</td><td>100%(đối với người dân có tài khoản trên Cổng dịch vụ công quốc gia, Cổng dịch vụ công tỉnh)</td><td>Đạt</td><td></td></tr><tr><td>7</td><td>Dịch vụ công trực tuyến sử dụng dữ liệu từ Cơ sở dữ liệu quốc gia về Đăng ký doanh nghiệp</td><td>60%</td><td>100%</td><td>Chưa thực hiện</td><td>Chưa đánh giá</td><td>- Sở Thông tin và Truyền thông đã phối hợp đơn vị có liên quan thực hiện hoàn thành kết Cơ sở dữ liệu quốc gia về đăng ký doanh nghiệp với Hệ thống thông tin giải quyết TTHC của</td></tr></tbody></table>"
+            }
+          ],
+          "continues_prev": true
+        }
+      ]
+    },
+    {
+      "page_idx": 2,
+      "blocks": [
+        {
+          "type": "table",
+          "index": 0,
+          "bbox": [
+            0.048,
+            0.14,
+            0.951,
+            0.869
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 0,
+              "bbox": [
+                0.048,
+                0.14,
+                0.951,
+                0.869
+              ],
+              "content": "<table><tbody><tr><td></td><td></td><td></td><td></td><td></td><td></td><td>tỉnh để phục vụ tra cứu trạng thái xử lý hồ sơ thủ tục hành chính về đăng ký doanh nghiệp, hợp tác xã, hộ kinh doanh (theo tài liệu hướng dẫn tại Công văn số 448/BKHĐT-ĐKKD ngày 16/01/2024 của Bộ Kế hoạch và Đầu tư). - Hiện tại, việc kết nối chỉ phục vụ việc tra cứu trạng thái xử lý hồ sơ thủ tục hành chính, chưa có hướng dẫn về việc tích hợp dữ liệu Cơ sở dữ liệu quốc gia về Đăng ký doanh nghiệp với dịch vụ công trực tuyến để sử dụng.</td></tr><tr><td>8</td><td>Hồ sơ công việc tại cơ quan nhà nước cấp tỉnh, cấp huyện, cấp xã được xử lý trên môi trường mạng (không bao gồm hồ sơ xử lý công việc có nội dung mật)</td><td>90%80%65%</td><td>100%100%80%</td><td>96%92%89%</td><td>Đạt</td><td></td></tr><tr><td>9</td><td>Chế độ báo cáo, chỉ tiêu tổng hợp và báo cáo thống kê về kinh tế - xã hội phục vụ sự chỉ đạo, điều hành trên Hệ thống thông tin báo cáo của tỉnh; đồng thời được kết nối,</td><td>80%</td><td>100%</td><td>100%</td><td>Đạt</td><td></td></tr></tbody></table>"
+            }
+          ],
+          "continues_prev": true
+        }
+      ]
+    },
+    {
+      "page_idx": 3,
+      "blocks": [
+        {
+          "type": "table",
+          "index": 0,
+          "bbox": [
+            0.048,
+            0.14,
+            0.95,
+            0.878
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 0,
+              "bbox": [
+                0.048,
+                0.14,
+                0.95,
+                0.878
+              ],
+              "content": "<table><tbody><tr><td></td><td>tích hợp, chia sẻ dữ liệu số trên Hệ thống thông tin báo cáo Chính phủ.</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>10</td><td>Dịch vụ công trực tuyến mức độ 4, được cung cấp trên nhiều phương tiện truy cập khác nhau, bao gồm cả thiết bị di động.</td><td>-</td><td>100%</td><td>100%</td><td>Đạt</td><td></td></tr><tr><td>II</td><td>Phát triển kinh tế số</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>1</td><td>Tỷ lệ GRDP kinh tế số</td><td>10%</td><td>20%</td><td>Ước đạt 8 - 9%</td><td>Chưa đánh giá</td><td>Năm 2023: + Theo thống kê của Bộ Thông tin và Truyền thông là 7,18%. + Theo thống kê của Tổng Cục thống kê là 5,28%. - Tổng Cục thống kê chưa thực hiện đánh giá tỷ trọng kinh tế số của các tỉnh/thành phố.</td></tr><tr><td>2</td><td>Tỷ trọng kinh tế số trong từng ngành, lĩnh vực</td><td>10%</td><td>20%</td><td>Chưa có số liệu</td><td>Chưa đánh giá</td><td>Hiện tại, chưa có văn bản hướng dẫn việc đánh giá tỷ trọng kinh số trong từng ngành, lĩnh vực từ bộ, ngành.</td></tr><tr><td>III</td><td>Phát triển xã hội số</td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>1</td><td>Hạ tầng mạng băng rộng cáp quang phủ đến hộ gia đình, đến xã.</td><td>80%100%</td><td>100%</td><td>- Internet cáp quang tốc độ cao đã đến 100% trung tâm xã, phường, thị trấntrên toàn tỉnh; - Tỷ lệ hộ gia đình có đường Internet cáp quang băng rộng đạt 83,17%</td><td>Đạt</td><td></td></tr></tbody></table>"
+            }
+          ],
+          "continues_prev": true
+        }
+      ]
+    },
+    {
+      "page_idx": 4,
+      "blocks": [
+        {
+          "type": "table",
+          "index": 0,
+          "bbox": [
+            0.049,
+            0.14,
+            0.95,
+            0.466
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 0,
+              "bbox": [
+                0.049,
+                0.14,
+                0.95,
+                0.466
+              ],
+              "content": "<table><tbody><tr><td>2</td><td>Phổ cập dịch vụ mạng di động 4G/5G và điện thoại di động thông minh, thử nghiệm các công nghệ mới</td><td></td><td></td><td>Tỷ lệ phủ rộng mạng băng rộng cố định, tỷ lệ phủ sóng 3G/4G đạt 100% các xã toàn tỉnh. Đang khuyến khích các doanh nghiệp đăng ký với tập đoàn/tổng công ty triển khai 5G tại An Giang (Mạng 5G Viettel đã phủ sóng tại thủ phủ 11/11 huyện, thị xã, thành phố trên toàn tỉnh từ ngày15/10/2024).</td><td>Đạt</td><td></td></tr><tr><td>3</td><td>Tỷ lệ dân số có tài khoản thanh toán điện tử (người dân từ 15 tuổi trở lên)</td><td>50%</td><td>80%</td><td>180,2%(2.009.961/1.115.432)</td><td>Đạt</td><td></td></tr></tbody></table>"
+            }
+          ],
+          "continues_prev": true
+        },
+        {
+          "type": "table",
+          "index": 2,
+          "bbox": [
+            0.064,
+            0.511,
+            0.934,
+            0.859
+          ],
+          "content": [
+            {
+              "type": "table_caption",
+              "index": 1,
+              "bbox": [
+                0.086,
+                0.476,
+                0.733,
+                0.506
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "2. Mục tiêu theo Kế hoạch triển khai nhiệm vụ về Chuyển đổi số tỉnh An Giang năm 2024:"
+                }
+              ]
+            },
+            {
+              "type": "table_body",
+              "index": 2,
+              "bbox": [
+                0.064,
+                0.511,
+                0.934,
+                0.859
+              ],
+              "content": "<table><tbody><tr><td>STT</td><td>Mục tiêu</td><td>Chỉ tiêu năm2024</td><td>Cơ quan chủ trì</td><td>Cơ quan phối hợp</td><td>Kết quả thực hiện</td><td>Đánh giá kết quả</td><td>Ghi chú</td></tr><tr><td>1</td><td colspan=\"7\">Phát triển Chính quyền số</td></tr><tr><td>1.1</td><td>Dịch vụ công (đủ điều kiện) cung cấp trực tuyến toàn trình</td><td>100%</td><td>Văn phòng UBND tỉnh</td><td>Sở, ban, ngành tỉnh; UBND huyện, thị xã, thành phố</td><td>100%</td><td>Đạt</td><td></td></tr><tr><td>1.2</td><td>Thông tin người dân được tự động nhập vào biểu mẫu trực tuyến</td><td>50%</td><td>Sở Thông tin và Truyền thông</td><td>Sở, ban, ngành tỉnh; UBND huyện, thị xã, thành phố</td><td>100%(đối với người dân có tài khoản trên Cổng dịch vụ công quốc gia, Cổng dịch vụ</td><td>Đạt</td><td></td></tr></tbody></table>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 5,
+      "blocks": [
+        {
+          "type": "table",
+          "index": 0,
+          "bbox": [
+            0.065,
+            0.14,
+            0.935,
+            0.859
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 0,
+              "bbox": [
+                0.065,
+                0.14,
+                0.935,
+                0.859
+              ],
+              "content": "<table><tbody><tr><td>STT</td><td>Mục tiêu</td><td>Chỉ tiêu năm2024</td><td>Cơ quan chủ trì</td><td>Cơ quan phối hợp</td><td>Kết quả thực hiện</td><td>Đánh giá kết quả</td><td>Ghi chú</td></tr><tr><td></td><td></td><td></td><td></td><td></td><td>công tỉnh)</td><td></td><td></td></tr><tr><td>1.3</td><td>Hoạt động kiểm tra của cơ quan quản lý nhà nước được thực hiện thông qua môi trường số và hệ thống thông tin của cơ quan quản lý</td><td>40%</td><td>Sở, ban, ngành tỉnh; UBND huyện, thị xã, thành phố</td><td>Sở Thông tin và Truyền thông</td><td>100%(Kiểm tra, công bố thông tin, tình hình gửi nhận văn bản điện tử điện tử trên hệ thống quản lý văn bản, điều hành tỉnh; tình hình tiếp nhận, xử lý hồ sơ TTHC trên Hệ thống thông tin giải quyết TTHC tỉnh; công bố, công khai công chức giải quyết hồ sơ TTHC chậm, trễ hạn)</td><td>Đạt</td><td></td></tr><tr><td>1.4</td><td>Chế độ báo cáo, chỉ tiêu tổng hợp báo cáo định kỳ và báo cáo thống kê về kinh tế - xã hội phục vụ sự chỉ đạo, điều hành trên Hệ thống thông tin báo cáo của tỉnh (LRIS); đồng thời được kết nối, tích</td><td>70%</td><td>Văn phòng UBND tỉnh</td><td>Sở, ban, ngành tỉnh; UBND huyện, thị xã, thành phố</td><td>100%</td><td>Đạt</td><td></td></tr></tbody></table>"
+            }
+          ],
+          "continues_prev": true
+        }
+      ]
+    },
+    {
+      "page_idx": 6,
+      "blocks": [
+        {
+          "type": "table",
+          "index": 0,
+          "bbox": [
+            0.065,
+            0.14,
+            0.935,
+            0.875
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 0,
+              "bbox": [
+                0.065,
+                0.14,
+                0.935,
+                0.875
+              ],
+              "content": "<table><tbody><tr><td>STT</td><td>Mục tiêu</td><td>Chỉ tiêu năm2024</td><td>Cơ quan chủ trì</td><td>Cơ quan phối hợp</td><td>Kết quả thực hiện</td><td>Đánh giá kết quả</td><td>Ghi chú</td></tr><tr><td></td><td>hợp, chia sẻ dữ liệu số trên Hệ thống thông tin báo cáo Chính phủ</td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>1.5</td><td>Văn bản trao đổi giữa các cơ quan nhà nước (trừ văn bản mật theo quy định của pháp luật) dưới dạng điện tử</td><td>100%</td><td>Sở, ban, ngành tỉnh; UBND huyện, thị xã, thành phố</td><td>Sở Thông tin và Truyền thông</td><td>100%</td><td>Đạt</td><td></td></tr><tr><td>1.6</td><td>Lãnh đạo, cán bộ, công chức, viên chức được bồi dưỡng tập huấn kỹ năng số để sử dụng thành thạo các ứng dụng công nghệ thông tin đáp ứng báo cáo công việc.</td><td>90%</td><td>Sở Thông tin và Truyền thông</td><td>Sở, ban, ngành tỉnh; UBND huyện, thị xã, thành phố</td><td>42,11%(2.723/6.466)</td><td>Chưa đạt</td><td>- Số lượng học viên tham gia khóa học bồi dưỡng chuyển đổi số trên nền tảng MOOC: 1.474 học viên. - Quyết định số 998/QĐ-UBND ngày17/6/2024của Ủy ban</td></tr></tbody></table>"
+            }
+          ],
+          "continues_prev": true
+        }
+      ]
+    },
+    {
+      "page_idx": 7,
+      "blocks": [
+        {
+          "type": "table",
+          "index": 0,
+          "bbox": [
+            0.065,
+            0.141,
+            0.935,
+            0.874
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 0,
+              "bbox": [
+                0.065,
+                0.141,
+                0.935,
+                0.874
+              ],
+              "content": "<table><tbody><tr><td>STT</td><td>Mục tiêu</td><td>Chỉ tiêu năm2024</td><td>Cơ quan chủ trì</td><td>Cơ quan phối hợp</td><td>Kết quả thực hiện</td><td>Đánh giá kết quả</td><td>Ghi chú</td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>nhân dân tỉnh n Giang về việc điều chỉnh chỉ tiêu các lớp bồi dưỡng lĩnh vực thông tin và truyền thông tại Kế hoạch số1197/KH-UBND ngày14/12/2023về đào tạo, bồi dưỡng cán bộ, công chức, viên chức trên địa bàn tỉnh năm 2024: 1.256 học</td></tr></tbody></table>"
+            }
+          ],
+          "continues_prev": true
+        }
+      ]
+    },
+    {
+      "page_idx": 8,
+      "blocks": [
+        {
+          "type": "table",
+          "index": 0,
+          "bbox": [
+            0.065,
+            0.141,
+            0.935,
+            0.874
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 0,
+              "bbox": [
+                0.065,
+                0.141,
+                0.935,
+                0.874
+              ],
+              "content": "<table><tbody><tr><td>STT</td><td>Mục tiêu</td><td>Chỉ tiêu năm2024</td><td>Cơ quan chủ trì</td><td>Cơ quan phối hợp</td><td>Kết quả thực hiện</td><td>Đánh giá kết quả</td><td>Ghi chú</td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>viên. - Nguồn kinh phí của tỉnh còn hạn chế nên chưa triển khai bồi dưỡng tập huấn kỹ năng số cho 90% Lãnh đạo, cán bộ, công chức, viên chức của tỉnh theo chỉ tiêu đề ra. Thời gian tới Sở Thông tin và Truyền thông sẽ phối hợp Cục Chuyển đổi số quốc gia</td></tr></tbody></table>"
+            }
+          ],
+          "continues_prev": true
+        }
+      ]
+    },
+    {
+      "page_idx": 9,
+      "blocks": [
+        {
+          "type": "table",
+          "index": 0,
+          "bbox": [
+            0.064,
+            0.14,
+            0.935,
+            0.825
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 0,
+              "bbox": [
+                0.064,
+                0.14,
+                0.935,
+                0.825
+              ],
+              "content": "<table><tbody><tr><td>STT</td><td>Mục tiêu</td><td>Chỉ tiêu năm2024</td><td>Cơ quan chủ trì</td><td>Cơ quan phối hợp</td><td>Kết quả thực hiện</td><td>Đánh giá kết quả</td><td>Ghi chú</td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>triển khai bồi dưỡng chuyển đổi số trên nền tảng MOOC theo hình thức trực tuyến để đảm bảo chỉ tiêu đề ra.</td></tr><tr><td>1.7</td><td>Cơ quan nhà nước tham gia mở dữ liệu và cung cấp dữ liệu mở phục vụ phát triển Chính phủ số, kinh tế số, xã hội số</td><td>90%</td><td>Sở Thông tin và Truyền thông</td><td>Sở, ban, ngành tỉnh; UBND huyện, thị xã, thành phố</td><td>95,74%(180/188<sup>1</sup> cơ quan)</td><td>Đạt</td><td></td></tr><tr><td>1.8</td><td>Người dân, doanh nghiệp hài lòng với các dịch vụ số của Chính quyền số tỉnh n Giang cung cấp; Nâng cao hiệu quả phục vụ người dân, doanh nghiệp góp phần tạo sự đồng</td><td>70%</td><td>Sở, ban, ngành tỉnh; UBND huyện, thị xã, thành phố</td><td>Sở Thông tin và Truyền thông</td><td>- Tỷ lệ hài lòng trong tiếp nhận, giải quyết thủ tục hành chính là97,14%.- Tỷ lệ hài lòng trong phản ánh, kiến nghị là98%</td><td>Đạt</td><td>Số liệu ghi nhận từ kết quả đánh giá Bộ chỉ số phục vụ người dân và doanh</td></tr></tbody></table>"
+            }
+          ],
+          "continues_prev": true
+        },
+        {
+          "type": "page_footnote",
+          "index": 1,
+          "bbox": [
+            0.053,
+            0.857,
+            0.443,
+            0.884
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1188 cơ quan gồm: 21 sở, ngành tỉnh; 11 UBND cấp huyện; 156 UBND cấp xã."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 10,
+      "blocks": [
+        {
+          "type": "table",
+          "index": 0,
+          "bbox": [
+            0.064,
+            0.14,
+            0.935,
+            0.851
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 0,
+              "bbox": [
+                0.064,
+                0.14,
+                0.935,
+                0.851
+              ],
+              "content": "<table><tbody><tr><td>STT</td><td>Mục tiêu</td><td>Chỉ tiêu năm2024</td><td>Cơ quan chủ trì</td><td>Cơ quan phối hợp</td><td>Kết quả thực hiện</td><td>Đánh giá kết quả</td><td>Ghi chú</td></tr><tr><td></td><td>thuận cao nhất trong nhân dân</td><td></td><td></td><td></td><td></td><td></td><td>nghiệp trên Cổng dịch vụ công quốc gia (https://dichvucong.gov.vn/p/home/dvc-index-tinhthanhpho-mucdohailong.html)</td></tr><tr><td>1.9</td><td>Người dân và doanh nghiệp tham gia hệ thống thông tin Chính phủ điện tử được xác thực định danh điện tử thông suốt và hợp nhất trên tất cả các hệ thống thông tin của các cấp chính quyền từ trung ương đến địa phương</td><td>30%</td><td>Sở Thông tin và Truyền thông</td><td>Sở, ban, ngành tỉnh; UBND huyện, thị xã, thành phố</td><td>100%(đối với người dân có tài khoản trên Cổng dịch vụ công quốc gia, Cổng dịch vụ công tỉnh)</td><td>Đạt</td><td></td></tr><tr><td>1.10</td><td>Hồ sơ giải quyết trực tuyến</td><td>50%</td><td>Sở, ban, ngành tỉnh; UBND huyện, thị xã, thành phố</td><td>Sở Thông tin và Truyền thông</td><td>88,18%(605.172/686.283)</td><td>Đạt</td><td></td></tr></tbody></table>"
+            }
+          ],
+          "continues_prev": true
+        }
+      ]
+    },
+    {
+      "page_idx": 11,
+      "blocks": [
+        {
+          "type": "table",
+          "index": 0,
+          "bbox": [
+            0.065,
+            0.14,
+            0.935,
+            0.878
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 0,
+              "bbox": [
+                0.065,
+                0.14,
+                0.935,
+                0.878
+              ],
+              "content": "<table><tbody><tr><td>STT</td><td>Mục tiêu</td><td>Chỉ tiêu năm2024</td><td>Cơ quan chủ trì</td><td>Cơ quan phối hợp</td><td>Kết quả thực hiện</td><td>Đánh giá kết quả</td><td>Ghi chú</td></tr><tr><td>1.11</td><td>Dịch vụ công trực tuyến sử dụng dữ liệu từ Cơ sở dữ liệu quốc gia về Đăng ký doanh nghiệp</td><td>50%</td><td>Sở Thông tin và Truyền thông</td><td>Sở, ban, ngành tỉnh; UBND huyện, thị xã, thành phố</td><td>Chưa thực hiện</td><td>Chưa đánh giá</td><td>- Sở Thông tin và Truyền thông đã phối hợp đơn vị có liên quan thực hiện hoàn thành kết Cơ sở dữ liệu quốc gia về đăng ký doanh nghiệp với Hệ thống thông tin giải quyết TTHC của tỉnh để phục vụ tra cứu trạng thái xử lý hồ sơ thủ tục hành chính</td></tr></tbody></table>"
+            }
+          ],
+          "continues_prev": true
+        }
+      ]
+    },
+    {
+      "page_idx": 12,
+      "blocks": [
+        {
+          "type": "table",
+          "index": 0,
+          "bbox": [
+            0.065,
+            0.141,
+            0.935,
+            0.878
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 0,
+              "bbox": [
+                0.065,
+                0.141,
+                0.935,
+                0.878
+              ],
+              "content": "<table><tbody><tr><td>STT</td><td>Mục tiêu</td><td>Chỉ tiêu năm2024</td><td>Cơ quan chủ trì</td><td>Cơ quan phối hợp</td><td>Kết quả thực hiện</td><td>Đánh giá kết quả</td><td>Ghi chú</td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>về đăng ký doanh nghiệp, hợp tác xã, hộ kinh doanh (theo tài liệu hướng dẫn tại Công văn số448/BKHĐT-ĐKKD ngày16/01/2024của Bộ Kế hoạch và Đầu tư). - Hiện tại, việc kết nối chỉ phục vụ việc tra cứu trạng thái xử lý hồ sơ thủ tục hành chính, chưa có</td></tr></tbody></table>"
+            }
+          ],
+          "continues_prev": true
+        }
+      ]
+    },
+    {
+      "page_idx": 13,
+      "blocks": [
+        {
+          "type": "table",
+          "index": 0,
+          "bbox": [
+            0.064,
+            0.14,
+            0.935,
+            0.862
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 0,
+              "bbox": [
+                0.064,
+                0.14,
+                0.935,
+                0.862
+              ],
+              "content": "<table><tbody><tr><td>STT</td><td>Mục tiêu</td><td>Chỉ tiêu năm2024</td><td>Cơ quan chủ trì</td><td>Cơ quan phối hợp</td><td>Kết quả thực hiện</td><td>Đánh giá kết quả</td><td>Ghi chú</td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>hướng dẫn về việc tích hợp dữ liệu Cơ sở dữ liệu quốc gia về Đăng ký doanh nghiệp với dịch vụ công trực tuyến để sử dụng.</td></tr><tr><td>1.12</td><td>Hồ sơ công việc tại cơ quan nhà nước cấp tỉnh, cấp huyện, cấp xã được xử lý trên môi trường mạng (không bao gồm hồ sơ xử lý công việc có nội dung mật).</td><td>- Cấp tỉnh:90%.- Cấp huyện:80%.- Cấp xã:65%.</td><td>Sở, ban, ngành tỉnh; UBND huyện, thị xã, thành phố</td><td>Sở Thông tin và Truyền thông</td><td>96%92%89%</td><td>Đạt</td><td></td></tr><tr><td>1.13</td><td>Cơ quan nhà nước các cấp hoàn thiện chính quyền điện tử</td><td>90%</td><td>Sở, ban, ngành tỉnh; UBND huyện, thị xã, thành phố</td><td>Sở Thông tin và Truyền thông</td><td>Ước đạt 90%</td><td>Ước đạt</td><td>- Tại Quyết định số 138/QĐ-UBND ngày</td></tr></tbody></table>"
+            }
+          ],
+          "continues_prev": true
+        }
+      ]
+    },
+    {
+      "page_idx": 14,
+      "blocks": [
+        {
+          "type": "table",
+          "index": 0,
+          "bbox": [
+            0.065,
+            0.141,
+            0.935,
+            0.866
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 0,
+              "bbox": [
+                0.065,
+                0.141,
+                0.935,
+                0.866
+              ],
+              "content": "<table><tbody><tr><td>STT</td><td>Mục tiêu</td><td>Chỉ tiêu năm2024</td><td>Cơ quan chủ trì</td><td>Cơ quan phối hợp</td><td>Kết quả thực hiện</td><td>Đánh giá kết quả</td><td>Ghi chú</td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>17/01/2024của Ủy ban nhân dân tỉnh n Giang ban hành Kế hoạch phát triển kinh tế - xã hội năm 2024 của tỉnh n Giang đã đặt chỉ tiêu \"Tỷ lệ cơ quan nhà nước các cấp hoàn thiện chính quyền điện tử đạt 75%\". Tuy nhiên, để hoàn thành mục tiêu</td></tr></tbody></table>"
+            }
+          ],
+          "continues_prev": true
+        }
+      ]
+    },
+    {
+      "page_idx": 15,
+      "blocks": [
+        {
+          "type": "table",
+          "index": 0,
+          "bbox": [
+            0.065,
+            0.141,
+            0.935,
+            0.864
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 0,
+              "bbox": [
+                0.065,
+                0.141,
+                0.935,
+                0.864
+              ],
+              "content": "<table><tbody><tr><td>STT</td><td>Mục tiêu</td><td>Chỉ tiêu năm2024</td><td>Cơ quan chủ trì</td><td>Cơ quan phối hợp</td><td>Kết quả thực hiện</td><td>Đánh giá kết quả</td><td>Ghi chú</td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>đến năm 2025 tỷ lệ cơ quan nhà nước các cấp hoàn thiện chính quyền điện tử đạt 90% theo Nghị quyết Đại hội Đại biểu Đảng bộ tỉnh n Giang lần thứ XI thì trong Kế hoạch chuyển đổi số trên địa bàn tỉnh n Giang năm 2024 đã đặt mục tiêu tỷ lệ cơ quan</td></tr></tbody></table>"
+            }
+          ],
+          "continues_prev": true
+        }
+      ]
+    },
+    {
+      "page_idx": 16,
+      "blocks": [
+        {
+          "type": "table",
+          "index": 0,
+          "bbox": [
+            0.065,
+            0.141,
+            0.935,
+            0.859
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 0,
+              "bbox": [
+                0.065,
+                0.141,
+                0.935,
+                0.859
+              ],
+              "content": "<table><tbody><tr><td>STT</td><td>Mục tiêu</td><td>Chỉ tiêu năm2024</td><td>Cơ quan chủ trì</td><td>Cơ quan phối hợp</td><td>Kết quả thực hiện</td><td>Đánh giá kết quả</td><td>Ghi chú</td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>nhà nước các cấp hoàn thiện chính quyền điện tử đạt 90%. - Trên cơ sở kết quả đánh giá lần 01 của Sở Thông tin và Truyền thông vào tháng 11/2024 thì ước đạt 80% cơ quan hoàn thiện chính quyền điện tử. Hiện tại, Sở Thông tin và Truyền</td></tr></tbody></table>"
+            }
+          ],
+          "continues_prev": true
+        }
+      ]
+    },
+    {
+      "page_idx": 17,
+      "blocks": [
+        {
+          "type": "table",
+          "index": 0,
+          "bbox": [
+            0.064,
+            0.14,
+            0.935,
+            0.862
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 0,
+              "bbox": [
+                0.064,
+                0.14,
+                0.935,
+                0.862
+              ],
+              "content": "<table><tbody><tr><td>STT</td><td>Mục tiêu</td><td>Chỉ tiêu năm2024</td><td>Cơ quan chủ trì</td><td>Cơ quan phối hợp</td><td>Kết quả thực hiện</td><td>Đánh giá kết quả</td><td>Ghi chú</td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>thông đang thực hiện đánh giá lần 2 ước đạt 90% cơ quan hoàn thiện chính quyền điện tử.</td></tr><tr><td>1.14</td><td>Hồ sơ giải quyết thủ tục hành chính được luân chuyển trong nội bộ giữa các cơ quan có thẩm quyền giải quyết, hoặc các cơ quan có liên quan được thực hiện bằng phương thức điện tử</td><td>Tối thiểu 80% trở lên</td><td>Sở, ban, ngành tỉnh; UBND huyện, thị xã, thành phố</td><td>Sở Thông tin và Truyền thông</td><td>85,42%</td><td>Đạt</td><td></td></tr><tr><td>1.15</td><td>Người dân, doanh nghiệp khi thực hiện thủ tục hành chính không phải cung cấp lại các thông tin, giấy tờ, tài liệu đã được cơ quan chấp nhận khi thực hiện thành công thủ tục hành chính (trước đó), mà cơ</td><td>80%</td><td>Sở, ban, ngành tỉnh; UBND huyện, thị xã, thành phố</td><td>Sở Thông tin và Truyền thông</td><td>12.105 hồ sơ (Tỷ lệ 1,50%)</td><td>Chưa đạt</td><td>- Cán bộ, công chức chưa đảm bảo quy trình số hóa hồ sơ, kết quả giải quyết</td></tr></tbody></table>"
+            }
+          ],
+          "continues_prev": true
+        }
+      ]
+    },
+    {
+      "page_idx": 18,
+      "blocks": [
+        {
+          "type": "table",
+          "index": 0,
+          "bbox": [
+            0.064,
+            0.14,
+            0.935,
+            0.875
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 0,
+              "bbox": [
+                0.064,
+                0.14,
+                0.935,
+                0.875
+              ],
+              "content": "<table><tbody><tr><td>STT</td><td>Mục tiêu</td><td>Chỉ tiêu năm2024</td><td>Cơ quan chủ trì</td><td>Cơ quan phối hợp</td><td>Kết quả thực hiện</td><td>Đánh giá kết quả</td><td>Ghi chú</td></tr><tr><td></td><td>quan nhà nước có thẩm quyền giải quyết thủ tục hành chính đang quản lý hoặc thông tin, giấy tờ, tài liệu đã được cơ quan nhà nước kết nối, chia sẻ</td><td></td><td></td><td></td><td></td><td></td><td>TTHC theo quy định. - Lưu trữ giấy tờ kết quả giải quyết thủ tục hành chính vào kho dữ liệu cho người dân để tái sử dụng chưa cao - Nhiều TTHC có phát sinh số lượng hồ sơ lớn, thường xuyên nhưng không thể tái sử dụng.</td></tr><tr><td>1.16</td><td>Hồ sơ được số hóa, ký số và lưu trữ điện tử đối với hồ sơ, giấy tờ, kết quả giải quyết thủ tục hành chính</td><td>100%</td><td>Sở, ban, ngành tỉnh; UBND huyện, thị xã, thành phố</td><td>Sở Thông tin và Truyền thông</td><td>- Tỷ lệ số hóa hồ sơ, kết quả giải quyết TTHC đạt 85,42%</td><td>Chưa đạt</td><td>- Cán bộ, công chức chưa đảm bảo quy</td></tr></tbody></table>"
+            }
+          ],
+          "continues_prev": true
+        }
+      ]
+    },
+    {
+      "page_idx": 19,
+      "blocks": [
+        {
+          "type": "table",
+          "index": 0,
+          "bbox": [
+            0.064,
+            0.14,
+            0.934,
+            0.878
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 0,
+              "bbox": [
+                0.064,
+                0.14,
+                0.934,
+                0.878
+              ],
+              "content": "<table><tbody><tr><td>STT</td><td>Mục tiêu</td><td>Chỉ tiêu năm2024</td><td>Cơ quan chủ trì</td><td>Cơ quan phối hợp</td><td>Kết quả thực hiện</td><td>Đánh giá kết quả</td><td>Ghi chú</td></tr><tr><td></td><td>đã được giải quyết thành công</td><td></td><td></td><td></td><td>- Tỷ lệ hồ sơ cấp kết quả bản điện tử đạt88%.</td><td></td><td>trình số hóa hồ sơ, kết quả giải quyết TTHC theo quy định. - Lưu trữ giấy tờ kết quả giải quyết thủ tục hành chính vào kho dữ liệu cho người dân để tái sử dụng chưa cao</td></tr><tr><td>2</td><td colspan=\"7\">Phát triển Kinh tế số</td></tr><tr><td>2.1</td><td>Phấn đấu kinh tế số</td><td>Đạt từ 8 -9%GRDP</td><td>Sở Kế hoạch và Đầu tư</td><td>Sở Thông tin và Truyền thông; Sở, ban, ngành tỉnh; UBND huyện, thị xã, thành phố</td><td>Ước đạt 8 - 9%</td><td>Chưa đánh giá</td><td>Năm 2023: + Theo thống kê của Bộ Thông tin và Truyền thông là7,18%.</td></tr></tbody></table>"
+            }
+          ],
+          "continues_prev": true
+        }
+      ]
+    },
+    {
+      "page_idx": 20,
+      "blocks": [
+        {
+          "type": "table",
+          "index": 0,
+          "bbox": [
+            0.064,
+            0.14,
+            0.935,
+            0.849
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 0,
+              "bbox": [
+                0.064,
+                0.14,
+                0.935,
+                0.849
+              ],
+              "content": "<table><tbody><tr><td>STT</td><td>Mục tiêu</td><td>Chỉ tiêu năm2024</td><td>Cơ quan chủ trì</td><td>Cơ quan phối hợp</td><td>Kết quả thực hiện</td><td>Đánh giá kết quả</td><td>Ghi chú</td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>+ Theo thống kê của Tổng Cục thống kê là5,28%.- Tổng Cục thống kê chưa thực hiện đánh giá tỷ trọng kinh tế số của các tỉnh/thànhphố.</td></tr><tr><td>2.2</td><td>Phấn đấu tỷ trọng kinh số trong từng ngành, lĩnh vực</td><td>9%</td><td>Sở Kế hoạch và Đầu tư</td><td>Sở Thông tin và Truyền thông; Sở, ban, ngành tỉnh; UBND huyện, thị xã, thành phố</td><td>Chưa có số liệu</td><td>Chưa đánh giá</td><td>Hiện tại, chưa có văn bản hướng dẫn việc đánh giá tỷ trọng kinh số trong từng ngành, lĩnh vực từ bộ, ngành.</td></tr></tbody></table>"
+            }
+          ],
+          "continues_prev": true
+        }
+      ]
+    },
+    {
+      "page_idx": 21,
+      "blocks": [
+        {
+          "type": "table",
+          "index": 0,
+          "bbox": [
+            0.065,
+            0.14,
+            0.935,
+            0.865
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 0,
+              "bbox": [
+                0.065,
+                0.14,
+                0.935,
+                0.865
+              ],
+              "content": "<table><tbody><tr><td>STT</td><td>Mục tiêu</td><td>Chỉ tiêu năm2024</td><td>Cơ quan chủ trì</td><td>Cơ quan phối hợp</td><td>Kết quả thực hiện</td><td>Đánh giá kết quả</td><td>Ghi chú</td></tr><tr><td>2.3</td><td>Sản phẩm thuộc chương trình mỗi xã một sản phẩm (OCOP) có mặt sàn thương mại điện tử</td><td>90%</td><td>Sở Nông nghiệp và Phát triển nông thôn</td><td>Sở Thông tin và Truyền thông; Sở Công thương; Sở, ban, ngành tỉnh; UBND huyện, thị xã, thành phố</td><td>57,14%(104/182 sản phẩm)</td><td>Chưa đạt</td><td></td></tr><tr><td>2.4</td><td>Dân số tham gia mua sắm trực tuyến</td><td>50%</td><td>Sở Công thương</td><td>Sở Thông tin và Truyền thông; Sở, ban, ngành tỉnh; UBND huyện, thị xã, thành phố</td><td>94%</td><td>Đạt</td><td>Qua kết quả tham gia Cuộc thi trắc nghiệm trực tuyến \"Thanh toán điện tử, thanh toán không dùng tiền mặt\" (từ ngày01/6/2024 -21/6/2024)thì có khoảng 94% người</td></tr></tbody></table>"
+            }
+          ],
+          "continues_prev": true
+        }
+      ]
+    },
+    {
+      "page_idx": 22,
+      "blocks": [
+        {
+          "type": "table",
+          "index": 0,
+          "bbox": [
+            0.064,
+            0.14,
+            0.935,
+            0.877
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 0,
+              "bbox": [
+                0.064,
+                0.14,
+                0.935,
+                0.877
+              ],
+              "content": "<table><tbody><tr><td>STT</td><td>Mục tiêu</td><td>Chỉ tiêu năm2024</td><td>Cơ quan chủ trì</td><td>Cơ quan phối hợp</td><td>Kết quả thực hiện</td><td>Đánh giá kết quả</td><td>Ghi chú</td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>dân tham gia mua sắm trực tuyến</td></tr><tr><td>2.5</td><td>Người dân biết sử dụng điện thoại thông minh vào khai thác các ứng dụng nền tảng phục vụ sản xuất, kinh doanh</td><td>Trên 50%</td><td>Sở Thông tin và Truyền thông</td><td>Sở, ban, ngành tỉnh; UBND huyện, thị xã, thành phố; Doanh nghiệp cung cấp dịch vụ VTCI</td><td>67,14%</td><td>Đạt</td><td>Số liệu được lấy theo \"Tỷ lệ dân số sử dụng điện thoại thông minh\" được Tổng Cục thống kê chia sẻ năm2023</td></tr><tr><td>2.6</td><td>Có ít nhất 04 doanh nghiệp công nghệ số, trong đó có ít nhất 02 doanh nghiệp công nghệ số phát triển sản phẩm, giải pháp, dịch vụ công nghệ thông tin</td><td></td><td>Sở Thông tin và Truyền thông</td><td>Sở Kế hoạch và Đầu tư; Sở, ban, ngành tỉnh; UBND huyện, thị xã, thành phố</td><td>118 doanh nghiệp công nghệ số</td><td>Đạt</td><td></td></tr><tr><td>2.7</td><td>Doanh nghiệp sử dụng hóa đơn điện tử</td><td>100%</td><td>Cục Thuế tỉnh An Giang</td><td>Sở Kế hoạch và Đầu tư; Sở, ban, ngành tỉnh; UBND huyện, thị xã,</td><td>100%</td><td>Đạt</td><td></td></tr></tbody></table>"
+            }
+          ],
+          "continues_prev": true
+        }
+      ]
+    },
+    {
+      "page_idx": 23,
+      "blocks": [
+        {
+          "type": "table",
+          "index": 0,
+          "bbox": [
+            0.065,
+            0.14,
+            0.934,
+            0.881
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 0,
+              "bbox": [
+                0.065,
+                0.14,
+                0.934,
+                0.881
+              ],
+              "content": "<table><tbody><tr><td>STT</td><td>Mục tiêu</td><td>Chỉ tiêu năm2024</td><td>Cơ quan chủ trì</td><td>Cơ quan phối hợp</td><td>Kết quả thực hiện</td><td>Đánh giá kết quả</td><td>Ghi chú</td></tr><tr><td></td><td></td><td></td><td></td><td>thành phố</td><td></td><td></td><td></td></tr><tr><td>2.8</td><td>Doanh nghiệp nhỏ và vừa sử dụng nền tảng số</td><td>40%</td><td>Sở Thông tin và Truyền thông</td><td>Sở Kế hoạch và Đầu tư; Sở, ban, ngành tỉnh; UBND huyện, thị xã, thành phố</td><td>Ước đạt 84,32%</td><td>Ước đạt</td><td>Bộ Thông tin và Truyền thông đã thực hiện thẩm định số liệu DTI An Giang năm 2023 theo đó Tỷ lệ doanh nghiệp nhỏ và vừa sử dụng nền tảng số trên địa bàn tỉnh là 84,32%</td></tr><tr><td>2.9</td><td>Doanh nghiệp sử dụng hợp đồng điện tử</td><td>70%</td><td>Sở Công thương</td><td>Sở Kế hoạch và Đầu tư; Sở, ban, ngành tỉnh; UBND huyện, thị xã, thành phố</td><td>Chưa có số liệu</td><td>Chưa đánh giá</td><td>Hiện tại, chưa có văn bản hướng dẫn việc đánh giá tỷ lệ doanh nghiệp sử</td></tr></tbody></table>"
+            }
+          ],
+          "continues_prev": true
+        }
+      ]
+    },
+    {
+      "page_idx": 24,
+      "blocks": [
+        {
+          "type": "table",
+          "index": 0,
+          "bbox": [
+            0.064,
+            0.14,
+            0.935,
+            0.857
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 0,
+              "bbox": [
+                0.064,
+                0.14,
+                0.935,
+                0.857
+              ],
+              "content": "<table><tbody><tr><td>STT</td><td>Mục tiêu</td><td>Chỉ tiêu năm2024</td><td>Cơ quan chủ trì</td><td>Cơ quan phối hợp</td><td>Kết quả thực hiện</td><td>Đánh giá kết quả</td><td>Ghi chú</td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>dụng hợp đồng điện tử từ bộ, ngành.</td></tr><tr><td>2.10</td><td>Năng suất lao động</td><td>Tăng 7%</td><td>Sở Lao động - Thương binh và Xã hội</td><td>Sở, ban, ngành tỉnh; UBND huyện, thị xã, thành phố</td><td>Chưa có số liệu</td><td>Chưa đánh giá</td><td>Hiện tại, chưa có văn bản hướng dẫn việc đánh giá tỷ lệ năng suất lao động từ bộ, ngành.</td></tr><tr><td>3</td><td colspan=\"7\">Phát triển Xã hội số</td></tr><tr><td>3.1</td><td>Hộ gia đình có địa chỉ số</td><td>100%</td><td>UBND huyện, thị xã, thành phố</td><td>Bưu điện tỉnh n Giang; Sở Thông tin và Truyền thông</td><td>100%</td><td>Đạt</td><td></td></tr><tr><td>3.2</td><td>Người dân, doanh nghiệp được trang bị kỹ năng số và các quy tắc ứng xử trên môi trường số; có thể tham gia hoạt động học tập, lao động, sản xuất, đời sống và sinh hoạt trên môi trường số</td><td>80%</td><td>Sở Thông tin và Truyền thông</td><td>Sở Lao động - Thương binh và Xã hội; Sở Kế hoạch và Đầu tư; UBND huyện, thị xã, thành phố</td><td>Tỷ lệ người dân có kỹ năng công nghệ thông tin và truyền thông là30,65%</td><td>Chưa đánh giá</td><td>- Số liệu Tổng Cục thống kê chia sẻ năm2023.- Hiện tại, Tỉnh vẫn chưa có số</td></tr></tbody></table>"
+            }
+          ],
+          "continues_prev": true
+        }
+      ]
+    },
+    {
+      "page_idx": 25,
+      "blocks": [
+        {
+          "type": "table",
+          "index": 0,
+          "bbox": [
+            0.063,
+            0.14,
+            0.935,
+            0.879
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 0,
+              "bbox": [
+                0.063,
+                0.14,
+                0.935,
+                0.879
+              ],
+              "content": "<table><tbody><tr><td>STT</td><td>Mục tiêu</td><td>Chỉ tiêu năm2024</td><td>Cơ quan chủ trì</td><td>Cơ quan phối hợp</td><td>Kết quả thực hiện</td><td>Đánh giá kết quả</td><td>Ghi chú</td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>liệu năm 2024. Thời gian tới Tỉnh sẽ tăng cường các lớp bồi dưỡng, tập huấn thông qua Tổ công nghệ số cộng đồng để đảm bảo chỉ tiêu đề ra.</td></tr><tr><td>3.3</td><td>Phổ cập dịch vụ mạng di động 4G/5G và điện thoại di động thông minh</td><td></td><td>Sở Thông tin và Truyền thông</td><td>UBND huyện, thị xã, thành phố; Doanh nghiệp cung cấp dịch vụ Viễn thông - Internet trên địa bàn tỉnh</td><td>100% xã, phường thị trấn được phủ sóng 3G/4G</td><td>Đạt</td><td></td></tr><tr><td>3.4</td><td>Tỷ lệ người dân từ 15 tuổi trở lên có tài khoản giao dịch ngân hàng hoặc các tổ chức được phép khác</td><td>70%</td><td>Ngân hàng Nhà nước Việt Nam chi nhánh tỉnh An Giang</td><td>UBND huyện, thị xã, thành phố</td><td>180,2%(2.009.961/1.115.432)</td><td>Đạt</td><td></td></tr><tr><td>3.5</td><td>Tỷ lệ dân số trưởng thành</td><td>85%</td><td>Sở Thông tin và</td><td>UBND huyện, thị</td><td>71,29%</td><td>Chưa</td><td>- Số liệu</td></tr></tbody></table>"
+            }
+          ],
+          "continues_prev": true
+        }
+      ]
+    },
+    {
+      "page_idx": 26,
+      "blocks": [
+        {
+          "type": "table",
+          "index": 0,
+          "bbox": [
+            0.053,
+            0.138,
+            0.944,
+            0.865
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 0,
+              "bbox": [
+                0.053,
+                0.138,
+                0.944,
+                0.865
+              ],
+              "content": "<table><tr><td>STT</td><td colspan=2>Mc tiêu</td><td colspan=2>Ch tiêunăm2024</td><td colspan=2>Co quan chůtrì</td><td colspan=3>Co quan phi hp</td><td colspan=2>Kt qu thc hin</td><td>Đánh giákêt quå</td><td>Ghi chú</td></tr><tr><td></td><td colspan=2>có đin thoi thông minh</td><td colspan=2></td><td colspan=2>Truyèn thông</td><td colspan=3>xã, thành phô;Doanh nghip cungcp dch v VTCI</td><td colspan=2></td><td>đánh giá</td><td>Tông  Ccthông kêchia sě năm2023.- Hin tai,Tinh vãnchua có sóliu   năm2024.</td></tr><tr><td>3.6</td><td colspan=2>Tý l h gia đình códuòng Internet cáp quangbăng rng</td><td colspan=2>80%</td><td colspan=2>S Thông tin vàTruyn thông</td><td colspan=3>UBND huyn, thixã, thành ph;Doanh nghip cungcp dch v VTCI;Doanh nghip cungcp dch v Vinthông – Internettrên đa bàn tinh</td><td colspan=2>83,17%</td><td>Đat</td><td></td></tr><tr><td>STT</td><td>Nhim vų</td><td colspan=2>Kt quå</td><td colspan=2>Thòi gianhoànthành</td><td colspan=2>Co quanthc hin</td><td>Co quanphôi hp</td><td colspan=2>Kt qu thc hin</td><td colspan=2>Đánh giákt qu</td><td>Ghi chú</td></tr><tr><td>I</td><td colspan=13>CÔNG TÁC CH ĐAO, ĐIU HÀNH; KIM TRA, GIÁM SÁT</td></tr></table>"
+            }
+          ],
+          "continues_prev": true
+        }
+      ]
+    },
+    {
+      "page_idx": 27,
+      "blocks": [
+        {
+          "type": "table",
+          "index": 0,
+          "bbox": [
+            0.066,
+            0.141,
+            0.933,
+            0.874
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 0,
+              "bbox": [
+                0.066,
+                0.141,
+                0.933,
+                0.874
+              ],
+              "content": "<table><tbody><tr><td>STT</td><td>Nhiệm vụ</td><td>Kết quả</td><td>Thời gian hoàn thành</td><td>Cơ quan thực hiện</td><td>Cơ quan phối hợp</td><td>Kết quả thực hiện</td><td>Đánh giá kết quả</td><td>Ghi chú</td></tr><tr><td>1</td><td>Xây dựng Kế hoạch kiểm tra, giám sát tình hình thực hiện các nhiệm vụ chuyển đổi trên địa bàn tỉnh</td><td>Kế hoạch kiểm tra, giám sát của Ban chỉ đạo về chuyển đổi tỉnh. Yêu cầu có thời gian, nội dung, địa điểm kiểm tra, giám sát cụ thể</td><td>Tháng06/2024</td><td>Sở Thông tin và Tuyền thông</td><td>Sở, ban, ngành cấp tỉnh; UBND huyện, thị xã, thành phố</td><td>Ban Chỉ đạo về chuyển đổi số tỉnh n Giang đã ban hành Kế hoạch số 71/KH-BCĐ ngày 16/7/2024 về kiểm tra tình hình thực hiện chuyển đổi số và bảo đảm an toàn thông tin mạng trong cơ quan Nhà nước trên địa bàn tỉnh n Giang năm 2024</td><td>Đạt</td><td></td></tr><tr><td>2</td><td>Tổ chức thực hiện kiểm tra, giám sát theo Kế hoạch đã được ban hành</td><td>Các đoàn kiểm tra, giám sát được tổ chức thực hiện</td><td>Theo Kế hoạch được duyệt</td><td>Sở Thông tin và Tuyền thông</td><td>Sở, ban, ngành cấp tỉnh; UBND huyện, thị xã, thành phố</td><td>Từ ngày 19/9/2024 đến 09/10/2024, Đoàn kiểm tra đã thực hiện kiểm tra tình hình chuyển đổi số, bảo đảm an toàn thông tin mạng, thiết bị đầu cuối và công tác tra cứu dữ liệu công dân phục vụ giải quyết thủ tục hành chính tại Bộ phận tiếp nhận và trả kết quả đối với 11 Ủy ban nhân dân (UBND) huyện, thị</td><td>Đạt</td><td></td></tr></tbody></table>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 28,
+      "blocks": [
+        {
+          "type": "table",
+          "index": 0,
+          "bbox": [
+            0.066,
+            0.14,
+            0.932,
+            0.872
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 0,
+              "bbox": [
+                0.066,
+                0.14,
+                0.932,
+                0.872
+              ],
+              "content": "<table><tbody><tr><td>STT</td><td>Nhiệm vụ</td><td>Kết quả</td><td>Thời gian hoàn thành</td><td>Cơ quan thực hiện</td><td>Cơ quan phối hợp</td><td>Kết quả thực hiện</td><td>Đánh giá kết quả</td><td>Ghi chú</td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td>xã, thành phố, 12 UBND xã, phường, thị trấn, Trung tâm Phục vụ hành chính công tỉnh n Giang, Sở Y tế, Sở Tài nguyên và Môi trường, Sở Giáo dục và Đào tạo.</td><td></td><td></td></tr><tr><td>II</td><td colspan=\"8\">CÔNG NGHIỆP CÔNG NGHỆ SỐ</td></tr><tr><td>1</td><td>Thúc đẩy, kết nối, tạo điều kiện cho các doanh nghiệp công nghệ số tham gia vào quá trình chuyển đổi số tại khu công nghiệp, khu kinh tế cửa khẩu. Ưu tiên sử dụng giải pháp công nghệ số do các doanh nghiệp Việt Nam phát triển</td><td>60% doanh nghiệp tại các khu công nghiệp, khu kinh tế cửa khẩu ứng dụng các nền tảng số trong quản trị, sản xuất để thay đổi quy trình sản xuất, kinh doanh, tăng năng suất, hiệu quả hoạt</td><td>Tháng12/2024</td><td>Ban Quản lý Khu kinh tế tỉnh; Sở Thông tin và Tuyền thông</td><td>Sở, ban, ngành cấp tỉnh; UBND huyện, thị xã, thành phố</td><td>100% các doanh nghiệp được khảo sát và trao đổi đều nhận thức tích cực và sẵn sàng cập nhật, triển khai ứng dụng công nghệ số phục vụ chuyển đổi số phục vụ quản trị, quy trình sản xuất và kinh doanh để thay đổi quy trình sản xuất, tăng doanh thu và nâng cao hiệu quả hoạt động trong quản trị và kinh doanh</td><td>Đạt</td><td></td></tr></tbody></table>"
+            }
+          ],
+          "continues_prev": true
+        }
+      ]
+    },
+    {
+      "page_idx": 29,
+      "blocks": [
+        {
+          "type": "table",
+          "index": 0,
+          "bbox": [
+            0.066,
+            0.14,
+            0.933,
+            0.857
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 0,
+              "bbox": [
+                0.066,
+                0.14,
+                0.933,
+                0.857
+              ],
+              "content": "<table><tbody><tr><td>STT</td><td>Nhiệm vụ</td><td>Kết quả</td><td>Thời gian hoàn thành</td><td>Cơ quan thực hiện</td><td>Cơ quan phối hợp</td><td>Kết quả thực hiện</td><td>Đánh giá kết quả</td><td>Ghi chú</td></tr><tr><td></td><td></td><td>động, giảm phát thải</td><td></td><td></td><td></td><td></td><td></td><td></td></tr><tr><td>III</td><td colspan=\"8\">QUẢN TRỊ SỐ</td></tr><tr><td>1</td><td>Hoàn thành triển khai 53 dịch vụ công thiết yếu (bao gồm 25 dịch vụ theo Quyết định số 06/QĐ-TTg và 28 dịch vụ công theo Quyết định số 422/QĐ-TTg ngày 04/4/2022 của Thủ tướng Chính phủ</td><td>Hoàn thành triển khai 53 dịch vụ công thiết yếu</td><td>Năm 2024</td><td>Văn phòng UBND tỉnh; Công an tỉnh; Sở Thông tin và Tuyền thông</td><td>Sở, ban, ngành cấp tỉnh; UBND huyện, thị xã, thành phố</td><td>Đã triển khai 11/25 dịch vụ công thiết yếu</td><td>Đạt</td><td>Đối với các dịch vụ công thiết yếu còn lại do Bộ, ngành chủ trì triển khai thực hiện. Địa phương chỉ triển khai thực hiện khi có văn bản hướng dẫn triển khai từ Bộ, ngành.</td></tr><tr><td>2</td><td>Cung cấp, tích hợp 28 nhóm dịch vụ công trực tuyến liên thông trên Cổng Dịch vụ công quốc</td><td>Các nhóm dịch vụ công trực tuyến liên thông đáp ứng nhu</td><td>Theo lộ trình tại Quyết định số 206/QĐ-</td><td>Văn phòng UBND tỉnh; Sở Thông tin và Tuyền</td><td>Sở, ban, ngành cấp tỉnh; UBND huyện,</td><td>Tỉnh đã thực hiện triển khai các nhóm dịch vụ công: Liên thông nhóm thủ tục cấp Giấy xác nhận tình trạng</td><td>Đạt</td><td>Đối với các dịch vụ công thiết yếu còn lại do Bộ, ngành chủ trì</td></tr></tbody></table>"
+            }
+          ],
+          "continues_prev": true
+        }
+      ]
+    },
+    {
+      "page_idx": 30,
+      "blocks": [
+        {
+          "type": "table",
+          "index": 0,
+          "bbox": [
+            0.066,
+            0.141,
+            0.932,
+            0.874
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 0,
+              "bbox": [
+                0.066,
+                0.141,
+                0.932,
+                0.874
+              ],
+              "content": "<table><tbody><tr><td>STT</td><td>Nhiệm vụ</td><td>Kết quả</td><td>Thời gian hoàn thành</td><td>Cơ quan thực hiện</td><td>Cơ quan phối hợp</td><td>Kết quả thực hiện</td><td>Đánh giá kết quả</td><td>Ghi chú</td></tr><tr><td></td><td>gia theo Quyết định số 206/QĐ-TTg ngày 28/02/2024 của Thủ tướng Chính phủ</td><td>cầu của người dân, doanh nghiệp</td><td>TTg</td><td>thông</td><td>thị xã, thành phố</td><td>hôn nhân và Đăng ký kết hôn; Thanh toán nghĩa vụ tài chính trong thực hiện thủ tục hành chính về đất đai đối với hộ gia đình, cá nhân; Thanh toán nghĩa vụ tài chính trong thực hiện thủ tục hành chính về đất đai đối với doanh nghiệp.</td><td></td><td>triển khai thực hiện. Địa phương chỉ triển khai thực hiện khi có văn bản hướng dẫn triển khai từ Bộ, ngành.</td></tr><tr><td>3</td><td>Triển khai Hệ thống thông tin giải quyết thủ tục hành chính tỉnh bảo đảm kỹ thuật, kết nối với hệ thống giám sát, đo lường mức độ cung cấp và sử dụng dịch vụ (Hệ thống EMC)</td><td>Kết nối toàn diện Hệ thống thông tin giải quyết thủ tục hành chính tỉnh với hệ thống giám sát, đo lường mức độ cung cấp và sử dụng dịch vụ (Hệ thống EMC)</td><td>Tháng10/2024</td><td>Sở Thông tin và Truyền thông</td><td>Sở, ban, ngành cấp tỉnh; UBND huyện, thị xã, thành phố; Đơn vị cung cấp dịch vụ Hệ thống thông tin</td><td>Hệ thống thông tin giải quyết thủ tục hành chính tỉnh đã thực hiện kết nối toàn điện với Hệ thống giám sát, đo lường mức độ cung cấp và sử dụng dịch vụ Chính phủ số (Hệ thống EMC)</td><td>Đạt</td><td></td></tr></tbody></table>"
+            }
+          ],
+          "continues_prev": true
+        }
+      ]
+    },
+    {
+      "page_idx": 31,
+      "blocks": [
+        {
+          "type": "table",
+          "index": 0,
+          "bbox": [
+            0.067,
+            0.141,
+            0.932,
+            0.874
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 0,
+              "bbox": [
+                0.067,
+                0.141,
+                0.932,
+                0.874
+              ],
+              "content": "<table><tbody><tr><td>STT</td><td>Nhiệm vụ</td><td>Kết quả</td><td>Thời gian hoàn thành</td><td>Cơ quan thực hiện</td><td>Cơ quan phối hợp</td><td>Kết quả thực hiện</td><td>Đánh giá kết quả</td><td>Ghi chú</td></tr><tr><td></td><td></td><td></td><td></td><td></td><td>giải quyết thủ tục hành chính tỉnh</td><td></td><td></td><td></td></tr><tr><td>4</td><td>Tổ chức triển khai Nền tảng giám định sinh vật gây hại cho cây trồng trên địa bàn tỉnh</td><td>Tổ chức triển khai Nền tảng giám định sinh vật gây hại cho cây trồng trên địa bàn tỉnh, tổ chức sơ kết, tổng kết, đánh giá chia sẻ kinh nghiệm để nhân rộng trên phạm vi toàn quốc</td><td>2024</td><td>Sở Thông tin và Truyền thông</td><td>Sở Nông nghiệp và Phát triển nông thôn; Sở, ban, ngành cấp tỉnh; UBND huyện, thị xã, thành phố</td><td>Hoàn thành thử nghiệm nền tảng giám định sinh vật gây hại trên cây trồng tại 04 Trạm khảo sát giám định sinh vật gây hại: 02 điểm trên cây lúa tại xã Núi Tô (Tri Tôn) và xã Thoại Giang (Thoại Sơn); 01 điểm trên cây sầu riêng tại xã Bình Chánh (Châu Phú); 01 điểm trên cây xoài xã Bình Phước Xuân (Chợ Mới). Sở Thông tin và Truyền thông đã trình Ủy ban nhân dân tỉnh</td><td>Đạt</td><td></td></tr></tbody></table>"
+            }
+          ],
+          "continues_prev": true
+        }
+      ]
+    },
+    {
+      "page_idx": 32,
+      "blocks": [
+        {
+          "type": "table",
+          "index": 0,
+          "bbox": [
+            0.065,
+            0.14,
+            0.932,
+            0.796
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 0,
+              "bbox": [
+                0.065,
+                0.14,
+                0.932,
+                0.796
+              ],
+              "content": "<table><tbody><tr><td>STT</td><td>Nhiệm vụ</td><td>Kết quả</td><td>Thời gian hoàn thành</td><td>Cơ quan thực hiện</td><td>Cơ quan phối hợp</td><td>Kết quả thực hiện</td><td>Đánh giá kết quả</td><td>Ghi chú</td></tr><tr><td></td><td></td><td></td><td></td><td></td><td></td><td>phê duyệt chủ trương lập Kế hoạch thuê dịch vụ công nghệ thông tin \"Nền tảng giám định sinh vật gây hại cho cây trồng trên địa bàn tỉnh\"<sup>2</sup>.</td><td></td><td></td></tr><tr><td>IV</td><td colspan=\"6\">PHÁT TRIỂN HẠ TẦNG SỐ</td><td></td><td></td></tr><tr><td>1</td><td>Xóa vùng lõm sóng di động trên địa bàn tỉnh</td><td>100% khu vực lõm sóng trên địa bàn tỉnh được phủ sóng băng rộng di động.</td><td>Tháng11/2024</td><td>Doanh nghiệp cung cấp dịch vụ Viễn thông công ích; Doanh nghiệp cung cấp dịch vụ Viễn thông - Internet</td><td>Sở Thông tin và Truyền thông; UBND các huyện, thị xã, thành phố;</td><td>Internet cáp quang tốc độ cao đã đến 100% trung tâm xã, phường, thị trấn trên toàn tỉnh; Internet di động băng rộng phủ sóng 100% khóm, ấp, đáp ứng nhu cầu sử dụng dịch vụ, tìm kiếm thông tin của người dân trong tỉnh</td><td>Đạt</td><td></td></tr></tbody></table>"
+            }
+          ],
+          "continues_prev": true
+        },
+        {
+          "type": "page_footnote",
+          "index": 1,
+          "bbox": [
+            0.052,
+            0.857,
+            0.452,
+            0.884
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2 Tờ trình số 146/TTr-STTTT ngày 15/11/2024 của Sở Thông tin và Truyền thông"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 33,
+      "blocks": [
+        {
+          "type": "table",
+          "index": 0,
+          "bbox": [
+            0.065,
+            0.14,
+            0.932,
+            0.558
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 0,
+              "bbox": [
+                0.065,
+                0.14,
+                0.932,
+                0.558
+              ],
+              "content": "<table><tbody><tr><td>STT</td><td>Nhiệm vụ</td><td>Kết quả</td><td>Thời gian hoàn thành</td><td>Cơ quan thực hiện</td><td>Cơ quan phối hợp</td><td>Kết quả thực hiện</td><td>Đánh giá kết quả</td><td>Ghi chú</td></tr><tr><td>VI</td><td colspan=\"6\">ĐẢM BẢO AN TOÀN, AN NINH THÔNG TIN</td><td></td><td></td></tr><tr><td>1</td><td>Triển khai, đưa vào sử dụng Nền tảng hỗ trợ quản lý bảo đảm an toàn thông tin theo cấp độ trên phạm vi toàn quốc</td><td>100% Sở, ban, ngành tỉnh; UBND các huyện, thị xã, thành phố sử dụng</td><td>Tháng11/2024</td><td>Sở Thông tin và Truyền thông</td><td>Sở, ban, ngành cấp tỉnh; UBND huyện, thị xã, thành phố</td><td>Sở Thông tin và Truyền thông đã triển khai, đưa vào sử dụng Nền tảng hỗ trợ quản lý bảo đảm an toàn thông tin theo cấp độ cho 100% Sở, ban, ngành tỉnh; UBND các huyện, thị xã, thành phố sử dụng</td><td>Đạt</td><td></td></tr></tbody></table>"
+            }
+          ],
+          "continues_prev": true
+        },
+        {
+          "type": "paragraph_title",
+          "index": 1,
+          "bbox": [
+            0.053,
+            0.575,
+            0.231,
+            0.605
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "II. TỈNH KIÊN GIANG"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "table",
+          "index": 2,
+          "bbox": [
+            0.056,
+            0.619,
+            0.918,
+            0.86
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 2,
+              "bbox": [
+                0.056,
+                0.619,
+                0.918,
+                0.86
+              ],
+              "content": "<table><tbody><tr><td>STT</td><td>Chỉ tiêu</td><td>Đánh giá</td></tr><tr><td>01</td><td>100% dịch vụ công (đủ điều kiện) cung cấp trực tuyến mức độ toàn trình</td><td>Đạt</td></tr><tr><td>02</td><td>100% các cơ quan Nhà nước trên địa bàn tỉnh kết nối hạ tầng mạng băng thông rộng trên mạng chuyên dùng của Chính phủ</td><td>Đạt</td></tr><tr><td>03</td><td>100% Báo cáo định kỳ, báo cáo thống kê về kinh tế - xã hội phục vụ sự chỉ đạo, điều hành trên Hệ thống thông tin báo cáo Chính phủ</td><td>Đạt</td></tr></tbody></table>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 34,
+      "blocks": [
+        {
+          "type": "table",
+          "index": 0,
+          "bbox": [
+            0.056,
+            0.141,
+            0.918,
+            0.879
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 0,
+              "bbox": [
+                0.056,
+                0.141,
+                0.918,
+                0.879
+              ],
+              "content": "<table><tbody><tr><td>04</td><td>100% văn bản trao đổi giữa các cơ quan nhà nước được thực hiện dưới dạng điện tử, được ký số bởi chữ ký số chuyên dùng, trừ văn bản mật theo quy định của pháp luật.</td><td>Chưa đạt (tỷ lệ văn bản ký số năm 2024 đạt82.89%)</td></tr><tr><td>05</td><td>100% hồ sơ công việc tại cơ quan nhà nước cấp tỉnh, 90% cấp huyện, 80% cấp xã được xử lý trên môi trường mạng (không bao gồm hồ sơ xử lý công việc có nội dung mật)</td><td>Chưa đạt</td></tr><tr><td>06</td><td>Tỷ lệ giải quyết hồ sơ thủ tục hành chính được trực tuyến đạt 80%</td><td>Chưa đạt (năm 2024 đạt tỷ lệ 71,8%)</td></tr><tr><td>07</td><td>Tỷ lệ số hóa hồ sơ trả kết quả điện tử đạt 80%</td><td>Đạt</td></tr><tr><td>08</td><td>Tỷ lệ thanh toán trực tuyến đạt trên 50%</td><td>Đạt</td></tr><tr><td>09</td><td>100% cơ quan nhà nước tỉnh có nền tảng phân tích, xử lý dữ liệu tổng hợp tập trung, có ứng dụng trí tuệ nhân tạo để tối ưu hóa hoạt động</td><td>Chưa đạt</td></tr><tr><td>10</td><td>Hoàn thành triển khai 53 dịch vụ công thiết yếu, cụ thể: 25 dịch vụ công theo Đề án 06/CP</td><td>Đạt</td></tr><tr><td>11</td><td>Hoàn thành kết nối Hệ thống thông tin giải quyết thủ tục hành chính của tỉnh với hệ thống giám sát, đo lường mức độ cung cấp và sử dụng dịch vụ (Hệ thống EMC)</td><td>Đạt</td></tr><tr><td>12</td><td>100% các xã, thị trấn có điện lưới quốc gia được phủ sóng băng rộng di động</td><td>Đạt</td></tr><tr><td>13</td><td>Triển khai sử dụng Nền tảng hỗ trợ quản lý bảo đảm an toàn thông tin theo cấp</td><td>Đạt</td></tr></tbody></table>"
+            }
+          ],
+          "continues_prev": true
+        }
+      ]
+    },
+    {
+      "page_idx": 35,
+      "blocks": [
+        {
+          "type": "text",
+          "index": 0,
+          "bbox": [
+            0.059,
+            0.365,
+            0.072,
+            0.382
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "./."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 1,
+          "bbox": [
+            0.058,
+            0.14,
+            0.917,
+            0.363
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 1,
+              "bbox": [
+                0.058,
+                0.14,
+                0.917,
+                0.363
+              ],
+              "content": "<table><tbody><tr><td></td><td>độ của tỉnh</td><td></td></tr><tr><td>14</td><td>Chỉ tiêu 60% doanh nghiệp tại các khu công nghiệp, khu chế xuất ứng dụng các nền tảng số trong quản trị, sản xuất để thay đổi quy trình sản xuất, kinh doanh, tăng năng suất, hiệu quả hoạt động, giảm phát thải</td><td>Chưa đạt (Năm 2024 đạt tỷ lệ 44%)</td></tr><tr><td>15</td><td>40% người dân trưởng thành có sử dụng dịch vụ công trực tuyến</td><td>Chưa có số liệu thống kê</td></tr></tbody></table>"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "is_full_document": true,
+  "schema": "docvortex.middle",
+  "schema_version": "2.0"
+}

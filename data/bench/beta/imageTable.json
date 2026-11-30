@@ -1,0 +1,44 @@
+{
+ "ocrOnly": {
+  "teds": 0.9863945578231292,
+  "tedsStruct": 1.0,
+  "adjF1": 0.8181818181818182,
+  "contentF1": 0.8666666666666667,
+  "shapeOk": true,
+  "found": true,
+  "flags": [
+   "imageTable",
+   "ocr:rapidocr",
+   "ocr:ocrText"
+  ],
+  "texts": [
+   "Nguồn",
+   "Cnh báo",
+   "Xác nhn",
+   "Firewall",
+   "525",
+   "31"
+  ]
+ },
+ "ocrVlm": {
+  "teds": 1.0,
+  "tedsStruct": 1.0,
+  "adjF1": 1.0,
+  "contentF1": 1.0,
+  "shapeOk": true,
+  "found": true,
+  "flags": [
+   "imageTable",
+   "ocr:rapidocr",
+   "ocr:vlmText"
+  ],
+  "texts": [
+   "Nguồn",
+   "Cảnh báo",
+   "Xác nhận",
+   "Firewall",
+   "525",
+   "31"
+  ]
+ }
+}

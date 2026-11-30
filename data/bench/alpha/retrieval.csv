@@ -1,0 +1,92 @@
+id,type,file,question,dense,denseMultiRepr,sparseBgeM3,bm25Syllable,bm25Word,bm25WordMultiRepr,hybridMvp,hybridBm25,hybridBm25Entity,hybridMultiRepr,hybridFull,hybridMvp+rerank,hybridBm25Entity+rerank,hybridFull+rerank,seconds
+a001,text,NCSC_BCT_03_2024.pdf,"Trong tháng 3/2024, NCSC ghi nhận bao nhiêu địa chỉ website giả mạo cơ quan, tổ chức?",11,5,11,10,9,9,7,5,5,4,4,1,1,1,21.11
+a002,text,NCSC_BCT_03_2024.pdf,"Tháng 3/2024, hệ thống giám sát kỹ thuật của NCSC ghi nhận bao nhiêu điểm yếu, lỗ hổng tại các hệ thống của cơ quan nhà nước?",1,1,1,3,2,3,1,1,1,1,1,1,1,1,20.46
+a003,table,NCSC_BCT_03_2024.pdf,Lỗ hổng CVE-2024-1709 có điểm CVSS bao nhiêu và ảnh hưởng sản phẩm nào?,1,1,1,1,1,1,1,1,1,1,1,1,1,1,16.25
+a004,table,NCSC_BCT_03_2024.pdf,CVE-2024-27198 trong báo cáo tháng 3/2024 ảnh hưởng tới sản phẩm nào?,1,1,1,2,1,1,1,1,1,1,1,1,1,1,16.88
+a005,text,DongNai_SCT_BC08_2024.pdf,Đến tháng 8/2024 có bao nhiêu đơn vị kết nối chia sẻ dữ liệu giám sát với NCSC?,1,1,1,4,1,1,1,1,1,1,1,1,1,1,11.07
+a006,text,DongNai_SCT_BC08_2024.pdf,"Trong tháng 8/2024, NCSC phát hiện bao nhiêu website giả mạo thương hiệu nhằm lừa đảo?",1,1,1,1,1,1,1,1,1,1,1,1,1,1,11.14
+a007,table,DongNai_SCT_BC08_2024.pdf,"Theo phụ lục báo cáo tháng 8/2024, lỗ hổng CVE-2022-26809 tồn tại trên bao nhiêu máy?",2,2,2,2,2,2,2,2,2,2,2,4,4,3,9.23
+a008,table,DongNai_SCT_BC08_2024.pdf,Lỗ hổng CVE-2024-6387 nêu trong báo cáo tháng 8/2024 ảnh hưởng phần mềm nào?,1,1,1,13,1,1,1,1,1,1,1,1,1,1,8.25
+a009,text,BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf,"Tháng 01/2022, hệ thống giám sát ngành BHXH ghi nhận bao nhiêu IP của các đơn vị nằm trong mạng botnet?",5,1,4,9,14,6,2,1,1,1,1,1,1,1,10.44
+a010,text,BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf,"Tháng 01/2022, mạng WAN ngành BHXH ghi nhận bao nhiêu sự cố kênh truyền gây gián đoạn?",6,1,7,10,11,9,4,4,4,1,1,1,1,1,10.55
+a011,chart,BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf,"Theo biểu đồ máy tính có mã độc tháng 01/2022, BHXH tỉnh nào có nhiều máy tính nhiễm mã độc nhất và bao nhiêu máy?",2,1,2,3,5,1,1,1,1,1,1,1,1,1,7.85
+a012,chart,BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf,"Theo biểu đồ kết nối mã độc spyware, đơn vị nào có nhiều địa chỉ IP kết nối spyware nhất?",1,1,1,1,1,1,1,1,1,1,1,1,1,1,7.78
+a013,table,BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf,"Theo phụ lục 1, BHXH tỉnh Lạng Sơn có bao nhiêu lượt kết nối tới máy chủ CnC?",3,1,1,2,3,1,1,2,2,1,1,3,3,1,7.87
+a014,table,BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf,"Theo phụ lục 3, BHXH tỉnh Nghệ An phát hiện mã độc trên bao nhiêu máy tính?",4,1,3,10,3,2,3,4,4,1,1,3,3,1,7.98
+a015,chart,ATTT_BoTNMT_2024.pdf,Việt Nam xếp hạng bao nhiêu trên thế giới trong Chỉ số an toàn thông tin mạng toàn cầu GCI 2024 và đạt bao nhiêu điểm?,1,1,2,1,1,1,1,1,1,1,1,1,1,1,9.65
+a016,text,ATTT_BoTNMT_2024.pdf,Tỷ lệ phê duyệt hồ sơ đề xuất cấp độ của các hệ thống thông tin Bộ Tài nguyên và Môi trường là bao nhiêu?,1,2,,,20,20,26,14,14,12,9,1,1,1,10.2
+a017,chart,GioiThieu_TT12_2022.pdf,"Đến hết tháng 4/2023, toàn quốc có bao nhiêu hệ thống thông tin đang vận hành và bao nhiêu hệ thống đã được phê duyệt hồ sơ đề xuất cấp độ?",8,6,,15,3,3,33,16,16,29,14,,4,7,10.22
+a018,chart,GioiThieu_TT12_2022.pdf,Tỷ lệ hệ thống thông tin của địa phương đã được phê duyệt hồ sơ đề xuất cấp độ (đến hết T4/2023) là bao nhiêu?,1,1,10,6,1,1,4,3,3,1,1,1,1,1,10.22
+a019,text,BGDDT_KH_AnNinhMang_2025.pdf,"Quyết định 4241/QĐ-BGDĐT ban hành kế hoạch hành động về an toàn, an ninh mạng được ký ngày nào?",1,1,1,5,1,1,1,1,1,1,1,1,1,1,9.18
+a020,table,BGDDT_KH_AnNinhMang_2025.pdf,"Theo kế hoạch của Bộ GD&ĐT, diễn tập ứng phó, ứng cứu sự cố an toàn, an ninh mạng tổ chức tối thiểu bao lâu một lần?",10,1,,,43,1,26,26,26,1,1,19,19,1,10.27
+a021,text,BHXH_QD_CapDo_VssID.pdf,Hệ thống thông tin Ứng dụng VssID được đề xuất cấp độ an toàn mấy?,1,1,1,1,1,1,1,1,1,1,1,1,1,1,10.37
+a022,text,BHXH_ViewFile.pdf,Đội ứng cứu sự cố an toàn thông tin mạng ngành BHXH được thành lập theo quyết định số nào?,2,2,5,1,1,1,2,1,1,2,1,1,1,1,6.77
+a023,text,BHXH_ViewFile.pdf,Ai là Thường trực Ban Chỉ đạo ứng cứu khẩn cấp sự cố ATTT mạng ngành BHXH Việt Nam?,1,1,1,3,1,1,1,1,1,1,1,1,1,1,7.06
+a024,text,BTTTT_5644_CATTT.pdf,Số điện thoại đường dây nóng ứng cứu sự cố của VNCERT/CC là gì?,1,1,1,,1,1,1,1,1,1,1,1,1,1,6.82
+a025,table,CucHangHai_CanhBao_633.pdf,Lỗ hổng CVE-2025-21298 trong cảnh báo tháng 02/2025 của Cục Hàng hải có điểm CVSS bao nhiêu?,1,1,1,1,1,1,1,1,1,1,1,2,2,1,8.0
+a026,table,CucHangHai_CanhBao_633.pdf,CVE-2024-20767 trong phụ lục cảnh báo của Cục Hàng hải ảnh hưởng sản phẩm nào?,1,1,1,1,1,1,1,1,1,1,1,4,4,2,8.71
+a027,text,CyStack_ND13_DataSheet.pdf,"Theo CyStack, Nghị định 13/2023/NĐ-CP gồm bao nhiêu chương và bao nhiêu điều?",1,1,1,2,1,1,1,1,1,1,1,1,1,1,6.76
+a028,text,CyStack_ND13_DataSheet.pdf,CyStack được cấp phép hoạt động an ninh mạng theo giấy phép số nào?,1,1,1,1,1,1,1,1,1,1,1,1,1,1,11.37
+a029,text,DeCuong_Luat_ANM_CTU.pdf,Luật An ninh mạng được Quốc hội thông qua ngày nào?,1,1,1,5,1,1,1,1,1,1,1,1,1,1,9.24
+a030,text,Luat_AnNinhMang_2018.pdf,Luật An ninh mạng số 24/2018/QH14 có hiệu lực thi hành từ ngày nào?,3,3,5,3,3,3,3,3,3,3,3,2,2,2,10.03
+a031,text,TT12_2022_BTTTT.pdf,Thông tư 12/2022/TT-BTTTT có hiệu lực thi hành từ ngày nào?,1,1,1,21,1,1,1,1,1,1,1,1,1,1,9.11
+a032,text,TCVN_11930_2017.pdf,Cơ quan nào biên soạn TCVN 11930:2017?,1,1,1,47,1,1,1,1,1,1,1,1,1,1,10.22
+a033,text,SoTay_UngPho_Ransomware.pdf,Quyết định nào ban hành danh mục lĩnh vực quan trọng cần ưu tiên bảo đảm an toàn thông tin mạng được nêu trong sổ tay ứng phó ransomware?,1,1,4,32,1,1,2,1,1,2,1,1,1,1,10.14
+a034,text,SoTay_UngPho_Ransomware.pdf,Sổ tay ứng phó sự cố ransomware ghi bản quyền của những đơn vị nào?,2,2,1,,4,3,2,3,3,2,2,12,12,8,10.01
+a035,text,VCCI_2024_tr1-50.pdf,"Trong sổ tay an ninh mạng cho nữ lãnh đạo, ngón tay cái tượng trưng cho vấn đề gì trong quy trình xử lý an toàn thông tin?",1,1,1,1,2,2,1,1,1,1,1,1,1,1,10.17
+a036,table,HaNoi_QDPQ_29_2026_PL_tr1-40.pdf,"Trong bảng viết tắt của định mức giám sát ATTT Hà Nội, SOAR là viết tắt của cụm từ nào?",2,1,5,2,2,2,2,1,1,1,1,1,1,1,10.18
+a037,table,HaNoi_QDPQ_29_2026_PL_tr1-40.pdf,"Theo bảng viết tắt trong định mức của Hà Nội, Arbor là giải pháp gì?",3,1,17,1,1,1,1,1,1,1,1,2,2,1,10.34
+a038,table,AnGiang_PL1_ChiTieu_2024.pdf,"Năm 2024, tỷ lệ hồ sơ thủ tục hành chính giải quyết trực tuyến của An Giang đạt bao nhiêu?",2,1,6,4,2,2,2,1,1,1,1,2,2,2,8.87
+a039,text,KhanhHoa_KH_UngPho_ATTT_2026.pdf,Kế hoạch ứng phó sự cố ATTT tỉnh Khánh Hòa năm 2026 được ban hành theo đề xuất tại tờ trình số mấy của Công an tỉnh?,1,1,1,1,1,1,1,1,1,1,1,1,1,1,10.22
+a040,text,KhanhHoa_KH_UngPho_ATTT_2026.pdf,"Theo kế hoạch Khánh Hòa 2026, đơn vị vận hành hệ thống thông tin tự đánh giá định kỳ 06 tháng trước ngày nào?",1,1,1,13,2,2,1,1,1,1,1,1,1,1,7.54
+a041,text,KhanhHoa_SCT_KH39_2025.pdf,Kế hoạch ứng phó sự cố năm 2025 của Sở Công Thương Khánh Hòa triển khai kế hoạch số mấy của UBND tỉnh?,1,1,2,1,1,1,1,1,1,1,1,1,1,1,10.28
+a042,text,KhanhHoa_SCT_KH39_2025.pdf,Ai ký kế hoạch ứng phó sự cố năm 2025 của Sở Công Thương Khánh Hòa?,1,1,1,2,2,2,1,1,1,1,1,2,2,2,10.35
+a043,text,NgheAn_65_870392.pdf,"Theo kế hoạch của Nghệ An, việc kiểm tra, đánh giá an ninh hệ thống thông tin năm 2026 dự kiến bắt đầu từ khi nào?",4,4,4,2,3,3,4,4,4,4,4,1,1,1,9.7
+a044,text,NgheAn_65_870392.pdf,"Theo kế hoạch kiểm tra của Nghệ An, yêu cầu sao lưu là bao nhiêu bản sao và trên bao nhiêu phương tiện lưu trữ khác nhau?",1,1,1,5,1,1,1,1,1,1,1,1,1,1,11.26
+a045,text,NinhBinh_KH112_2024.pdf,Chỉ thị số 09/CT-TTg về tuân thủ quy định bảo đảm an toàn hệ thống thông tin theo cấp độ được ban hành ngày nào?,23,24,18,13,1,1,18,6,6,18,6,1,1,1,11.56
+a046,text,QD742_BTTTT_2022.pdf,Quyết định 742/QĐ-BTTTT về yêu cầu an toàn cơ bản đối với phần mềm nội bộ do ai ký?,2,2,2,,1,1,2,2,2,2,2,1,1,1,10.63
+a047,table,QD742_BTTTT_2022.pdf,"Theo Quyết định 742/QĐ-BTTTT, thông tin xác thực phải được lưu trữ mã hóa bằng thuật toán hash nào?",1,1,1,,4,1,1,1,1,1,1,2,2,1,10.5
+a048,text,QuyChe_ATTT_THADS_DienBien.pdf,Quy chế bảo vệ bí mật nhà nước của Bộ Tư pháp được ban hành kèm theo quyết định số nào?,1,1,1,9,1,1,1,1,1,1,1,1,1,1,10.39
+a049,text,ThachQuang_KH_UngCuu_ATTT_2025.pdf,Kế hoạch ứng phó sự cố ATTT mạng của xã Thạch Quảng được ban hành ngày nào?,1,1,2,1,1,1,1,1,1,1,1,1,1,1,6.95
+a050,text,ThachQuang_KH_UngCuu_ATTT_2025.pdf,"Theo kế hoạch của xã Thạch Quảng, cơ quan điều phối quốc gia về ứng cứu sự cố là cơ quan nào?",2,2,3,2,1,1,2,2,2,2,2,1,1,1,6.85
+a051,text,ThanhHoa_DT_VBDTPT_2026.pdf,"Theo kế hoạch ứng cứu sự cố của Thanh Hóa, việc kiểm tra, đánh giá hệ thống thông tin thực hiện tối thiểu bao lâu một lần?",7,7,21,21,18,19,7,7,7,7,7,1,1,1,8.11
+a052,text,TechForGood_PDPD_vi.pdf,Nghị định 13/2023/NĐ-CP quy định bao nhiêu quyền của chủ thể dữ liệu?,1,1,1,31,3,3,1,1,1,1,1,1,1,1,10.07
+a053,text,TechForGood_PDPD_vi.pdf,Doanh nghiệp nhỏ và vừa được miễn trừ quy định chỉ định bộ phận bảo vệ dữ liệu cá nhân trong bao lâu kể từ khi thành lập?,1,1,1,1,1,1,1,1,1,1,1,1,1,1,9.17
+a054,text,AnGiang_ThamLuan_ATTT_2024.docx,"Theo tham luận của An Giang, diễn tập thực chiến an toàn thông tin cần duy trì ít nhất bao nhiêu lần trong năm?",10,10,5,6,1,1,6,3,3,7,4,1,1,1,10.12
+a055,text,DakLak_DeCuong_LuatANM.docx,"Theo tài liệu giới thiệu Luật An ninh mạng, luật được thông qua tại kỳ họp thứ mấy của Quốc hội khóa XIV?",2,2,2,1,1,1,2,2,2,2,2,2,2,2,10.16
+a056,text,SBV_331375.docx,"Theo dự thảo thông tư của Ngân hàng Nhà nước, danh sách tài sản công nghệ thông tin phải được rà soát, cập nhật tối thiểu bao lâu một lần?",1,1,1,2,1,1,1,1,1,1,1,1,1,1,7.84
+a057,text,SBV_331375.docx,"Theo thông tư của Ngân hàng Nhà nước về an toàn hệ thống thông tin, hệ thống thông tin cấp độ 1 là hệ thống như thế nào?",1,1,17,,33,33,5,7,7,5,7,1,1,3,10.37
+a058,text,NIST_CSF_2.0.pdf,"Theo NIST CSF 2.0, chức năng (Function) mới nào được bổ sung và có tổng cộng bao nhiêu chức năng lõi?",1,1,3,2,1,1,1,1,1,1,1,2,4,4,10.24
+a059,text,NIST_SP800-61r3.pdf,NIST SP 800-61 Revision 3 được công bố vào tháng năm nào?,1,1,1,1,1,1,1,1,1,1,1,1,1,1,10.12
+a060,text,OWASP_Top10_2017.pdf,"Trong OWASP Top 10 năm 2017, rủi ro xếp hạng A4 là gì?",1,1,1,6,6,1,1,1,1,1,1,1,1,1,10.14
+a061,text,OWASP_Top10_2017.pdf,Rủi ro đứng đầu (A1) trong OWASP Top 10 2017 là gì?,1,1,2,1,1,1,2,2,2,2,2,1,1,1,10.43
+a062,text,RFC9116_securitytxt.txt,"Theo RFC 9116, tệp security.txt phải được đặt tại đường dẫn nào trên website?",1,1,1,1,1,1,1,1,1,1,1,1,1,1,6.95
+a063,text,RFC9116_securitytxt.txt,"Theo RFC 9116, ngoài Contact thì trường bắt buộc còn lại trong security.txt là gì?",1,1,1,1,1,1,1,1,1,1,1,1,1,1,7.81
+a064,text,RFC3227_EvidenceCollection.txt,"Theo RFC 3227, loại dữ liệu nào nằm đầu tiên trong thứ tự biến động khi thu thập bằng chứng?",1,1,1,1,1,1,1,1,1,1,1,1,1,1,9.49
+a065,text,RFC2350_CSIRT.txt,RFC 2350 về kỳ vọng đối với đội ứng cứu sự cố máy tính được công bố năm nào?,1,1,11,1,,,1,5,5,1,5,1,1,1,7.51
+a066,text,ENISA_ThreatLandscape_2024_tr1-60.pdf,Báo cáo ENISA Threat Landscape 2024 bao trùm giai đoạn nào?,1,1,2,1,1,1,1,1,1,1,1,1,1,1,7.17
+a067,text,NIST_SP800-30r1.pdf,NIST SP 800-30 Revision 1 hướng dẫn về chủ đề gì?,1,1,1,1,1,1,1,1,1,1,1,1,1,1,10.12
+a074,table,BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf,"Theo Phụ lục 1 của báo cáo kỹ thuật ATTT tháng 01/2022 ngành BHXH, BHXH Kon Tum có ""số lượng ip cnc kết nối"" là bao nhiêu?",4,1,6,15,9,1,3,2,2,1,1,1,1,1,9.21
+a075,table,BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf,"Theo Phụ lục 1 của báo cáo kỹ thuật ATTT tháng 01/2022 ngành BHXH, BHXH Vĩnh Phúc có ""số lượt kết nối cnc"" là bao nhiêu?",4,1,2,13,15,7,2,1,1,1,1,3,3,1,9.5
+a076,table,BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf,"Theo Phụ lục 1 của báo cáo kỹ thuật ATTT tháng 01/2022 ngành BHXH, BHXH Đồng Nai có ""số lượt kết nối cnc"" là bao nhiêu?",5,1,2,15,14,6,2,1,1,1,1,1,1,1,9.0
+a077,table,BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf,"Theo Phụ lục 2 của báo cáo kỹ thuật ATTT tháng 01/2022 ngành BHXH, BHXH Đăk Lăk có ""số lượng ip lan kết nối spyware"" là bao nhiêu?",2,1,2,7,3,1,1,1,1,1,1,1,1,1,8.03
+a078,table,BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf,"Theo Phụ lục 2 của báo cáo kỹ thuật ATTT tháng 01/2022 ngành BHXH, BHXH Hậu Giang có ""số lượt kết nối virus"" là bao nhiêu?",3,1,5,18,15,3,2,2,2,1,1,1,1,1,8.99
+a079,table,BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf,"Theo Phụ lục 2 của báo cáo kỹ thuật ATTT tháng 01/2022 ngành BHXH, BHXH Quảng Ngãi có ""số lượt kết nối spyware"" là bao nhiêu?",3,1,4,17,15,3,1,1,1,1,1,1,1,1,8.1
+a080,table,BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf,"Theo Phụ lục 3 của báo cáo kỹ thuật ATTT tháng 01/2022 ngành BHXH, BHXH Đăk Lăk có ""số lượng máy tính bị mất kết nối"" là bao nhiêu?",2,1,2,27,7,2,1,1,1,1,1,1,1,1,8.96
+a081,table,BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf,"Theo Phụ lục 3 của báo cáo kỹ thuật ATTT tháng 01/2022 ngành BHXH, BHXH Bắc Kạn có ""tổng số bản quyền"" là bao nhiêu?",5,1,8,,19,13,2,1,1,1,1,4,4,1,10.34
+a082,table,BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf,"Theo Phụ lục 3 của báo cáo kỹ thuật ATTT tháng 01/2022 ngành BHXH, BHXH Kiên Giang có ""số lượng máy đã bật tính năng bảo vệ thời gian thực"" là bao nhiêu?",3,1,5,13,11,2,3,3,3,1,1,1,1,1,8.09
+a083,table,BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf,"Theo Phụ lục 4 của báo cáo kỹ thuật ATTT tháng 01/2022 ngành BHXH, BHXH Thừa Thiên Huế có ""số lượt cảnh báo"" là bao nhiêu?",21,5,7,31,25,14,4,3,3,1,2,2,2,1,10.75
+a084,table,BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf,"Theo Phụ lục 4 của báo cáo kỹ thuật ATTT tháng 01/2022 ngành BHXH, BHXH Đồng Tháp có ""số lượng máy tính có kết nối domain độc hại/lừa đảo"" là bao nhiêu?",3,1,2,,4,1,1,2,2,1,1,2,2,2,8.71
+a085,table,BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf,"Theo Phụ lục 4 của báo cáo kỹ thuật ATTT tháng 01/2022 ngành BHXH, BHXH Phú Thọ có ""số máy tính bị mất kết nối"" là bao nhiêu?",16,,7,27,13,10,15,9,9,6,6,12,12,2,10.3
+a086,table,BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf,"Theo Phụ lục 1 của báo cáo kỹ thuật ATTT tháng 01/2022 ngành BHXH, tổng số lượt kết nối CnC của BHXH Hà Nội và BHXH Quảng Ninh là bao nhiêu?",6,1,4,14,15,6,3,2,2,1,2,2,2,1,10.02
+a087,table,BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf,"Theo Phụ lục 4 của báo cáo kỹ thuật ATTT tháng 01/2022 ngành BHXH, số máy tính bị mất kết nối của BHXH Hà Nội nhiều hơn BHXH TP. Hồ Chí Minh bao nhiêu máy?",12,,5,32,24,13,7,9,9,9,9,4,4,3,10.21
+a088,table,BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf,"Theo Phụ lục 3 của báo cáo kỹ thuật ATTT tháng 01/2022 ngành BHXH, đơn vị nào có tổng số bản quyền ít nhất và là bao nhiêu?",5,2,8,,23,18,2,3,3,1,1,3,3,2,9.62
+a089,table,DongNai_SCT_BC08_2024.pdf,"Theo Phụ lục II báo cáo tháng 8/2024 của Đồng Nai, tổng số máy bị ảnh hưởng bởi 10 lỗ hổng được liệt kê là bao nhiêu?",7,4,11,7,12,6,6,6,6,4,4,3,3,4,9.66
+a090,table,DongNai_SCT_BC08_2024.pdf,"Theo Phụ lục II báo cáo tháng 8/2024 của Đồng Nai, lỗ hổng CVE-2022-26809 ảnh hưởng nhiều hơn CVE-2023-21716 bao nhiêu máy?",2,1,2,2,2,2,2,2,2,1,1,1,1,1,8.36
+a091,chart,BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf,"Trong biểu đồ IP kết nối máy chủ CnC của báo cáo kỹ thuật ATTT tháng 01/2022 ngành BHXH, đơn vị đứng đầu có nhiều hơn đơn vị đứng thứ hai bao nhiêu IP?",7,1,4,12,12,2,3,2,2,3,5,1,1,1,7.94
+a092,chart,BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf,"Theo biểu đồ IP kết nối mã độc spyware (báo cáo kỹ thuật ATTT tháng 01/2022 ngành BHXH), đơn vị nào có nhiều IP kết nối spyware nhất?",3,1,3,11,8,1,1,1,1,1,1,1,1,1,8.12
+a093,chart,BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf,"Theo biểu đồ máy tính có mã độc (báo cáo kỹ thuật ATTT tháng 01/2022 ngành BHXH), Long An có nhiều hơn Hà Nội bao nhiêu máy?",2,1,2,10,11,9,1,1,1,1,1,1,1,1,10.2
+a094,chart,BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf,"Theo biểu đồ máy tính chưa cập nhật bản vá (báo cáo kỹ thuật ATTT tháng 01/2022 ngành BHXH), những đơn vị nào cao nhất và mỗi đơn vị bao nhiêu máy?",5,1,2,7,9,1,2,1,1,1,1,1,1,1,7.86
+a095,chart,BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf,"Trong biểu đồ IP kết nối máy chủ CnC (báo cáo kỹ thuật ATTT tháng 01/2022 ngành BHXH), tổng số IP của ba đơn vị dẫn đầu là bao nhiêu?",8,4,5,14,11,2,4,3,3,4,5,1,1,1,8.1
+a100,table,DongNai_SCT_BC08_2024.pdf,"Theo Phụ lục II báo cáo tháng 8/2024 của Đồng Nai, lỗ hổng CVE-2024-8035 ảnh hưởng bao nhiêu máy?",1,1,1,1,1,1,1,1,1,1,1,1,1,3,8.38
+a101,table,BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf,"Theo Phụ lục 1 của báo cáo kỹ thuật ATTT tháng 01/2022 ngành BHXH, BHXH Quảng Ninh có mã tỉnh là gì và bao nhiêu IP LAN kết nối CnC?",7,1,6,2,4,1,3,3,3,1,1,3,3,1,8.44

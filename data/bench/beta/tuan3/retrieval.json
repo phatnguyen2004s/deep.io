@@ -1,0 +1,665 @@
+{
+ "summary": {
+  "questions": 39,
+  "methods": {
+   "dense": {
+    "recall@1": 0.821,
+    "recall@5": 0.974,
+    "recall@10": 0.974,
+    "mrr@10": 0.891,
+    "ndcg@10": 0.912
+   },
+   "sparse": {
+    "recall@1": 0.872,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "mrr@10": 0.907,
+    "ndcg@10": 0.929
+   },
+   "hybridRrf": {
+    "recall@1": 0.821,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "mrr@10": 0.892,
+    "ndcg@10": 0.919
+   },
+   "hybridBoost": {
+    "recall@1": 0.821,
+    "recall@5": 1.0,
+    "recall@10": 1.0,
+    "mrr@10": 0.892,
+    "ndcg@10": 0.919
+   },
+   "hybridRerank": {
+    "recall@1": 0.846,
+    "recall@5": 0.974,
+    "recall@10": 0.974,
+    "mrr@10": 0.91,
+    "ndcg@10": 0.927
+   }
+  },
+  "byType": {
+   "text": {
+    "dense": {
+     "recall@1": 0.889,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "mrr@10": 0.917,
+     "ndcg@10": 0.937
+    },
+    "sparse": {
+     "recall@1": 0.778,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "mrr@10": 0.837,
+     "ndcg@10": 0.876
+    },
+    "hybridRrf": {
+     "recall@1": 0.778,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "mrr@10": 0.861,
+     "ndcg@10": 0.896
+    },
+    "hybridBoost": {
+     "recall@1": 0.778,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "mrr@10": 0.861,
+     "ndcg@10": 0.896
+    },
+    "hybridRerank": {
+     "recall@1": 0.889,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "mrr@10": 0.944,
+     "ndcg@10": 0.959
+    }
+   },
+   "table": {
+    "dense": {
+     "recall@1": 0.667,
+     "recall@5": 0.944,
+     "recall@10": 0.944,
+     "mrr@10": 0.806,
+     "ndcg@10": 0.842
+    },
+    "sparse": {
+     "recall@1": 0.833,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "mrr@10": 0.88,
+     "ndcg@10": 0.909
+    },
+    "hybridRrf": {
+     "recall@1": 0.722,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "mrr@10": 0.835,
+     "ndcg@10": 0.877
+    },
+    "hybridBoost": {
+     "recall@1": 0.722,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "mrr@10": 0.835,
+     "ndcg@10": 0.877
+    },
+    "hybridRerank": {
+     "recall@1": 0.722,
+     "recall@5": 0.944,
+     "recall@10": 0.944,
+     "mrr@10": 0.833,
+     "ndcg@10": 0.862
+    }
+   },
+   "chart": {
+    "dense": {
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "mrr@10": 1.0,
+     "ndcg@10": 1.0
+    },
+    "sparse": {
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "mrr@10": 1.0,
+     "ndcg@10": 1.0
+    },
+    "hybridRrf": {
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "mrr@10": 1.0,
+     "ndcg@10": 1.0
+    },
+    "hybridBoost": {
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "mrr@10": 1.0,
+     "ndcg@10": 1.0
+    },
+    "hybridRerank": {
+     "recall@1": 1.0,
+     "recall@5": 1.0,
+     "recall@10": 1.0,
+     "mrr@10": 1.0,
+     "ndcg@10": 1.0
+    }
+   }
+  },
+  "latencyP50": 20.22
+ },
+ "rows": [
+  {
+   "id": "q003",
+   "type": "chart",
+   "file": "BaoCao_SuCo_T05_2026.pdf",
+   "question": "Theo biểu đồ tháng 5/2026, loại sự cố nào được phát hiện nhiều nhất?",
+   "dense": 1,
+   "sparse": 1,
+   "hybridRrf": 1,
+   "hybridBoost": 1,
+   "hybridRerank": 1,
+   "seconds": 20.43,
+   "top1": "BaoCao_SuCo_T05_2026.pdf"
+  },
+  {
+   "id": "q004",
+   "type": "chart",
+   "file": "BaoCao_SuCo_T05_2026.pdf",
+   "question": "Tháng 5/2026, SIEM phát hiện bao nhiêu phần trăm số sự cố?",
+   "dense": 1,
+   "sparse": 1,
+   "hybridRrf": 1,
+   "hybridBoost": 1,
+   "hybridRerank": 1,
+   "seconds": 42.26,
+   "top1": "BaoCao_SuCo_T05_2026.pdf"
+  },
+  {
+   "id": "q005",
+   "type": "text",
+   "file": "BaoCao_SuCo_T06_2026.docx",
+   "question": "Tháng 6/2026 trung tâm giám sát ghi nhận bao nhiêu cảnh báo?",
+   "dense": 1,
+   "sparse": 1,
+   "hybridRrf": 1,
+   "hybridBoost": 1,
+   "hybridRerank": 1,
+   "seconds": 30.44,
+   "top1": "BaoCao_SuCo_T06_2026.docx"
+  },
+  {
+   "id": "q007",
+   "type": "chart",
+   "file": "BaoCao_SuCo_T06_2026.docx",
+   "question": "Theo biểu đồ tháng 6/2026, loại sự cố nào được phát hiện nhiều nhất?",
+   "dense": 1,
+   "sparse": 1,
+   "hybridRrf": 1,
+   "hybridBoost": 1,
+   "hybridRerank": 1,
+   "seconds": 33.76,
+   "top1": "BaoCao_SuCo_T06_2026.docx"
+  },
+  {
+   "id": "q008",
+   "type": "chart",
+   "file": "BaoCao_SuCo_T06_2026.docx",
+   "question": "Tháng 6/2026, SIEM phát hiện bao nhiêu phần trăm số sự cố?",
+   "dense": 1,
+   "sparse": 1,
+   "hybridRrf": 1,
+   "hybridBoost": 1,
+   "hybridRerank": 1,
+   "seconds": 32.98,
+   "top1": "BaoCao_SuCo_T06_2026.docx"
+  },
+  {
+   "id": "q009",
+   "type": "text",
+   "file": "BaoCao_SuCo_T07_2026.pdf",
+   "question": "Tháng 7/2026 trung tâm giám sát ghi nhận bao nhiêu cảnh báo?",
+   "dense": 1,
+   "sparse": 1,
+   "hybridRrf": 1,
+   "hybridBoost": 1,
+   "hybridRerank": 1,
+   "seconds": 21.01,
+   "top1": "BaoCao_SuCo_T07_2026.pdf"
+  },
+  {
+   "id": "q010",
+   "type": "table",
+   "file": "BaoCao_SuCo_T07_2026.pdf",
+   "question": "Trong tháng 7/2026 có bao nhiêu vụ rò rỉ dữ liệu mức Cao được phát hiện?",
+   "dense": 2,
+   "sparse": 1,
+   "hybridRrf": 2,
+   "hybridBoost": 2,
+   "hybridRerank": 2,
+   "seconds": 25.28,
+   "top1": "BaoCao_SuCo_T07_2026.pdf"
+  },
+  {
+   "id": "q013",
+   "type": "text",
+   "file": "BaoCao_SuCo_T08_2026.pdf",
+   "question": "Tháng 8/2026 trung tâm giám sát ghi nhận bao nhiêu cảnh báo?",
+   "dense": 1,
+   "sparse": 1,
+   "hybridRrf": 1,
+   "hybridBoost": 1,
+   "hybridRerank": 1,
+   "seconds": 35.55,
+   "top1": "BaoCao_SuCo_T08_2026.pdf"
+  },
+  {
+   "id": "q014",
+   "type": "table",
+   "file": "BaoCao_SuCo_T08_2026.pdf",
+   "question": "Trong tháng 8/2026 có bao nhiêu vụ lừa đảo phishing mức Cao được phát hiện?",
+   "dense": 2,
+   "sparse": 1,
+   "hybridRrf": 2,
+   "hybridBoost": 2,
+   "hybridRerank": 2,
+   "seconds": 23.5,
+   "top1": "BaoCao_SuCo_T08_2026.pdf"
+  },
+  {
+   "id": "q015",
+   "type": "chart",
+   "file": "BaoCao_SuCo_T08_2026.pdf",
+   "question": "Tháng 8/2026, SIEM phát hiện bao nhiêu phần trăm số sự cố?",
+   "dense": 1,
+   "sparse": 1,
+   "hybridRrf": 1,
+   "hybridBoost": 1,
+   "hybridRerank": 1,
+   "seconds": 6.85,
+   "top1": "BaoCao_SuCo_T08_2026.pdf"
+  },
+  {
+   "id": "q016",
+   "type": "text",
+   "file": "BaoCao_SuCo_T09_2026.docx",
+   "question": "Tháng 9/2026 trung tâm giám sát ghi nhận bao nhiêu cảnh báo?",
+   "dense": 1,
+   "sparse": 1,
+   "hybridRrf": 1,
+   "hybridBoost": 1,
+   "hybridRerank": 1,
+   "seconds": 6.77,
+   "top1": "BaoCao_SuCo_T09_2026.docx"
+  },
+  {
+   "id": "q017",
+   "type": "table",
+   "file": "BaoCao_SuCo_T09_2026.docx",
+   "question": "Trong tháng 9/2026 có bao nhiêu vụ khai thác lỗ hổng web mức Cao được phát hiện?",
+   "dense": 1,
+   "sparse": 1,
+   "hybridRrf": 1,
+   "hybridBoost": 1,
+   "hybridRerank": 2,
+   "seconds": 6.27,
+   "top1": "BaoCao_SuCo_T09_2026.docx"
+  },
+  {
+   "id": "q018",
+   "type": "chart",
+   "file": "BaoCao_SuCo_T09_2026.docx",
+   "question": "Tháng 9/2026, SIEM phát hiện bao nhiêu phần trăm số sự cố?",
+   "dense": 1,
+   "sparse": 1,
+   "hybridRrf": 1,
+   "hybridBoost": 1,
+   "hybridRerank": 1,
+   "seconds": 6.22,
+   "top1": "BaoCao_SuCo_T09_2026.docx"
+  },
+  {
+   "id": "q020",
+   "type": "table",
+   "file": "BaoCao_SuCo_T10_2026.pdf",
+   "question": "Trong tháng 10/2026 có bao nhiêu vụ lừa đảo phishing mức Cao được phát hiện?",
+   "dense": 2,
+   "sparse": 1,
+   "hybridRrf": 2,
+   "hybridBoost": 2,
+   "hybridRerank": 2,
+   "seconds": 6.37,
+   "top1": "BaoCao_SuCo_T10_2026.pdf"
+  },
+  {
+   "id": "q021",
+   "type": "chart",
+   "file": "BaoCao_SuCo_T10_2026.pdf",
+   "question": "Tháng 10/2026, SIEM phát hiện bao nhiêu phần trăm số sự cố?",
+   "dense": 1,
+   "sparse": 1,
+   "hybridRrf": 1,
+   "hybridBoost": 1,
+   "hybridRerank": 1,
+   "seconds": 9.49,
+   "top1": "BaoCao_SuCo_T10_2026.pdf"
+  },
+  {
+   "id": "q029",
+   "type": "table",
+   "file": "DanhMuc_LoHong_T08_2026.docx",
+   "question": "Hạn xử lý của CVE-2026-08103 là ngày nào?",
+   "dense": 1,
+   "sparse": 4,
+   "hybridRrf": 1,
+   "hybridBoost": 1,
+   "hybridRerank": 1,
+   "seconds": 22.07,
+   "top1": "DanhMuc_LoHong_T08_2026.docx"
+  },
+  {
+   "id": "q031",
+   "type": "table",
+   "file": "DanhMuc_LoHong_T09_2026.pdf",
+   "question": "CVE-2026-09173 ảnh hưởng hệ thống nào và có điểm CVSS bao nhiêu?",
+   "dense": 2,
+   "sparse": 1,
+   "hybridRrf": 1,
+   "hybridBoost": 1,
+   "hybridRerank": 14,
+   "seconds": 35.13,
+   "top1": "DanhMuc_LoHong_T09_2026.pdf"
+  },
+  {
+   "id": "q039",
+   "type": "chart",
+   "file": "ThongKe_CanhBao_Q4_2025.pdf",
+   "question": "Tháng 10 quý 4/2025 có bao nhiêu cảnh báo mức Cao được xác nhận?",
+   "dense": 1,
+   "sparse": 1,
+   "hybridRrf": 1,
+   "hybridBoost": 1,
+   "hybridRerank": 1,
+   "seconds": 22.5,
+   "top1": "ThongKe_CanhBao_Q4_2025.pdf"
+  },
+  {
+   "id": "q044",
+   "type": "table",
+   "file": "ThongKe_CanhBao_Q2_2026.pdf",
+   "question": "Tỷ lệ xác nhận cảnh báo của nguồn Firewall trong quý 2/2026 là bao nhiêu?",
+   "dense": 1,
+   "sparse": 1,
+   "hybridRrf": 1,
+   "hybridBoost": 1,
+   "hybridRerank": 1,
+   "seconds": 21.38,
+   "top1": "ThongKe_CanhBao_Q2_2026.pdf"
+  },
+  {
+   "id": "q045",
+   "type": "chart",
+   "file": "ThongKe_CanhBao_Q2_2026.pdf",
+   "question": "Tháng 4 quý 2/2026 có bao nhiêu cảnh báo mức Cao được xác nhận?",
+   "dense": 1,
+   "sparse": 1,
+   "hybridRrf": 1,
+   "hybridBoost": 1,
+   "hybridRerank": 1,
+   "seconds": 19.28,
+   "top1": "ThongKe_CanhBao_Q2_2026.pdf"
+  },
+  {
+   "id": "q046",
+   "type": "table",
+   "file": "ThongKe_CanhBao_Q3_2026.pdf",
+   "question": "Tháng 8 quý 3/2026, nguồn Email gateway sinh ra tổng cộng bao nhiêu cảnh báo?",
+   "dense": 1,
+   "sparse": 1,
+   "hybridRrf": 1,
+   "hybridBoost": 1,
+   "hybridRerank": 1,
+   "seconds": 35.2,
+   "top1": "ThongKe_CanhBao_Q3_2026.pdf"
+  },
+  {
+   "id": "q052",
+   "type": "table",
+   "file": "BaoCao_HieuQua_SOC_Q2_2026.docx",
+   "question": "Độ phủ giám sát tháng 5 quý 2/2026 là bao nhiêu phần trăm?",
+   "dense": 1,
+   "sparse": 1,
+   "hybridRrf": 1,
+   "hybridBoost": 1,
+   "hybridRerank": 1,
+   "seconds": 32.31,
+   "top1": "BaoCao_HieuQua_SOC_Q2_2026.docx"
+  },
+  {
+   "id": "q056",
+   "type": "table",
+   "file": "Playbook_Phishing.docx",
+   "question": "Trong playbook lừa đảo phishing, ai phụ trách điều tra chuyên sâu?",
+   "dense": 1,
+   "sparse": 1,
+   "hybridRrf": 1,
+   "hybridBoost": 1,
+   "hybridRerank": 1,
+   "seconds": 15.38,
+   "top1": "Playbook_Phishing.docx"
+  },
+  {
+   "id": "q057",
+   "type": "table",
+   "file": "Playbook_Phishing.docx",
+   "question": "Theo playbook lừa đảo phishing, sự cố mức P2 ngoài giờ phải phản hồi trong bao nhiêu phút?",
+   "dense": 1,
+   "sparse": 1,
+   "hybridRrf": 1,
+   "hybridBoost": 1,
+   "hybridRerank": 1,
+   "seconds": 16.79,
+   "top1": "Playbook_Phishing.docx"
+  },
+  {
+   "id": "q067",
+   "type": "text",
+   "file": "Playbook_RoRiDuLieu.pdf",
+   "question": "Bước đầu tiên khi xử lý sự cố rò rỉ dữ liệu là gì?",
+   "dense": 1,
+   "sparse": 1,
+   "hybridRrf": 1,
+   "hybridBoost": 1,
+   "hybridRerank": 1,
+   "seconds": 17.6,
+   "top1": "Playbook_RoRiDuLieu.pdf"
+  },
+  {
+   "id": "q070",
+   "type": "text",
+   "file": "Playbook_TaiKhoan.docx",
+   "question": "Bước đầu tiên khi xử lý sự cố tài khoản bị chiếm quyền là gì?",
+   "dense": 1,
+   "sparse": 1,
+   "hybridRrf": 1,
+   "hybridBoost": 1,
+   "hybridRerank": 1,
+   "seconds": 11.49,
+   "top1": "Playbook_TaiKhoan.docx"
+  },
+  {
+   "id": "q073",
+   "type": "chart",
+   "file": "BanTin_TinhBao_DeDoa_So01_2026.pdf",
+   "question": "Ngành tài chính chiếm bao nhiêu phần trăm mục tiêu của APT-Mây Đen?",
+   "dense": 1,
+   "sparse": 1,
+   "hybridRrf": 1,
+   "hybridBoost": 1,
+   "hybridRerank": 1,
+   "seconds": 12.46,
+   "top1": "BanTin_TinhBao_DeDoa_So01_2026.pdf"
+  },
+  {
+   "id": "q079",
+   "type": "chart",
+   "file": "BanTin_TinhBao_DeDoa_So03_2026.pdf",
+   "question": "Ngành tài chính chiếm bao nhiêu phần trăm mục tiêu của Chiến dịch Bão Tuyết?",
+   "dense": 1,
+   "sparse": 1,
+   "hybridRrf": 1,
+   "hybridBoost": 1,
+   "hybridRerank": 1,
+   "seconds": 20.19,
+   "top1": "BanTin_TinhBao_DeDoa_So03_2026.pdf"
+  },
+  {
+   "id": "q082",
+   "type": "chart",
+   "file": "BanTin_TinhBao_DeDoa_So04_2026.docx",
+   "question": "Ngành tài chính chiếm bao nhiêu phần trăm mục tiêu của Nhóm Rắn Lục?",
+   "dense": 1,
+   "sparse": 1,
+   "hybridRrf": 1,
+   "hybridBoost": 1,
+   "hybridRerank": 1,
+   "seconds": 18.84,
+   "top1": "BanTin_TinhBao_DeDoa_So04_2026.docx"
+  },
+  {
+   "id": "q084",
+   "type": "text",
+   "file": "NhatKy_VanHanh_SIEM_Tuan43_2026.txt",
+   "question": "Tuần 43/2026, collector nào bị mất kết nối?",
+   "dense": 1,
+   "sparse": 5,
+   "hybridRrf": 2,
+   "hybridBoost": 2,
+   "hybridRerank": 1,
+   "seconds": 34.62,
+   "top1": "NhatKy_VanHanh_SIEM_Tuan45_2026.txt"
+  },
+  {
+   "id": "q085",
+   "type": "table",
+   "file": "NhatKy_VanHanh_SIEM_Tuan44_2026.txt",
+   "question": "Tuần 44/2026, lượng nhật ký trung bình mỗi ngày từ WAF là bao nhiêu GB?",
+   "dense": 1,
+   "sparse": 3,
+   "hybridRrf": 1,
+   "hybridBoost": 1,
+   "hybridRerank": 1,
+   "seconds": 30.7,
+   "top1": "NhatKy_VanHanh_SIEM_Tuan44_2026.txt"
+  },
+  {
+   "id": "q086",
+   "type": "text",
+   "file": "NhatKy_VanHanh_SIEM_Tuan44_2026.txt",
+   "question": "Tuần 44/2026, collector nào bị mất kết nối?",
+   "dense": 4,
+   "sparse": 3,
+   "hybridRrf": 4,
+   "hybridBoost": 4,
+   "hybridRerank": 2,
+   "seconds": 16.59,
+   "top1": "NhatKy_VanHanh_SIEM_Tuan47_2026.txt"
+  },
+  {
+   "id": "q087",
+   "type": "table",
+   "file": "NhatKy_VanHanh_SIEM_Tuan45_2026.txt",
+   "question": "Tuần 45/2026, lượng nhật ký trung bình mỗi ngày từ Active Directory là bao nhiêu GB?",
+   "dense": 1,
+   "sparse": 4,
+   "hybridRrf": 3,
+   "hybridBoost": 3,
+   "hybridRerank": 1,
+   "seconds": 14.73,
+   "top1": "NhatKy_VanHanh_SIEM_Tuan46_2026.txt"
+  },
+  {
+   "id": "q093",
+   "type": "table",
+   "file": "BienBan_GiaoBan_29-10-2026.docx",
+   "question": "Theo biên bản họp ngày 29/10/2026, ai phụ trách việc diễn tập ứng cứu sự cố ransomware?",
+   "dense": 1,
+   "sparse": 1,
+   "hybridRrf": 1,
+   "hybridBoost": 1,
+   "hybridRerank": 1,
+   "seconds": 9.21,
+   "top1": "BienBan_GiaoBan_29-10-2026.docx"
+  },
+  {
+   "id": "q096",
+   "type": "text",
+   "file": "BienBan_GiaoBan_05-11-2026.docx",
+   "question": "Ai chủ trì cuộc họp giao ban ngày 05/11/2026?",
+   "dense": 1,
+   "sparse": 1,
+   "hybridRrf": 1,
+   "hybridBoost": 1,
+   "hybridRerank": 1,
+   "seconds": 23.17,
+   "top1": "BienBan_GiaoBan_05-11-2026.docx"
+  },
+  {
+   "id": "q097",
+   "type": "table",
+   "file": "BienBan_GiaoBan_12-11-2026.docx",
+   "question": "Theo biên bản họp ngày 12/11/2026, ai phụ trách việc đào tạo nhận diện email lừa đảo?",
+   "dense": 2,
+   "sparse": 1,
+   "hybridRrf": 1,
+   "hybridBoost": 1,
+   "hybridRerank": 1,
+   "seconds": 19.95,
+   "top1": "BienBan_GiaoBan_12-11-2026.docx"
+  },
+  {
+   "id": "q103",
+   "type": "table",
+   "file": "DoiSoat_SoLieu_SuCo_Q3_2026.pdf",
+   "question": "Theo biên bản đối soát quý 3/2026, tổng số sự cố tháng 8 được báo cáo là bao nhiêu?",
+   "dense": 12,
+   "sparse": 1,
+   "hybridRrf": 5,
+   "hybridBoost": 5,
+   "hybridRerank": 1,
+   "seconds": 12.64,
+   "top1": "BaoCao_SuCo_T08_2026.pdf"
+  },
+  {
+   "id": "q104",
+   "type": "table",
+   "file": "BaoCao_DoiTac_QuocTe_2026.pdf",
+   "question": "Theo báo cáo của đối tác quốc tế năm 2026, khu vực Đông Á ghi nhận bao nhiêu cuộc tấn công?",
+   "dense": 1,
+   "sparse": 1,
+   "hybridRrf": 1,
+   "hybridBoost": 1,
+   "hybridRerank": 1,
+   "seconds": 20.22,
+   "top1": "BaoCao_DoiTac_QuocTe_2026.pdf"
+  },
+  {
+   "id": "q105",
+   "type": "table",
+   "file": "DanhSach_IOC_ChienDich_2026.pdf",
+   "question": "Trong danh sách IOC chiến dịch mùa thu 2026, chỉ dấu số 41 có giá trị là gì?",
+   "dense": 1,
+   "sparse": 1,
+   "hybridRrf": 1,
+   "hybridBoost": 1,
+   "hybridRerank": 1,
+   "seconds": 21.52,
+   "top1": "DanhSach_IOC_ChienDich_2026.pdf"
+  }
+ ]
+}

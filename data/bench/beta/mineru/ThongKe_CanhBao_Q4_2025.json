@@ -1,0 +1,258 @@
+{
+  "metadata": {
+    "file_suffix": "pdf",
+    "producer": {
+      "name": "mineru",
+      "version": "4.2.3"
+    },
+    "document": {
+      "authors": [
+        "python-docx"
+      ],
+      "languages": [
+        "en-US"
+      ],
+      "created_at": "2026-11-18T19:17:07+07:00",
+      "modified_at": "2026-11-18T19:17:07+07:00",
+      "creator_application": "Writer",
+      "producer_application": "LibreOffice 26.8.2.2 (AARCH64)",
+      "page_count": 2,
+      "page_count_kind": "physical"
+    }
+  },
+  "extensions": {
+    "mineru": {
+      "tier": "basic",
+      "parse_mode": "txt"
+    },
+    "docvortex_layout": {
+      "version": 1,
+      "pages": [
+        {
+          "page_idx": 0,
+          "width_pt": 612.0,
+          "height_pt": 792.0
+        },
+        {
+          "page_idx": 1,
+          "width_pt": 612.0,
+          "height_pt": 792.0
+        }
+      ]
+    }
+  },
+  "pages": [
+    {
+      "page_idx": 0,
+      "blocks": [
+        {
+          "type": "paragraph_title",
+          "index": 0,
+          "bbox": [
+            0.098,
+            0.065,
+            0.81,
+            0.102
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "THỐNG KÊ CẢNH BÁO SIEM QUÝ 4/2025"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.096,
+            0.136,
+            0.89,
+            0.176
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Dữ liệu mẫu phục vụ thử nghiệm hệ thống deep.io. Mọi số liệu, tên người, mã CVE và địa chỉ trong tài liệu là giả lập."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 2,
+          "bbox": [
+            0.098,
+            0.204,
+            0.44,
+            0.225
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1. Khối lượng cảnh báo theo nguồn"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.096,
+            0.231,
+            0.866,
+            0.271
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Bảng dưới đây thống kê số cảnh báo do SIEM sinh ra và số cảnh báo được chuyên viên xác nhận trong quý 4/2025."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 5,
+          "bbox": [
+            0.129,
+            0.315,
+            0.869,
+            0.462
+          ],
+          "content": [
+            {
+              "type": "table_caption",
+              "index": 4,
+              "bbox": [
+                0.097,
+                0.284,
+                0.535,
+                0.304
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Bảng 1. Số cảnh báo theo nguồn và tháng, quý 4/2025."
+                }
+              ]
+            },
+            {
+              "type": "table_body",
+              "index": 5,
+              "bbox": [
+                0.129,
+                0.315,
+                0.869,
+                0.462
+              ],
+              "content": "<table><tbody><tr><td rowspan=\"3\">Nguồn</td><td colspan=\"6\">Quý 4/2025</td><td rowspan=\"3\">Tỷ lệ xác nhận (%)</td></tr><tr><td colspan=\"2\">Tháng 10</td><td colspan=\"2\">Tháng 11</td><td colspan=\"2\">Tháng 12</td></tr><tr><td>Tổng</td><td>Xác nhận</td><td>Tổng</td><td>Xác nhận</td><td>Tổng</td><td>Xác nhận</td></tr><tr><td>Email gateway</td><td>15.652</td><td>755</td><td>15.417</td><td>1.687</td><td>9.184</td><td>1.435</td><td>9,6</td></tr><tr><td>WAF</td><td>1.915</td><td>106</td><td>1.338</td><td>39</td><td>11.736</td><td>1.999</td><td>14,3</td></tr><tr><td>Firewall</td><td>3.209</td><td>457</td><td>8.556</td><td>711</td><td>12.983</td><td>1.246</td><td>9,8</td></tr><tr><td>Proxy web</td><td>10.093</td><td>678</td><td>14.275</td><td>1.791</td><td>12.868</td><td>533</td><td>8,1</td></tr><tr><td>Active Directory</td><td>1.512</td><td>36</td><td>9.133</td><td>485</td><td>10.982</td><td>378</td><td>4,2</td></tr><tr><td>Tổng</td><td>32.381</td><td>2.032</td><td>48.719</td><td>4.713</td><td>57.753</td><td>5.591</td><td>8,9</td></tr></tbody></table>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 1,
+      "blocks": [
+        {
+          "type": "chart",
+          "index": 1,
+          "bbox": [
+            0.101,
+            0.095,
+            0.795,
+            0.401
+          ],
+          "content": [
+            {
+              "type": "chart_caption",
+              "index": 0,
+              "bbox": [
+                0.098,
+                0.069,
+                0.532,
+                0.09
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "2. Phân bố theo mức độ và tỷ lệ cảnh báo giả"
+                }
+              ]
+            },
+            {
+              "type": "chart_body",
+              "index": 1,
+              "bbox": [
+                0.101,
+                0.095,
+                0.795,
+                0.401
+              ],
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "chart",
+          "index": 3,
+          "bbox": [
+            0.1,
+            0.447,
+            0.794,
+            0.752
+          ],
+          "content": [
+            {
+              "type": "chart_caption",
+              "index": 2,
+              "bbox": [
+                0.098,
+                0.415,
+                0.524,
+                0.435
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Hình 1. Cảnh báo xác nhận theo mức độ, quý 4/2025."
+                }
+              ]
+            },
+            {
+              "type": "chart_body",
+              "index": 3,
+              "bbox": [
+                0.1,
+                0.447,
+                0.794,
+                0.752
+              ],
+              "content": ""
+            },
+            {
+              "type": "chart_caption",
+              "index": 4,
+              "bbox": [
+                0.097,
+                0.766,
+                0.505,
+                0.788
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Hình 2. Tỷ lệ cảnh báo giả theo tháng, quý 4/2025."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "is_full_document": true,
+  "schema": "docvortex.middle",
+  "schema_version": "2.0"
+}

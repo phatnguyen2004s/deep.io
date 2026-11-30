@@ -1,0 +1,408 @@
+{
+ "summary": {
+  "citations": 104,
+  "goodDoc": 93,
+  "goodPage": 70,
+  "wrongPage": 23,
+  "byCategory": {
+   "otherPassage": 8,
+   "pageSpan": 7,
+   "goldIncomplete": 3,
+   "paraphrase": 2,
+   "noPdf": 2,
+   "tableCell": 1
+  },
+  "byStage": {
+   "Truy hồi và sinh": 8,
+   "Gắn trích dẫn": 8,
+   "Gold": 3,
+   "Sinh": 2,
+   "Định dạng": 2
+  }
+ },
+ "rows": [
+  {
+   "id": "a001",
+   "type": "text",
+   "file": "NCSC_BCT_03_2024.pdf",
+   "goldPages": [
+    2
+   ],
+   "citedPage": 3,
+   "quotePages": [
+    3
+   ],
+   "category": "otherPassage",
+   "stage": "Truy hồi và sinh",
+   "why": "Câu trích có thật nhưng nằm ở trang khác, không chứa đáp án",
+   "quote": "Trong tháng 3/2024, hệ thống của NCSC đã phát hiện hơn 100 website giả mạo thương hiệu với mục đích lừa đảo được phát tán trên không gian mạng."
+  },
+  {
+   "id": "a006",
+   "type": "text",
+   "file": "DongNai_SCT_BC08_2024.pdf",
+   "goldPages": [
+    4
+   ],
+   "citedPage": 1,
+   "quotePages": [
+    1
+   ],
+   "category": "otherPassage",
+   "stage": "Truy hồi và sinh",
+   "why": "Câu trích có thật nhưng nằm ở trang khác, không chứa đáp án",
+   "quote": "Trong tháng 8/2024, hệ thống giám sát, cảnh báo sớm rủi ro của Trung tâm Giám sát an toàn không gian mạng quốc gia (NCSC), Cục An toàn thông tin đã ghi nhận hàn"
+  },
+  {
+   "id": "a021",
+   "type": "text",
+   "file": "BHXH_QD_CapDo_VssID.pdf",
+   "goldPages": [
+    2,
+    3
+   ],
+   "citedPage": 1,
+   "quotePages": [
+    2
+   ],
+   "category": "pageSpan",
+   "stage": "Gắn trích dẫn",
+   "why": "Đoạn trải nhiều trang; trích dẫn lấy trang đầu, câu trích nằm ở trang khác",
+   "quote": "Cấp độ an toàn hệ thống thông tin đề xuất: Cấp độ 3"
+  },
+  {
+   "id": "a022",
+   "type": "text",
+   "file": "BHXH_ViewFile.pdf",
+   "goldPages": [
+    1,
+    4
+   ],
+   "citedPage": 3,
+   "quotePages": [
+    4
+   ],
+   "category": "pageSpan",
+   "stage": "Gắn trích dẫn",
+   "why": "Đoạn trải nhiều trang; trích dẫn lấy trang đầu, câu trích nằm ở trang khác",
+   "quote": "Đội ứng cứu sự cố ATTT mạng ngành BHXH Việt Nam (sau đây gọi là Đội ứng cứu sự cố) là công chức, viên chức và lao động hợp đồng làm công tác ATTT mạng theo Quyế"
+  },
+  {
+   "id": "a023",
+   "type": "text",
+   "file": "BHXH_ViewFile.pdf",
+   "goldPages": [
+    4
+   ],
+   "citedPage": 3,
+   "quotePages": [
+    4
+   ],
+   "category": "pageSpan",
+   "stage": "Gắn trích dẫn",
+   "why": "Đoạn trải nhiều trang; trích dẫn lấy trang đầu, câu trích nằm ở trang khác",
+   "quote": "Thường trực Ban Chỉ đạo ứng cứu khẩn cấp sự cố ATTT mạng ngành BHXH Việt Nam (sau đây gọi là Thường trực Ban Chỉ đạo) là Phó Tổng Giám đốc BHXH Việt Nam phụ trá"
+  },
+  {
+   "id": "a025",
+   "type": "table",
+   "file": "CucHangHai_CanhBao_633.pdf",
+   "goldPages": [
+    3,
+    4
+   ],
+   "citedPage": 6,
+   "quotePages": [
+    3
+   ],
+   "category": "tableCell",
+   "stage": "Gắn trích dẫn",
+   "why": "Câu trích là ô bảng; trang lấy theo ô khớp đầu tiên, không phải ô chứa đáp án",
+   "quote": "2 / CVE = CVE- 2025- 21298\n2 / Mô tả = - Điểm CVSS: 9.8 (Nghiêm trọng). - Mô tả: Lỗ hổng trong Windows OLE cho phép đối tượng tấn công thực thi mã từ xa. - Ảnh "
+  },
+  {
+   "id": "a029",
+   "type": "text",
+   "file": "DeCuong_Luat_ANM_CTU.pdf",
+   "goldPages": [
+    1
+   ],
+   "citedPage": 38,
+   "quotePages": [
+    38
+   ],
+   "category": "otherPassage",
+   "stage": "Truy hồi và sinh",
+   "why": "Câu trích có thật nhưng nằm ở trang khác, không chứa đáp án",
+   "quote": "Chương VII quy định về Điều khoản thi hành (Điều 43). Theo đó, Luật an ninh mạng có hiệu lực thi hành từ ngày 01 tháng 01 năm 2019."
+  },
+  {
+   "id": "a035",
+   "type": "text",
+   "file": "VCCI_2024_tr1-50.pdf",
+   "goldPages": [
+    12
+   ],
+   "citedPage": 11,
+   "quotePages": [
+    11
+   ],
+   "category": "goldIncomplete",
+   "stage": "Gold",
+   "why": "Trang được trích cũng chứa đáp án; gold chỉ ghi một trang",
+   "quote": "Identify - nhận thức nguy cơ. (Mục III)"
+  },
+  {
+   "id": "a038",
+   "type": "table",
+   "file": "AnGiang_PL1_ChiTieu_2024.pdf",
+   "goldPages": [
+    2,
+    11
+   ],
+   "citedPage": 35,
+   "quotePages": [],
+   "category": "paraphrase",
+   "stage": "Sinh",
+   "why": "Câu trích không khớp nguyên văn với tài liệu",
+   "quote": "06 / Đánh giá = Chưa đạt (năm 2024 đạt tỷ lệ 71,8%) | 06 / Chỉ tiêu = Tỷ lệ giải quyết hồ sơ thủ tục hành chính được trực tuyến đạt 80%"
+  },
+  {
+   "id": "a040",
+   "type": "text",
+   "file": "KhanhHoa_KH_UngPho_ATTT_2026.pdf",
+   "goldPages": [
+    4
+   ],
+   "citedPage": 3,
+   "quotePages": [],
+   "category": "paraphrase",
+   "stage": "Sinh",
+   "why": "Câu trích không khớp nguyên văn với tài liệu",
+   "quote": "Đơn vị vận hành hệ thống thông tin tự chủ trì đánh giá, kiểm tra hệ thống thông tin định kỳ 06 tháng (trước ngày 10 tháng 6), 01 năm (trước ngày 05 tháng 12)."
+  },
+  {
+   "id": "a044",
+   "type": "text",
+   "file": "NgheAn_65_870392.pdf",
+   "goldPages": [
+    4,
+    5
+   ],
+   "citedPage": 3,
+   "quotePages": [
+    4
+   ],
+   "category": "pageSpan",
+   "stage": "Gắn trích dẫn",
+   "why": "Đoạn trải nhiều trang; trích dẫn lấy trang đầu, câu trích nằm ở trang khác",
+   "quote": "Kiểm tra việc tuân thủ yêu cầu: 03 bản sao, 02 phương tiện lưu trữ khác nhau, ít nhất 01 bản sao ghi trên vật mạng tin không thể ghi đè, sử dụng kỹ thuật cách l"
+  },
+  {
+   "id": "a045",
+   "type": "text",
+   "file": "NinhBinh_KH112_2024.pdf",
+   "goldPages": [
+    2
+   ],
+   "citedPage": 1,
+   "quotePages": [
+    2
+   ],
+   "category": "pageSpan",
+   "stage": "Gắn trích dẫn",
+   "why": "Đoạn trải nhiều trang; trích dẫn lấy trang đầu, câu trích nằm ở trang khác",
+   "quote": "Căn cứ Chỉ thị số 09/CT-TTg ngày 23/02/2024 của Thủ tướng Chính phủ về tuân thủ quy định pháp luật và tăng cường bảo đảm an toàn hệ thống thông tin theo cấp độ;"
+  },
+  {
+   "id": "a046",
+   "type": "text",
+   "file": "QD742_BTTTT_2022.pdf",
+   "goldPages": [
+    2
+   ],
+   "citedPage": 1,
+   "quotePages": [
+    1
+   ],
+   "category": "otherPassage",
+   "stage": "Truy hồi và sinh",
+   "why": "Câu trích có thật nhưng nằm ở trang khác, không chứa đáp án",
+   "quote": "Điều 1. Ban hành kèm theo Quyết định này Yêu cầu an toàn cơ bản đối với Phần mềm nội bộ."
+  },
+  {
+   "id": "a047",
+   "type": "table",
+   "file": "QD742_BTTTT_2022.pdf",
+   "goldPages": [
+    3,
+    6
+   ],
+   "citedPage": 2,
+   "quotePages": [
+    3
+   ],
+   "category": "pageSpan",
+   "stage": "Gắn trích dẫn",
+   "why": "Đoạn trải nhiều trang; trích dẫn lấy trang đầu, câu trích nằm ở trang khác",
+   "quote": "Có chức năng cho phép lưu trữ có mã hóa thông tin xác thực hệ thống sử dụng thuật toán hash từ SHA-256, SHA-512, SHA-3 và các thuật toán tương đương"
+  },
+  {
+   "id": "a050",
+   "type": "text",
+   "file": "ThachQuang_KH_UngCuu_ATTT_2025.pdf",
+   "goldPages": [
+    2
+   ],
+   "citedPage": 1,
+   "quotePages": [
+    2
+   ],
+   "category": "pageSpan",
+   "stage": "Gắn trích dẫn",
+   "why": "Đoạn trải nhiều trang; trích dẫn lấy trang đầu, câu trích nằm ở trang khác",
+   "quote": "tận dụng sự phối hợp, hỗ trợ của Cơ quan điều phối quốc gia về ứng cứu sự cố (Trung tâm An ninh mạng quốc gia - Bộ Công an)"
+  },
+  {
+   "id": "a051",
+   "type": "text",
+   "file": "ThanhHoa_DT_VBDTPT_2026.pdf",
+   "goldPages": [
+    5,
+    6
+   ],
+   "citedPage": 3,
+   "quotePages": [
+    3
+   ],
+   "category": "otherPassage",
+   "stage": "Truy hồi và sinh",
+   "why": "Câu trích có thật nhưng nằm ở trang khác, không chứa đáp án",
+   "quote": "Rà soát đánh giá tình hình, công tác phòng ngừa sự cố trong thời gian qua, xác định những lĩnh vực trọng tâm, trọng điểm, có nguy cơ cao, từ đó tập trung triển "
+  },
+  {
+   "id": "a056",
+   "type": "text",
+   "file": "SBV_331375.docx",
+   "goldPages": [
+    6,
+    25
+   ],
+   "citedPage": 5,
+   "quotePages": [],
+   "category": "noPdf",
+   "stage": "Định dạng",
+   "why": "Tài liệu không phải PDF; trang lấy từ bản dựng PDF của DOCX",
+   "quote": "Đơn vị thực hiện việc lập danh sách của tất cả các tài sản công nghệ thông tin, rà soát và cập nhật danh sách này tối thiểu một năm một lần."
+  },
+  {
+   "id": "a057",
+   "type": "text",
+   "file": "SBV_331375.docx",
+   "goldPages": [
+    4
+   ],
+   "citedPage": 3,
+   "quotePages": [],
+   "category": "noPdf",
+   "stage": "Định dạng",
+   "why": "Tài liệu không phải PDF; trang lấy từ bản dựng PDF của DOCX",
+   "quote": "Hệ thống thông tin cấp độ 1 là hệ thống thông tin phục vụ hoạt động nội bộ của đơn vị và chỉ xử lý thông tin công cộng."
+  },
+  {
+   "id": "a058",
+   "type": "text",
+   "file": "NIST_CSF_2.0.pdf",
+   "goldPages": [
+    8,
+    9,
+    20,
+    21
+   ],
+   "citedPage": 31,
+   "quotePages": [
+    31
+   ],
+   "category": "goldIncomplete",
+   "stage": "Gold",
+   "why": "Trang được trích cũng chứa đáp án; gold chỉ ghi một trang",
+   "quote": "There are six CSF Functions: Govern, Identify, Protect, Detect, Respond, and Recover."
+  },
+  {
+   "id": "a066",
+   "type": "text",
+   "file": "ENISA_ThreatLandscape_2024_tr1-60.pdf",
+   "goldPages": [
+    1,
+    7
+   ],
+   "citedPage": 5,
+   "quotePages": [
+    5
+   ],
+   "category": "goldIncomplete",
+   "stage": "Gold",
+   "why": "Trang được trích cũng chứa đáp án; gold chỉ ghi một trang",
+   "quote": "Reporting over the course of 2023 and 2024"
+  },
+  {
+   "id": "a083",
+   "type": "table",
+   "file": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+   "goldPages": [
+    15,
+    16
+   ],
+   "citedPage": 4,
+   "quotePages": [
+    4
+   ],
+   "category": "otherPassage",
+   "stage": "Truy hồi và sinh",
+   "why": "Câu trích có thật nhưng nằm ở trang khác, không chứa đáp án",
+   "quote": "Hệ thống tường lửa chống virus được phát tán qua thư điện tử của Ngành đã ghi nhận, ngăn chặn số lượng lớn thư điện tử phát hiện có virus: 134 thư điện tử có vi"
+  },
+  {
+   "id": "a083",
+   "type": "table",
+   "file": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+   "goldPages": [
+    15,
+    16
+   ],
+   "citedPage": 10,
+   "quotePages": [
+    8,
+    10,
+    13,
+    16,
+    18
+   ],
+   "category": "otherPassage",
+   "stage": "Truy hồi và sinh",
+   "why": "Câu trích có thật nhưng nằm ở trang khác, không chứa đáp án",
+   "quote": "61 / Mã tỉnh = G24.094\n61 / Tên đơn vị = Sóc Trăng\n61 / Số lượng IP LAN kết nối spyware = 2\n61 / Số lượt kết nối spyware = 16\n61 / Số lượng IP LAN kết nối virus"
+  },
+  {
+   "id": "a085",
+   "type": "table",
+   "file": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+   "goldPages": [
+    14,
+    15
+   ],
+   "citedPage": 11,
+   "quotePages": [
+    7,
+    9,
+    11,
+    14,
+    17
+   ],
+   "category": "otherPassage",
+   "stage": "Truy hồi và sinh",
+   "why": "Câu trích có thật nhưng nằm ở trang khác, không chứa đáp án",
+   "quote": "16 / Mã tỉnh = G24.025\n16 / Tên đơn vị = Phú Thọ\n16 / Tổng số bản quyền = 337\n16 / Số lượng máy tính bị mất kết nối = 11"
+  }
+ ]
+}

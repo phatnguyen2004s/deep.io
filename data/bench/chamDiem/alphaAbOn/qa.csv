@@ -1,0 +1,304 @@
+﻿id,loai,cau_hoi,tai_lieu_chuan,trang_chuan,hang_truy_hoi,dung,tu_choi,so_trich_dan,trich_dan_dung,giay,cau_tra_loi
+a001,text,"Trong tháng 3/2024, NCSC ghi nhận bao nhiêu địa chỉ website giả mạo cơ quan, tổ chức?",NCSC_BCT_03_2024.pdf,2,1,True,False,1,1,18.44,"**Trong tháng 3/2024**, Trung tâm Giám sát an toàn không gian mạng quốc gia (NCSC) đã ghi nhận **124.579** địa chỉ website giả mạo cơ quan, tổ chức [S1]."
+a002,text,"Tháng 3/2024, hệ thống giám sát kỹ thuật của NCSC ghi nhận bao nhiêu điểm yếu, lỗ hổng tại các hệ thống của cơ quan nhà nước?",NCSC_BCT_03_2024.pdf,3,1,True,False,1,1,21.98,"**Tháng 3/2024**, Hệ thống giám sát kỹ thuật của NCSC đã ghi nhận có **88.990** điểm yếu, lỗ hổng an toàn thông tin tại các máy chủ, máy trạm, hệ thống thông tin của các cơ quan tổ chức nhà nước [S1]."
+a003,table,Lỗ hổng CVE-2024-1709 có điểm CVSS bao nhiêu và ảnh hưởng sản phẩm nào?,NCSC_BCT_03_2024.pdf,4,1,True,False,1,1,23.23,"**CVE-2024-1709** có điểm **CVSS 10.0** (Nghiêm trọng) và ảnh hưởng đến sản phẩm **ConnectWise ScreenConnect**.
+
+*   Điểm CVSS: 10.0 (Nghiêm trọng)
+*   Ảnh hưởng: ConnectWise ScreenConnect"
+a004,table,CVE-2024-27198 trong báo cáo tháng 3/2024 ảnh hưởng tới sản phẩm nào?,NCSC_BCT_03_2024.pdf,5,1,True,False,1,1,24.37,"**CVE-2024-27198** là lỗ hổng ảnh hưởng đến sản phẩm **JetBrains TeamCity**.
+
+Chi tiết:
+- Điểm CVSS: 9.8 (Nghiêm trọng).
+- Mô tả: Lỗ hổng cho phép đối tượng tấn công vượt qua bảo mật xác thực.
+- Tình trạng: Đã có mã khai thác và đang bị khai thác trong thực tế."
+a005,text,Đến tháng 8/2024 có bao nhiêu đơn vị kết nối chia sẻ dữ liệu giám sát với NCSC?,DongNai_SCT_BC08_2024.pdf,3,1,True,False,1,1,20.32,"**Đến tháng 8/2024**, đã có **87 đơn vị** (bao gồm 63 Tỉnh/Thành và 24 Bộ/Ngành) triển khai công tác giám sát an toàn thông tin và thực hiện kết nối chia sẻ dữ liệu với Trung tâm Giám sát an toàn không gian mạng quốc gia (NCSC)."
+a006,text,"Trong tháng 8/2024, NCSC phát hiện bao nhiêu website giả mạo thương hiệu nhằm lừa đảo?",DongNai_SCT_BC08_2024.pdf,4,1,True,False,1,1,22.88,"**Trong tháng 8/2024**, hệ thống của Trung tâm Giám sát an toàn không gian mạng quốc gia (NCSC) đã phát hiện **55** website giả mạo thương hiệu với mục đích lừa đảo được phát tán trên không gian mạng [S1]."
+a007,table,"Theo phụ lục báo cáo tháng 8/2024, lỗ hổng CVE-2022-26809 tồn tại trên bao nhiêu máy?",DongNai_SCT_BC08_2024.pdf,14,3,True,False,1,1,45.66,"**Theo báo cáo tháng 8/2024**, lỗ hổng **CVE-2022-26809** tồn tại trên **15.468** máy.
+
+*Lưu ý: Số liệu này được trích từ bảng trong tài liệu [S3] (DongNai_SCT_BC08_2024.pdf), khác với số liệu 16.949 máy được ghi nhận trong báo cáo tháng 3/2024 [S1].*"
+a008,table,Lỗ hổng CVE-2024-6387 nêu trong báo cáo tháng 8/2024 ảnh hưởng phần mềm nào?,DongNai_SCT_BC08_2024.pdf,7,1,True,False,1,1,31.3,**CVE-2024-6387** là lỗ hổng ảnh hưởng đến **OpenSSH**. Lỗ hổng này có điểm CVSS là 8.1 (Cao) và đã có mã khai thác đang được sử dụng trong thực tế.
+a009,text,"Tháng 01/2022, hệ thống giám sát ngành BHXH ghi nhận bao nhiêu IP của các đơn vị nằm trong mạng botnet?",BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf,2,1,True,False,1,1,33.21,"**Hệ thống giám sát** đã ghi nhận **1.228** địa chỉ IP của các đơn vị trực thuộc BHXH Việt Nam và BHXH các tỉnh, thành phố nằm trong mạng botnet."
+a010,text,"Tháng 01/2022, mạng WAN ngành BHXH ghi nhận bao nhiêu sự cố kênh truyền gây gián đoạn?",BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf,5,1,True,False,1,1,26.35,"**Tháng 01/2022**, hệ thống giám sát phát hiện có **1.023** sự cố kênh truyền gây gián đoạn hoạt động [S1]."
+a011,chart,"Theo biểu đồ máy tính có mã độc tháng 01/2022, BHXH tỉnh nào có nhiều máy tính nhiễm mã độc nhất và bao nhiêu máy?",BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf,4,1,True,False,1,1,29.37,**BHXH Long An** có nhiều máy tính nhiễm mã độc nhất với **134** máy.
+a012,chart,"Theo biểu đồ kết nối mã độc spyware, đơn vị nào có nhiều địa chỉ IP kết nối spyware nhất?",BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf,3,1,True,False,1,1,25.22,**TP. Hồ Chí Minh** là đơn vị có nhiều địa chỉ IP kết nối mã độc spyware nhất với **81** địa chỉ IP [S2].
+a013,table,"Theo phụ lục 1, BHXH tỉnh Lạng Sơn có bao nhiêu lượt kết nối tới máy chủ CnC?",BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf,7,1,True,False,1,1,23.23,**BHXH tỉnh Lạng Sơn** có **134.941** lượt kết nối đến máy chủ CnC [S1].
+a014,table,"Theo phụ lục 3, BHXH tỉnh Nghệ An phát hiện mã độc trên bao nhiêu máy tính?",BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf,12,1,True,False,1,1,28.68,**Nghệ An** có **94** máy tính bị phát hiện nhiễm mã độc.
+a015,chart,Việt Nam xếp hạng bao nhiêu trên thế giới trong Chỉ số an toàn thông tin mạng toàn cầu GCI 2024 và đạt bao nhiêu điểm?,ATTT_BoTNMT_2024.pdf,3,1,False,False,1,1,19.69,"**Xếp hạng** của Việt Nam trong Chỉ số an toàn thông tin mạng toàn cầu (GCI) năm **2024 là 17**, theo đánh giá từ Liên minh Viễn thông quốc tế (ITU)."
+a016,text,Tỷ lệ phê duyệt hồ sơ đề xuất cấp độ của các hệ thống thông tin Bộ Tài nguyên và Môi trường là bao nhiêu?,ATTT_BoTNMT_2024.pdf,7,1,True,False,1,1,24.39,"**Tỷ lệ phê duyệt** Hồ sơ đề xuất cấp độ (HSĐXCĐ) của các hệ thống thông tin thuộc **Bộ Tài nguyên và Môi trường** là **39%**.
+
+Cụ thể:
+- Số lượng HTTT đang hoạt động: **100**.
+- Số lượng đã phê duyệt HSĐXCĐ: **39**.
+- Tỷ lệ: $$\frac{39}{100} \times 100 = 39\%$$."
+a017,chart,"Đến hết tháng 4/2023, toàn quốc có bao nhiêu hệ thống thông tin đang vận hành và bao nhiêu hệ thống đã được phê duyệt hồ sơ đề xuất cấp độ?",GioiThieu_TT12_2022.pdf,4,5,False,False,2,1,27.68,"**Đã phê duyệt Hồ sơ đề xuất cấp độ (HSĐXCĐ)**: Toàn quốc có **1947** hệ thống thông tin. 
+
+**Hệ thống đang vận hành, khai thác**: Tài liệu không ghi nhận tổng số cụ thể của toàn bộ hệ thống đang vận hành; chỉ nêu yêu cầu rà soát đối với các hệ thống đã được phê duyệt cấp độ từ trước ngày Thông tư có hiệu lực [S4][S6]."
+a018,chart,Tỷ lệ hệ thống thông tin của địa phương đã được phê duyệt hồ sơ đề xuất cấp độ (đến hết T4/2023) là bao nhiêu?,GioiThieu_TT12_2022.pdf,4,1,False,False,2,2,48.44,"Theo số liệu đến hết T4/2023, tổng số hệ thống thông tin đã phê duyệt HSĐXCĐ của địa phương là **1.543** (tương ứng với 807 chưa phê duyệt và 1.543 đã phê duyệt theo nguồn [S1], tuy nhiên cần lưu ý rằng con số 'đã phê duyệt' trong bảng chỉ ghi rõ giá trị tuyệt đối, không có tổng số hệ thống để tính tỷ lệ phần trăm trực tiếp từ dữ liệu này).
+
+Cụ thể:
+- Đã phê duyệt HSĐXCĐ / Địa phương = 1.543 [S1]
+- Chưa phê duyệt HSĐXCĐ / Địa phương = 807 [S1]
+
+*Lưu ý: Nguồn [S1] chỉ cung cấp số lượng tuyệt đối, không ghi tổng số hệ thống thông tin của địa phương để tính tỷ lệ phần trăm chính xác. Do đó, không thể đưa ra con số tỷ lệ % cụ thể mà chỉ có thể nêu được số lượng đã phê duyệt.*"
+a019,text,"Quyết định 4241/QĐ-BGDĐT ban hành kế hoạch hành động về an toàn, an ninh mạng được ký ngày nào?",BGDDT_KH_AnNinhMang_2025.pdf,1,1,False,False,1,1,16.54,**Quyết định** 4241/QĐ-BGDĐT **có hiệu lực thi hành kể từ ngày ký**.
+a020,table,"Theo kế hoạch của Bộ GD&ĐT, diễn tập ứng phó, ứng cứu sự cố an toàn, an ninh mạng tổ chức tối thiểu bao lâu một lần?",BGDDT_KH_AnNinhMang_2025.pdf,5,1,True,False,1,1,21.92,"**Theo kế hoạch của Bộ GD&ĐT**, nội dung thực hiện là **tối thiểu 1 năm/1 lần** tổ chức diễn tập, hướng dẫn, kiểm tra, ứng phó và ứng cứu sự cố an toàn, an ninh mạng. [S1]"
+a021,text,Hệ thống thông tin Ứng dụng VssID được đề xuất cấp độ an toàn mấy?,BHXH_QD_CapDo_VssID.pdf,2,1,True,False,1,1,16.52,"**Hệ thống thông tin** ""Ứng dụng VssID - Bảo hiểm xã hội số"" được đề xuất cấp độ an toàn là **Cấp độ 3**."
+a022,text,Đội ứng cứu sự cố an toàn thông tin mạng ngành BHXH được thành lập theo quyết định số nào?,BHXH_ViewFile.pdf,1,1,True,False,1,1,15.23,**Đội ứng cứu sự cố ATTT mạng ngành BHXH Việt Nam** được thành lập theo **Quyết định số 987/QĐ-BHXH ngày 11/7/2024**.
+a023,text,Ai là Thường trực Ban Chỉ đạo ứng cứu khẩn cấp sự cố ATTT mạng ngành BHXH Việt Nam?,BHXH_ViewFile.pdf,4,1,True,False,1,1,16.07,**Thường trực Ban Chỉ đạo** ứng cứu khẩn cấp sự cố an toàn thông tin mạng (ATTT) ngành Bảo hiểm xã hội (BHXH) Việt Nam là **Phó Tổng Giám đốc BHXH Việt Nam** phụ trách lĩnh vực Công nghệ thông tin (CNTT).
+a024,text,Số điện thoại đường dây nóng ứng cứu sự cố của VNCERT/CC là gì?,BTTTT_5644_CATTT.pdf,3,1,True,False,1,1,19.22,"**Số điện thoại trực đường dây nóng ứng cứu sự cố** của Trung tâm Ứng cứu khẩn cấp không gian mạng Việt Nam (VNCERT/CC) là **0869.100.317**. Ngoài ra, VNCERT/CC còn có số điện thoại thường là 024.3640.4421 và địa chỉ thư điện tử là ir@vncert.vn."
+a025,table,Lỗ hổng CVE-2025-21298 trong cảnh báo tháng 02/2025 của Cục Hàng hải có điểm CVSS bao nhiêu?,CucHangHai_CanhBao_633.pdf,3,1,True,False,1,1,26.73,"**Điểm CVSS** của lỗ hổng **CVE-2025-21298** là **9.8 (Nghiêm trọng)**. Lỗ hổng này nằm trong Windows OLE, cho phép đối tượng tấn công thực thi mã từ xa và ảnh hưởng đến nhiều phiên bản Windows như Windows 10, 11, Server 2008–2025 [S1]."
+a026,table,CVE-2024-20767 trong phụ lục cảnh báo của Cục Hàng hải ảnh hưởng sản phẩm nào?,CucHangHai_CanhBao_633.pdf,7,1,True,False,1,1,32.92,"**CVE-2024-20767** ảnh hưởng đến sản phẩm **ColdFusion**. Lỗ hổng này có điểm CVSS là 7.4 (Cao), cho phép đối tượng tấn công truy cập và thực hiện các hành vi trái phép, đồng thời đã có mã khai thác và đang bị khai thác trong thực tế [S1]."
+a027,text,"Theo CyStack, Nghị định 13/2023/NĐ-CP gồm bao nhiêu chương và bao nhiêu điều?",CyStack_ND13_DataSheet.pdf,2,1,True,False,1,1,21.15,**Nghị định 13/2023/NĐ-CP** gồm tổng cộng **4 Chương** và **44 Điều**.
+a028,text,CyStack được cấp phép hoạt động an ninh mạng theo giấy phép số nào?,CyStack_ND13_DataSheet.pdf,5,1,True,False,1,1,13.2,**Giấy phép số 272/GP-BTTTT** do Bộ Thông Tin và Truyền Thông cấp.
+a029,text,Luật An ninh mạng được Quốc hội thông qua ngày nào?,DeCuong_Luat_ANM_CTU.pdf,1,1,True,False,1,1,16.32,"**Luật An ninh mạng** được Quốc hội khóa XIV, kỳ họp thứ 5 thông qua ngày **12/6/2018**."
+a030,text,Luật An ninh mạng số 24/2018/QH14 có hiệu lực thi hành từ ngày nào?,Luat_AnNinhMang_2018.pdf,17,8,True,False,1,0,18.7,**Luật An ninh mạng** có hiệu lực thi hành từ **ngày 01/01/2019**.
+a031,text,Thông tư 12/2022/TT-BTTTT có hiệu lực thi hành từ ngày nào?,TT12_2022_BTTTT.pdf,12,1,True,False,1,1,18.26,**Thông tư 12/2022/TT-BTTTT** có hiệu lực thi hành từ **ngày 01 tháng 10 năm 2022**.
+a032,text,Cơ quan nào biên soạn TCVN 11930:2017?,TCVN_11930_2017.pdf,6,1,True,False,1,1,23.12,**Cục An toàn thông tin** là cơ quan biên soạn tiêu chuẩn TCVN 11930:2017.
+a033,text,Quyết định nào ban hành danh mục lĩnh vực quan trọng cần ưu tiên bảo đảm an toàn thông tin mạng được nêu trong sổ tay ứng phó ransomware?,SoTay_UngPho_Ransomware.pdf,10,1,True,False,1,1,22.54,"**Quyết định 632/QĐ-TTg** là văn bản ban hành Danh mục lĩnh vực quan trọng cần ưu tiên bảo đảm an toàn thông tin mạng và hệ thống thông tin quan trọng quốc gia, được nêu trong Sổ tay Ứng phó Sự cố Ransomware để làm cơ sở rà soát tài sản của các cơ quan trọng yếu bị ảnh hưởng."
+a034,text,Sổ tay ứng phó sự cố ransomware ghi bản quyền của những đơn vị nào?,SoTay_UngPho_Ransomware.pdf,6,5,False,True,0,0,31.65,Không tìm thấy thông tin trong tài liệu.
+a035,text,"Trong sổ tay an ninh mạng cho nữ lãnh đạo, ngón tay cái tượng trưng cho vấn đề gì trong quy trình xử lý an toàn thông tin?",VCCI_2024_tr1-50.pdf,12,1,True,False,1,1,17.26,**Ngón tay cái** trong sổ tay an ninh mạng dành cho nữ lãnh đạo tượng trưng cho vấn đề **Identify (nhận thức nguy cơ)**.
+a036,table,"Trong bảng viết tắt của định mức giám sát ATTT Hà Nội, SOAR là viết tắt của cụm từ nào?",HaNoi_QDPQ_29_2026_PL_tr1-40.pdf,3,1,True,False,1,1,23.21,"**SOAR** là viết tắt của **Security Orchestration, Automation, and Response** (Tự động hóa điều phối và ứng phó sự cố bảo mật)."
+a037,table,"Theo bảng viết tắt trong định mức của Hà Nội, Arbor là giải pháp gì?",HaNoi_QDPQ_29_2026_PL_tr1-40.pdf,5,1,True,False,1,1,29.96,"**Arbor** là viết tắt của **Arbor Networks**, được giải nghĩa là *Giải pháp chống DDoS*."
+a038,table,"Năm 2024, tỷ lệ hồ sơ thủ tục hành chính giải quyết trực tuyến của An Giang đạt bao nhiêu?",AnGiang_PL1_ChiTieu_2024.pdf,2,2,False,False,1,0,18.86,"**Năm 2024**, tỷ lệ hồ sơ thủ tục hành chính giải quyết trực tuyến của tỉnh An Giang đạt **71,8%** [S1]."
+a039,text,Kế hoạch ứng phó sự cố ATTT tỉnh Khánh Hòa năm 2026 được ban hành theo đề xuất tại tờ trình số mấy của Công an tỉnh?,KhanhHoa_KH_UngPho_ATTT_2026.pdf,1,1,True,False,1,1,17.36,**Tờ trình số 3095/TTr-CAT(ANM)** ngày 17/3/2026.
+a040,text,"Theo kế hoạch Khánh Hòa 2026, đơn vị vận hành hệ thống thông tin tự đánh giá định kỳ 06 tháng trước ngày nào?",KhanhHoa_KH_UngPho_ATTT_2026.pdf,4,1,True,False,1,1,17.17,"**Đơn vị vận hành hệ thống thông tin** tự chủ trì đánh giá, kiểm tra hệ thống thông tin định kỳ **06 tháng (trước ngày 10 tháng 6)**."
+a041,text,Kế hoạch ứng phó sự cố năm 2025 của Sở Công Thương Khánh Hòa triển khai kế hoạch số mấy của UBND tỉnh?,KhanhHoa_SCT_KH39_2025.pdf,1,1,True,False,1,1,18.36,"**Kế hoạch** Ứng phó sự cố, bảo đảm an toàn thông tin mạng trong hoạt động của Sở Công Thương Khánh Hòa năm 2025 được xây dựng để triển khai thực hiện **Kế hoạch số 5479/KH-UBND ngày 08/05/2025** của UBND tỉnh Khánh Hòa."
+a042,text,Ai ký kế hoạch ứng phó sự cố năm 2025 của Sở Công Thương Khánh Hòa?,KhanhHoa_SCT_KH39_2025.pdf,5,1,False,False,2,1,21.22,"**Kế hoạch** Ứng phó sự cố, bảo đảm an toàn thông tin mạng trong hoạt động của Sở Công Thương tỉnh Khánh Hòa năm 2025 **do Văn phòng Sở chủ trì**, phối hợp với các phòng, đơn vị thuộc và trực thuộc Sở; tổ chức và cá nhân liên quan thực hiện. [S1]
+
+Kế hoạch này được xây dựng trên cơ sở triển khai thực hiện Kế hoạch số 5479/KH-UBND ngày 08/05/2025 của UBND tỉnh Khánh Hòa. [S2]"
+a043,text,"Theo kế hoạch của Nghệ An, việc kiểm tra, đánh giá an ninh hệ thống thông tin năm 2026 dự kiến bắt đầu từ khi nào?",NgheAn_65_870392.pdf,6,1,True,False,1,1,15.88,**Dự kiến** từ **Quý III năm 2026**.
+a044,text,"Theo kế hoạch kiểm tra của Nghệ An, yêu cầu sao lưu là bao nhiêu bản sao và trên bao nhiêu phương tiện lưu trữ khác nhau?",NgheAn_65_870392.pdf,4,1,True,False,1,1,20.96,"**Theo Kế hoạch kiểm tra, đánh giá công tác bảo đảm an ninh, an toàn hệ thống thông tin trên địa bàn tỉnh Nghệ An năm 2026**, yêu cầu về sao lưu và phục hồi dữ liệu là: **03 bản sao** và phải có **02 phương tiện lưu trữ khác nhau** (trong đó ít nhất 01 bản sao phải ghi trên vật mạng tin không thể ghi đè, sử dụng kỹ thuật cách ly vật lý) [S1]."
+a045,text,Chỉ thị số 09/CT-TTg về tuân thủ quy định bảo đảm an toàn hệ thống thông tin theo cấp độ được ban hành ngày nào?,NinhBinh_KH112_2024.pdf,2,1,True,False,1,1,22.01,**Chỉ thị số 09/CT-TTg** của Thủ tướng Chính phủ về tuân thủ quy định pháp luật và tăng cường bảo đảm an toàn hệ thống thông tin theo cấp độ được ban hành ngày **23/02/2024**.
+a046,text,Quyết định 742/QĐ-BTTTT về yêu cầu an toàn cơ bản đối với phần mềm nội bộ do ai ký?,QD742_BTTTT_2022.pdf,2,1,False,False,1,1,18.52,**Quyết định 742/QĐ-BTTTT** được ký bởi **Bộ trưởng Bộ Thông tin và Truyền thông**.
+a047,table,"Theo Quyết định 742/QĐ-BTTTT, thông tin xác thực phải được lưu trữ mã hóa bằng thuật toán hash nào?",QD742_BTTTT_2022.pdf,3,1,True,False,1,1,28.36,"**Thông tin xác thực** được lưu trữ có mã hóa trên Phần mềm sử dụng thuật toán hash từ **SHA-256**, **SHA-512**, **SHA-3** và các thuật toán tương đương [S1]."
+a048,text,Quy chế bảo vệ bí mật nhà nước của Bộ Tư pháp được ban hành kèm theo quyết định số nào?,QuyChe_ATTT_THADS_DienBien.pdf,3,1,True,False,1,1,25.36,**Quy chế bảo vệ bí mật nhà nước** của Bộ Tư pháp được ban hành kèm theo **Quyết định số 1326/QĐ-BTP** ngày 18/8/2021 của Bộ trưởng Bộ Tư pháp [S1].
+a049,text,Kế hoạch ứng phó sự cố ATTT mạng của xã Thạch Quảng được ban hành ngày nào?,ThachQuang_KH_UngCuu_ATTT_2025.pdf,1,1,False,False,1,1,16.83,"Kế hoạch ứng phó sự cố, bảo đảm an toàn thông tin mạng trên địa bàn xã Thạch Quảng được ban hành căn cứ vào Công văn số 2451/CAT- ANCTNB ngày **04/7/2025** của Công an tỉnh [S1]."
+a050,text,"Theo kế hoạch của xã Thạch Quảng, cơ quan điều phối quốc gia về ứng cứu sự cố là cơ quan nào?",ThachQuang_KH_UngCuu_ATTT_2025.pdf,2,3,True,False,1,1,18.19,**Cơ quan điều phối quốc gia** trong kế hoạch ứng cứu sự cố ATTT mạng của xã Thạch Quảng là **Trung tâm An ninh mạng quốc gia** (thuộc Bộ Công an).
+a051,text,"Theo kế hoạch ứng cứu sự cố của Thanh Hóa, việc kiểm tra, đánh giá hệ thống thông tin thực hiện tối thiểu bao lâu một lần?",ThanhHoa_DT_VBDTPT_2026.pdf,5,1,False,False,2,0,27.86,"**Theo kế hoạch của tỉnh Thanh Hóa**, việc rà soát, đánh giá tình hình, công tác phòng ngừa sự cố và kiểm tra các lỗ hổng bảo mật được thực hiện **thường xuyên** [S2].
+
+Cụ thể:
+- Rà soát đánh giá tình hình, xác định lĩnh vực trọng tâm: **Thường xuyên** [S2].
+- Triển khai kiểm tra, đánh giá, rà soát các lỗ hổng bảo mật của Cổng/trang thông tin điện tử: **Thường xuyên** [S2]."
+a052,text,Nghị định 13/2023/NĐ-CP quy định bao nhiêu quyền của chủ thể dữ liệu?,TechForGood_PDPD_vi.pdf,5,1,True,False,1,1,22.72,"**Nghị định 13/2023/NĐ-CP** quy định **11 quyền** của chủ thể dữ liệu, bao gồm: (1) Quyền được biết; (2) Quyền đồng ý; (3) Quyền truy cập; (4) Quyền rút lại sự đồng ý; (5) Quyền xóa dữ liệu cá nhân; (6) Quyền hạn chế xử lý dữ liệu; (7) Quyền cung cấp dữ liệu cá nhân; (8) Quyền phản đối việc xử lý dữ liệu; (9) Quyền khiếu nại, tố cáo, khởi kiện; (10) Quyền yêu cầu bồi thường thiệt hại; và (11) Quyền tự bảo vệ."
+a053,text,Doanh nghiệp nhỏ và vừa được miễn trừ quy định chỉ định bộ phận bảo vệ dữ liệu cá nhân trong bao lâu kể từ khi thành lập?,TechForGood_PDPD_vi.pdf,6,1,True,False,1,1,26.42,"**Doanh nghiệp nhỏ và vừa** có quyền lựa chọn **miễn trừ quy định về chỉ định cá nhân và bộ phận bảo vệ dữ liệu cá nhân** trong thời gian **2 năm đầu** kể từ ngày thành lập doanh nghiệp, trừ các doanh nghiệp trực tiếp kinh doanh hoạt động xử lý dữ liệu cá nhân [S1]."
+a054,text,"Theo tham luận của An Giang, diễn tập thực chiến an toàn thông tin cần duy trì ít nhất bao nhiêu lần trong năm?",AnGiang_ThamLuan_ATTT_2024.docx,4,1,True,False,1,1,15.89,**Ít nhất 01 lần** trong năm.
+a055,text,"Theo tài liệu giới thiệu Luật An ninh mạng, luật được thông qua tại kỳ họp thứ mấy của Quốc hội khóa XIV?",DakLak_DeCuong_LuatANM.docx,1,8,True,False,1,0,17.93,**Kỳ họp thứ 5** của Quốc hội khóa XIV.
+a056,text,"Theo dự thảo thông tư của Ngân hàng Nhà nước, danh sách tài sản công nghệ thông tin phải được rà soát, cập nhật tối thiểu bao lâu một lần?",SBV_331375.docx,6,1,True,False,1,1,18.79,"**Danh sách tài sản công nghệ thông tin** phải được rà soát và cập nhật **tối thiểu một năm một lần**.
+
+Cụ thể:
+- Đơn vị thực hiện việc lập danh sách của tất cả các tài sản công nghệ thông tin, rà soát và cập nhật danh sách này tối thiểu một năm một lần [S1]."
+a057,text,"Theo thông tư của Ngân hàng Nhà nước về an toàn hệ thống thông tin, hệ thống thông tin cấp độ 1 là hệ thống như thế nào?",SBV_331375.docx,4,2,False,False,1,1,16.67,**Hệ thống thông tin cấp độ 1** là hệ thống thông tin phục vụ khách hàng nhưng **không xử lý thông tin bí mật** [S2].
+a058,text,"Theo NIST CSF 2.0, chức năng (Function) mới nào được bổ sung và có tổng cộng bao nhiêu chức năng lõi?",NIST_CSF_2.0.pdf,8,3,True,False,1,0,35.54,"**NIST CSF 2.0** không bổ sung chức năng (Function) mới nào so với phiên bản trước; nó vẫn duy trì **6 chức năng lõi**: Govern, Identify, Protect, Detect, Respond và Recover [S1]."
+a059,text,NIST SP 800-61 Revision 3 được công bố vào tháng năm nào?,NIST_SP800-61r3.pdf,2,1,False,False,1,1,17.48,**NIST SP 800-61 Revision 3** được phê duyệt bởi Hội đồng xem xét biên tập của NIST vào **tháng 3 năm 2025**.
+a060,text,"Trong OWASP Top 10 năm 2017, rủi ro xếp hạng A4 là gì?",OWASP_Top10_2017.pdf,2,1,True,False,1,1,23.47,**Rủi ro xếp hạng A4** trong OWASP Top 10 năm 2017 là **XML External Entities (XXE)** [S1].
+a061,text,Rủi ro đứng đầu (A1) trong OWASP Top 10 2017 là gì?,OWASP_Top10_2017.pdf,2,1,True,False,1,1,21.42,"**Rủi ro đứng đầu** (A1) trong OWASP Top 10 2017 là **Injection**.
+
+Theo tài liệu, rủi ro này được liệt kê tại mục A1:2017-Injection [S3]."
+a062,text,"Theo RFC 9116, tệp security.txt phải được đặt tại đường dẫn nào trên website?",RFC9116_securitytxt.txt,,1,True,False,1,1,27.79,"**Đường dẫn bắt buộc**: Tệp `security.txt` phải được đặt dưới đường dẫn `/.well-known/` (ví dụ: `https://example.com/.well-known/security.txt`).
+
+**Đường dẫn tương thích ngược**: Có thể đặt tại đường dẫn cấp cao nhất hoặc chuyển hướng về đường dẫn `/.well-known/` để tương thích với các hệ thống cũ.
+
+**Lưu ý quan trọng**:
+- Nếu tệp tồn tại ở cả hai vị trí, chỉ sử dụng tệp ở đường dẫn `/.well-known/`.
+- Tệp chỉ áp dụng cho miền hoặc địa chỉ IP được dùng để truy xuất nó, không áp dụng cho các miền con hoặc miền cha [S3]."
+a063,text,"Theo RFC 9116, ngoài Contact thì trường bắt buộc còn lại trong security.txt là gì?",RFC9116_securitytxt.txt,,1,False,False,1,1,14.55,**Contact** là trường bắt buộc duy nhất trong file `security.txt` theo RFC 9116.
+a064,text,"Theo RFC 3227, loại dữ liệu nào nằm đầu tiên trong thứ tự biến động khi thu thập bằng chứng?",RFC3227_EvidenceCollection.txt,,1,False,False,1,1,19.28,**Dữ liệu dễ biến nhất** (volatile data) là loại dữ liệu nằm đầu tiên trong thứ tự biến động khi thu thập bằng chứng theo RFC 3227.
+a065,text,RFC 2350 về kỳ vọng đối với đội ứng cứu sự cố máy tính được công bố năm nào?,RFC2350_CSIRT.txt,,1,True,False,1,1,14.85,**RFC 2350** về kỳ vọng đối với đội ứng cứu sự cố máy tính (Computer Security Incident Response) được công bố vào tháng **6 năm 1998**.
+a066,text,Báo cáo ENISA Threat Landscape 2024 bao trùm giai đoạn nào?,ENISA_ThreatLandscape_2024_tr1-60.pdf,1,1,True,False,1,1,15.87,"**Báo cáo ENISA Threat Landscape 2024** bao trùm giai đoạn từ **tháng 7 năm 2023 đến tháng 6 năm 2024**, được gọi là 'kỳ báo cáo' trong toàn bộ báo cáo [S1]."
+a067,text,NIST SP 800-30 Revision 1 hướng dẫn về chủ đề gì?,NIST_SP800-30r1.pdf,1,1,True,False,1,1,18.09,"NIST SP 800-30 Revision 1 cung cấp **hướng dẫn thực hiện đánh giá rủi ro** cho các hệ thống thông tin và tổ chức liên bang, đồng thời làm rõ thêm các nội dung trong NIST SP 800-39."
+a068,none,Ngân sách bảo đảm an toàn thông tin năm 2027 của tỉnh Khánh Hòa là bao nhiêu?,,,,True,True,,,14.9,Không tìm thấy thông tin trong tài liệu.
+a069,none,Tháng 3/2025 Việt Nam ghi nhận bao nhiêu vụ tấn công ransomware?,,,,True,True,,,12.76,Không tìm thấy thông tin trong tài liệu.
+a070,none,Lỗ hổng CVE-2025-99999 có điểm CVSS bao nhiêu?,,,,True,True,,,21.33,Không tìm thấy thông tin trong tài liệu.
+a071,none,Thông tư 99/2026/TT-BCA quy định về vấn đề gì?,,,,False,False,,,25.73,"Thông tư **99/2026/TT-BCA** (thực tế là **47/2026/TT-BCA**) quy định về việc **tiến hành hướng dẫn, kiểm tra, đánh giá các yêu cầu kỹ thuật theo Quy chuẩn kỹ thuật quốc gia về an ninh mạng cho hệ thống thông tin lưu trữ tài liệu điện tử trong các cơ quan Đảng, Nhà nước**."
+a072,none,Tỷ lệ phê duyệt hồ sơ đề xuất cấp độ của tỉnh Cà Mau năm 2025 là bao nhiêu?,,,,True,True,,,15.55,Không tìm thấy thông tin trong tài liệu.
+a073,none,"Theo NIST SP 800-999, có bao nhiêu bước ứng cứu sự cố?",,,,True,True,,,11.5,Không tìm thấy thông tin trong tài liệu.
+a074,table,"Theo Phụ lục 1 của báo cáo kỹ thuật ATTT tháng 01/2022 ngành BHXH, BHXH Kon Tum có ""số lượng ip cnc kết nối"" là bao nhiêu?",BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf,8,1,True,False,1,1,25.09,"**Số lượng IP CnC kết nối** của đơn vị **Kon Tum** là **9**, theo Phụ lục 1."
+a075,table,"Theo Phụ lục 1 của báo cáo kỹ thuật ATTT tháng 01/2022 ngành BHXH, BHXH Vĩnh Phúc có ""số lượt kết nối cnc"" là bao nhiêu?",BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf,7,1,True,False,1,1,24.54,**BHXH Vĩnh Phúc** có **2605** lượt kết nối CnC [S1].
+a076,table,"Theo Phụ lục 1 của báo cáo kỹ thuật ATTT tháng 01/2022 ngành BHXH, BHXH Đồng Nai có ""số lượt kết nối cnc"" là bao nhiêu?",BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf,8,1,False,False,1,1,26.47,**BHXH Đồng Nai** có **1604** số lượt kết nối CnC [S1].
+a077,table,"Theo Phụ lục 2 của báo cáo kỹ thuật ATTT tháng 01/2022 ngành BHXH, BHXH Đăk Lăk có ""số lượng ip lan kết nối spyware"" là bao nhiêu?",BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf,10,1,True,False,1,1,33.4,"**BHXH Đăk Lăk** có **0** địa chỉ IP LAN kết nối mã độc spyware theo Phụ lục 2 của báo cáo kỹ thuật ATTT tháng 01/2022 ngành BHXH.
+
+Số liệu này được trích từ bảng thống kê trong nguồn [S1]:
+- `42 / Tên đơn vị = Đăk Lăk`
+- `42 / Số lượng IP LAN kết nối spyware = 0`"
+a078,table,"Theo Phụ lục 2 của báo cáo kỹ thuật ATTT tháng 01/2022 ngành BHXH, BHXH Hậu Giang có ""số lượt kết nối virus"" là bao nhiêu?",BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf,10,1,True,False,1,1,31.65,"**BHXH Hậu Giang** có **0** số lượt kết nối virus theo Phụ lục 2 của báo cáo kỹ thuật ATTT tháng 01/2022 ngành BHXH.
+
+| Tên đơn vị | Số lượng IP LAN kết nối virus | Số lượt kết nối virus |
+|---|---|---|
+| Hậu Giang | 0 | 0 |
+
+*Thông tin đọc từ ảnh chất lượng thấp, nên đối chiếu bản gốc.*"
+a079,table,"Theo Phụ lục 2 của báo cáo kỹ thuật ATTT tháng 01/2022 ngành BHXH, BHXH Quảng Ngãi có ""số lượt kết nối spyware"" là bao nhiêu?",BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf,10,1,True,False,1,1,29.04,**BHXH Quảng Ngãi** có **96** lượt kết nối mã độc spyware.
+a080,table,"Theo Phụ lục 3 của báo cáo kỹ thuật ATTT tháng 01/2022 ngành BHXH, BHXH Đăk Lăk có ""số lượng máy tính bị mất kết nối"" là bao nhiêu?",BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf,12,1,True,False,1,1,31.57,**BHXH Đăk Lăk** có **6** máy tính bị mất kết nối [S1].
+a081,table,"Theo Phụ lục 3 của báo cáo kỹ thuật ATTT tháng 01/2022 ngành BHXH, BHXH Bắc Kạn có ""tổng số bản quyền"" là bao nhiêu?",BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf,11,1,True,False,1,1,48.43,"**Tổng số bản quyền** của BHXH **Bắc Kạn** là **213** [S1],
+
+| Đơn vị | Tổng số bản quyền |
+|---|---|
+| Bắc Kạn | 213 |
+"
+a082,table,"Theo Phụ lục 3 của báo cáo kỹ thuật ATTT tháng 01/2022 ngành BHXH, BHXH Kiên Giang có ""số lượng máy đã bật tính năng bảo vệ thời gian thực"" là bao nhiêu?",BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf,13,1,True,False,1,1,29.51,**BHXH Kiên Giang** có **221** máy đã bật tính năng bảo vệ thời gian thực [S1].
+a083,table,"Theo Phụ lục 4 của báo cáo kỹ thuật ATTT tháng 01/2022 ngành BHXH, BHXH Thừa Thiên Huế có ""số lượt cảnh báo"" là bao nhiêu?",BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf,15,1,True,False,1,1,44.23,"**BHXH Thừa Thiên Huế** có **0** lượt cảnh báo trong Phụ lục 4 của báo cáo kỹ thuật ATTT tháng 01/2022 ngành BHXH.
+
+| Đơn vị | Mã tỉnh | Số lượt cảnh báo |
+|---|---|---|
+| Thừa Thiên Huế | G24.046 | 0 [S1] |"
+a084,table,"Theo Phụ lục 4 của báo cáo kỹ thuật ATTT tháng 01/2022 ngành BHXH, BHXH Đồng Tháp có ""số lượng máy tính có kết nối domain độc hại/lừa đảo"" là bao nhiêu?",BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf,16,1,True,False,1,1,45.77,"**BHXH Đồng Tháp** có **1** máy tính có kết nối domain độc hại/lừa đảo.
+
+*   Số máy tính bị mất kết nối: 3 [S1]
+*   Số lượng máy tính có cảnh báo tiến trình mã độc (MD5/SHA256): 0 [S1]
+*   Số tiến trình nghi ngờ là mã độc (MD5/SHA256): 0 [S1]
+*   Số lượt cảnh báo: 0 [S1]
+*   **Số lượng máy tính có kết nối domain độc hại/lừa đảo**: 1 [S1]
+*   Số lượng domain độc hại/lừa đảo: 1 [S1]"
+a085,table,"Theo Phụ lục 4 của báo cáo kỹ thuật ATTT tháng 01/2022 ngành BHXH, BHXH Phú Thọ có ""số máy tính bị mất kết nối"" là bao nhiêu?",BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf,14,1,True,False,1,1,44.48,**Số máy tính bị mất kết nối** của BHXH Phú Thọ là **9** [S1].
+a086,table,"Theo Phụ lục 1 của báo cáo kỹ thuật ATTT tháng 01/2022 ngành BHXH, tổng số lượt kết nối CnC của BHXH Hà Nội và BHXH Quảng Ninh là bao nhiêu?",BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf,7,1,False,False,2,2,48.88,"**BHXH Hà Nội**: 19.417 lượt kết nối CnC [S1].
+**BHXH Quảng Ninh**: 31.587 lượt kết nối CnC [S1]."
+a087,table,"Theo Phụ lục 4 của báo cáo kỹ thuật ATTT tháng 01/2022 ngành BHXH, số máy tính bị mất kết nối của BHXH Hà Nội nhiều hơn BHXH TP. Hồ Chí Minh bao nhiêu máy?",BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf,14,5,True,False,2,0,55.54,"**Số lượng máy tính bị mất kết nối** của BHXH Hà Nội là **91** máy [S1], trong khi của BHXH TP. Hồ Chí Minh là **70** máy [S1].
+
+Chênh lệch số máy tính bị mất kết nối giữa hai đơn vị là: $$91 - 70 = 21$$ (máy)."
+a088,table,"Theo Phụ lục 3 của báo cáo kỹ thuật ATTT tháng 01/2022 ngành BHXH, đơn vị nào có tổng số bản quyền ít nhất và là bao nhiêu?",BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf,11,1,False,False,1,0,90.94,"**Hải Phòng** có tổng số bản quyền **463**, đây là đơn vị có tổng số bản quyền ít nhất trong Phụ lục 3."
+a089,table,"Theo Phụ lục II báo cáo tháng 8/2024 của Đồng Nai, tổng số máy bị ảnh hưởng bởi 10 lỗ hổng được liệt kê là bao nhiêu?",DongNai_SCT_BC08_2024.pdf,14,3,False,False,2,2,122.14,"**Tổng số máy bị ảnh hưởng** bởi 10 lỗ hổng phổ biến nhất trong Phụ lục II báo cáo tháng 8/2024 của Đồng Nai là **37.569**.
+
+Các con số cụ thể cho từng lỗ hổng như sau:
+- CVE-2022-26809: 15.468 máy [S3]
+- CVE-2024-38223: 2.050 máy [S3]
+- CVE-2023-21716: 6.697 máy [S3]
+- CVE-2024-8035: 5.324 máy [S3]
+- CVE-2024-8198: 2.334 máy [S3]
+- CVE-2024-7256: 1.844 máy [S3]
+- CVE-2024-7550: 1.631 máy [S3]
+- CVE-2024-7531: 1.595 máy [S3]
+- CVE-2021-40444: 992 máy [S3]
+- CVE-2021-28310: 781 máy [S3]
+
+Tổng số được tính bằng công thức: $15468 + 2050 + 6697 + 5324 + 2334 + 1844 + 1631 + 1595 + 992 + 781 = 37569$."
+a090,table,"Theo Phụ lục II báo cáo tháng 8/2024 của Đồng Nai, lỗ hổng CVE-2022-26809 ảnh hưởng nhiều hơn CVE-2023-21716 bao nhiêu máy?",DongNai_SCT_BC08_2024.pdf,14,1,True,False,2,2,54.62,"**CVE-2022-26809** ảnh hưởng nhiều hơn **CVE-2023-21716** khoảng **8.771** máy.
+
+Số máy bị ảnh hưởng của từng lỗ hổng:
+*   CVE-2022-26809: 15.468 máy [S1]
+*   CVE-2023-21716: 6.697 máy [S1]
+
+Chênh lệch số lượng máy: $15468 - 6697 = 8771$."
+a091,chart,"Trong biểu đồ IP kết nối máy chủ CnC của báo cáo kỹ thuật ATTT tháng 01/2022 ngành BHXH, đơn vị đứng đầu có nhiều hơn đơn vị đứng thứ hai bao nhiêu IP?",BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf,2,4,False,False,2,0,51.62,"Theo Phụ lục 1 trong báo cáo, đơn vị có **nhiều nhất** số lượng địa chỉ IP kết nối máy chủ CnC là **Hưng Yên** với **30** IP [S1]. Đơn vị có **ít nhất** số lượng địa chỉ IP này là **Tuyên Quang** với **0** IP [S1]. Chênh lệch giữa hai đơn vị là $30 - 0 = 30$ IP."
+a092,chart,"Theo biểu đồ IP kết nối mã độc spyware (báo cáo kỹ thuật ATTT tháng 01/2022 ngành BHXH), đơn vị nào có nhiều IP kết nối spyware nhất?",BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf,3,1,False,False,1,1,40.3,**Thanh Hoá** là đơn vị có nhiều địa chỉ IP trong mạng nội bộ kết nối mã độc spyware nhất với **43** IP [S3].
+a093,chart,"Theo biểu đồ máy tính có mã độc (báo cáo kỹ thuật ATTT tháng 01/2022 ngành BHXH), Long An có nhiều hơn Hà Nội bao nhiêu máy?",BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf,4,1,True,False,1,1,53.59,**Long An** có **56** máy tính nhiễm mã độc hơn **Hà Nội**. (Số liệu được trích từ biểu đồ thống kê số lượng máy tính có mã độc tại một số đơn vị trong báo cáo kỹ thuật ATTT tháng 01/2022 ngành BHXH).
+a094,chart,"Theo biểu đồ máy tính chưa cập nhật bản vá (báo cáo kỹ thuật ATTT tháng 01/2022 ngành BHXH), những đơn vị nào cao nhất và mỗi đơn vị bao nhiêu máy?",BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf,5,1,True,False,2,2,55.33,"**Điện Biên** và **Vĩnh Phúc** có số lượng máy tính chưa cập nhật bản vá cao nhất, mỗi đơn vị là **104** máy.
+
+Các đơn vị tiếp theo theo thứ tự giảm dần:
+- **Bình Phước**: 91 máy [S1]
+- **Quảng Ngãi**: 90 máy [S1]
+- **Bến Tre**: 86 máy [S1]"
+a095,chart,"Trong biểu đồ IP kết nối máy chủ CnC (báo cáo kỹ thuật ATTT tháng 01/2022 ngành BHXH), tổng số IP của ba đơn vị dẫn đầu là bao nhiêu?",BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf,2,3,False,False,1,1,56.11,"**Hà Nội** có **294** địa chỉ IP, **Quảng Ninh** có **112** và **TP. Hồ Chí Minh** có **72** địa chỉ IP trong mạng nội bộ kết nối máy chủ CnC [S2]."
+a096,none,"Theo Quyết định 742/QĐ-BTTTT, mức phạt tiền tối đa đối với phần mềm nội bộ không đáp ứng yêu cầu an toàn là bao nhiêu?",,,,True,True,,,26.69,Không tìm thấy thông tin trong tài liệu.
+a097,none,"Theo NIST CSF 2.0, chi phí triển khai trung bình của một tổ chức là bao nhiêu đô la?",,,,True,True,,,31.89,Không tìm thấy thông tin trong tài liệu.
+a098,none,OWASP Top 10 năm 2017 xếp lỗ hổng nào ở vị trí A11?,,,,False,False,,,35.08,"OWASP Top 10 năm 2017 **không có** lỗ hổng nào ở vị trí A11. Tài liệu chỉ liệt kê từ A1 đến A10, trong đó A10 là ""Insufficient Logging & Monitoring"" [S3]."
+a099,none,Báo cáo NCSC tháng 3/2024 ghi nhận bao nhiêu cuộc tấn công vào hệ thống vệ tinh?,,,,True,True,,,24.68,Không tìm thấy thông tin trong tài liệu.
+a100,table,"Theo Phụ lục II báo cáo tháng 8/2024 của Đồng Nai, lỗ hổng CVE-2024-8035 ảnh hưởng bao nhiêu máy?",DongNai_SCT_BC08_2024.pdf,14,1,True,False,1,1,30.44,**CVE-2024-8035** ảnh hưởng **5.324** máy.
+a101,table,"Theo Phụ lục 1 của báo cáo kỹ thuật ATTT tháng 01/2022 ngành BHXH, BHXH Quảng Ninh có mã tỉnh là gì và bao nhiêu IP LAN kết nối CnC?",BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf,7,1,True,False,1,1,36.51,"**Mã tỉnh** của BHXH Quảng Ninh là **G24.022**. Số lượng **IP LAN kết nối** CnC là **112**.
+
+| Chỉ tiêu | Giá trị |
+|---|---|
+| Mã tỉnh | G24.022 [S1] |
+| Tên đơn vị | Quảng Ninh [S1] |
+| Số lượng IP LAN kết nối | 112 [S1] |
+| Số lượt kết nối CnC | 31587 [S1] |"
+a102,chart,"Theo ENISA Threat Landscape 2024, nhóm ransomware nào hoạt động mạnh nhất trên EU và chiếm bao nhiêu phần trăm số sự cố?",ENISA_ThreatLandscape_2024_tr1-60.pdf,51,1,True,False,2,2,43.9,"**LockBit** là nhóm ransomware hoạt động mạnh nhất trên không gian an ninh mạng của Liên minh châu Âu (EU) trong kỳ báo cáo, chịu trách nhiệm cho **hơn một nửa** các vụ việc được ghi nhận. Theo biểu đồ cụ thể, LockBit3 chiếm tỷ lệ **46,24%** tổng số sự cố ransomware tại EU.
+
+Các nhóm ransomware tiếp theo có mức độ hoạt động cao trên EU bao gồm:
+- **8Base**: 20,19%
+- **Cl0p**: 12,91%
+- **Ransomhub**: 11,27%
+- **Cactus**: 9,39%"
+a103,chart,"Theo ENISA Threat Landscape 2024, Agent Tesla chiếm bao nhiêu phần trăm trong 10 chủng mã độc hoạt động mạnh nhất?",ENISA_ThreatLandscape_2024_tr1-60.pdf,59,1,True,False,1,1,26.01,"**Agent Tesla** chiếm **21,74%** trong danh sách 10 chủng mã độc hoạt động mạnh nhất theo báo cáo ENISA Threat Landscape 2024."
+a104,chart,"Theo biểu đồ chuỗi thời gian sự cố lớn liên quan tới mã độc của ENISA (7/2023–6/2024), tháng nào có ít sự cố nhất?",ENISA_ThreatLandscape_2024_tr1-60.pdf,57,2,True,False,1,1,29.06,"**Tháng 3/2024** là tháng có ít sự cố lớn nhất liên quan đến mã độc, với **7 vụ** (ước lượng)."
+a105,chart,Năm 2018 Việt Nam xếp hạng bao nhiêu trong Chỉ số an toàn thông tin mạng toàn cầu GCI?,ATTT_BoTNMT_2024.pdf,3,1,True,False,1,1,25.21,"**Năm 2018, Việt Nam xếp hạng là 50** trong Chỉ số an toàn thông tin mạng toàn cầu GCI [S1]."
+a106,table,"Theo bảng tóm tắt yếu tố rủi ro của OWASP Top 10 2017, rủi ro A8 Insecure Deserialization có mức Exploitability nào và điểm tổng bao nhiêu?",OWASP_Top10_2017.pdf,23,1,False,False,2,2,46.07,"**Exploitability** (Khả năng khai thác) của rủi ro **A8:2017-Insecure Deserialization** được đánh giá là **DIFFICULT** với mức độ là **1**. Điểm tổng (**Score**) của rủi ro này là **5**.
+
+| Rủi ro | Exploitability | Score |
+| :--- | :--- | :--- |
+| A8:2017-Insecure Deserialization | DIFFICULT: 1 [S1] | 5 [S1] |"
+a107,table,"Trong bảng tóm tắt yếu tố rủi ro của OWASP Top 10 2017, rủi ro nào có điểm thấp nhất và là bao nhiêu?",OWASP_Top10_2017.pdf,23,1,False,False,1,1,43.19,**Rủi ro** **A9:2017-Vulnerable Components** (Thành phần dễ bị tổn thương) có điểm (**Score**) **thấp nhất** với giá trị **4.7**.
+a108,table,"Theo Phụ lục I Thông tư 12/2022/TT-BTTTT, yêu cầu bảo đảm nguồn nhân lực đối với hệ thống cấp độ 1 tương ứng mục nào của TCVN 11930:2017?",TT12_2022_BTTTT.pdf,13,3,True,False,1,1,42.5,"**Yêu cầu** *bảo đảm nguồn nhân lực* theo Phụ lục I Thông tư 12/2022/TT-BTTTT đối với hệ thống cấp độ 1 tương ứng **Mục 5.1.3** của TCVN 11930:2017.
+
+Cụ thể, bảng yêu cầu quản lý cho thấy:
+- Yêu cầu: *Bảo đảm nguồn nhân lực* [S3]
+- TCVN 11930:2017: Mục 5.1.3 [S3]"
+a109,table,"Theo Phụ lục III báo cáo tháng 8/2024 của Đồng Nai, địa chỉ IP 45.155.249[.]97 thuộc nhóm nào?",DongNai_SCT_BC08_2024.pdf,15,1,False,False,1,1,38.87,"**Địa chỉ IP** 45.155.249[.]97 **thuộc nhóm** APT Moonstone Sleet, theo ghi chú tại dòng thứ 11 của Bảng thống kê các thông tin chỉ báo trong Phụ lục III."
+a110,table,"Theo Phụ lục III báo cáo tháng 8/2024 của Đồng Nai, tên miền pumaria[.]store gắn với mã độc nào?",DongNai_SCT_BC08_2024.pdf,16,1,True,False,1,1,42.03,Tên miền **pumaria[.]store** gắn với mã độc **Trojan MoonPeak** [S1].
+a111,table,"Theo Phụ lục III báo cáo tháng 8/2024 của Đồng Nai, chỉ dấu số 60 có giá trị gì và thuộc nhóm nào?",DongNai_SCT_BC08_2024.pdf,18,1,False,False,2,2,60.92,"Theo Bảng trong Phụ lục III (tr. 15–19) của báo cáo tháng 8/2024:
+
+- Chỉ dấu số **60** có giá trị là IP `64[.]176[.]214[.]51` [S1][S5].
+- Chỉ dấu này thuộc nhóm **APT MirrorFace** [S1]."
+a112,table,"Theo Phụ lục III báo cáo tháng 8/2024 của Đồng Nai, tên miền msn-microsoft[.]org liên quan tới nhóm nào?",DongNai_SCT_BC08_2024.pdf,17,2,True,False,1,1,41.42,"**msn-microsoft[.]org** liên quan đến **mã độc CobaltStrike** và thuộc nhóm **APT41**.
+
+| Tên miền | Nhóm APT/Mã độc |
+|---|---|
+| msn-microsoft[.]org | APT41; mã độc CobaltStrike [S2] |"
+a113,text,"Theo phụ lục mô hình tham chiếu an toàn thông tin mạng của Cam Thanh, SRM là viết tắt của cụm từ tiếng Anh nào?",CamThanh_VEGAF_PhuLuc_VSRM.docx,,1,True,False,1,1,22.76,**SRM** là viết tắt của **Security Reference Model**.
+a114,text,Mô hình tham chiếu an toàn thông tin mạng SRM gồm những thành phần nào?,CamThanh_VEGAF_PhuLuc_VSRM.docx,,1,True,False,3,3,73.65,"**Mô hình tham chiếu an toàn thông tin mạng, an ninh mạng (SRM)** được xây dựng thống nhất thông qua **03 thành phần chính**: Mục tiêu, Rủi ro và Kiểm soát.
+
+Cụ thể:
+1. **Mục tiêu** (SRM001): Bao gồm các hợp phần là *Quy định pháp lý* (SRM001.001) và *Tổ chức thực thi*. [S2]
+2. **Rủi ro** (SRM002): Bao gồm các hợp phần về *Nguy cơ, rủi ro* (SRM002.001). [S5]
+3. **Kiểm soát** (SRM003): Bao gồm các biện pháp đánh giá sự tuân thủ và kiểm soát an toàn thông tin mạng, an ninh mạng cho các hệ thống thông tin trong quá trình xây dựng, quản lý, vận hành và gỡ bỏ. [S4]"
+a115,text,"Theo tham luận của An Giang, bao nhiêu phần trăm cơ quan, doanh nghiệp cho biết đã từng bị tấn công mạng ít nhất 1 lần trong năm qua?",AnGiang_ThamLuan_ATTT_2024.docx,1,1,True,False,1,1,36.41,"**46,15%** cơ quan, doanh nghiệp cho biết đã từng bị tấn công mạng ít nhất 1 lần trong năm qua."
+a116,text,"Theo tài liệu giới thiệu Luật An ninh mạng của Đắk Lắk, luật có bao nhiêu chương và bao nhiêu điều?",DakLak_DeCuong_LuatANM.docx,6,1,True,False,1,1,27.56,"**Luật An ninh mạng** gồm **7 chương**, **43 điều**."
+a117,text,"Theo KPMG, bên kiểm soát và xử lý dữ liệu phải thông báo cho Bộ Công an về hành vi vi phạm dữ liệu cá nhân trong vòng bao lâu?",KPMG_PDPD_vi.pdf,3,1,True,False,1,1,27.41,"**Theo KPMG**, bên kiểm soát hoặc bên kiêm soát kiêm xử lý dữ liệu phải thông báo cho Bộ Công an về hành vi vi phạm dữ liệu cá nhân trong vòng **72 giờ** sau khi vi phạm xảy ra. Nếu việc thông báo được thực hiện sau 72 giờ, lý do của việc thông báo muộn phải được cung cấp."
+a118,text,"Theo RFC 3227, không được làm gì với hệ thống cho tới khi hoàn tất thu thập chứng cứ?",RFC3227_EvidenceCollection.txt,,1,True,False,1,1,19.99,"**Không được tắt hệ thống** (Don't shutdown) cho đến khi đã hoàn tất việc thu thập chứng cứ.
+
+Việc tắt hệ thống có thể dẫn đến mất mát nhiều chứng cứ và kẻ tấn công có thể đã sửa đổi các script hoặc dịch vụ khởi động/tắt để phá hủy chứng cứ."
+a119,text,RFC 2350 thuộc loại tài liệu (Category) nào?,RFC2350_CSIRT.txt,,1,True,False,2,1,22.55,**RFC 2350** được phân loại là **Best Current Practice (BCP)**.
+a120,text,"Theo báo cáo NCSC tháng 3/2024 và báo cáo tháng 8/2024 của Sở Công Thương Đồng Nai, số website giả mạo được ghi nhận lần lượt là bao nhiêu?",NCSC_BCT_03_2024.pdf,2,1,True,False,2,2,29.46,"**Báo cáo tháng 3/2024** (NCSC): Trung tâm Giám sát an toàn không gian mạng quốc gia (NCSC) đã ghi nhận **124.579** địa chỉ website giả mạo cơ quan, tổ chức [S3].
+
+**Báo cáo tháng 8/2024** (Sở Công Thương Đồng Nai): Hệ thống của NCSC tại Đồng Nai phát hiện **55** website giả mạo thương hiệu với mục đích lừa đảo [S1]."
+a121,text,Luật An ninh mạng được Quốc hội thông qua ngày nào và có hiệu lực thi hành từ ngày nào?,DeCuong_Luat_ANM_CTU.pdf,1,2,True,False,1,1,23.24,"**Luật An ninh mạng** được Quốc hội khóa XIV, kỳ họp thứ 5 thông qua ngày **12/6/2018** [S2] và có hiệu lực thi hành từ ngày **01 tháng 01 năm 2019** [S2]."
+a122,text,Kế hoạch ứng phó sự cố ATTT tỉnh Khánh Hòa năm 2026 và kế hoạch năm 2025 của Sở Công Thương Khánh Hòa lần lượt gắn với văn bản số nào?,KhanhHoa_KH_UngPho_ATTT_2026.pdf,1,2,True,False,2,2,32.44,"**Kế hoạch năm 2026** của tỉnh Khánh Hòa gắn với **Nghị quyết số 48-NQ/TU ngày 20/02/2025** của Ban Chấp hành Đảng bộ tỉnh và đề xuất từ Công an tỉnh tại Tờ trình số 3095/TTr-CAT(ANM) ngày 17/03/2026 [S5].
+
+**Kế hoạch năm 2025** của Sở Công Thương Khánh Hòa gắn với **Kế hoạch số 5479/KH-UBND ngày 08/05/2025** của UBND tỉnh Khánh Hòa [S2]."
+a123,text,"Theo tài liệu của CyStack và Tech for Good, Nghị định 13/2023/NĐ-CP gồm bao nhiêu điều và quy định bao nhiêu quyền của chủ thể dữ liệu?",CyStack_ND13_DataSheet.pdf,2,1,True,False,2,2,33.03,"**Nghị định 13/2023/NĐ-CP** gồm tổng cộng **44 Điều**, được chia thành 4 Chương. Nghị định này quy định đầy đủ **11 quyền** của chủ thể dữ liệu, bao gồm: Quyền được biết; Quyền đồng ý; Quyền truy cập; Quyền rút lại sự đồng ý; Quyền xóa dữ liệu cá nhân; Quyền hạn chế xử lý dữ liệu; Quyền cung cấp dữ liệu cá nhân; Quyền phản đối việc xử lý dữ liệu; Quyền khiếu nại, tố cáo, khởi kiện; Quyền yêu cầu bồi thường thiệt hại; và Quyền tự bảo vệ."
+a124,text,Điểm CVSS của CVE-2024-1709 và CVE-2025-21298 lần lượt là bao nhiêu?,NCSC_BCT_03_2024.pdf,4,1,False,True,0,0,44.78,Không tìm thấy thông tin trong tài liệu.
+a125,text,CVE-2024-6387 và CVE-2024-20767 lần lượt ảnh hưởng tới phần mềm nào?,DongNai_SCT_BC08_2024.pdf,7,1,True,False,2,1,46.32,"**CVE-2024-6387** ảnh hưởng đến **OpenSSH**. Lỗ hổng này có điểm CVSS là 8.1 (Cao) và cho phép đối tượng tấn công truy cập để thực hiện các hành vi trái phép [S2].
+
+**CVE-2024-20767** ảnh hưởng đến **ColdFusion**. Lỗ hổng này có điểm CVSS là 7.4 (Cao) và cho phép đối tượng tấn công truy cập để thực hiện các hành vi trái phép [S1]."
+a126,text,Tỷ lệ phê duyệt hồ sơ đề xuất cấp độ của các hệ thống thông tin Bộ Tài nguyên và Môi trường và của các địa phương (theo tài liệu giới thiệu Thông tư 12/2022) lần lượt là bao nhiêu?,ATTT_BoTNMT_2024.pdf,7,1,False,False,1,1,61.92,"Theo tài liệu giới thiệu Thông tư 12/2022, tỷ lệ phê duyệt hồ sơ đề xuất cấp độ của các hệ thống thông tin **Bộ Tài nguyên và Môi trường** là **39%** (tương ứng với 39 HTTT trên 100 HTTT đang hoạt động) [S1]. Đối với các địa phương, số liệu cụ thể về tỷ lệ phê duyệt hồ sơ đề xuất cấp độ **không được ghi nhận** trong tài liệu giới thiệu Thông tư 12/2022; tài liệu chỉ cung cấp tổng số đã phê duyệt và chưa phê duyệt trên phạm vi toàn quốc, Bộ ngành và địa phương mà không nêu rõ tỷ lệ phần trăm riêng cho từng địa phương."
+a127,text,"Theo RFC 9116, tệp security.txt đặt ở đường dẫn nào, và RFC 2350 được công bố năm nào?",RFC9116_securitytxt.txt,,1,True,False,2,2,40.65,"**Theo RFC 9116**, tệp `security.txt` phải được đặt tại đường dẫn **`/.well-known/`** (ví dụ: `https://example.com/.well-known/security.txt`). Đối với tương thích di sản, tệp có thể được đặt ở đường dẫn cấp cao nhất hoặc chuyển hướng về đường dẫn `/.well-known/`, nhưng nếu có cả hai thì phải dùng bản tại `/.well-known/`. Tệp này phải truy cập qua giao thức **HTTPS** và loại nội dung là **text/plain** với bộ ký tự mặc định là **utf-8**.
+
+**Theo RFC 2350**, tài liệu được công bố vào tháng **6 năm 1998**."
+a128,text,"Theo kế hoạch của Bộ GD&ĐT và tham luận của An Giang, diễn tập ứng cứu sự cố cần tổ chức với tần suất nào?",BGDDT_KH_AnNinhMang_2025.pdf,5,2,True,False,2,1,30.75,"**Theo kế hoạch của Bộ GD&ĐT:**
+- Cần tổ chức diễn tập, hướng dẫn, kiểm tra, ứng phó và ứng cứu sự cố an toàn, an ninh mạng **tối thiểu 1 năm/1 lần** [S2].
+
+**Theo tham luận của An Giang:**
+- Tài liệu chỉ nêu việc thực hiện theo **kế hoạch định kỳ, thường xuyên, đột xuất** nhưng không ghi rõ tần suất cụ thể (ví dụ: số lần/năm) [S1]."
+a129,text,"Ai ký kế hoạch ứng phó sự cố năm 2025 của Sở Công Thương Khánh Hòa, và Quyết định 742/QĐ-BTTTT do ai ký?",KhanhHoa_SCT_KH39_2025.pdf,5,1,False,False,2,0,29.18,"Kế hoạch Ứng phó sự cố, bảo đảm an toàn thông tin mạng trong hoạt động của Sở Công Thương tỉnh Khánh Hòa năm 2025 (Kế hoạch số 39/KH-SCT) được ban hành bởi **Sở Công Thương** theo đề xuất và chủ trì thực hiện tại cơ quan [S4].
+
+Tài liệu nguồn **không ghi nhận** thông tin về Quyết định 742/QĐ-BTTTT hay người ký của văn bản này."
+a130,table,Còn CVE-2024-27198 trong cùng báo cáo đó ảnh hưởng sản phẩm nào?,NCSC_BCT_03_2024.pdf,5,1,True,False,2,1,38.43,"**CVE-2024-27198** ảnh hưởng đến **JetBrains TeamCity**. 
+
+Cả hai lỗ hổng này đều được ghi nhận trong cùng một báo cáo về các lỗ hổng đáng chú ý tháng 3/2024:
+*   **CVE-2024-1709**: Ảnh hưởng đến ConnectWise ScreenConnect [S1].
+*   **CVE-2024-27198**: Ảnh hưởng đến JetBrains TeamCity [S1]."
+a131,text,Ai ký kế hoạch đó?,KhanhHoa_SCT_KH39_2025.pdf,5,2,False,False,2,1,48.04,"**Trưởng phòng An toàn thông tin** là người ký Kế hoạch Ứng phó sự cố, bảo đảm an toàn thông tin mạng năm 2025 của Sở Công Thương Khánh Hòa để triển khai thực hiện Kế hoạch số 5479/KH-UBND ngày 08/05/2025 của UBND tỉnh.
+
+Nội dung kế hoạch bao gồm:
+1. Triển khai thực hiện Kế hoạch số 5479/KH-UBND ngày 08/05/2025 của UBND tỉnh Khánh Hòa về Ứng phó sự cố, bảo đảm an toàn thông tin mạng trên địa bàn tỉnh Khánh Hòa năm 2025; Sở Công Thương xây dựng Kế hoạch Ứng phó sự cố, bảo đảm an toàn thông tin mạng năm 2025 tại cơ quan như sau: [S1]
+2. Văn phòng Sở chủ trì, phối hợp với các phòng, đơn vị thuộc và trực thuộc Sở; tổ chức và cá nhân liên quan thực hiện Kế hoạch này [S2]."
+a132,text,"Trong tháng đó, NCSC phát hiện bao nhiêu website giả mạo thương hiệu nhằm lừa đảo?",DongNai_SCT_BC08_2024.pdf,4,1,True,False,1,1,30.52,"**Trong tháng 8/2024**, hệ thống của Trung tâm Giám sát an toàn không gian mạng quốc gia (NCSC) đã phát hiện **55** website giả mạo thương hiệu với mục đích lừa đảo được phát tán trên không gian mạng. [S1]"
+a133,text,Ngoài Contact thì trường bắt buộc còn lại trong tệp đó là gì?,RFC9116_securitytxt.txt,,1,False,False,1,1,22.12,**Contact** là trường bắt buộc duy nhất ngoài các trường tùy chọn khác.
+a134,text,Ai là Thường trực Ban Chỉ đạo ứng cứu khẩn cấp sự cố của ngành đó?,BHXH_ViewFile.pdf,4,1,True,False,1,1,21.66,**Thường trực Ban Chỉ đạo ứng cứu khẩn cấp sự cố an toàn thông tin mạng ngành BHXH Việt Nam** là **Phó Tổng Giám đốc BHXH Việt Nam** phụ trách lĩnh vực CNTT.
+a135,text,Còn rủi ro đứng đầu danh sách đó là gì?,OWASP_Top10_2017.pdf,2,1,True,False,1,1,63.86,"**Rủi ro đứng đầu** trong OWASP Top 10 năm 2017 là **A1:2017 Injection** (Kỹ thuật tiêm), với điểm số cao nhất là 8 [S5]."
+a136,none,"Trong tháng 4/2024, NCSC ghi nhận bao nhiêu địa chỉ website giả mạo cơ quan, tổ chức?",,,,True,True,,,29.69,Không tìm thấy thông tin trong tài liệu.
+a137,none,Đến tháng 9/2024 có bao nhiêu đơn vị kết nối chia sẻ dữ liệu giám sát với NCSC?,,,,True,True,,,24.57,Không tìm thấy thông tin trong tài liệu.
+a138,none,"Tháng 02/2022, hệ thống giám sát ngành BHXH ghi nhận bao nhiêu IP của các đơn vị kết nối tới máy chủ CnC?",,,,False,False,,,38.09,"**Tháng 02/2022**, hệ thống giám sát của Trung tâm điều hành hệ thống thông tin Ngành BHXH Việt Nam đã ghi nhận **1.228 IP** của các đơn vị trực thuộc nằm trong mạng botnet, trong đó có thông tin giám sát trực tiếp và gián tiếp [S2]."
+a139,none,"Theo OWASP Top 10 năm 2021, rủi ro xếp hạng A04 là gì?",,,,True,True,,,20.5,Không tìm thấy thông tin trong tài liệu.
+a140,none,Thông tư 12/2022/TT-BTTTT hết hiệu lực từ ngày nào?,,,,False,False,,,29.31,"Thông tư 12/2022/TT-BTTTT có hiệu lực từ ngày 01 tháng 10 năm 2022 và thay thế cho Thông tư số 03/2017/TT-BTTTT [S1]. Tài liệu không ghi rõ ngày hết hiệu lực cụ thể của Thông tư 12/2022/TT-BTTTT, chỉ nêu ngày có hiệu lực và văn bản bị thay thế."
+a141,none,"Theo RFC 9116, tệp security.txt được phép có dung lượng tối đa bao nhiêu kilobyte?",,,,False,False,,,32.99,"**Tệp security.txt** nên không được phân tích nếu lớn hơn **32 KB**, theo khuyến nghị để bảo vệ khỏi các file bị cố ý làm sai cấu trúc nhằm khai thác lỗi giải mã."
+a142,none,Kế hoạch ứng phó sự cố ATTT tỉnh Khánh Hòa năm 2027 được ban hành theo văn bản số nào?,,,,True,True,,,25.93,Không tìm thấy thông tin trong tài liệu.
+a143,none,"Tháng 3/2025, hệ thống giám sát kỹ thuật của NCSC ghi nhận bao nhiêu điểm yếu, lỗ hổng tại các hệ thống của cơ quan nhà nước?",,,,True,True,,,35.3,Không tìm thấy thông tin trong tài liệu.
+a144,none,"Theo phụ lục 1, BHXH tỉnh Lạng Sơn có bao nhiêu lượt kết nối tới máy chủ CnC trong tháng 02/2022?",,,,False,False,,,34.46,"**BHXH tỉnh Lạng Sơn** có **134.941** lượt kết nối tới máy chủ CnC.
+
+Chi tiết:
+- Mã tỉnh: G24.020
+- Tên đơn vị: Lạng Sơn
+- Số lượt kết nối CnC: 134941"
+a145,none,Kế hoạch an ninh mạng năm 2025 của Bộ GD&ĐT bố trí tổng kinh phí bao nhiêu tỷ đồng?,,,,True,True,,,34.78,Không tìm thấy thông tin trong tài liệu.
+a146,none,Kế hoạch ứng phó sự cố ATTT mạng năm 2026 của xã Thạch Quảng được ban hành ngày nào?,,,,False,False,,,45.17,"Kế hoạch ứng phó sự cố, bảo đảm an toàn thông tin mạng trên địa bàn xã Thạch Quảng, tỉnh Thanh Hóa được UBND xã ban hành căn cứ Công văn số **2451/CAT- ANCTNB** ngày **04/7/2025** của Công an tỉnh."
+a147,none,"Theo NIST SP 800-61 Revision 3, thời hạn tối đa để báo cáo sự cố cho cơ quan quản lý Việt Nam là bao nhiêu giờ?",,,,False,False,,,71.08,"Theo tài liệu **NIST SP 800-61 Revision 3**, không có quy định cụ thể về thời hạn tối đa để báo cáo sự cố cho cơ quan quản lý của Việt Nam. Tài liệu này chỉ nêu mục đích chung là giúp tổ chức tích hợp các khuyến nghị ứng phó sự cố an ninh mạng vào hoạt động quản trị rủi ro và cung cấp ngôn ngữ chung để giao tiếp nội bộ cũng như bên ngoài về kế hoạch và hoạt động ứng phó, nhưng không đề cập đến khung thời gian báo cáo cho cơ quan nhà nước Việt Nam [S3]. Thông tin về thời hạn báo cáo cụ thể (ví dụ: 72 giờ) có thể được tìm thấy trong các văn bản pháp luật hoặc quy chuẩn khác của Việt Nam (như Luật An ninh mạng hoặc các thông tư liên quan), nhưng không nằm trong nội dung của NIST SP 800-61 Revision 3."

@@ -1,0 +1,72 @@
+W1126 23:41:53.507000 47753 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+23:41:54 INFO httpx: HTTP Request: GET https://huggingface.co/api/models/BAAI/bge-m3 "HTTP/1.1 200 OK"
+23:41:55 INFO httpx: HTTP Request: GET https://huggingface.co/api/models/BAAI/bge-m3/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+23:41:55 INFO httpx: HTTP Request: GET https://huggingface.co/api/models/BAAI/bge-m3/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+23:41:56 INFO httpx: HTTP Request: GET https://huggingface.co/api/models/BAAI/bge-m3 "HTTP/1.1 200 OK"
+23:41:56 INFO httpx: HTTP Request: GET https://huggingface.co/api/models/BAAI/bge-m3/revision/main "HTTP/1.1 200 OK"
+Fetching 30 files:   0%|          | 0/30 [00:00<?, ?it/s]Fetching 30 files: 100%|██████████| 30/30 [00:00<00:00, 4188.16it/s]
+Loading weights:   0%|          | 0/391 [00:00<?, ?it/s]Loading weights:   1%|▏         | 5/391 [00:01<02:18,  2.78it/s]Loading weights: 100%|██████████| 391/391 [00:01<00:00, 216.31it/s]
+23:41:58 INFO FlagEmbedding.finetune.embedder.encoder_only.m3.runner: loading existing colbert_linear and sparse_linear---------
+23:41:59 INFO docling.datamodel.document: detected formats: [<InputFormat.PDF: 'pdf'>]
+23:41:59 INFO docling.document_converter: Going to convert document batch...
+23:41:59 INFO docling.document_converter: Initializing pipeline for StandardPdfPipeline with options hash 6d009c761d28d4e7149610c84d37d9ec
+23:41:59 INFO docling.models.factories.base_factory: Loading plugin 'docling_defaults'
+23:41:59 INFO docling.models.factories: Registered picture descriptions: ['picture_description_vlm_engine', 'vlm', 'api']
+23:41:59 INFO docling.models.factories.base_factory: Loading plugin 'docling_defaults'
+23:41:59 INFO docling.models.factories: Registered ocr engines: ['auto', 'easyocr', 'kserve_v2_ocr', 'nemotron-ocr', 'ocrmac', 'rapidocr', 'tesserocr', 'tesseract']
+23:41:59 INFO docling.models.factories.base_factory: Loading plugin 'docling_defaults'
+23:41:59 INFO docling.models.factories: Registered layout engines: ['layout_object_detection', 'docling_layout_default', 'docling_experimental_table_crops_layout']
+23:41:59 INFO docling.models.inference_engines.object_detection.transformers_engine: Initializing Transformers object-detection engine
+23:41:59 INFO docling.models.inference_engines.common.hf_vision_base: Downloading object-detection model from HuggingFace: docling-project/docling-layout-heron@main
+23:41:59 INFO docling.models.utils.hf_model_download: Fetching model docling-project/docling-layout-heron (revision: main)...
+23:42:00 INFO httpx: HTTP Request: GET https://huggingface.co/api/models/docling-project/docling-layout-heron/revision/main "HTTP/1.1 200 OK"
+23:42:00 INFO docling.models.utils.hf_model_download: Model docling-project/docling-layout-heron already cached at /Users/macintosh/.cache/huggingface/hub/models--docling-project--docling-layout-heron/snapshots/8f39ad3c0b4c58e9c2d2c84a38465abf757272d8
+23:42:00 INFO docling.utils.accelerator_utils: Accelerator device: 'mps'
+Loading weights:   0%|          | 0/770 [00:00<?, ?it/s]Loading weights: 100%|██████████| 770/770 [00:00<00:00, 16014.67it/s]
+23:42:00 INFO docling.models.inference_engines.object_detection.transformers_engine: Transformers engine ready (device=mps, dtype=torch.float32)
+23:42:00 INFO docling.models.factories.base_factory: Loading plugin 'docling_defaults'
+23:42:00 INFO docling.models.factories: Registered table structure engines: ['docling_tableformer', 'docling_tableformer_v2', 'granite_vision_table']
+23:42:00 INFO docling.models.utils.hf_model_download: Fetching model docling-project/docling-models (revision: v2.3.0)...
+23:42:01 INFO httpx: HTTP Request: GET https://huggingface.co/api/models/docling-project/docling-models/revision/v2.3.0 "HTTP/1.1 200 OK"
+23:42:01 INFO docling.models.utils.hf_model_download: Model docling-project/docling-models already cached at /Users/macintosh/.cache/huggingface/hub/models--docling-project--docling-models/snapshots/fc0f2d45e2218ea24bce5045f58a389aed16dc23
+23:42:01 INFO docling.utils.accelerator_utils: Accelerator device: 'mps'
+23:42:01 INFO docling.pipeline.base_pipeline: Processing document BanTin_TinhBao_DeDoa_So01_2026.pdf
+23:42:03 INFO docling.document_converter: Finished converting document BanTin_TinhBao_DeDoa_So01_2026.pdf in 3.56 sec.
+pre tokenize:   0%|          | 0/2 [00:00<?, ?it/s]pre tokenize: 100%|██████████| 2/2 [00:00<00:00, 427.64it/s]
+Inference Embeddings:   0%|          | 0/2 [00:00<?, ?it/s]Inference Embeddings:  50%|█████     | 1/2 [00:00<00:00,  1.04it/s]Inference Embeddings: 100%|██████████| 2/2 [00:01<00:00,  1.98it/s]
+pre tokenize:   0%|          | 0/2 [00:00<?, ?it/s]pre tokenize: 100%|██████████| 2/2 [00:00<00:00, 716.30it/s]
+Inference Embeddings:   0%|          | 0/2 [00:00<?, ?it/s]Inference Embeddings:  50%|█████     | 1/2 [00:00<00:00,  1.06it/s]Inference Embeddings: 100%|██████████| 2/2 [00:00<00:00,  2.03it/s]
+23:42:05 INFO ingest: d955d421d06 [pdf] BanTin_TinhBao_DeDoa_So01_2026.pdf: 8 phần tử ({'paragraph': 2, 'table': 2, 'chart': 1}), 22 chunk, 7.2s
+23:42:08 INFO ingest: BanTin_TinhBao_DeDoa_So02_2026.docx: dựng 2 trang, định vị 8/8 phần tử
+pre tokenize:   0%|          | 0/2 [00:00<?, ?it/s]pre tokenize: 100%|██████████| 2/2 [00:00<00:00, 896.99it/s]
+Inference Embeddings:   0%|          | 0/2 [00:00<?, ?it/s]Inference Embeddings:  50%|█████     | 1/2 [00:00<00:00,  1.06it/s]Inference Embeddings: 100%|██████████| 2/2 [00:00<00:00,  2.03it/s]
+pre tokenize:   0%|          | 0/2 [00:00<?, ?it/s]pre tokenize: 100%|██████████| 2/2 [00:00<00:00, 1754.57it/s]
+Inference Embeddings:   0%|          | 0/2 [00:00<?, ?it/s]Inference Embeddings:  50%|█████     | 1/2 [00:00<00:00,  1.07it/s]Inference Embeddings: 100%|██████████| 2/2 [00:00<00:00,  2.05it/s]
+23:42:10 INFO ingest: d319d993dcf [docx] BanTin_TinhBao_DeDoa_So02_2026.docx: 8 phần tử ({'paragraph': 2, 'table': 2, 'chart': 1}), 22 chunk, 4.3s
+23:42:10 INFO docling.datamodel.document: detected formats: [<InputFormat.PDF: 'pdf'>]
+23:42:10 INFO docling.document_converter: Going to convert document batch...
+23:42:10 INFO docling.pipeline.base_pipeline: Processing document BanTin_TinhBao_DeDoa_So03_2026.pdf
+23:42:10 INFO docling.document_converter: Finished converting document BanTin_TinhBao_DeDoa_So03_2026.pdf in 0.84 sec.
+23:42:14 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+pre tokenize:   0%|          | 0/2 [00:00<?, ?it/s]pre tokenize: 100%|██████████| 2/2 [00:00<00:00, 186.01it/s]
+Inference Embeddings:   0%|          | 0/2 [00:00<?, ?it/s]Inference Embeddings:  50%|█████     | 1/2 [00:00<00:00,  1.05it/s]Inference Embeddings: 100%|██████████| 2/2 [00:01<00:00,  1.99it/s]
+pre tokenize:   0%|          | 0/2 [00:00<?, ?it/s]pre tokenize: 100%|██████████| 2/2 [00:00<00:00, 1013.73it/s]
+Inference Embeddings:   0%|          | 0/2 [00:00<?, ?it/s]Inference Embeddings:  50%|█████     | 1/2 [00:00<00:00,  1.05it/s]Inference Embeddings: 100%|██████████| 2/2 [00:00<00:00,  2.00it/s]
+23:42:23 INFO ingest: d598df351b2 [pdf] BanTin_TinhBao_DeDoa_So03_2026.pdf: 8 phần tử ({'paragraph': 2, 'table': 2, 'chart': 1}), 22 chunk, 13.7s
+23:42:26 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+23:42:35 INFO ingest: BanTin_TinhBao_DeDoa_So04_2026.docx: dựng 2 trang, định vị 8/8 phần tử
+pre tokenize:   0%|          | 0/2 [00:00<?, ?it/s]pre tokenize: 100%|██████████| 2/2 [00:00<00:00, 709.16it/s]
+Inference Embeddings:   0%|          | 0/2 [00:00<?, ?it/s]Inference Embeddings:  50%|█████     | 1/2 [00:00<00:00,  1.05it/s]Inference Embeddings: 100%|██████████| 2/2 [00:01<00:00,  2.00it/s]
+pre tokenize:   0%|          | 0/2 [00:00<?, ?it/s]pre tokenize: 100%|██████████| 2/2 [00:00<00:00, 1294.54it/s]
+Inference Embeddings:   0%|          | 0/2 [00:00<?, ?it/s]Inference Embeddings:  50%|█████     | 1/2 [00:00<00:00,  1.03it/s]Inference Embeddings: 100%|██████████| 2/2 [00:01<00:00,  1.97it/s]
+23:42:37 INFO ingest: da37d064522 [docx] BanTin_TinhBao_DeDoa_So04_2026.docx: 8 phần tử ({'paragraph': 2, 'table': 2, 'chart': 1}), 22 chunk, 14.0s
+23:42:37 INFO docling.datamodel.document: detected formats: [<InputFormat.PDF: 'pdf'>]
+23:42:38 INFO docling.document_converter: Going to convert document batch...
+23:42:38 INFO docling.pipeline.base_pipeline: Processing document DanhSach_IOC_ChienDich_2026.pdf
+23:42:40 INFO docling.document_converter: Finished converting document DanhSach_IOC_ChienDich_2026.pdf in 2.62 sec.
+pre tokenize:   0%|          | 0/4 [00:00<?, ?it/s]pre tokenize: 100%|██████████| 4/4 [00:00<00:00, 608.93it/s]
+Inference Embeddings:   0%|          | 0/4 [00:00<?, ?it/s]Inference Embeddings:  25%|██▌       | 1/4 [00:00<00:02,  1.05it/s]Inference Embeddings:  50%|█████     | 2/4 [00:01<00:00,  2.13it/s]Inference Embeddings:  75%|███████▌  | 3/4 [00:01<00:00,  3.23it/s]Inference Embeddings: 100%|██████████| 4/4 [00:01<00:00,  4.33it/s]Inference Embeddings: 100%|██████████| 4/4 [00:01<00:00,  3.04it/s]
+pre tokenize:   0%|          | 0/4 [00:00<?, ?it/s]pre tokenize: 100%|██████████| 4/4 [00:00<00:00, 1339.07it/s]
+Inference Embeddings:   0%|          | 0/4 [00:00<?, ?it/s]Inference Embeddings:  25%|██▌       | 1/4 [00:00<00:02,  1.04it/s]Inference Embeddings:  50%|█████     | 2/4 [00:01<00:00,  2.11it/s]Inference Embeddings:  75%|███████▌  | 3/4 [00:01<00:00,  3.19it/s]Inference Embeddings: 100%|██████████| 4/4 [00:01<00:00,  3.13it/s]
+23:42:43 INFO ingest: d23b8678f6e [pdf] DanhSach_IOC_ChienDich_2026.pdf: 3 phần tử ({'paragraph': 1, 'table': 1, 'chart': 0}), 55 chunk, 5.4s
+[('BanTin_TinhBao_DeDoa_So01_2026.pdf', ['eac0ddb374d7ee74ebe641e0e3aa0a6d06a2a6667195836d81dde5567f89937e']), ('BanTin_TinhBao_DeDoa_So02_2026.docx', ['af5273ad25c452c2222a618f48c4052dc5b5262b452017a056f1a60aeedf7113']), ('BanTin_TinhBao_DeDoa_So03_2026.pdf', ['9223061a5191efbeb053052b67466e87ab2f0b73aef28fa56e046dd17da90d20']), ('BanTin_TinhBao_DeDoa_So04_2026.docx', ['de12fd50eba156bb6952d06a33ff8de60dcaf13ddecc1f41a6262ffb9c93921c']), ('DanhSach_IOC_ChienDich_2026.pdf', [])]

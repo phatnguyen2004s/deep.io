@@ -1,0 +1,28 @@
+2026-11-18 20:34:04.851 +07:00 | INFO     | mineru.model.runtime.device_state:resolve_runtime_device:68 - Runtime device selected: backend=torch, mode=gpu, reason=torch_accelerator
+W1118 20:34:15.751000 20203 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+Loading weights:   0%|          | 0/961 [00:00<?, ?it/s]Loading weights: 100%|██████████| 961/961 [00:00<00:00, 17783.45it/s]
+2026-11-18 20:34:17.908 +07:00 | INFO     | mineru.backend.analysis.pdf.window:_log_processing_window_plan:107 - Hybrid processing-window run. page_count=1, window_size=64, total_windows=1
+2026-11-18 20:34:20.021 +07:00 | INFO     | mineru.backend.analysis.pdf.window:_log_processing_window:115 - Hybrid processing window 1/1: pages 1-1/1 (1 pages)
+Layout Predict:   0%|          | 0/1 [00:00<?, ?it/s]Layout Predict: 100%|██████████| 1/1 [00:06<00:00,  6.14s/it]Layout Predict: 100%|██████████| 1/1 [00:06<00:00,  6.14s/it]
+2026-11-18 20:34:43.085 +07:00 | INFO     | mineru.model.runtime.onnx:table_ort_session:285 - Table ONNX ready: model=PP-LCNet_x1_0_table_cls.onnx, requested=auto, providers=['CPUExecutionProvider'], init_s=0.040, pid=20203
+2026-11-18 20:34:43.195 +07:00 | INFO     | mineru.model.runtime.onnx:table_ort_session:285 - Table ONNX ready: model=slanet-plus.onnx, requested=auto, providers=['CPUExecutionProvider'], init_s=0.063, pid=20203
+Table-wireless Predict:   0%|          | 0/1 [00:00<?, ?it/s]Table-wireless Predict: 100%|██████████| 1/1 [00:00<00:00, 12.64it/s]
+2026-11-18 20:34:43.497 +07:00 | INFO     | mineru.model.runtime.onnx:table_ort_session:285 - Table ONNX ready: model=unet.onnx, requested=auto, providers=['CPUExecutionProvider'], init_s=0.016, pid=20203
+OCR-det:   0%|          | 0/4 [00:00<?, ?it/s]OCR-det:  75%|███████▌  | 3/4 [00:00<00:00, 11.28it/s]OCR-det: 100%|██████████| 4/4 [00:00<00:00, 12.75it/s]
+2026-11-18 20:34:45.137 +07:00 | INFO     | mineru.backend.analyze:_log_infer_performance:26 - model_list infer finished, file_suffix=pdf, pages=1, cost=26.464896s, speed=0.038 page/s
+2026-11-18 20:34:45.846 +07:00 | INFO     | mineru.backend.analysis.pdf.window:_log_processing_window_plan:107 - Hybrid processing-window run. page_count=1, window_size=64, total_windows=1
+2026-11-18 20:34:45.876 +07:00 | INFO     | mineru.backend.analysis.pdf.window:_log_processing_window:115 - Hybrid processing window 1/1: pages 1-1/1 (1 pages)
+Layout Predict:   0%|          | 0/1 [00:00<?, ?it/s]Layout Predict: 100%|██████████| 1/1 [00:01<00:00,  1.72s/it]Layout Predict: 100%|██████████| 1/1 [00:01<00:00,  1.72s/it]
+OCR-det:   0%|          | 0/4 [00:00<?, ?it/s]OCR-det: 100%|██████████| 4/4 [00:00<00:00, 23.79it/s]OCR-det: 100%|██████████| 4/4 [00:00<00:00, 23.70it/s]
+2026-11-18 20:34:48.042 +07:00 | INFO     | mineru.backend.analyze:_log_infer_performance:26 - model_list infer finished, file_suffix=pdf, pages=1, cost=1.974489s, speed=0.506 page/s
+2026-11-18 20:34:48.049 +07:00 | INFO     | mineru.backend.analysis.pdf.window:_log_processing_window_plan:107 - Hybrid processing-window run. page_count=2, window_size=64, total_windows=1
+2026-11-18 20:34:48.080 +07:00 | INFO     | mineru.backend.analysis.pdf.window:_log_processing_window:115 - Hybrid processing window 1/1: pages 1-2/2 (2 pages)
+Layout Predict:   0%|          | 0/2 [00:00<?, ?it/s]Layout Predict: 100%|██████████| 2/2 [00:05<00:00,  2.80s/it]Layout Predict: 100%|██████████| 2/2 [00:05<00:00,  2.81s/it]
+OCR-det:   0%|          | 0/5 [00:00<?, ?it/s]OCR-det:  60%|██████    | 3/5 [00:00<00:00, 16.89it/s]OCR-det: 100%|██████████| 5/5 [00:00<00:00, 21.07it/s]
+2026-11-18 20:34:54.593 +07:00 | INFO     | mineru.backend.analyze:_log_infer_performance:26 - model_list infer finished, file_suffix=pdf, pages=2, cost=6.085818s, speed=0.329 page/s
+2026-11-18 20:34:54.616 +07:00 | INFO     | mineru.backend.analysis.pdf.window:_log_processing_window_plan:107 - Hybrid processing-window run. page_count=1, window_size=64, total_windows=1
+2026-11-18 20:34:54.649 +07:00 | INFO     | mineru.backend.analysis.pdf.window:_log_processing_window:115 - Hybrid processing window 1/1: pages 1-1/1 (1 pages)
+Layout Predict:   0%|          | 0/1 [00:00<?, ?it/s]Layout Predict: 100%|██████████| 1/1 [00:01<00:00,  1.85s/it]Layout Predict: 100%|██████████| 1/1 [00:01<00:00,  1.85s/it]
+OCR-det:   0%|          | 0/4 [00:00<?, ?it/s]OCR-det:  25%|██▌       | 1/4 [00:00<00:00,  8.41it/s]OCR-det: 100%|██████████| 4/4 [00:00<00:00, 16.96it/s]OCR-det: 100%|██████████| 4/4 [00:00<00:00, 15.74it/s]
+2026-11-18 20:34:57.095 +07:00 | INFO     | mineru.backend.analyze:_log_infer_performance:26 - model_list infer finished, file_suffix=pdf, pages=1, cost=2.206879s, speed=0.453 page/s
+Batch finished: succeeded=4, skipped=0, failed=0, unprocessed=0.

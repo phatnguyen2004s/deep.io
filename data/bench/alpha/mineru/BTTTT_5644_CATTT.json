@@ -1,0 +1,823 @@
+{
+  "metadata": {
+    "file_suffix": "pdf",
+    "producer": {
+      "name": "mineru",
+      "version": "4.2.3"
+    },
+    "document": {
+      "title": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG",
+      "authors": [
+        "Le Chuong"
+      ],
+      "languages": [
+        "en-US"
+      ],
+      "created_at": "2024-12-27T21:12:03+07:00",
+      "modified_at": "2024-12-29T20:59:37+07:00",
+      "creator_application": "Microsoft® Word 2013",
+      "producer_application": "pdf",
+      "page_count": 3,
+      "page_count_kind": "physical"
+    }
+  },
+  "extensions": {
+    "mineru": {
+      "tier": "basic",
+      "parse_mode": "txt"
+    },
+    "docvortex_layout": {
+      "version": 1,
+      "pages": [
+        {
+          "page_idx": 0,
+          "width_pt": 595.3200073242188,
+          "height_pt": 841.9199829101562
+        },
+        {
+          "page_idx": 1,
+          "width_pt": 595.3200073242188,
+          "height_pt": 841.9199829101562
+        },
+        {
+          "page_idx": 2,
+          "width_pt": 595.3200073242188,
+          "height_pt": 841.9199829101562
+        }
+      ]
+    }
+  },
+  "pages": [
+    {
+      "page_idx": 0,
+      "blocks": [
+        {
+          "type": "table",
+          "index": 0,
+          "bbox": [
+            0.113,
+            0.063,
+            0.893,
+            0.236
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 0,
+              "bbox": [
+                0.113,
+                0.063,
+                0.893,
+                0.236
+              ],
+              "content": "<table><tr><td>B THÔNG TIN VÀ TRUYÈN THÔNG</td><td>CNGHÒAXÃ HICHUNGHAVITNAM Đc lp - T do - Hąnh phúc</td></tr><tr><td>Só: /BTTTT-CATTT V/v Tăng cưòng công tác båo đm an toàn thông tin mng hưóng ti dp Tt Dưong lch 2025, Tt Nguyên đán Át</td><td>Hà Ni, ngày tháng năm 2024</td></tr></table>"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.224,
+            0.264,
+            0.322,
+            0.284
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Kính gửi:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.337,
+            0.279,
+            0.868,
+            0.301
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Các Bộ, cơ quan ngang Bộ, cơ quan thuộc Chính phủ;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.337,
+            0.302,
+            0.837,
+            0.324
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- UBND các tỉnh, thành phố trực thuộc Trung ương;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.337,
+            0.326,
+            0.681,
+            0.347
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Các Cơ quan báo chí Trung ương;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.337,
+            0.348,
+            0.803,
+            0.369
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Các Tập đoàn kinh tế, Tổng Công ty nhà nước;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.337,
+            0.371,
+            0.882,
+            0.415
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Các Tập đoàn, Tổng Công ty, Công ty cung cấp dịch vụ Internet, viễn thông;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.337,
+            0.416,
+            0.8,
+            0.439
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Các Tổ chức tài chính, Ngân hàng thương mại."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.135,
+            0.477,
+            0.911,
+            0.716
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Thời gian tới sẽ diễn ra nhiều sự kiện lớn của đất nước như tết Dương lịch 2025, Tết Nguyên đán Ất Tỵ và đặc biệt hướng tới Lễ kỷ niệm 95 năm Ngày thành lập Đảng Cộng sản Việt Nam (03/02/1930 - 03/02/2025). Đảng và Nhà nước đang khẩn trương, gấp rút thực hiện nhiều chủ trương lớn để đưa đất nước mạnh mẽ tiến vào Kỷ nguyên mới - Kỷ nguyên vươn mình của dân tộc. Đây chính là thời điểm các thế lực thù địch lợi dụng nhằm tấn công các hệ thống thông tin, hệ thống thông tin quan trọng và đưa ra luận điệu xuyên tạc, chống phá chính sách của Đảng và Nhà nước trên không gian mạng. Trước nguy cơ đó, Bộ Thông tin và Truyền thông đề nghị các cơ quan, tổ chức, doanh nghiệp triển khai một số biện pháp như sau:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.186,
+            0.724,
+            0.841,
+            0.746
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1. Tăng cường triển khai hoạt động bảo đảm an toàn thông tin mạng:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.136,
+            0.756,
+            0.911,
+            0.874
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "a) Tập trung công tác giám sát an toàn thông tin mạng, rà soát, xử lý mã độc, bảo đảm an toàn thông tin mạng 24/7; Phân công nhân sự theo dõi thường xuyên, liên tục để đảm bảo phát hiện sớm các nguy cơ tấn công mạng (đặc biệt là tấn công mã hóa dữ liệu, thay đổi giao diện) để kịp thời xử lý, khắc phục nhanh sự cố tấn công mạng."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.136,
+            0.881,
+            0.911,
+            0.929
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "b) Chủ động thực hiện kiểm tra, đánh giá, phát hiện và khắc phục lỗ hổng bảo mật; Săn lùng mối nguy hại và bóc gỡ phần mềm độc hại cho toàn bộ máy"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 1,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.516,
+            0.043,
+            0.533,
+            0.059
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.136,
+            0.08,
+            0.91,
+            0.175
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "chủ, máy trạm trong hệ thống thông tin; Rà soát, cập nhật đầy đủ các bản vá lỗ hổng bảo mật cho hệ thống thông tin, thực hiện theo dõi, xử lý các văn bản cảnh báo an toàn thông tin mạng hàng tuần, hàng tháng do Bộ Thông tin và Truyền thông (Cục An toàn thông tin) công bố"
+            },
+            {
+              "type": "text",
+              "content": "1",
+              "styles": [
+                "superscript"
+              ]
+            },
+            {
+              "type": "text",
+              "content": "."
+            }
+          ],
+          "continues_prev": true
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.137,
+            0.183,
+            0.911,
+            0.302
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "c) Tổ chức các hoạt động tuyên truyền, nâng cao nhận thức kỹ năng cơ bản về an toàn thông tin mạng; Nhận biết, cảnh giác trước thông tin xấu độc, tin giả, thông tin xuyên tạc, chống phá, chính sách của Đảng và Nhà nước; Phòng, chống lừa đảo trên không gian mạng cho toàn thể cán bộ, công chức, viên chức, người lao động của cơ quan và người dân trên địa bàn."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.137,
+            0.309,
+            0.908,
+            0.357
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2. Các doanh nghiệp cung cấp dịch vụ viễn thông, internet; Các tổ chức, doanh nghiệp cung cấp nền tảng chuyển đổi số:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.137,
+            0.365,
+            0.908,
+            0.412
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "a) Tăng cường nguồn lực bảo đảm hạ tầng viễn thông, internet an toàn, thông suốt và tăng cường trực giám sát, hỗ trợ, khắc phục sự cố."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.136,
+            0.419,
+            0.91,
+            0.514
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "b) Triển khai các biện pháp kỹ thuật ở mức cao nhất nhằm phát hiện, chặn lọc, ngăn chặn hoạt động tấn công mạng, phát tán thông tin xấu độc, thông tin vi phạm pháp luật trên hệ thống thông tin, hạ tầng mạng lưới thuộc phạm vi quản lý."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.136,
+            0.522,
+            0.911,
+            0.665
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "c) Tăng cường theo dõi, cập nhật, xử lý các phản ánh, khiếu nại của người dùng về tin nhắn rác, cuộc gọi rác, đặc biệt là tin nhắn lừa đảo, cuộc gọi lừa đảo qua hệ thống tiếp nhận phản ánh tin nhắn rác, cuộc gọi rác do Bộ Thông tin và Truyền thông (Cục An toàn thông tin) chia sẻ; Xử lý quyết liệt, triệt để các trường hợp phát tán tin nhắn rác, tin nhắn lừa đảo, cuộc gọi rác, cuộc gọi lừa đảo mà người dùng phản ánh."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.137,
+            0.673,
+            0.909,
+            0.72
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "d) Thực hiện nghiêm và kịp thời các biện pháp xử lý theo yêu cầu của Bộ Thông tin và Truyền thông và cơ quan chức năng có thẩm quyền."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.137,
+            0.727,
+            0.909,
+            0.775
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3. Trường hợp cần hỗ trợ giám sát, xử lý, ứng cứu sự cố đề nghị liên hệ với Bộ Thông tin và Truyền thông (Cục An toàn thông tin) qua đầu mối:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.137,
+            0.782,
+            0.909,
+            0.853
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Phòng An toàn hệ thống thông tin, số điện thoại trực đường dây nóng hỗ trợ tổng thể các giải pháp an toàn thông tin 0888.133.359, thư điện tử: athttt@mic.gov.vn."
+            }
+          ]
+        },
+        {
+          "type": "page_footnote",
+          "index": 10,
+          "bbox": [
+            0.137,
+            0.873,
+            0.91,
+            0.927
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1 Tại văn bản cảnh báo các lỗ hổng nghiêm trọng (gửi kèm theo) và tại địa chỉ https://khonggianmang.vn/canhbaoattt/, Nền tảng Điều phối xử lý sự cố an toàn thông tin mạng quốc gia (IRlab.vn) và từ các cơ quan, tổ chức liên quan cung cấp."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 2,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.516,
+            0.044,
+            0.531,
+            0.06
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.137,
+            0.08,
+            0.907,
+            0.15
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Trung tâm Ứng cứu khẩn cấp không gian mạng Việt Nam (VNCERT/CC), điện thoại 024.3640.4421 hoặc số điện thoại trực đường dây nóng ứng cứu sự cố 0869.100.317, thư điện tử: "
+            },
+            {
+              "type": "hyperlink",
+              "url": "mailto:ir@vncert.vn",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "ir@vncert.vn."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.137,
+            0.159,
+            0.908,
+            0.229
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Trung tâm Giám sát an toàn không gian mạng quốc gia (NCSC), điện thoại: 024.3209.1616 hoặc số điện thoại trực đường dây nóng hỗ trợ giám sát, cảnh báo sớm 0389.942.878, thư điện tử: "
+            },
+            {
+              "type": "hyperlink",
+              "url": "mailto:ais@mic.gov.vn",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "ais@mic.gov.vn."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.199,
+            0.239,
+            0.324,
+            0.259
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Trân trọng./."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.148,
+            0.275,
+            0.242,
+            0.292
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Nơi nhận:",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.149,
+            0.292,
+            0.242,
+            0.307
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Như trên;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.659,
+            0.273,
+            0.854,
+            0.314
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "KT. BỘ TRƯỞNG THỨ TRƯỞNG",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.149,
+            0.307,
+            0.51,
+            0.323
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Văn phòng Trung ương và các Ban của Đảng;"
+            }
+          ],
+          "continues_prev": true
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.15,
+            0.322,
+            0.368,
+            0.337
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Văn phòng Chủ tịch nước;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.15,
+            0.335,
+            0.542,
+            0.353
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Văn phòng Quốc hội và các Ủy ban của Quốc hội;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.151,
+            0.352,
+            0.354,
+            0.367
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Tòa án nhân dân tối cao;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.151,
+            0.366,
+            0.404,
+            0.381
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Viện kiểm sát nhân dân tối cao;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.15,
+            0.381,
+            0.51,
+            0.397
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Ủy ban trung ương Mặt trận Tổ quốc Việt Nam;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.151,
+            0.397,
+            0.452,
+            0.413
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Cơ quan trung ương của các đoàn thể;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.151,
+            0.413,
+            0.313,
+            0.427
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Bộ trưởng (để b/c);"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 15,
+          "bbox": [
+            0.151,
+            0.428,
+            0.295,
+            0.442
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Các Thứ trưởng;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 16,
+          "bbox": [
+            0.151,
+            0.441,
+            0.554,
+            0.472
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Các Sở Thông tin và Truyền thông các tỉnh, thành phố trực thuộc TW;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 17,
+          "bbox": [
+            0.675,
+            0.428,
+            0.847,
+            0.45
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Phạm Đức Long",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 18,
+          "bbox": [
+            0.151,
+            0.472,
+            0.554,
+            0.502
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Các đơn vị chuyên trách về công nghệ thông tin, an toàn thông tin tại các bộ, ngành;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 19,
+          "bbox": [
+            0.151,
+            0.502,
+            0.554,
+            0.532
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Thành viên mạng lưới ứng cứu sự cố an toàn thông tin mạng quốc gia;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 20,
+          "bbox": [
+            0.151,
+            0.532,
+            0.328,
+            0.547
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Lưu: VT, CATTT.PTA."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "is_full_document": true,
+  "schema": "docvortex.middle",
+  "schema_version": "2.0"
+}

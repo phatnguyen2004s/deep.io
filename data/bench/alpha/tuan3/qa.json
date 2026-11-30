@@ -1,0 +1,7919 @@
+{
+ "summary": {
+  "questions": 85,
+  "recallAt5": 0.949,
+  "mrr": 0.832,
+  "answerAccuracy": 0.759,
+  "citationPrecision": 0.673,
+  "citationPrecisionDoc": 0.894,
+  "citationsWithPage": 0.904,
+  "answersWithCitation": 0.911,
+  "falseRefusal": 0.089,
+  "correctRefusal": 1.0,
+  "latencyP50": 24.9,
+  "latencyP95": 53.0,
+  "byType": {
+   "text": {
+    "n": 49,
+    "recallAt5": 0.98,
+    "answerAccuracy": 0.816,
+    "citationPrecision": 0.649
+   },
+   "table": {
+    "n": 25,
+    "recallAt5": 0.92,
+    "answerAccuracy": 0.72,
+    "citationPrecision": 0.731
+   },
+   "chart": {
+    "n": 5,
+    "recallAt5": 0.8,
+    "answerAccuracy": 0.4,
+    "citationPrecision": 0.75
+   },
+   "none": {
+    "n": 6,
+    "correctRefusal": 1.0
+   }
+  },
+  "byFormat": {
+   "pdf": {
+    "n": 71,
+    "recallAt5": 0.944,
+    "answerAccuracy": 0.746,
+    "citationPrecision": 0.659,
+    "citationsWithPage": 1.0
+   },
+   "docx": {
+    "n": 4,
+    "recallAt5": 1.0,
+    "answerAccuracy": 1.0,
+    "citationPrecision": 0.333,
+    "citationsWithPage": 1.0
+   },
+   "txt": {
+    "n": 4,
+    "recallAt5": 1.0,
+    "answerAccuracy": 0.75,
+    "citationPrecision": 1.0,
+    "citationsWithPage": 0.0
+   }
+  }
+ },
+ "rows": [
+  {
+   "id": "a001",
+   "type": "text",
+   "question": "Trong tháng 3/2024, NCSC ghi nhận bao nhiêu địa chỉ website giả mạo cơ quan, tổ chức?",
+   "goldFile": "NCSC_BCT_03_2024.pdf",
+   "goldPage": 2,
+   "status": "answered",
+   "answer": "**Trong tháng 3/2024**, hệ thống của Trung tâm Giám sát an toàn không gian mạng quốc gia (NCSC) đã phát hiện **hơn 100** website giả mạo thương hiệu với mục đích lừa đảo được phát tán trên không gian mạng [S4].",
+   "seconds": 25.04,
+   "citations": [
+    {
+     "file": "NCSC_BCT_03_2024.pdf",
+     "page": 3,
+     "quote": "Trong tháng 3/2024, hệ thống của NCSC đã phát hiện hơn 100 website giả mạo thương hiệu với mục đích lừa đảo được phát tán trên không gian mạng."
+    }
+   ],
+   "retrieved": [
+    {
+     "file": "NCSC_BCT_03_2024.pdf",
+     "pages": [
+      2,
+      3
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "NCSC_BCT_03_2024.pdf",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "DongNai_SCT_BC08_2024.pdf",
+     "pages": [
+      3,
+      4
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "NCSC_BCT_03_2024.pdf",
+     "pages": [
+      3,
+      3
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "DongNai_SCT_BC08_2024.pdf",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "NCSC_BCT_03_2024.pdf",
+     "pages": [
+      3,
+      3
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "DongNai_SCT_BC08_2024.pdf",
+     "pages": [
+      4,
+      4
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "NCSC_BCT_03_2024.pdf",
+     "pages": [
+      12,
+      12
+     ],
+     "type": "table"
+    }
+   ],
+   "rank": 1,
+   "recall5": true,
+   "rr": 1.0,
+   "correct": false,
+   "falseRefusal": false,
+   "citeTotal": 1,
+   "citeGood": 0,
+   "citePaged": 1,
+   "citeGoodDoc": 1
+  },
+  {
+   "id": "a002",
+   "type": "text",
+   "question": "Tháng 3/2024, hệ thống giám sát kỹ thuật của NCSC ghi nhận bao nhiêu điểm yếu, lỗ hổng tại các hệ thống của cơ quan nhà nước?",
+   "goldFile": "NCSC_BCT_03_2024.pdf",
+   "goldPage": 3,
+   "status": "answered",
+   "answer": "**Tháng 3/2024**, Hệ thống giám sát kỹ thuật của NCSC đã ghi nhận có **88.990** điểm yếu, lỗ hổng an toàn thông tin tại các máy chủ, máy trạm, hệ thống thông tin của các cơ quan tổ chức nhà nước [S1].",
+   "seconds": 28.2,
+   "citations": [
+    {
+     "file": "NCSC_BCT_03_2024.pdf",
+     "page": 3,
+     "quote": "Trong tháng, Hệ thống giám sát kỹ thuật của NCSC đã ghi nhận có 88.990 điểm yếu, lỗ hổng an toàn thông tin tại các máy chủ, máy trạm, hệ thống thông tin của các"
+    }
+   ],
+   "retrieved": [
+    {
+     "file": "NCSC_BCT_03_2024.pdf",
+     "pages": [
+      3,
+      3
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "DongNai_SCT_BC08_2024.pdf",
+     "pages": [
+      4,
+      4
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "NCSC_BCT_03_2024.pdf",
+     "pages": [
+      3,
+      3
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "NCSC_BCT_03_2024.pdf",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "NCSC_BCT_03_2024.pdf",
+     "pages": [
+      7,
+      7
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "NCSC_BCT_03_2024.pdf",
+     "pages": [
+      4,
+      6
+     ],
+     "type": "table"
+    },
+    {
+     "file": "DongNai_SCT_BC08_2024.pdf",
+     "pages": [
+      4,
+      4
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "DongNai_SCT_BC08_2024.pdf",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "paragraph"
+    }
+   ],
+   "rank": 1,
+   "recall5": true,
+   "rr": 1.0,
+   "correct": true,
+   "falseRefusal": false,
+   "citeTotal": 1,
+   "citeGood": 1,
+   "citePaged": 1,
+   "citeGoodDoc": 1
+  },
+  {
+   "id": "a003",
+   "type": "table",
+   "question": "Lỗ hổng CVE-2024-1709 có điểm CVSS bao nhiêu và ảnh hưởng sản phẩm nào?",
+   "goldFile": "NCSC_BCT_03_2024.pdf",
+   "goldPage": 4,
+   "status": "answered",
+   "answer": "**CVE-2024-1709** có điểm **CVSS là 10.0 (Nghiêm trọng)** và ảnh hưởng đến sản phẩm **ConnectWise ScreenConnect**.",
+   "seconds": 45.23,
+   "citations": [
+    {
+     "file": "NCSC_BCT_03_2024.pdf",
+     "page": 4,
+     "quote": "1 / Mã điểm yếu/lỗ hổng = CVE-2024-1709\n1 / Mô tả = - Điểm CVSS: 10.0 (Nghiêm trọng) - Mô tả: Lỗ hổng cho phép đối tượng tấn công vượt qua bảo mật xác thực - Ản"
+    }
+   ],
+   "retrieved": [
+    {
+     "file": "NCSC_BCT_03_2024.pdf",
+     "pages": [
+      4,
+      6
+     ],
+     "type": "table"
+    },
+    {
+     "file": "CucHangHai_CanhBao_633.pdf",
+     "pages": [
+      6,
+      7
+     ],
+     "type": "table"
+    },
+    {
+     "file": "DongNai_SCT_BC08_2024.pdf",
+     "pages": [
+      5,
+      7
+     ],
+     "type": "table"
+    },
+    {
+     "file": "CucHangHai_CanhBao_633.pdf",
+     "pages": [
+      3,
+      6
+     ],
+     "type": "table"
+    },
+    {
+     "file": "ENISA_ThreatLandscape_2024_tr1-60.pdf",
+     "pages": [
+      35,
+      35
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "DongNai_SCT_BC08_2024.pdf",
+     "pages": [
+      14,
+      14
+     ],
+     "type": "table"
+    },
+    {
+     "file": "NCSC_BCT_03_2024.pdf",
+     "pages": [
+      16,
+      16
+     ],
+     "type": "table"
+    },
+    {
+     "file": "NCSC_BCT_03_2024.pdf",
+     "pages": [
+      3,
+      3
+     ],
+     "type": "paragraph"
+    }
+   ],
+   "rank": 1,
+   "recall5": true,
+   "rr": 1.0,
+   "correct": true,
+   "falseRefusal": false,
+   "citeTotal": 1,
+   "citeGood": 1,
+   "citePaged": 1,
+   "citeGoodDoc": 1
+  },
+  {
+   "id": "a004",
+   "type": "table",
+   "question": "CVE-2024-27198 trong báo cáo tháng 3/2024 ảnh hưởng tới sản phẩm nào?",
+   "goldFile": "NCSC_BCT_03_2024.pdf",
+   "goldPage": 5,
+   "status": "answered",
+   "answer": "**CVE-2024-27198** ảnh hưởng tới sản phẩm **JetBrains TeamCity**.",
+   "seconds": 43.75,
+   "citations": [
+    {
+     "file": "NCSC_BCT_03_2024.pdf",
+     "page": 5,
+     "quote": "3 / Mã điểm yếu/lỗ hổng = CVE-2024- 27198\n3 / Mô tả = - Điểm CVSS: 9.8 (Nghiêm trọng) - Mô tả: Lỗ hổng cho phép đối tượng tấn công vượt qua bảo mật xác thực - Ả"
+    }
+   ],
+   "retrieved": [
+    {
+     "file": "NCSC_BCT_03_2024.pdf",
+     "pages": [
+      4,
+      6
+     ],
+     "type": "table"
+    },
+    {
+     "file": "NCSC_BCT_03_2024.pdf",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "NCSC_BCT_03_2024.pdf",
+     "pages": [
+      16,
+      16
+     ],
+     "type": "table"
+    },
+    {
+     "file": "DongNai_SCT_BC08_2024.pdf",
+     "pages": [
+      14,
+      14
+     ],
+     "type": "table"
+    },
+    {
+     "file": "NCSC_BCT_03_2024.pdf",
+     "pages": [
+      3,
+      3
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "NCSC_BCT_03_2024.pdf",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "CucHangHai_CanhBao_633.pdf",
+     "pages": [
+      6,
+      7
+     ],
+     "type": "table"
+    },
+    {
+     "file": "DongNai_SCT_BC08_2024.pdf",
+     "pages": [
+      7,
+      7
+     ],
+     "type": "paragraph"
+    }
+   ],
+   "rank": 1,
+   "recall5": true,
+   "rr": 1.0,
+   "correct": true,
+   "falseRefusal": false,
+   "citeTotal": 1,
+   "citeGood": 1,
+   "citePaged": 1,
+   "citeGoodDoc": 1
+  },
+  {
+   "id": "a005",
+   "type": "text",
+   "question": "Đến tháng 8/2024 có bao nhiêu đơn vị kết nối chia sẻ dữ liệu giám sát với NCSC?",
+   "goldFile": "DongNai_SCT_BC08_2024.pdf",
+   "goldPage": 3,
+   "status": "answered",
+   "answer": "**Đến tháng 8/2024, đã có 87 đơn vị** (bao gồm 63 Tỉnh/Thành và 24 Bộ/Ngành) triển khai công tác giám sát an toàn thông tin và thực hiện kết nối chia sẻ dữ liệu với Trung tâm Giám sát an toàn không gian mạng quốc gia (NCSC).",
+   "seconds": 38.82,
+   "citations": [
+    {
+     "file": "DongNai_SCT_BC08_2024.pdf",
+     "page": 3,
+     "quote": "Đến tháng 8/2024 đã có 87 đơn vị (63 Tỉnh/Thành, 24 Bộ/Ngành) triển khai công tác giám sát an toàn thông tin và thực hiện kết nối chia sẻ dữ liệu giám sát với T"
+    }
+   ],
+   "retrieved": [
+    {
+     "file": "DongNai_SCT_BC08_2024.pdf",
+     "pages": [
+      3,
+      3
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "DongNai_SCT_BC08_2024.pdf",
+     "pages": [
+      3,
+      3
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "DongNai_SCT_BC08_2024.pdf",
+     "pages": [
+      3,
+      3
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "DongNai_SCT_BC08_2024.pdf",
+     "pages": [
+      8,
+      8
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "DongNai_SCT_BC08_2024.pdf",
+     "pages": [
+      4,
+      4
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "NCSC_BCT_03_2024.pdf",
+     "pages": [
+      7,
+      7
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "DongNai_SCT_BC08_2024.pdf",
+     "pages": [
+      4,
+      4
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "DongNai_SCT_BC08_2024.pdf",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "paragraph"
+    }
+   ],
+   "rank": 1,
+   "recall5": true,
+   "rr": 1.0,
+   "correct": true,
+   "falseRefusal": false,
+   "citeTotal": 1,
+   "citeGood": 1,
+   "citePaged": 1,
+   "citeGoodDoc": 1
+  },
+  {
+   "id": "a006",
+   "type": "text",
+   "question": "Trong tháng 8/2024, NCSC phát hiện bao nhiêu website giả mạo thương hiệu nhằm lừa đảo?",
+   "goldFile": "DongNai_SCT_BC08_2024.pdf",
+   "goldPage": 4,
+   "status": "answered",
+   "answer": "**Trong tháng 8/2024**, hệ thống của Trung tâm Giám sát an toàn không gian mạng quốc gia (NCSC) đã phát hiện **55** website giả mạo thương hiệu với mục đích lừa đảo được phát tán trên không gian mạng [S1][S4].",
+   "seconds": 32.05,
+   "citations": [
+    {
+     "file": "DongNai_SCT_BC08_2024.pdf",
+     "page": 4,
+     "quote": "Trong tháng 8/2024, hệ thống của NCSC đã phát hiện 55 website giả mạo thương hiệu với mục đích lừa đảo được phát tán trên không gian mạng."
+    },
+    {
+     "file": "DongNai_SCT_BC08_2024.pdf",
+     "page": 1,
+     "quote": "Trong tháng 8/2024, hệ thống giám sát, cảnh báo sớm rủi ro của Trung tâm Giám sát an toàn không gian mạng quốc gia (NCSC), Cục An toàn thông tin đã ghi nhận hàn"
+    }
+   ],
+   "retrieved": [
+    {
+     "file": "DongNai_SCT_BC08_2024.pdf",
+     "pages": [
+      4,
+      4
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "NCSC_BCT_03_2024.pdf",
+     "pages": [
+      2,
+      3
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "DongNai_SCT_BC08_2024.pdf",
+     "pages": [
+      3,
+      4
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "DongNai_SCT_BC08_2024.pdf",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "NCSC_BCT_03_2024.pdf",
+     "pages": [
+      3,
+      3
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "NCSC_BCT_03_2024.pdf",
+     "pages": [
+      12,
+      12
+     ],
+     "type": "table"
+    },
+    {
+     "file": "NCSC_BCT_03_2024.pdf",
+     "pages": [
+      13,
+      14
+     ],
+     "type": "table"
+    },
+    {
+     "file": "NCSC_BCT_03_2024.pdf",
+     "pages": [
+      14,
+      15
+     ],
+     "type": "table"
+    }
+   ],
+   "rank": 1,
+   "recall5": true,
+   "rr": 1.0,
+   "correct": true,
+   "falseRefusal": false,
+   "citeTotal": 2,
+   "citeGood": 1,
+   "citePaged": 2,
+   "citeGoodDoc": 2
+  },
+  {
+   "id": "a007",
+   "type": "table",
+   "question": "Theo phụ lục báo cáo tháng 8/2024, lỗ hổng CVE-2022-26809 tồn tại trên bao nhiêu máy?",
+   "goldFile": "DongNai_SCT_BC08_2024.pdf",
+   "goldPage": 14,
+   "status": "answered",
+   "answer": "**Theo báo cáo tháng 8/2024**, lỗ hổng **CVE-2022-26809** tồn tại trên **15.468** máy.",
+   "seconds": 27.18,
+   "citations": [
+    {
+     "file": "DongNai_SCT_BC08_2024.pdf",
+     "page": 14,
+     "quote": "1 / SL máy bị ảnh hưởng = 15468"
+    }
+   ],
+   "retrieved": [
+    {
+     "file": "DongNai_SCT_BC08_2024.pdf",
+     "pages": [
+      4,
+      4
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "NCSC_BCT_03_2024.pdf",
+     "pages": [
+      16,
+      16
+     ],
+     "type": "table"
+    },
+    {
+     "file": "NCSC_BCT_03_2024.pdf",
+     "pages": [
+      3,
+      3
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "DongNai_SCT_BC08_2024.pdf",
+     "pages": [
+      14,
+      14
+     ],
+     "type": "table"
+    },
+    {
+     "file": "DongNai_SCT_BC08_2024.pdf",
+     "pages": [
+      4,
+      4
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+     "pages": [
+      6,
+      6
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "DongNai_SCT_BC08_2024.pdf",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "NCSC_BCT_03_2024.pdf",
+     "pages": [
+      3,
+      3
+     ],
+     "type": "paragraph"
+    }
+   ],
+   "rank": 4,
+   "recall5": true,
+   "rr": 0.25,
+   "correct": true,
+   "falseRefusal": false,
+   "citeTotal": 1,
+   "citeGood": 1,
+   "citePaged": 1,
+   "citeGoodDoc": 1
+  },
+  {
+   "id": "a008",
+   "type": "table",
+   "question": "Lỗ hổng CVE-2024-6387 nêu trong báo cáo tháng 8/2024 ảnh hưởng phần mềm nào?",
+   "goldFile": "DongNai_SCT_BC08_2024.pdf",
+   "goldPage": 7,
+   "status": "answered",
+   "answer": "**CVE-2024-6387** ảnh hưởng đến phần mềm **OpenSSH**. Lỗ hổng này có điểm CVSS là 8.1 (Cao), cho phép đối tượng tấn công truy cập và thực hiện các hành vi trái phép, đồng thời đã có mã khai thác và đang bị khai thác trong thực tế [S1].",
+   "seconds": 41.76,
+   "citations": [
+    {
+     "file": "DongNai_SCT_BC08_2024.pdf",
+     "page": 7,
+     "quote": "11 / Mã điểm yếu/lỗ hổng = CVE-2024- 6387\n11 / Mô tả = - Điểm CVSS: 8.1 (Cao) - Mô tả: Lỗ hổng cho phép đối tượng tấn công truy cập và thực hiện các hành vi trá"
+    }
+   ],
+   "retrieved": [
+    {
+     "file": "DongNai_SCT_BC08_2024.pdf",
+     "pages": [
+      5,
+      7
+     ],
+     "type": "table"
+    },
+    {
+     "file": "CucHangHai_CanhBao_633.pdf",
+     "pages": [
+      6,
+      7
+     ],
+     "type": "table"
+    },
+    {
+     "file": "NCSC_BCT_03_2024.pdf",
+     "pages": [
+      4,
+      6
+     ],
+     "type": "table"
+    },
+    {
+     "file": "DongNai_SCT_BC08_2024.pdf",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "DongNai_SCT_BC08_2024.pdf",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "DongNai_SCT_BC08_2024.pdf",
+     "pages": [
+      7,
+      7
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "DongNai_SCT_BC08_2024.pdf",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "DongNai_SCT_BC08_2024.pdf",
+     "pages": [
+      4,
+      4
+     ],
+     "type": "paragraph"
+    }
+   ],
+   "rank": 1,
+   "recall5": true,
+   "rr": 1.0,
+   "correct": true,
+   "falseRefusal": false,
+   "citeTotal": 1,
+   "citeGood": 1,
+   "citePaged": 1,
+   "citeGoodDoc": 1
+  },
+  {
+   "id": "a009",
+   "type": "text",
+   "question": "Tháng 01/2022, hệ thống giám sát ngành BHXH ghi nhận bao nhiêu IP của các đơn vị nằm trong mạng botnet?",
+   "goldFile": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+   "goldPage": 2,
+   "status": "answered",
+   "answer": "**Hệ thống giám sát của Trung tâm điều hành hệ thống thông tin Ngành BHXH Việt Nam đã ghi nhận 1.228 IP** của các đơn vị trực thuộc BHXH Việt Nam và BHXH các tỉnh, thành phố nằm trong mạng botnet [S1].",
+   "seconds": 38.49,
+   "citations": [
+    {
+     "file": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+     "page": 2,
+     "quote": "Hệ thống giám sát của Trung tâm điều hành hệ thống thông tin Ngành BHXH Việt Nam đã ghi nhận 1.228 IP của các đơn vị trực thuộc BHXH Việt Nam và BHXH các tỉnh, "
+    }
+   ],
+   "retrieved": [
+    {
+     "file": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+     "pages": [
+      3,
+      3
+     ],
+     "type": "chart"
+    },
+    {
+     "file": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "chart"
+    },
+    {
+     "file": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+     "pages": [
+      9,
+      9
+     ],
+     "type": "table"
+    },
+    {
+     "file": "DongNai_SCT_BC08_2024.pdf",
+     "pages": [
+      8,
+      8
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+     "pages": [
+      10,
+      10
+     ],
+     "type": "table"
+    },
+    {
+     "file": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+     "pages": [
+      7,
+      7
+     ],
+     "type": "table"
+    }
+   ],
+   "rank": 1,
+   "recall5": true,
+   "rr": 1.0,
+   "correct": true,
+   "falseRefusal": false,
+   "citeTotal": 1,
+   "citeGood": 1,
+   "citePaged": 1,
+   "citeGoodDoc": 1
+  },
+  {
+   "id": "a010",
+   "type": "text",
+   "question": "Tháng 01/2022, mạng WAN ngành BHXH ghi nhận bao nhiêu sự cố kênh truyền gây gián đoạn?",
+   "goldFile": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+   "goldPage": 5,
+   "status": "answered",
+   "answer": "**Tháng 01/2022**, hệ thống giám sát phát hiện có **1.023** sự cố kênh truyền gây gián đoạn hoạt động, trong đó: 76 sự cố kênh truyền Viettel, 43 sự cố kênh truyền VNPT, 65 sự cố thiết bị, 754 sự cố mất điện và 85 sự cố khác [S1].",
+   "seconds": 34.63,
+   "citations": [
+    {
+     "file": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+     "page": 5,
+     "quote": "Hệ thống giám sát phát hiện có 1.023 sự cố kênh truyền gây gián đoạn hoạt động, trong đó 76 sự cố kênh truyền Viettel, 43 sự cố kênh truyền VNPT, 65 sự cố thiết"
+    }
+   ],
+   "retrieved": [
+    {
+     "file": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+     "pages": [
+      5,
+      5
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+     "pages": [
+      7,
+      7
+     ],
+     "type": "table"
+    },
+    {
+     "file": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+     "pages": [
+      3,
+      3
+     ],
+     "type": "table"
+    },
+    {
+     "file": "BHXH_ViewFile.pdf",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+     "pages": [
+      4,
+      4
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+     "pages": [
+      6,
+      6
+     ],
+     "type": "paragraph"
+    }
+   ],
+   "rank": 1,
+   "recall5": true,
+   "rr": 1.0,
+   "correct": true,
+   "falseRefusal": false,
+   "citeTotal": 1,
+   "citeGood": 1,
+   "citePaged": 1,
+   "citeGoodDoc": 1
+  },
+  {
+   "id": "a011",
+   "type": "chart",
+   "question": "Theo biểu đồ máy tính có mã độc tháng 01/2022, BHXH tỉnh nào có nhiều máy tính nhiễm mã độc nhất và bao nhiêu máy?",
+   "goldFile": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+   "goldPage": 4,
+   "status": "answered",
+   "answer": "**BHXH tỉnh Long An** có nhiều máy tính nhiễm mã độc nhất với **134** máy.",
+   "seconds": 42.9,
+   "citations": [
+    {
+     "file": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+     "page": 4,
+     "quote": "Số lượng máy tính có mã độc / Long An = 134"
+    }
+   ],
+   "retrieved": [
+    {
+     "file": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+     "pages": [
+      4,
+      4
+     ],
+     "type": "chart"
+    },
+    {
+     "file": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+     "pages": [
+      4,
+      4
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+     "pages": [
+      13,
+      13
+     ],
+     "type": "table"
+    },
+    {
+     "file": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+     "pages": [
+      4,
+      4
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+     "pages": [
+      12,
+      13
+     ],
+     "type": "table"
+    },
+    {
+     "file": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+     "pages": [
+      11,
+      12
+     ],
+     "type": "table"
+    },
+    {
+     "file": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+     "pages": [
+      12,
+      12
+     ],
+     "type": "table"
+    },
+    {
+     "file": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+     "pages": [
+      14,
+      15
+     ],
+     "type": "table"
+    }
+   ],
+   "rank": 1,
+   "recall5": true,
+   "rr": 1.0,
+   "correct": true,
+   "falseRefusal": false,
+   "citeTotal": 1,
+   "citeGood": 1,
+   "citePaged": 1,
+   "citeGoodDoc": 1
+  },
+  {
+   "id": "a012",
+   "type": "chart",
+   "question": "Theo biểu đồ kết nối mã độc spyware, đơn vị nào có nhiều địa chỉ IP kết nối spyware nhất?",
+   "goldFile": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+   "goldPage": 3,
+   "status": "answered",
+   "answer": "**TP. Hồ Chí Minh** là đơn vị có nhiều địa chỉ IP kết nối mã độc spyware nhất với **81** địa chỉ [S2].",
+   "seconds": 38.96,
+   "citations": [
+    {
+     "file": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+     "page": 3,
+     "quote": "Số lượng địa chỉ IP / TP. Hồ Chí Minh = 81"
+    }
+   ],
+   "retrieved": [
+    {
+     "file": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+     "pages": [
+      3,
+      3
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+     "pages": [
+      3,
+      3
+     ],
+     "type": "chart"
+    },
+    {
+     "file": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+     "pages": [
+      10,
+      10
+     ],
+     "type": "table"
+    },
+    {
+     "file": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+     "pages": [
+      9,
+      9
+     ],
+     "type": "table"
+    },
+    {
+     "file": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+     "pages": [
+      10,
+      10
+     ],
+     "type": "table"
+    },
+    {
+     "file": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+     "pages": [
+      9,
+      10
+     ],
+     "type": "table"
+    },
+    {
+     "file": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "paragraph"
+    }
+   ],
+   "rank": 1,
+   "recall5": true,
+   "rr": 1.0,
+   "correct": true,
+   "falseRefusal": false,
+   "citeTotal": 1,
+   "citeGood": 1,
+   "citePaged": 1,
+   "citeGoodDoc": 1
+  },
+  {
+   "id": "a013",
+   "type": "table",
+   "question": "Theo phụ lục 1, BHXH tỉnh Lạng Sơn có bao nhiêu lượt kết nối tới máy chủ CnC?",
+   "goldFile": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+   "goldPage": 7,
+   "status": "answered",
+   "answer": "**BHXH tỉnh Lạng Sơn** có **134.941** lượt kết nối tới máy chủ CnC.",
+   "seconds": 50.46,
+   "citations": [
+    {
+     "file": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+     "page": 7,
+     "quote": "13 / Mã tỉnh = G24.020\n13 / Tên đơn vị = Lạng Sơn\n13 / Số lượng IP LAN kết nối = 10\n13 / Số lượng IP CnC kết nối = 20\n13 / Số lượt kết nối CnC = 134941"
+    }
+   ],
+   "retrieved": [
+    {
+     "file": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+     "pages": [
+      8,
+      8
+     ],
+     "type": "table"
+    },
+    {
+     "file": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+     "pages": [
+      8,
+      8
+     ],
+     "type": "table"
+    },
+    {
+     "file": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+     "pages": [
+      7,
+      7
+     ],
+     "type": "table"
+    },
+    {
+     "file": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+     "pages": [
+      7,
+      8
+     ],
+     "type": "table"
+    },
+    {
+     "file": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "chart"
+    },
+    {
+     "file": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+     "pages": [
+      4,
+      4
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+     "pages": [
+      10,
+      10
+     ],
+     "type": "table"
+    }
+   ],
+   "rank": 3,
+   "recall5": true,
+   "rr": 0.3333333333333333,
+   "correct": true,
+   "falseRefusal": false,
+   "citeTotal": 1,
+   "citeGood": 1,
+   "citePaged": 1,
+   "citeGoodDoc": 1
+  },
+  {
+   "id": "a014",
+   "type": "table",
+   "question": "Theo phụ lục 3, BHXH tỉnh Nghệ An phát hiện mã độc trên bao nhiêu máy tính?",
+   "goldFile": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+   "goldPage": 12,
+   "status": "answered",
+   "answer": "**BHXH tỉnh Nghệ An** phát hiện mã độc trên **94** máy tính.",
+   "seconds": 56.06,
+   "citations": [
+    {
+     "file": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+     "page": 12,
+     "quote": "27 / Tên đơn vị = Nghệ An\n27 / Số lượng máy tính phát hiện mã độc = 94"
+    }
+   ],
+   "retrieved": [
+    {
+     "file": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+     "pages": [
+      4,
+      4
+     ],
+     "type": "chart"
+    },
+    {
+     "file": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+     "pages": [
+      3,
+      4
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+     "pages": [
+      13,
+      13
+     ],
+     "type": "table"
+    },
+    {
+     "file": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+     "pages": [
+      12,
+      13
+     ],
+     "type": "table"
+    },
+    {
+     "file": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+     "pages": [
+      12,
+      12
+     ],
+     "type": "table"
+    },
+    {
+     "file": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+     "pages": [
+      4,
+      4
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+     "pages": [
+      11,
+      12
+     ],
+     "type": "table"
+    },
+    {
+     "file": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+     "pages": [
+      4,
+      4
+     ],
+     "type": "paragraph"
+    }
+   ],
+   "rank": 3,
+   "recall5": true,
+   "rr": 0.3333333333333333,
+   "correct": true,
+   "falseRefusal": false,
+   "citeTotal": 1,
+   "citeGood": 1,
+   "citePaged": 1,
+   "citeGoodDoc": 1
+  },
+  {
+   "id": "a015",
+   "type": "chart",
+   "question": "Việt Nam xếp hạng bao nhiêu trên thế giới trong Chỉ số an toàn thông tin mạng toàn cầu GCI 2024 và đạt bao nhiêu điểm?",
+   "goldFile": "ATTT_BoTNMT_2024.pdf",
+   "goldPage": 3,
+   "status": "answered",
+   "answer": "**Xếp hạng** của Việt Nam trong Chỉ số an toàn thông tin mạng toàn cầu (GCI) năm 2024 là **17**, với **57%** phụ nữ sử dụng mạng so với 66% nam giới. Tuy nhiên, cần lưu ý rằng con số 57% là tỷ lệ sử dụng mạng của phụ nữ, không phải điểm số xếp hạng.",
+   "seconds": 38.36,
+   "citations": [
+    {
+     "file": "ATTT_BoTNMT_2024.pdf",
+     "page": 3,
+     "quote": "Xếp hạng Việt Nam / 2024 = 17"
+    },
+    {
+     "file": "VCCI_2024_tr1-50.pdf",
+     "page": 17,
+     "quote": "chỉ có 57% phụ nữ sử dụng Mạng so với 66% nam giới"
+    }
+   ],
+   "retrieved": [
+    {
+     "file": "ATTT_BoTNMT_2024.pdf",
+     "pages": [
+      3,
+      3
+     ],
+     "type": "chart"
+    },
+    {
+     "file": "ATTT_BoTNMT_2024.pdf",
+     "pages": [
+      9,
+      9
+     ],
+     "type": "listItem"
+    },
+    {
+     "file": "VCCI_2024_tr1-50.pdf",
+     "pages": [
+      17,
+      17
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "VCCI_2024_tr1-50.pdf",
+     "pages": [
+      5,
+      5
+     ],
+     "type": "table"
+    },
+    {
+     "file": "VCCI_2024_tr1-50.pdf",
+     "pages": [
+      4,
+      5
+     ],
+     "type": "table"
+    },
+    {
+     "file": "VCCI_2024_tr1-50.pdf",
+     "pages": [
+      17,
+      17
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "VCCI_2024_tr1-50.pdf",
+     "pages": [
+      8,
+      8
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "VCCI_2024_tr1-50.pdf",
+     "pages": [
+      4,
+      4
+     ],
+     "type": "table"
+    }
+   ],
+   "rank": 1,
+   "recall5": true,
+   "rr": 1.0,
+   "correct": false,
+   "falseRefusal": false,
+   "citeTotal": 2,
+   "citeGood": 1,
+   "citePaged": 2,
+   "citeGoodDoc": 1
+  },
+  {
+   "id": "a016",
+   "type": "text",
+   "question": "Tỷ lệ phê duyệt hồ sơ đề xuất cấp độ của các hệ thống thông tin Bộ Tài nguyên và Môi trường là bao nhiêu?",
+   "goldFile": "ATTT_BoTNMT_2024.pdf",
+   "goldPage": 7,
+   "status": "answered",
+   "answer": "**Tỷ lệ phê duyệt Hồ sơ đề xuất cấp độ (HSĐXCĐ) của các hệ thống thông tin thuộc Bộ Tài nguyên và Môi trường là 39%**.",
+   "seconds": 21.81,
+   "citations": [
+    {
+     "file": "ATTT_BoTNMT_2024.pdf",
+     "page": 7,
+     "quote": "Tỷ lệ phê duyệt HSĐXCĐ: 39% (39 HTTT/100 HTTT đang hoạt động)"
+    }
+   ],
+   "retrieved": [
+    {
+     "file": "ATTT_BoTNMT_2024.pdf",
+     "pages": [
+      7,
+      7
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "GioiThieu_TT12_2022.pdf",
+     "pages": [
+      4,
+      4
+     ],
+     "type": "chart"
+    },
+    {
+     "file": "TT12_2022_BTTTT.pdf",
+     "pages": [
+      12,
+      12
+     ],
+     "type": "listItem"
+    },
+    {
+     "file": "TT12_2022_BTTTT.pdf",
+     "pages": [
+      12,
+      12
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "TT12_2022_BTTTT.pdf",
+     "pages": [
+      12,
+      12
+     ],
+     "type": "listItem"
+    },
+    {
+     "file": "TT12_2022_BTTTT.pdf",
+     "pages": [
+      5,
+      5
+     ],
+     "type": "listItem"
+    },
+    {
+     "file": "KhanhHoa_SCT_KH39_2025.pdf",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "TT12_2022_BTTTT.pdf",
+     "pages": [
+      7,
+      7
+     ],
+     "type": "listItem"
+    }
+   ],
+   "rank": 1,
+   "recall5": true,
+   "rr": 1.0,
+   "correct": true,
+   "falseRefusal": false,
+   "citeTotal": 1,
+   "citeGood": 1,
+   "citePaged": 1,
+   "citeGoodDoc": 1
+  },
+  {
+   "id": "a017",
+   "type": "chart",
+   "question": "Đến hết tháng 4/2023, toàn quốc có bao nhiêu hệ thống thông tin đang vận hành và bao nhiêu hệ thống đã được phê duyệt hồ sơ đề xuất cấp độ?",
+   "goldFile": "GioiThieu_TT12_2022.pdf",
+   "goldPage": 4,
+   "status": "refused",
+   "answer": "Không tìm thấy thông tin trong tài liệu.",
+   "seconds": 13.75,
+   "citations": [],
+   "retrieved": [
+    {
+     "file": "TT12_2022_BTTTT.pdf",
+     "pages": [
+      12,
+      12
+     ],
+     "type": "listItem"
+    },
+    {
+     "file": "TT12_2022_BTTTT.pdf",
+     "pages": [
+      5,
+      5
+     ],
+     "type": "listItem"
+    },
+    {
+     "file": "TT12_2022_BTTTT.pdf",
+     "pages": [
+      12,
+      12
+     ],
+     "type": "listItem"
+    },
+    {
+     "file": "KhanhHoa_KH_UngPho_ATTT_2026.pdf",
+     "pages": [
+      11,
+      11
+     ],
+     "type": "listItem"
+    },
+    {
+     "file": "KhanhHoa_SCT_KH39_2025.pdf",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "GioiThieu_TT12_2022.pdf",
+     "pages": [
+      14,
+      14
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "TT12_2022_BTTTT.pdf",
+     "pages": [
+      7,
+      7
+     ],
+     "type": "listItem"
+    },
+    {
+     "file": "ThanhHoa_DT_VBDTPT_2026.pdf",
+     "pages": [
+      12,
+      12
+     ],
+     "type": "listItem"
+    }
+   ],
+   "rank": null,
+   "recall5": false,
+   "rr": 0.0,
+   "correct": false,
+   "falseRefusal": true,
+   "citeTotal": 0,
+   "citeGood": 0,
+   "citePaged": 0,
+   "citeGoodDoc": 0
+  },
+  {
+   "id": "a018",
+   "type": "chart",
+   "question": "Tỷ lệ hệ thống thông tin của địa phương đã được phê duyệt hồ sơ đề xuất cấp độ (đến hết T4/2023) là bao nhiêu?",
+   "goldFile": "GioiThieu_TT12_2022.pdf",
+   "goldPage": 4,
+   "status": "refused",
+   "answer": "Không tìm thấy thông tin trong tài liệu.",
+   "seconds": 14.42,
+   "citations": [],
+   "retrieved": [
+    {
+     "file": "GioiThieu_TT12_2022.pdf",
+     "pages": [
+      4,
+      4
+     ],
+     "type": "chart"
+    },
+    {
+     "file": "KhanhHoa_SCT_KH39_2025.pdf",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "TT12_2022_BTTTT.pdf",
+     "pages": [
+      12,
+      12
+     ],
+     "type": "listItem"
+    },
+    {
+     "file": "TT12_2022_BTTTT.pdf",
+     "pages": [
+      5,
+      5
+     ],
+     "type": "listItem"
+    },
+    {
+     "file": "ATTT_BoTNMT_2024.pdf",
+     "pages": [
+      7,
+      7
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "KhanhHoa_KH_UngPho_ATTT_2026.pdf",
+     "pages": [
+      11,
+      11
+     ],
+     "type": "listItem"
+    },
+    {
+     "file": "TT12_2022_BTTTT.pdf",
+     "pages": [
+      12,
+      12
+     ],
+     "type": "listItem"
+    },
+    {
+     "file": "ThanhHoa_DT_VBDTPT_2026.pdf",
+     "pages": [
+      12,
+      12
+     ],
+     "type": "listItem"
+    }
+   ],
+   "rank": 1,
+   "recall5": true,
+   "rr": 1.0,
+   "correct": false,
+   "falseRefusal": true,
+   "citeTotal": 0,
+   "citeGood": 0,
+   "citePaged": 0,
+   "citeGoodDoc": 0
+  },
+  {
+   "id": "a019",
+   "type": "text",
+   "question": "Quyết định 4241/QĐ-BGDĐT ban hành kế hoạch hành động về an toàn, an ninh mạng được ký ngày nào?",
+   "goldFile": "BGDDT_KH_AnNinhMang_2025.pdf",
+   "goldPage": 1,
+   "status": "answered",
+   "answer": "**Quyết định số 4241/QĐ-BGDĐT** được ban hành kèm theo Kế hoạch hành động triển khai thực hiện Chiến lược An toàn, An ninh mạng quốc gia đến năm 2025, tầm nhìn 2030 và có hiệu lực thi hành kể từ ngày ký [S1][S3].",
+   "seconds": 20.36,
+   "citations": [
+    {
+     "file": "BGDDT_KH_AnNinhMang_2025.pdf",
+     "page": 2,
+     "quote": "Ban hành kèm theo Quyết định số 4241/QĐ-BGDĐT ngày 11/12/2023 của Bộ trưởng Bộ Giáo"
+    },
+    {
+     "file": "BGDDT_KH_AnNinhMang_2025.pdf",
+     "page": 1,
+     "quote": "Quyết định này có hiệu lực thi hành kể từ ngày ký."
+    }
+   ],
+   "retrieved": [
+    {
+     "file": "BGDDT_KH_AnNinhMang_2025.pdf",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "BGDDT_KH_AnNinhMang_2025.pdf",
+     "pages": [
+      3,
+      3
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "BGDDT_KH_AnNinhMang_2025.pdf",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "BGDDT_KH_AnNinhMang_2025.pdf",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "listItem"
+    },
+    {
+     "file": "BGDDT_KH_AnNinhMang_2025.pdf",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "DeCuong_Luat_ANM_CTU.pdf",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "BGDDT_KH_AnNinhMang_2025.pdf",
+     "pages": [
+      3,
+      5
+     ],
+     "type": "table"
+    },
+    {
+     "file": "ThanhHoa_DT_VBDTPT_2026.pdf",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "listItem"
+    }
+   ],
+   "rank": 1,
+   "recall5": true,
+   "rr": 1.0,
+   "correct": false,
+   "falseRefusal": false,
+   "citeTotal": 2,
+   "citeGood": 2,
+   "citePaged": 2,
+   "citeGoodDoc": 2
+  },
+  {
+   "id": "a020",
+   "type": "table",
+   "question": "Theo kế hoạch của Bộ GD&ĐT, diễn tập ứng phó, ứng cứu sự cố an toàn, an ninh mạng tổ chức tối thiểu bao lâu một lần?",
+   "goldFile": "BGDDT_KH_AnNinhMang_2025.pdf",
+   "goldPage": 5,
+   "status": "refused",
+   "answer": "Không tìm thấy thông tin trong tài liệu.",
+   "seconds": 12.14,
+   "citations": [],
+   "retrieved": [
+    {
+     "file": "ThachQuang_KH_UngCuu_ATTT_2025.pdf",
+     "pages": [
+      6,
+      6
+     ],
+     "type": "listItem"
+    },
+    {
+     "file": "ThanhHoa_DT_VBDTPT_2026.pdf",
+     "pages": [
+      4,
+      5
+     ],
+     "type": "listItem"
+    },
+    {
+     "file": "SBV_331375.docx",
+     "pages": [
+      27,
+      27
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "NinhBinh_KH112_2024.pdf",
+     "pages": [
+      9,
+      9
+     ],
+     "type": "listItem"
+    },
+    {
+     "file": "NinhBinh_KH112_2024.pdf",
+     "pages": [
+      8,
+      8
+     ],
+     "type": "listItem"
+    },
+    {
+     "file": "NinhBinh_KH112_2024.pdf",
+     "pages": [
+      8,
+      8
+     ],
+     "type": "listItem"
+    },
+    {
+     "file": "ThachQuang_KH_UngCuu_ATTT_2025.pdf",
+     "pages": [
+      5,
+      5
+     ],
+     "type": "listItem"
+    },
+    {
+     "file": "ThanhHoa_DT_VBDTPT_2026.pdf",
+     "pages": [
+      2,
+      3
+     ],
+     "type": "listItem"
+    }
+   ],
+   "rank": null,
+   "recall5": false,
+   "rr": 0.0,
+   "correct": false,
+   "falseRefusal": true,
+   "citeTotal": 0,
+   "citeGood": 0,
+   "citePaged": 0,
+   "citeGoodDoc": 0
+  },
+  {
+   "id": "a021",
+   "type": "text",
+   "question": "Hệ thống thông tin Ứng dụng VssID được đề xuất cấp độ an toàn mấy?",
+   "goldFile": "BHXH_QD_CapDo_VssID.pdf",
+   "goldPage": 2,
+   "status": "answered",
+   "answer": "**Hệ thống thông tin** \"Ứng dụng VssID - Bảo hiểm xã hội số\" được đề xuất cấp độ an toàn là **Cấp độ 3**.",
+   "seconds": 17.89,
+   "citations": [
+    {
+     "file": "BHXH_QD_CapDo_VssID.pdf",
+     "page": 1,
+     "quote": "Cấp độ an toàn hệ thống thông tin đề xuất: Cấp độ 3"
+    }
+   ],
+   "retrieved": [
+    {
+     "file": "BHXH_QD_CapDo_VssID.pdf",
+     "pages": [
+      1,
+      2
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "BHXH_QD_CapDo_VssID.pdf",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "BHXH_QD_CapDo_VssID.pdf",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "listItem"
+    },
+    {
+     "file": "BHXH_QD_CapDo_VssID.pdf",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "TT12_2022_BTTTT.pdf",
+     "pages": [
+      7,
+      7
+     ],
+     "type": "listItem"
+    },
+    {
+     "file": "BHXH_QD_CapDo_VssID.pdf",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "TT12_2022_BTTTT.pdf",
+     "pages": [
+      8,
+      8
+     ],
+     "type": "listItem"
+    },
+    {
+     "file": "TT12_2022_BTTTT.pdf",
+     "pages": [
+      12,
+      12
+     ],
+     "type": "listItem"
+    }
+   ],
+   "rank": 1,
+   "recall5": true,
+   "rr": 1.0,
+   "correct": true,
+   "falseRefusal": false,
+   "citeTotal": 1,
+   "citeGood": 0,
+   "citePaged": 1,
+   "citeGoodDoc": 1
+  },
+  {
+   "id": "a022",
+   "type": "text",
+   "question": "Đội ứng cứu sự cố an toàn thông tin mạng ngành BHXH được thành lập theo quyết định số nào?",
+   "goldFile": "BHXH_ViewFile.pdf",
+   "goldPage": 1,
+   "status": "answered",
+   "answer": "**Đội ứng cứu sự cố an toàn thông tin mạng ngành Bảo hiểm xã hội Việt Nam** được thành lập theo **Quyết định số 987/QĐ-BHXH ngày 11 tháng 7 năm 2024** của Tổng Giám đốc Bảo hiểm xã hội Việt Nam.",
+   "seconds": 24.89,
+   "citations": [
+    {
+     "file": "BHXH_ViewFile.pdf",
+     "page": 1,
+     "quote": "Căn cứ Quyết định số 987/QĐ-BHXH ngày 11 tháng 7 năm 2024 của Tổng Giám đốc Bảo hiểm xã hội Việt Nam kiện toàn đội ứng cứu sự cố an toàn thông tin mạng ngành Bả"
+    },
+    {
+     "file": "BHXH_ViewFile.pdf",
+     "page": 3,
+     "quote": "Đội ứng cứu sự cố ATTT mạng ngành BHXH Việt Nam (sau đây gọi là Đội ứng cứu sự cố) là công chức, viên chức và lao động hợp đồng làm công tác ATTT mạng theo Quyế"
+    }
+   ],
+   "retrieved": [
+    {
+     "file": "BHXH_ViewFile.pdf",
+     "pages": [
+      3,
+      4
+     ],
+     "type": "listItem"
+    },
+    {
+     "file": "BHXH_ViewFile.pdf",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "BHXH_ViewFile.pdf",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "listItem"
+    },
+    {
+     "file": "BHXH_ViewFile.pdf",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "BHXH_ViewFile.pdf",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "ThanhHoa_DT_VBDTPT_2026.pdf",
+     "pages": [
+      13,
+      13
+     ],
+     "type": "listItem"
+    },
+    {
+     "file": "BHXH_ViewFile.pdf",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "BHXH_ViewFile.pdf",
+     "pages": [
+      8,
+      8
+     ],
+     "type": "listItem"
+    }
+   ],
+   "rank": 1,
+   "recall5": true,
+   "rr": 1.0,
+   "correct": true,
+   "falseRefusal": false,
+   "citeTotal": 2,
+   "citeGood": 1,
+   "citePaged": 2,
+   "citeGoodDoc": 2
+  },
+  {
+   "id": "a023",
+   "type": "text",
+   "question": "Ai là Thường trực Ban Chỉ đạo ứng cứu khẩn cấp sự cố ATTT mạng ngành BHXH Việt Nam?",
+   "goldFile": "BHXH_ViewFile.pdf",
+   "goldPage": 4,
+   "status": "answered",
+   "answer": "**Thường trực Ban Chỉ đạo ứng cứu khẩn cấp sự cố an toàn thông tin mạng ngành Bảo hiểm xã hội Việt Nam** là **Phó Tổng Giám đốc BHXH Việt Nam phụ trách lĩnh vực CNTT** [S1].",
+   "seconds": 22.82,
+   "citations": [
+    {
+     "file": "BHXH_ViewFile.pdf",
+     "page": 3,
+     "quote": "Thường trực Ban Chỉ đạo ứng cứu khẩn cấp sự cố ATTT mạng ngành BHXH Việt Nam (sau đây gọi là Thường trực Ban Chỉ đạo) là Phó Tổng Giám đốc BHXH Việt Nam phụ trá"
+    }
+   ],
+   "retrieved": [
+    {
+     "file": "BHXH_ViewFile.pdf",
+     "pages": [
+      3,
+      4
+     ],
+     "type": "listItem"
+    },
+    {
+     "file": "BHXH_ViewFile.pdf",
+     "pages": [
+      10,
+      10
+     ],
+     "type": "listItem"
+    },
+    {
+     "file": "BHXH_ViewFile.pdf",
+     "pages": [
+      14,
+      14
+     ],
+     "type": "listItem"
+    },
+    {
+     "file": "BHXH_ViewFile.pdf",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "listItem"
+    },
+    {
+     "file": "BHXH_ViewFile.pdf",
+     "pages": [
+      10,
+      11
+     ],
+     "type": "listItem"
+    },
+    {
+     "file": "BHXH_ViewFile.pdf",
+     "pages": [
+      12,
+      12
+     ],
+     "type": "listItem"
+    },
+    {
+     "file": "BHXH_ViewFile.pdf",
+     "pages": [
+      14,
+      14
+     ],
+     "type": "listItem"
+    },
+    {
+     "file": "BHXH_ViewFile.pdf",
+     "pages": [
+      11,
+      11
+     ],
+     "type": "listItem"
+    }
+   ],
+   "rank": 1,
+   "recall5": true,
+   "rr": 1.0,
+   "correct": true,
+   "falseRefusal": false,
+   "citeTotal": 1,
+   "citeGood": 0,
+   "citePaged": 1,
+   "citeGoodDoc": 1
+  },
+  {
+   "id": "a024",
+   "type": "text",
+   "question": "Số điện thoại đường dây nóng ứng cứu sự cố của VNCERT/CC là gì?",
+   "goldFile": "BTTTT_5644_CATTT.pdf",
+   "goldPage": 3,
+   "status": "answered",
+   "answer": "**Số điện thoại trực đường dây nóng ứng cứu sự cố** của Trung tâm Ứng cứu khẩn cấp không gian mạng Việt Nam (VNCERT/CC) là **0869.100.317**. Ngoài ra, VNCERT/CC còn có số điện thoại thường là 024.3640.4421 và thư điện tử ir@vncert.vn.",
+   "seconds": 24.23,
+   "citations": [
+    {
+     "file": "BTTTT_5644_CATTT.pdf",
+     "page": 3,
+     "quote": "Trung tâm Ứng cứu khẩn cấp không gian mạng Việt Nam (VNCERT/CC), điện thoại 024.3640.4421 hoặc số điện thoại trực đường dây nóng ứng cứu sự cố 0869.100.317, thư"
+    }
+   ],
+   "retrieved": [
+    {
+     "file": "BTTTT_5644_CATTT.pdf",
+     "pages": [
+      3,
+      3
+     ],
+     "type": "listItem"
+    },
+    {
+     "file": "BHXH_ViewFile.pdf",
+     "pages": [
+      3,
+      4
+     ],
+     "type": "listItem"
+    },
+    {
+     "file": "BTTTT_5644_CATTT.pdf",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "NinhBinh_KH112_2024.pdf",
+     "pages": [
+      9,
+      9
+     ],
+     "type": "listItem"
+    },
+    {
+     "file": "NinhBinh_KH112_2024.pdf",
+     "pages": [
+      6,
+      7
+     ],
+     "type": "listItem"
+    },
+    {
+     "file": "ThanhHoa_DT_VBDTPT_2026.pdf",
+     "pages": [
+      5,
+      5
+     ],
+     "type": "listItem"
+    },
+    {
+     "file": "NinhBinh_KH112_2024.pdf",
+     "pages": [
+      8,
+      8
+     ],
+     "type": "listItem"
+    },
+    {
+     "file": "NinhBinh_KH112_2024.pdf",
+     "pages": [
+      7,
+      7
+     ],
+     "type": "listItem"
+    }
+   ],
+   "rank": 1,
+   "recall5": true,
+   "rr": 1.0,
+   "correct": true,
+   "falseRefusal": false,
+   "citeTotal": 1,
+   "citeGood": 1,
+   "citePaged": 1,
+   "citeGoodDoc": 1
+  },
+  {
+   "id": "a025",
+   "type": "table",
+   "question": "Lỗ hổng CVE-2025-21298 trong cảnh báo tháng 02/2025 của Cục Hàng hải có điểm CVSS bao nhiêu?",
+   "goldFile": "CucHangHai_CanhBao_633.pdf",
+   "goldPage": 3,
+   "status": "answered",
+   "answer": "**Lỗ hổng** **CVE-2025-21298** có điểm **CVSS là 9.8 (Nghiêm trọng)**. Lỗ hổng này nằm trong hệ thống **Windows OLE**, cho phép đối tượng tấn công thực thi mã từ xa và ảnh hưởng đến các phiên bản Windows 10, Windows 11, Windows Server 2008, 2012, 2016, 2019, 2022, 2025 [S1].",
+   "seconds": 43.77,
+   "citations": [
+    {
+     "file": "CucHangHai_CanhBao_633.pdf",
+     "page": 6,
+     "quote": "2 / CVE = CVE- 2025- 21298\n2 / Mô tả = - Điểm CVSS: 9.8 (Nghiêm trọng). - Mô tả: Lỗ hổng trong Windows OLE cho phép đối tượng tấn công thực thi mã từ xa. - Ảnh "
+    }
+   ],
+   "retrieved": [
+    {
+     "file": "CucHangHai_CanhBao_633.pdf",
+     "pages": [
+      6,
+      7
+     ],
+     "type": "table"
+    },
+    {
+     "file": "CucHangHai_CanhBao_633.pdf",
+     "pages": [
+      3,
+      6
+     ],
+     "type": "table"
+    },
+    {
+     "file": "DongNai_SCT_BC08_2024.pdf",
+     "pages": [
+      5,
+      7
+     ],
+     "type": "table"
+    },
+    {
+     "file": "NCSC_BCT_03_2024.pdf",
+     "pages": [
+      4,
+      6
+     ],
+     "type": "table"
+    },
+    {
+     "file": "DongNai_SCT_BC08_2024.pdf",
+     "pages": [
+      14,
+      14
+     ],
+     "type": "table"
+    },
+    {
+     "file": "NCSC_BCT_03_2024.pdf",
+     "pages": [
+      16,
+      16
+     ],
+     "type": "table"
+    },
+    {
+     "file": "ENISA_ThreatLandscape_2024_tr1-60.pdf",
+     "pages": [
+      37,
+      37
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "CucHangHai_CanhBao_633.pdf",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "table"
+    }
+   ],
+   "rank": 2,
+   "recall5": true,
+   "rr": 0.5,
+   "correct": true,
+   "falseRefusal": false,
+   "citeTotal": 1,
+   "citeGood": 0,
+   "citePaged": 1,
+   "citeGoodDoc": 1
+  },
+  {
+   "id": "a026",
+   "type": "table",
+   "question": "CVE-2024-20767 trong phụ lục cảnh báo của Cục Hàng hải ảnh hưởng sản phẩm nào?",
+   "goldFile": "CucHangHai_CanhBao_633.pdf",
+   "goldPage": 7,
+   "status": "answered",
+   "answer": "**CVE-2024-20767** là lỗ hổng có điểm CVSS 7.4 (Cao), cho phép đối tượng tấn công truy cập và thực hiện các hành vi trái phép, ảnh hưởng đến sản phẩm **ColdFusion**. Lỗ hổng này đã có mã khai thác và đang bị khai thác trong thực tế [S4].",
+   "seconds": 30.31,
+   "citations": [
+    {
+     "file": "CucHangHai_CanhBao_633.pdf",
+     "page": 7,
+     "quote": "26 / CVE = CVE- 2024- 20767\n26 / Mô tả = - Điểm CVSS: 7.4 (Cao). - Mô tả: Lỗ hổng cho phép đối tượng tấn công truy cập và thực hiện các hành vi trái phép. - Ảnh"
+    }
+   ],
+   "retrieved": [
+    {
+     "file": "CucHangHai_CanhBao_633.pdf",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "NCSC_BCT_03_2024.pdf",
+     "pages": [
+      16,
+      16
+     ],
+     "type": "table"
+    },
+    {
+     "file": "DongNai_SCT_BC08_2024.pdf",
+     "pages": [
+      14,
+      14
+     ],
+     "type": "table"
+    },
+    {
+     "file": "CucHangHai_CanhBao_633.pdf",
+     "pages": [
+      6,
+      7
+     ],
+     "type": "table"
+    },
+    {
+     "file": "NCSC_BCT_03_2024.pdf",
+     "pages": [
+      4,
+      6
+     ],
+     "type": "table"
+    },
+    {
+     "file": "DongNai_SCT_BC08_2024.pdf",
+     "pages": [
+      5,
+      7
+     ],
+     "type": "table"
+    },
+    {
+     "file": "DongNai_SCT_BC08_2024.pdf",
+     "pages": [
+      7,
+      7
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "DongNai_SCT_BC08_2024.pdf",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "paragraph"
+    }
+   ],
+   "rank": 4,
+   "recall5": true,
+   "rr": 0.25,
+   "correct": true,
+   "falseRefusal": false,
+   "citeTotal": 1,
+   "citeGood": 1,
+   "citePaged": 1,
+   "citeGoodDoc": 1
+  },
+  {
+   "id": "a027",
+   "type": "text",
+   "question": "Theo CyStack, Nghị định 13/2023/NĐ-CP gồm bao nhiêu chương và bao nhiêu điều?",
+   "goldFile": "CyStack_ND13_DataSheet.pdf",
+   "goldPage": 2,
+   "status": "answered",
+   "answer": "**Nghị định 13** gồm tổng cộng **4 Chương** và **44 Điều**.",
+   "seconds": 31.45,
+   "citations": [
+    {
+     "file": "CyStack_ND13_DataSheet.pdf",
+     "page": 2,
+     "quote": "Nghịđịnh 13 gồm tổng cộng 4 Chương và 44 Điều"
+    }
+   ],
+   "retrieved": [
+    {
+     "file": "CyStack_ND13_DataSheet.pdf",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "TechForGood_PDPD_vi.pdf",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "CyStack_ND13_DataSheet.pdf",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "DakLak_DeCuong_LuatANM.docx",
+     "pages": [
+      6,
+      6
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "DeCuong_Luat_ANM_CTU.pdf",
+     "pages": [
+      8,
+      8
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "CyStack_ND13_DataSheet.pdf",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "TechForGood_PDPD_vi.pdf",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "CyStack_ND13_DataSheet.pdf",
+     "pages": [
+      4,
+      4
+     ],
+     "type": "paragraph"
+    }
+   ],
+   "rank": 1,
+   "recall5": true,
+   "rr": 1.0,
+   "correct": true,
+   "falseRefusal": false,
+   "citeTotal": 1,
+   "citeGood": 1,
+   "citePaged": 1,
+   "citeGoodDoc": 1
+  },
+  {
+   "id": "a028",
+   "type": "text",
+   "question": "CyStack được cấp phép hoạt động an ninh mạng theo giấy phép số nào?",
+   "goldFile": "CyStack_ND13_DataSheet.pdf",
+   "goldPage": 5,
+   "status": "answered",
+   "answer": "**Giấy phép số 272/GP-BTTTT**",
+   "seconds": 16.55,
+   "citations": [
+    {
+     "file": "CyStack_ND13_DataSheet.pdf",
+     "page": 5,
+     "quote": "Giấy phép hoạt động CyStack được Bộ Thông Tin và Truyền Thông cấp phép hoạt động trong lĩnh vực bảo mật/an ninh mạng tại Việt Nam vào năm 2018 theo Giấy phép số"
+    }
+   ],
+   "retrieved": [
+    {
+     "file": "CyStack_ND13_DataSheet.pdf",
+     "pages": [
+      5,
+      5
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "CyStack_ND13_DataSheet.pdf",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "CyStack_ND13_DataSheet.pdf",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "CyStack_ND13_DataSheet.pdf",
+     "pages": [
+      4,
+      4
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "CyStack_ND13_DataSheet.pdf",
+     "pages": [
+      4,
+      4
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "CyStack_ND13_DataSheet.pdf",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "CyStack_ND13_DataSheet.pdf",
+     "pages": [
+      4,
+      4
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "CyStack_ND13_DataSheet.pdf",
+     "pages": [
+      4,
+      4
+     ],
+     "type": "paragraph"
+    }
+   ],
+   "rank": 1,
+   "recall5": true,
+   "rr": 1.0,
+   "correct": true,
+   "falseRefusal": false,
+   "citeTotal": 1,
+   "citeGood": 1,
+   "citePaged": 1,
+   "citeGoodDoc": 1
+  },
+  {
+   "id": "a029",
+   "type": "text",
+   "question": "Luật An ninh mạng được Quốc hội thông qua ngày nào?",
+   "goldFile": "DeCuong_Luat_ANM_CTU.pdf",
+   "goldPage": 1,
+   "status": "answered",
+   "answer": "**Luật An ninh mạng** được Quốc hội khóa XIV, kỳ họp thứ 5 thông qua ngày **12/6/2018** [S1][S2][S3][S4][S5].",
+   "seconds": 31.63,
+   "citations": [
+    {
+     "file": "DeCuong_Luat_ANM_CTU.pdf",
+     "page": 1,
+     "quote": "Luật An ninh mạng được Quốc hội khóa XIV, kỳ họp thứ 5 thông qua ngày 12/6/2018."
+    },
+    {
+     "file": "DakLak_DeCuong_LuatANM.docx",
+     "page": 1,
+     "quote": "Ngày 12/6/2018, tại kỳ họp thứ 5, Quốc hội nước Cộng hòa xã hội chủ nghĩa Việt Nam khóa XIV đã thông qua Luật An ninh mạng số 24/2018/QH14"
+    },
+    {
+     "file": "Luat_AnNinhMang_2018.pdf",
+     "page": 17,
+     "quote": "Luật này được Quốc hội nước Cộng hòa xã hội chủ nghĩa Việt Nam khóa XIV, kỳ họp thứ 5 thông qua ngày 12 tháng 6 năm 2018."
+    },
+    {
+     "file": "DakLak_DeCuong_LuatANM.docx",
+     "page": 25,
+     "quote": "Chương VII quy định về Điều khoản thi hành (Điều 43). Theo đó, Luật An ninh mạng có hiệu lực thi hành từ ngày 01/01/2019."
+    },
+    {
+     "file": "DeCuong_Luat_ANM_CTU.pdf",
+     "page": 38,
+     "quote": "Chương VII quy định về Điều khoản thi hành (Điều 43). Theo đó, Luật an ninh mạng có hiệu lực thi hành từ ngày 01 tháng 01 năm 2019."
+    }
+   ],
+   "retrieved": [
+    {
+     "file": "DeCuong_Luat_ANM_CTU.pdf",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "DakLak_DeCuong_LuatANM.docx",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "Luat_AnNinhMang_2018.pdf",
+     "pages": [
+      17,
+      17
+     ],
+     "type": "listItem"
+    },
+    {
+     "file": "DakLak_DeCuong_LuatANM.docx",
+     "pages": [
+      25,
+      25
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "DeCuong_Luat_ANM_CTU.pdf",
+     "pages": [
+      38,
+      38
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "DeCuong_Luat_ANM_CTU.pdf",
+     "pages": [
+      6,
+      6
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "DakLak_DeCuong_LuatANM.docx",
+     "pages": [
+      4,
+      4
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "Luat_AnNinhMang_2018.pdf",
+     "pages": [
+      17,
+      17
+     ],
+     "type": "listItem"
+    }
+   ],
+   "rank": 1,
+   "recall5": true,
+   "rr": 1.0,
+   "correct": true,
+   "falseRefusal": false,
+   "citeTotal": 5,
+   "citeGood": 1,
+   "citePaged": 5,
+   "citeGoodDoc": 2
+  },
+  {
+   "id": "a030",
+   "type": "text",
+   "question": "Luật An ninh mạng số 24/2018/QH14 có hiệu lực thi hành từ ngày nào?",
+   "goldFile": "Luat_AnNinhMang_2018.pdf",
+   "goldPage": 17,
+   "status": "answered",
+   "answer": "**Luật An ninh mạng số 24/2018/QH14** có hiệu lực thi hành từ **ngày 01 tháng 01 năm 2019**.",
+   "seconds": 20.01,
+   "citations": [
+    {
+     "file": "DakLak_DeCuong_LuatANM.docx",
+     "page": 1,
+     "quote": "có hiệu lực thi hành từ ngày 01/01/2019"
+    },
+    {
+     "file": "DeCuong_Luat_ANM_CTU.pdf",
+     "page": 1,
+     "quote": "Luật có hiệu lực thi hành từ ngày 01 tháng 01 năm 2019"
+    }
+   ],
+   "retrieved": [
+    {
+     "file": "DakLak_DeCuong_LuatANM.docx",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "Luat_AnNinhMang_2018.pdf",
+     "pages": [
+      17,
+      17
+     ],
+     "type": "listItem"
+    },
+    {
+     "file": "DeCuong_Luat_ANM_CTU.pdf",
+     "pages": [
+      38,
+      38
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "DakLak_DeCuong_LuatANM.docx",
+     "pages": [
+      25,
+      25
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "DeCuong_Luat_ANM_CTU.pdf",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "Luat_AnNinhMang_2018.pdf",
+     "pages": [
+      17,
+      17
+     ],
+     "type": "listItem"
+    },
+    {
+     "file": "BGDDT_KH_AnNinhMang_2025.pdf",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "TechForGood_PDPD_vi.pdf",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "paragraph"
+    }
+   ],
+   "rank": 2,
+   "recall5": true,
+   "rr": 0.5,
+   "correct": true,
+   "falseRefusal": false,
+   "citeTotal": 2,
+   "citeGood": 0,
+   "citePaged": 2,
+   "citeGoodDoc": 0
+  },
+  {
+   "id": "a031",
+   "type": "text",
+   "question": "Thông tư 12/2022/TT-BTTTT có hiệu lực thi hành từ ngày nào?",
+   "goldFile": "TT12_2022_BTTTT.pdf",
+   "goldPage": 12,
+   "status": "answered",
+   "answer": "**Thông tư 12/2022/TT-BTTTT** có hiệu lực thi hành từ ngày **01 tháng 10 năm 2022** [S1].",
+   "seconds": 16.04,
+   "citations": [
+    {
+     "file": "TT12_2022_BTTTT.pdf",
+     "page": 12,
+     "quote": "Thông tư này có hiệu lực từ ngày 01 tháng 10 năm 2022"
+    }
+   ],
+   "retrieved": [
+    {
+     "file": "TT12_2022_BTTTT.pdf",
+     "pages": [
+      12,
+      13
+     ],
+     "type": "listItem"
+    },
+    {
+     "file": "GioiThieu_TT12_2022.pdf",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "TT12_2022_BTTTT.pdf",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "TT12_2022_BTTTT.pdf",
+     "pages": [
+      25,
+      25
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "TT12_2022_BTTTT.pdf",
+     "pages": [
+      15,
+      15
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "TT12_2022_BTTTT.pdf",
+     "pages": [
+      13,
+      13
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "TT12_2022_BTTTT.pdf",
+     "pages": [
+      12,
+      12
+     ],
+     "type": "listItem"
+    },
+    {
+     "file": "TT12_2022_BTTTT.pdf",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "paragraph"
+    }
+   ],
+   "rank": 1,
+   "recall5": true,
+   "rr": 1.0,
+   "correct": true,
+   "falseRefusal": false,
+   "citeTotal": 1,
+   "citeGood": 1,
+   "citePaged": 1,
+   "citeGoodDoc": 1
+  },
+  {
+   "id": "a032",
+   "type": "text",
+   "question": "Cơ quan nào biên soạn TCVN 11930:2017?",
+   "goldFile": "TCVN_11930_2017.pdf",
+   "goldPage": 6,
+   "status": "answered",
+   "answer": "**Cục An toàn thông tin** là cơ quan biên soạn Tiêu chuẩn TCVN 11930:2017 [S1].",
+   "seconds": 23.84,
+   "citations": [
+    {
+     "file": "TCVN_11930_2017.pdf",
+     "page": 6,
+     "quote": "TCVN 11930:2017 do Cục An toàn thông tin biên soạn, Bộ Thông tin và Truyền thông đề nghị, Tổng cục Tiêu chuẩn Đo lường Chất lượng thẩm định, Bộ Khoa học và Công"
+    }
+   ],
+   "retrieved": [
+    {
+     "file": "TCVN_11930_2017.pdf",
+     "pages": [
+      6,
+      6
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "TCVN_11930_2017.pdf",
+     "pages": [
+      7,
+      9
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "TCVN_11930_2017.pdf",
+     "pages": [
+      7,
+      7
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "TT12_2022_BTTTT.pdf",
+     "pages": [
+      13,
+      13
+     ],
+     "type": "table"
+    },
+    {
+     "file": "TCVN_11930_2017.pdf",
+     "pages": [
+      31,
+      32
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "TT12_2022_BTTTT.pdf",
+     "pages": [
+      21,
+      22
+     ],
+     "type": "table"
+    },
+    {
+     "file": "TT12_2022_BTTTT.pdf",
+     "pages": [
+      15,
+      16
+     ],
+     "type": "table"
+    },
+    {
+     "file": "TT12_2022_BTTTT.pdf",
+     "pages": [
+      25,
+      26
+     ],
+     "type": "table"
+    }
+   ],
+   "rank": 1,
+   "recall5": true,
+   "rr": 1.0,
+   "correct": true,
+   "falseRefusal": false,
+   "citeTotal": 1,
+   "citeGood": 1,
+   "citePaged": 1,
+   "citeGoodDoc": 1
+  },
+  {
+   "id": "a033",
+   "type": "text",
+   "question": "Quyết định nào ban hành danh mục lĩnh vực quan trọng cần ưu tiên bảo đảm an toàn thông tin mạng được nêu trong sổ tay ứng phó ransomware?",
+   "goldFile": "SoTay_UngPho_Ransomware.pdf",
+   "goldPage": 10,
+   "status": "answered",
+   "answer": "**Quyết định 632/QĐ-TTg** Ban hành Danh mục lĩnh vực quan trọng cần ưu tiên bảo đảm an toàn thông tin mạng và hệ thống thông tin quan trọng quốc gia khi áp dụng cho danh sách hệ thống thông tin của họ.",
+   "seconds": 20.68,
+   "citations": [
+    {
+     "file": "SoTay_UngPho_Ransomware.pdf",
+     "page": 10,
+     "quote": "dựa trên phân loại cơ sở hạ tầng trọng yếu đã được quy định trong quyết định 632/QĐ-TTg Ban hành Danh mục lĩnh vực quan trọng cần ưu tiên bảo đảm an toàn thông "
+    }
+   ],
+   "retrieved": [
+    {
+     "file": "SoTay_UngPho_Ransomware.pdf",
+     "pages": [
+      10,
+      10
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "SoTay_UngPho_Ransomware.pdf",
+     "pages": [
+      4,
+      4
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "SoTay_UngPho_Ransomware.pdf",
+     "pages": [
+      4,
+      4
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "SoTay_UngPho_Ransomware.pdf",
+     "pages": [
+      5,
+      5
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "SoTay_UngPho_Ransomware.pdf",
+     "pages": [
+      6,
+      7
+     ],
+     "type": "table"
+    },
+    {
+     "file": "SoTay_UngPho_Ransomware.pdf",
+     "pages": [
+      13,
+      13
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "NCSC_BCT_03_2024.pdf",
+     "pages": [
+      6,
+      6
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "SoTay_UngPho_Ransomware.pdf",
+     "pages": [
+      4,
+      4
+     ],
+     "type": "paragraph"
+    }
+   ],
+   "rank": 1,
+   "recall5": true,
+   "rr": 1.0,
+   "correct": true,
+   "falseRefusal": false,
+   "citeTotal": 1,
+   "citeGood": 1,
+   "citePaged": 1,
+   "citeGoodDoc": 1
+  },
+  {
+   "id": "a034",
+   "type": "text",
+   "question": "Sổ tay ứng phó sự cố ransomware ghi bản quyền của những đơn vị nào?",
+   "goldFile": "SoTay_UngPho_Ransomware.pdf",
+   "goldPage": 6,
+   "status": "refused",
+   "answer": "Không tìm thấy thông tin trong tài liệu.",
+   "seconds": 11.12,
+   "citations": [],
+   "retrieved": [
+    {
+     "file": "SoTay_UngPho_Ransomware.pdf",
+     "pages": [
+      4,
+      4
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "SoTay_UngPho_Ransomware.pdf",
+     "pages": [
+      4,
+      4
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "SoTay_UngPho_Ransomware.pdf",
+     "pages": [
+      4,
+      4
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "SoTay_UngPho_Ransomware.pdf",
+     "pages": [
+      13,
+      14
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "SoTay_UngPho_Ransomware.pdf",
+     "pages": [
+      4,
+      4
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "SoTay_UngPho_Ransomware.pdf",
+     "pages": [
+      12,
+      12
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "SoTay_UngPho_Ransomware.pdf",
+     "pages": [
+      13,
+      13
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "SoTay_UngPho_Ransomware.pdf",
+     "pages": [
+      15,
+      16
+     ],
+     "type": "paragraph"
+    }
+   ],
+   "rank": null,
+   "recall5": false,
+   "rr": 0.0,
+   "correct": false,
+   "falseRefusal": true,
+   "citeTotal": 0,
+   "citeGood": 0,
+   "citePaged": 0,
+   "citeGoodDoc": 0
+  },
+  {
+   "id": "a035",
+   "type": "text",
+   "question": "Trong sổ tay an ninh mạng cho nữ lãnh đạo, ngón tay cái tượng trưng cho vấn đề gì trong quy trình xử lý an toàn thông tin?",
+   "goldFile": "VCCI_2024_tr1-50.pdf",
+   "goldPage": 12,
+   "status": "answered",
+   "answer": "**Ngón tay cái** trong sổ tay an ninh mạng cho nữ lãnh đạo tượng trưng cho vấn đề **Identify (nhận thức nguy cơ)**.",
+   "seconds": 19.53,
+   "citations": [
+    {
+     "file": "VCCI_2024_tr1-50.pdf",
+     "page": 12,
+     "quote": "Ngón tay thứ nhất: vấn đề Identify (nhận thức nguy cơ) - chúng tôi đặt ở ngón tay cái, ngón tay quan trọng nhất."
+    },
+    {
+     "file": "VCCI_2024_tr1-50.pdf",
+     "page": 11,
+     "quote": "Identify - nhận thức nguy cơ. (Mục III)"
+    }
+   ],
+   "retrieved": [
+    {
+     "file": "VCCI_2024_tr1-50.pdf",
+     "pages": [
+      12,
+      13
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "VCCI_2024_tr1-50.pdf",
+     "pages": [
+      9,
+      9
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "VCCI_2024_tr1-50.pdf",
+     "pages": [
+      14,
+      14
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "VCCI_2024_tr1-50.pdf",
+     "pages": [
+      13,
+      14
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "VCCI_2024_tr1-50.pdf",
+     "pages": [
+      23,
+      23
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "VCCI_2024_tr1-50.pdf",
+     "pages": [
+      11,
+      11
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "VCCI_2024_tr1-50.pdf",
+     "pages": [
+      13,
+      13
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "BGDDT_KH_AnNinhMang_2025.pdf",
+     "pages": [
+      3,
+      5
+     ],
+     "type": "table"
+    }
+   ],
+   "rank": 1,
+   "recall5": true,
+   "rr": 1.0,
+   "correct": true,
+   "falseRefusal": false,
+   "citeTotal": 2,
+   "citeGood": 1,
+   "citePaged": 2,
+   "citeGoodDoc": 2
+  },
+  {
+   "id": "a036",
+   "type": "table",
+   "question": "Trong bảng viết tắt của định mức giám sát ATTT Hà Nội, SOAR là viết tắt của cụm từ nào?",
+   "goldFile": "HaNoi_QDPQ_29_2026_PL_tr1-40.pdf",
+   "goldPage": 3,
+   "status": "answered",
+   "answer": "**SOAR** là viết tắt của cụm từ *Security Orchestration, Automation, and Response* (Tự động hóa điều phối và ứng phó sự cố bảo mật).",
+   "seconds": 20.44,
+   "citations": [
+    {
+     "file": "HaNoi_QDPQ_29_2026_PL_tr1-40.pdf",
+     "page": 3,
+     "quote": "19. / Viết tắt = SOAR\n19. / Tiếng Anh = Security Orchestration, Automation, and Response\n19. / Giải nghĩa tiếng Việt = Tự động hóa điều phối và ứng phó sự cố bả"
+    }
+   ],
+   "retrieved": [
+    {
+     "file": "HaNoi_QDPQ_29_2026_PL_tr1-40.pdf",
+     "pages": [
+      2,
+      3
+     ],
+     "type": "table"
+    },
+    {
+     "file": "HaNoi_QDPQ_29_2026_PL_tr1-40.pdf",
+     "pages": [
+      5,
+      5
+     ],
+     "type": "table"
+    },
+    {
+     "file": "HaNoi_QDPQ_29_2026_PL_tr1-40.pdf",
+     "pages": [
+      14,
+      14
+     ],
+     "type": "listItem"
+    },
+    {
+     "file": "HaNoi_QDPQ_29_2026_PL_tr1-40.pdf",
+     "pages": [
+      29,
+      29
+     ],
+     "type": "table"
+    },
+    {
+     "file": "NIST_SP800-61r3.pdf",
+     "pages": [
+      46,
+      46
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "BHXH_ViewFile.pdf",
+     "pages": [
+      3,
+      3
+     ],
+     "type": "listItem"
+    },
+    {
+     "file": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+     "pages": [
+      3,
+      3
+     ],
+     "type": "table"
+    },
+    {
+     "file": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+     "pages": [
+      17,
+      17
+     ],
+     "type": "table"
+    }
+   ],
+   "rank": 1,
+   "recall5": true,
+   "rr": 1.0,
+   "correct": true,
+   "falseRefusal": false,
+   "citeTotal": 1,
+   "citeGood": 1,
+   "citePaged": 1,
+   "citeGoodDoc": 1
+  },
+  {
+   "id": "a037",
+   "type": "table",
+   "question": "Theo bảng viết tắt trong định mức của Hà Nội, Arbor là giải pháp gì?",
+   "goldFile": "HaNoi_QDPQ_29_2026_PL_tr1-40.pdf",
+   "goldPage": 5,
+   "status": "answered",
+   "answer": "**Arbor** là **giải pháp chống DDoS**.",
+   "seconds": 25.42,
+   "citations": [
+    {
+     "file": "HaNoi_QDPQ_29_2026_PL_tr1-40.pdf",
+     "page": 5,
+     "quote": "59. / Viết tắt = Arbor\n59. / Tiếng Anh = Arbor Networks\n59. / Giải nghĩa tiếng Việt = Giải pháp chống DDoS"
+    }
+   ],
+   "retrieved": [
+    {
+     "file": "HaNoi_QDPQ_29_2026_PL_tr1-40.pdf",
+     "pages": [
+      3,
+      4
+     ],
+     "type": "table"
+    },
+    {
+     "file": "HaNoi_QDPQ_29_2026_PL_tr1-40.pdf",
+     "pages": [
+      4,
+      5
+     ],
+     "type": "table"
+    },
+    {
+     "file": "HaNoi_QDPQ_29_2026_PL_tr1-40.pdf",
+     "pages": [
+      5,
+      5
+     ],
+     "type": "table"
+    },
+    {
+     "file": "HaNoi_QDPQ_29_2026_PL_tr1-40.pdf",
+     "pages": [
+      2,
+      3
+     ],
+     "type": "table"
+    },
+    {
+     "file": "HaNoi_QDPQ_29_2026_PL_tr1-40.pdf",
+     "pages": [
+      26,
+      26
+     ],
+     "type": "table"
+    },
+    {
+     "file": "HaNoi_QDPQ_29_2026_PL_tr1-40.pdf",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "HaNoi_QDPQ_29_2026_PL_tr1-40.pdf",
+     "pages": [
+      25,
+      25
+     ],
+     "type": "table"
+    },
+    {
+     "file": "HaNoi_QDPQ_29_2026_PL_tr1-40.pdf",
+     "pages": [
+      32,
+      33
+     ],
+     "type": "table"
+    }
+   ],
+   "rank": 2,
+   "recall5": true,
+   "rr": 0.5,
+   "correct": true,
+   "falseRefusal": false,
+   "citeTotal": 1,
+   "citeGood": 1,
+   "citePaged": 1,
+   "citeGoodDoc": 1
+  },
+  {
+   "id": "a038",
+   "type": "table",
+   "question": "Năm 2024, tỷ lệ hồ sơ thủ tục hành chính giải quyết trực tuyến của An Giang đạt bao nhiêu?",
+   "goldFile": "AnGiang_PL1_ChiTieu_2024.pdf",
+   "goldPage": 2,
+   "status": "answered",
+   "answer": "**Năm 2024**, tỷ lệ hồ sơ thủ tục hành chính giải quyết trực tuyến của tỉnh An Giang đạt **71,8%** [S1].",
+   "seconds": 21.68,
+   "citations": [
+    {
+     "file": "AnGiang_PL1_ChiTieu_2024.pdf",
+     "page": 35,
+     "quote": "06 / Đánh giá = Chưa đạt (năm 2024 đạt tỷ lệ 71,8%) | 06 / Chỉ tiêu = Tỷ lệ giải quyết hồ sơ thủ tục hành chính được trực tuyến đạt 80%"
+    }
+   ],
+   "retrieved": [
+    {
+     "file": "AnGiang_PL1_ChiTieu_2024.pdf",
+     "pages": [
+      34,
+      35
+     ],
+     "type": "table"
+    },
+    {
+     "file": "AnGiang_PL1_ChiTieu_2024.pdf",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "table"
+    },
+    {
+     "file": "AnGiang_PL1_ChiTieu_2024.pdf",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "table"
+    },
+    {
+     "file": "AnGiang_PL1_ChiTieu_2024.pdf",
+     "pages": [
+      36,
+      36
+     ],
+     "type": "table"
+    },
+    {
+     "file": "AnGiang_PL1_ChiTieu_2024.pdf",
+     "pages": [
+      4,
+      4
+     ],
+     "type": "table"
+    },
+    {
+     "file": "AnGiang_PL1_ChiTieu_2024.pdf",
+     "pages": [
+      3,
+      3
+     ],
+     "type": "table"
+    },
+    {
+     "file": "AnGiang_PL1_ChiTieu_2024.pdf",
+     "pages": [
+      5,
+      21
+     ],
+     "type": "table"
+    },
+    {
+     "file": "AnGiang_PL1_ChiTieu_2024.pdf",
+     "pages": [
+      22,
+      27
+     ],
+     "type": "table"
+    }
+   ],
+   "rank": 2,
+   "recall5": true,
+   "rr": 0.5,
+   "correct": false,
+   "falseRefusal": false,
+   "citeTotal": 1,
+   "citeGood": 0,
+   "citePaged": 1,
+   "citeGoodDoc": 1
+  },
+  {
+   "id": "a039",
+   "type": "text",
+   "question": "Kế hoạch ứng phó sự cố ATTT tỉnh Khánh Hòa năm 2026 được ban hành theo đề xuất tại tờ trình số mấy của Công an tỉnh?",
+   "goldFile": "KhanhHoa_KH_UngPho_ATTT_2026.pdf",
+   "goldPage": 1,
+   "status": "answered",
+   "answer": "Kế hoạch ứng phó sự cố, bảo đảm an toàn thông tin mạng trên địa bàn tỉnh Khánh Hòa năm 2026 được ban hành theo đề xuất của Công an tỉnh tại Tờtrình số3095/TTr-CAT(ANM) ngày 17/3/2026.",
+   "seconds": 19.4,
+   "citations": [
+    {
+     "file": "KhanhHoa_KH_UngPho_ATTT_2026.pdf",
+     "page": 1,
+     "quote": "Theo đềxuất của Công an tỉnh tại Tờtrình số3095/TTr-CAT(ANM) ngày 17/3/2026"
+    }
+   ],
+   "retrieved": [
+    {
+     "file": "KhanhHoa_KH_UngPho_ATTT_2026.pdf",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "KhanhHoa_KH_UngPho_ATTT_2026.pdf",
+     "pages": [
+      11,
+      11
+     ],
+     "type": "listItem"
+    },
+    {
+     "file": "KhanhHoa_KH_UngPho_ATTT_2026.pdf",
+     "pages": [
+      12,
+      12
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "KhanhHoa_KH_UngPho_ATTT_2026.pdf",
+     "pages": [
+      11,
+      11
+     ],
+     "type": "listItem"
+    },
+    {
+     "file": "KhanhHoa_KH_UngPho_ATTT_2026.pdf",
+     "pages": [
+      2,
+      3
+     ],
+     "type": "listItem"
+    },
+    {
+     "file": "KhanhHoa_KH_UngPho_ATTT_2026.pdf",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "listItem"
+    },
+    {
+     "file": "KhanhHoa_KH_UngPho_ATTT_2026.pdf",
+     "pages": [
+      3,
+      3
+     ],
+     "type": "listItem"
+    },
+    {
+     "file": "KhanhHoa_KH_UngPho_ATTT_2026.pdf",
+     "pages": [
+      4,
+      4
+     ],
+     "type": "listItem"
+    }
+   ],
+   "rank": 1,
+   "recall5": true,
+   "rr": 1.0,
+   "correct": true,
+   "falseRefusal": false,
+   "citeTotal": 1,
+   "citeGood": 1,
+   "citePaged": 1,
+   "citeGoodDoc": 1
+  },
+  {
+   "id": "a040",
+   "type": "text",
+   "question": "Theo kế hoạch Khánh Hòa 2026, đơn vị vận hành hệ thống thông tin tự đánh giá định kỳ 06 tháng trước ngày nào?",
+   "goldFile": "KhanhHoa_KH_UngPho_ATTT_2026.pdf",
+   "goldPage": 4,
+   "status": "answered",
+   "answer": "**Đơn vị vận hành hệ thống thông tin** tự chủ trì đánh giá, kiểm tra hệ thống thông tin định kỳ **06 tháng (trước ngày 10 tháng 6)** và **01 năm (trước ngày 05 tháng 12)**.",
+   "seconds": 19.4,
+   "citations": [
+    {
+     "file": "KhanhHoa_KH_UngPho_ATTT_2026.pdf",
+     "page": 3,
+     "quote": "Đơn vị vận hành hệ thống thông tin tự chủ trì đánh giá, kiểm tra hệ thống thông tin định kỳ 06 tháng (trước ngày 10 tháng 6), 01 năm (trước ngày 05 tháng 12)."
+    }
+   ],
+   "retrieved": [
+    {
+     "file": "KhanhHoa_KH_UngPho_ATTT_2026.pdf",
+     "pages": [
+      3,
+      4
+     ],
+     "type": "listItem"
+    },
+    {
+     "file": "KhanhHoa_SCT_KH39_2025.pdf",
+     "pages": [
+      3,
+      3
+     ],
+     "type": "listItem"
+    },
+    {
+     "file": "NgheAn_65_870392.pdf",
+     "pages": [
+      6,
+      7
+     ],
+     "type": "listItem"
+    },
+    {
+     "file": "KhanhHoa_KH_UngPho_ATTT_2026.pdf",
+     "pages": [
+      3,
+      3
+     ],
+     "type": "listItem"
+    },
+    {
+     "file": "KhanhHoa_KH_UngPho_ATTT_2026.pdf",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "listItem"
+    },
+    {
+     "file": "KhanhHoa_KH_UngPho_ATTT_2026.pdf",
+     "pages": [
+      3,
+      3
+     ],
+     "type": "listItem"
+    },
+    {
+     "file": "KhanhHoa_KH_UngPho_ATTT_2026.pdf",
+     "pages": [
+      11,
+      11
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "ThanhHoa_DT_VBDTPT_2026.pdf",
+     "pages": [
+      4,
+      5
+     ],
+     "type": "listItem"
+    }
+   ],
+   "rank": 1,
+   "recall5": true,
+   "rr": 1.0,
+   "correct": true,
+   "falseRefusal": false,
+   "citeTotal": 1,
+   "citeGood": 0,
+   "citePaged": 1,
+   "citeGoodDoc": 1
+  },
+  {
+   "id": "a041",
+   "type": "text",
+   "question": "Kế hoạch ứng phó sự cố năm 2025 của Sở Công Thương Khánh Hòa triển khai kế hoạch số mấy của UBND tỉnh?",
+   "goldFile": "KhanhHoa_SCT_KH39_2025.pdf",
+   "goldPage": 1,
+   "status": "answered",
+   "answer": "**Kế hoạch số 5479/KH-UBND** ngày 08/05/2025 của UBND tỉnh Khánh Hòa về Ứng phó sự cố, bảo đảm an toàn thông tin mạng trên địa bàn tỉnh Khánh Hòa năm 2025.",
+   "seconds": 19.35,
+   "citations": [
+    {
+     "file": "KhanhHoa_SCT_KH39_2025.pdf",
+     "page": 1,
+     "quote": "Triển khai thực hiện Kế hoạch số 5479/KH-UBND ngày 08/05/2025 của UBND tỉnh Khánh Hòa về Ứng phó sự cố, bảo đảm an toàn thông tin mạng trên địa bàn tỉnh Khánh H"
+    }
+   ],
+   "retrieved": [
+    {
+     "file": "KhanhHoa_SCT_KH39_2025.pdf",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "KhanhHoa_SCT_KH39_2025.pdf",
+     "pages": [
+      6,
+      6
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "KhanhHoa_SCT_KH39_2025.pdf",
+     "pages": [
+      5,
+      5
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "KhanhHoa_SCT_KH39_2025.pdf",
+     "pages": [
+      10,
+      10
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "KhanhHoa_SCT_KH39_2025.pdf",
+     "pages": [
+      13,
+      13
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "KhanhHoa_KH_UngPho_ATTT_2026.pdf",
+     "pages": [
+      11,
+      11
+     ],
+     "type": "listItem"
+    },
+    {
+     "file": "KhanhHoa_SCT_KH39_2025.pdf",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "listItem"
+    },
+    {
+     "file": "KhanhHoa_KH_UngPho_ATTT_2026.pdf",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "paragraph"
+    }
+   ],
+   "rank": 1,
+   "recall5": true,
+   "rr": 1.0,
+   "correct": true,
+   "falseRefusal": false,
+   "citeTotal": 1,
+   "citeGood": 1,
+   "citePaged": 1,
+   "citeGoodDoc": 1
+  },
+  {
+   "id": "a042",
+   "type": "text",
+   "question": "Ai ký kế hoạch ứng phó sự cố năm 2025 của Sở Công Thương Khánh Hòa?",
+   "goldFile": "KhanhHoa_SCT_KH39_2025.pdf",
+   "goldPage": 5,
+   "status": "refused",
+   "answer": "Không tìm thấy thông tin trong tài liệu.",
+   "seconds": 12.96,
+   "citations": [],
+   "retrieved": [
+    {
+     "file": "KhanhHoa_SCT_KH39_2025.pdf",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "KhanhHoa_SCT_KH39_2025.pdf",
+     "pages": [
+      5,
+      5
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "KhanhHoa_KH_UngPho_ATTT_2026.pdf",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "KhanhHoa_SCT_KH39_2025.pdf",
+     "pages": [
+      13,
+      13
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "KhanhHoa_KH_UngPho_ATTT_2026.pdf",
+     "pages": [
+      4,
+      4
+     ],
+     "type": "listItem"
+    },
+    {
+     "file": "KhanhHoa_KH_UngPho_ATTT_2026.pdf",
+     "pages": [
+      10,
+      10
+     ],
+     "type": "listItem"
+    },
+    {
+     "file": "KhanhHoa_SCT_KH39_2025.pdf",
+     "pages": [
+      10,
+      10
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "KhanhHoa_SCT_KH39_2025.pdf",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "listItem"
+    }
+   ],
+   "rank": 2,
+   "recall5": true,
+   "rr": 0.5,
+   "correct": false,
+   "falseRefusal": true,
+   "citeTotal": 0,
+   "citeGood": 0,
+   "citePaged": 0,
+   "citeGoodDoc": 0
+  },
+  {
+   "id": "a043",
+   "type": "text",
+   "question": "Theo kế hoạch của Nghệ An, việc kiểm tra, đánh giá an ninh hệ thống thông tin năm 2026 dự kiến bắt đầu từ khi nào?",
+   "goldFile": "NgheAn_65_870392.pdf",
+   "goldPage": 6,
+   "status": "answered",
+   "answer": "**Dự kiến bắt đầu từ Quý III năm 2026**.",
+   "seconds": 15.03,
+   "citations": [
+    {
+     "file": "NgheAn_65_870392.pdf",
+     "page": 6,
+     "quote": "Dự kiến từ Quý III năm 2026"
+    }
+   ],
+   "retrieved": [
+    {
+     "file": "NgheAn_65_870392.pdf",
+     "pages": [
+      6,
+      6
+     ],
+     "type": "listItem"
+    },
+    {
+     "file": "NgheAn_65_870392.pdf",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "NgheAn_65_870392.pdf",
+     "pages": [
+      6,
+      7
+     ],
+     "type": "listItem"
+    },
+    {
+     "file": "NgheAn_65_870392.pdf",
+     "pages": [
+      9,
+      9
+     ],
+     "type": "listItem"
+    },
+    {
+     "file": "NgheAn_65_870392.pdf",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "listItem"
+    },
+    {
+     "file": "NgheAn_65_870392.pdf",
+     "pages": [
+      4,
+      4
+     ],
+     "type": "listItem"
+    },
+    {
+     "file": "NgheAn_65_870392.pdf",
+     "pages": [
+      8,
+      8
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "KhanhHoa_KH_UngPho_ATTT_2026.pdf",
+     "pages": [
+      3,
+      4
+     ],
+     "type": "listItem"
+    }
+   ],
+   "rank": 1,
+   "recall5": true,
+   "rr": 1.0,
+   "correct": true,
+   "falseRefusal": false,
+   "citeTotal": 1,
+   "citeGood": 1,
+   "citePaged": 1,
+   "citeGoodDoc": 1
+  },
+  {
+   "id": "a044",
+   "type": "text",
+   "question": "Theo kế hoạch kiểm tra của Nghệ An, yêu cầu sao lưu là bao nhiêu bản sao và trên bao nhiêu phương tiện lưu trữ khác nhau?",
+   "goldFile": "NgheAn_65_870392.pdf",
+   "goldPage": 4,
+   "status": "answered",
+   "answer": "**Yêu cầu sao lưu** theo kế hoạch kiểm tra của tỉnh Nghệ An (tham chiếu Quy chuẩn kỹ thuật quốc gia về an ninh mạng cho hệ thống thông tin lưu trữ tài liệu điện tử) là: **03 bản sao**, trên **ít nhất 02 phương tiện lưu trữ khác nhau**. Trong đó, ít nhất 01 bản sao phải được ghi trên vật mạng tin không thể ghi đè và sử dụng kỹ thuật cách ly vật lý.",
+   "seconds": 25.29,
+   "citations": [
+    {
+     "file": "NgheAn_65_870392.pdf",
+     "page": 3,
+     "quote": "Kiểm tra việc tuân thủ yêu cầu: 03 bản sao, 02 phương tiện lưu trữ khác nhau, ít nhất 01 bản sao ghi trên vật mạng tin không thể ghi đè, sử dụng kỹ thuật cách l"
+    }
+   ],
+   "retrieved": [
+    {
+     "file": "NgheAn_65_870392.pdf",
+     "pages": [
+      3,
+      4
+     ],
+     "type": "listItem"
+    },
+    {
+     "file": "NgheAn_65_870392.pdf",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "NgheAn_65_870392.pdf",
+     "pages": [
+      4,
+      4
+     ],
+     "type": "listItem"
+    },
+    {
+     "file": "NgheAn_65_870392.pdf",
+     "pages": [
+      6,
+      6
+     ],
+     "type": "listItem"
+    },
+    {
+     "file": "NgheAn_65_870392.pdf",
+     "pages": [
+      9,
+      9
+     ],
+     "type": "listItem"
+    },
+    {
+     "file": "SBV_331375.docx",
+     "pages": [
+      12,
+      12
+     ],
+     "type": "listItem"
+    },
+    {
+     "file": "NgheAn_65_870392.pdf",
+     "pages": [
+      3,
+      3
+     ],
+     "type": "listItem"
+    },
+    {
+     "file": "NgheAn_65_870392.pdf",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "listItem"
+    }
+   ],
+   "rank": 1,
+   "recall5": true,
+   "rr": 1.0,
+   "correct": true,
+   "falseRefusal": false,
+   "citeTotal": 1,
+   "citeGood": 0,
+   "citePaged": 1,
+   "citeGoodDoc": 1
+  },
+  {
+   "id": "a045",
+   "type": "text",
+   "question": "Chỉ thị số 09/CT-TTg về tuân thủ quy định bảo đảm an toàn hệ thống thông tin theo cấp độ được ban hành ngày nào?",
+   "goldFile": "NinhBinh_KH112_2024.pdf",
+   "goldPage": 2,
+   "status": "answered",
+   "answer": "**Chỉ thị số 09/CT-TTg** được ban hành ngày **23/02/2024**.",
+   "seconds": 23.87,
+   "citations": [
+    {
+     "file": "NinhBinh_KH112_2024.pdf",
+     "page": 1,
+     "quote": "Căn cứ Chỉ thị số 09/CT-TTg ngày 23/02/2024 của Thủ tướng Chính phủ về tuân thủ quy định pháp luật và tăng cường bảo đảm an toàn hệ thống thông tin theo cấp độ;"
+    },
+    {
+     "file": "ThanhHoa_DT_VBDTPT_2026.pdf",
+     "page": 1,
+     "quote": "Chỉ thị số 09/CT-TTg ngày 23/02/2024 của Thủ tướng Chính phủ về tuân thủ quy định pháp luật và tăng cường bảo đảm an toàn hệ thống thông tin theo cấp độ."
+    }
+   ],
+   "retrieved": [
+    {
+     "file": "NinhBinh_KH112_2024.pdf",
+     "pages": [
+      1,
+      2
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "ThanhHoa_DT_VBDTPT_2026.pdf",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "TT12_2022_BTTTT.pdf",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "QD742_BTTTT_2022.pdf",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "TT12_2022_BTTTT.pdf",
+     "pages": [
+      12,
+      13
+     ],
+     "type": "listItem"
+    },
+    {
+     "file": "NgheAn_65_870392.pdf",
+     "pages": [
+      8,
+      9
+     ],
+     "type": "listItem"
+    },
+    {
+     "file": "ThanhHoa_DT_VBDTPT_2026.pdf",
+     "pages": [
+      12,
+      12
+     ],
+     "type": "listItem"
+    },
+    {
+     "file": "QuyChe_ATTT_THADS_DienBien.pdf",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "listItem"
+    }
+   ],
+   "rank": 1,
+   "recall5": true,
+   "rr": 1.0,
+   "correct": true,
+   "falseRefusal": false,
+   "citeTotal": 2,
+   "citeGood": 0,
+   "citePaged": 2,
+   "citeGoodDoc": 1
+  },
+  {
+   "id": "a046",
+   "type": "text",
+   "question": "Quyết định 742/QĐ-BTTTT về yêu cầu an toàn cơ bản đối với phần mềm nội bộ do ai ký?",
+   "goldFile": "QD742_BTTTT_2022.pdf",
+   "goldPage": 2,
+   "status": "answered",
+   "answer": "**Quyết định 742/QĐ-BTTTT** được ký bởi **Bộ trưởng Bộ Thông tin và Truyền thông**.",
+   "seconds": 19.44,
+   "citations": [
+    {
+     "file": "QD742_BTTTT_2022.pdf",
+     "page": 2,
+     "quote": "(Kèm theo Quyết định số 742/QĐ-BTTTT ngày 22 tháng 04 năm 2022 của Bộ trưởng Bộ Thông tin và Truyền thông)"
+    },
+    {
+     "file": "QD742_BTTTT_2022.pdf",
+     "page": 1,
+     "quote": "Điều 1. Ban hành kèm theo Quyết định này Yêu cầu an toàn cơ bản đối với Phần mềm nội bộ."
+    }
+   ],
+   "retrieved": [
+    {
+     "file": "QD742_BTTTT_2022.pdf",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "QD742_BTTTT_2022.pdf",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "listItem"
+    },
+    {
+     "file": "QD742_BTTTT_2022.pdf",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "TT12_2022_BTTTT.pdf",
+     "pages": [
+      7,
+      7
+     ],
+     "type": "listItem"
+    },
+    {
+     "file": "QD742_BTTTT_2022.pdf",
+     "pages": [
+      9,
+      10
+     ],
+     "type": "table"
+    },
+    {
+     "file": "GioiThieu_TT12_2022.pdf",
+     "pages": [
+      10,
+      10
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "QD742_BTTTT_2022.pdf",
+     "pages": [
+      4,
+      4
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "QD742_BTTTT_2022.pdf",
+     "pages": [
+      2,
+      3
+     ],
+     "type": "paragraph"
+    }
+   ],
+   "rank": 1,
+   "recall5": true,
+   "rr": 1.0,
+   "correct": false,
+   "falseRefusal": false,
+   "citeTotal": 2,
+   "citeGood": 1,
+   "citePaged": 2,
+   "citeGoodDoc": 2
+  },
+  {
+   "id": "a047",
+   "type": "table",
+   "question": "Theo Quyết định 742/QĐ-BTTTT, thông tin xác thực phải được lưu trữ mã hóa bằng thuật toán hash nào?",
+   "goldFile": "QD742_BTTTT_2022.pdf",
+   "goldPage": 3,
+   "status": "answered",
+   "answer": "**Thông tin xác thực hệ thống phải được lưu trữ có mã hóa sử dụng các thuật toán hash từ SHA-256, SHA-512, SHA-3 và các thuật toán tương đương**.",
+   "seconds": 36.19,
+   "citations": [
+    {
+     "file": "QD742_BTTTT_2022.pdf",
+     "page": 2,
+     "quote": "Có chức năng cho phép lưu trữ có mã hóa thông tin xác thực hệ thống sử dụng thuật toán hash từ SHA-256, SHA-512, SHA-3 và các thuật toán tương đương"
+    },
+    {
+     "file": "TCVN_11930_2017.pdf",
+     "page": 63,
+     "quote": "Lưu trữ có mã hóa thông tin xác thực hệ thống"
+    }
+   ],
+   "retrieved": [
+    {
+     "file": "QD742_BTTTT_2022.pdf",
+     "pages": [
+      7,
+      7
+     ],
+     "type": "table"
+    },
+    {
+     "file": "QD742_BTTTT_2022.pdf",
+     "pages": [
+      6,
+      7
+     ],
+     "type": "table"
+    },
+    {
+     "file": "QD742_BTTTT_2022.pdf",
+     "pages": [
+      2,
+      3
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "QD742_BTTTT_2022.pdf",
+     "pages": [
+      3,
+      3
+     ],
+     "type": "listItem"
+    },
+    {
+     "file": "TCVN_11930_2017.pdf",
+     "pages": [
+      63,
+      63
+     ],
+     "type": "listItem"
+    },
+    {
+     "file": "TCVN_11930_2017.pdf",
+     "pages": [
+      35,
+      35
+     ],
+     "type": "listItem"
+    },
+    {
+     "file": "TCVN_11930_2017.pdf",
+     "pages": [
+      48,
+      48
+     ],
+     "type": "listItem"
+    },
+    {
+     "file": "TCVN_11930_2017.pdf",
+     "pages": [
+      18,
+      18
+     ],
+     "type": "listItem"
+    }
+   ],
+   "rank": 2,
+   "recall5": true,
+   "rr": 0.5,
+   "correct": true,
+   "falseRefusal": false,
+   "citeTotal": 2,
+   "citeGood": 0,
+   "citePaged": 2,
+   "citeGoodDoc": 1
+  },
+  {
+   "id": "a048",
+   "type": "text",
+   "question": "Quy chế bảo vệ bí mật nhà nước của Bộ Tư pháp được ban hành kèm theo quyết định số nào?",
+   "goldFile": "QuyChe_ATTT_THADS_DienBien.pdf",
+   "goldPage": 3,
+   "status": "answered",
+   "answer": "**Quy chế bảo vệ bí mật nhà nước** của Bộ Tư pháp được ban hành kèm theo **Quyết định số 1326/QĐ-BTP** ngày 18/8/2021 của Bộ trưởng Bộ Tư pháp [S1].",
+   "seconds": 18.25,
+   "citations": [
+    {
+     "file": "QuyChe_ATTT_THADS_DienBien.pdf",
+     "page": 3,
+     "quote": "Quy chế bảo vệ bí mật nhà nước của Bộ Tư pháp (ban hành kèm theo Quyết định số 1326/QĐ-BTP ngày 18/8/2021 của Bộ trưởng Bộ Tư pháp)"
+    }
+   ],
+   "retrieved": [
+    {
+     "file": "QuyChe_ATTT_THADS_DienBien.pdf",
+     "pages": [
+      3,
+      3
+     ],
+     "type": "listItem"
+    },
+    {
+     "file": "DeCuong_Luat_ANM_CTU.pdf",
+     "pages": [
+      19,
+      20
+     ],
+     "type": "listItem"
+    },
+    {
+     "file": "QuyChe_ATTT_THADS_DienBien.pdf",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "listItem"
+    },
+    {
+     "file": "Luat_AnNinhMang_2018.pdf",
+     "pages": [
+      9,
+      9
+     ],
+     "type": "listItem"
+    },
+    {
+     "file": "Luat_AnNinhMang_2018.pdf",
+     "pages": [
+      16,
+      16
+     ],
+     "type": "listItem"
+    },
+    {
+     "file": "Luat_AnNinhMang_2018.pdf",
+     "pages": [
+      9,
+      9
+     ],
+     "type": "listItem"
+    },
+    {
+     "file": "Luat_AnNinhMang_2018.pdf",
+     "pages": [
+      12,
+      13
+     ],
+     "type": "listItem"
+    },
+    {
+     "file": "QD742_BTTTT_2022.pdf",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "listItem"
+    }
+   ],
+   "rank": 1,
+   "recall5": true,
+   "rr": 1.0,
+   "correct": true,
+   "falseRefusal": false,
+   "citeTotal": 1,
+   "citeGood": 1,
+   "citePaged": 1,
+   "citeGoodDoc": 1
+  },
+  {
+   "id": "a049",
+   "type": "text",
+   "question": "Kế hoạch ứng phó sự cố ATTT mạng của xã Thạch Quảng được ban hành ngày nào?",
+   "goldFile": "ThachQuang_KH_UngCuu_ATTT_2025.pdf",
+   "goldPage": 1,
+   "status": "answered",
+   "answer": "Kế hoạch ứng phó sự cố, bảo đảm an toàn thông tin mạng trên địa bàn xã Thạch Quảng được ban hành căn cứ vào Công văn số 2451/CAT- ANCTNB ngày 04/7/2025 của Công an tỉnh [S1].",
+   "seconds": 19.98,
+   "citations": [
+    {
+     "file": "ThachQuang_KH_UngCuu_ATTT_2025.pdf",
+     "page": 1,
+     "quote": "Thực hiện Công văn số 2451/CAT- ANCTNB ngày 04/7/2025 của Công an tỉnh về việc hướng dẫn tăng cường đảm bảo an ninh mạng, an toàn thông tin, bảo vệ BMNN, bảo vệ"
+    }
+   ],
+   "retrieved": [
+    {
+     "file": "ThachQuang_KH_UngCuu_ATTT_2025.pdf",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "NinhBinh_KH112_2024.pdf",
+     "pages": [
+      9,
+      9
+     ],
+     "type": "listItem"
+    },
+    {
+     "file": "ThachQuang_KH_UngCuu_ATTT_2025.pdf",
+     "pages": [
+      8,
+      8
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "KhanhHoa_KH_UngPho_ATTT_2026.pdf",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "ThachQuang_KH_UngCuu_ATTT_2025.pdf",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "listItem"
+    },
+    {
+     "file": "ThachQuang_KH_UngCuu_ATTT_2025.pdf",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "listItem"
+    },
+    {
+     "file": "ThachQuang_KH_UngCuu_ATTT_2025.pdf",
+     "pages": [
+      5,
+      5
+     ],
+     "type": "listItem"
+    },
+    {
+     "file": "KhanhHoa_KH_UngPho_ATTT_2026.pdf",
+     "pages": [
+      10,
+      10
+     ],
+     "type": "listItem"
+    }
+   ],
+   "rank": 1,
+   "recall5": true,
+   "rr": 1.0,
+   "correct": false,
+   "falseRefusal": false,
+   "citeTotal": 1,
+   "citeGood": 1,
+   "citePaged": 1,
+   "citeGoodDoc": 1
+  },
+  {
+   "id": "a050",
+   "type": "text",
+   "question": "Theo kế hoạch của xã Thạch Quảng, cơ quan điều phối quốc gia về ứng cứu sự cố là cơ quan nào?",
+   "goldFile": "ThachQuang_KH_UngCuu_ATTT_2025.pdf",
+   "goldPage": 2,
+   "status": "answered",
+   "answer": "Theo kế hoạch của xã Thạch Quảng, **cơ quan điều phối quốc gia** về ứng cứu sự cố là **Trung tâm An ninh mạng quốc gia** (hay còn gọi là Trung tâm ứng cứu khẩn cấp không gian mạng Việt Nam - VNCERT/CC).",
+   "seconds": 22.43,
+   "citations": [
+    {
+     "file": "ThachQuang_KH_UngCuu_ATTT_2025.pdf",
+     "page": 1,
+     "quote": "tận dụng sự phối hợp, hỗ trợ của Cơ quan điều phối quốc gia về ứng cứu sự cố (Trung tâm An ninh mạng quốc gia - Bộ Công an)"
+    },
+    {
+     "file": "BHXH_ViewFile.pdf",
+     "page": 3,
+     "quote": "Cơ quan điều phối quốc gia (sau đây gọi là Cơ quan điều phối) là Trung tâm ứng cứu khẩn cấp không gian mạng Việt Nam (VNCERT/CC) thuộc Cục An toàn thông tin - B"
+    }
+   ],
+   "retrieved": [
+    {
+     "file": "ThachQuang_KH_UngCuu_ATTT_2025.pdf",
+     "pages": [
+      1,
+      2
+     ],
+     "type": "listItem"
+    },
+    {
+     "file": "ThachQuang_KH_UngCuu_ATTT_2025.pdf",
+     "pages": [
+      5,
+      5
+     ],
+     "type": "listItem"
+    },
+    {
+     "file": "BHXH_ViewFile.pdf",
+     "pages": [
+      3,
+      4
+     ],
+     "type": "listItem"
+    },
+    {
+     "file": "ThachQuang_KH_UngCuu_ATTT_2025.pdf",
+     "pages": [
+      6,
+      7
+     ],
+     "type": "listItem"
+    },
+    {
+     "file": "ThachQuang_KH_UngCuu_ATTT_2025.pdf",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "listItem"
+    },
+    {
+     "file": "ThachQuang_KH_UngCuu_ATTT_2025.pdf",
+     "pages": [
+      5,
+      5
+     ],
+     "type": "listItem"
+    },
+    {
+     "file": "ThachQuang_KH_UngCuu_ATTT_2025.pdf",
+     "pages": [
+      8,
+      8
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "ThachQuang_KH_UngCuu_ATTT_2025.pdf",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "paragraph"
+    }
+   ],
+   "rank": 1,
+   "recall5": true,
+   "rr": 1.0,
+   "correct": true,
+   "falseRefusal": false,
+   "citeTotal": 2,
+   "citeGood": 0,
+   "citePaged": 2,
+   "citeGoodDoc": 1
+  },
+  {
+   "id": "a051",
+   "type": "text",
+   "question": "Theo kế hoạch ứng cứu sự cố của Thanh Hóa, việc kiểm tra, đánh giá hệ thống thông tin thực hiện tối thiểu bao lâu một lần?",
+   "goldFile": "ThanhHoa_DT_VBDTPT_2026.pdf",
+   "goldPage": 5,
+   "status": "answered",
+   "answer": "**Kiểm tra, đánh giá** tình hình, công tác phòng ngừa sự cố và rà soát các lỗ hổng bảo mật, an toàn thông tin của các hệ thống thông tin tại Thanh Hóa được thực hiện **thường xuyên** [S3].",
+   "seconds": 26.13,
+   "citations": [
+    {
+     "file": "ThanhHoa_DT_VBDTPT_2026.pdf",
+     "page": 3,
+     "quote": "Rà soát đánh giá tình hình, công tác phòng ngừa sự cố trong thời gian qua, xác định những lĩnh vực trọng tâm, trọng điểm, có nguy cơ cao, từ đó tập trung triển "
+    }
+   ],
+   "retrieved": [
+    {
+     "file": "ThanhHoa_DT_VBDTPT_2026.pdf",
+     "pages": [
+      4,
+      5
+     ],
+     "type": "listItem"
+    },
+    {
+     "file": "KhanhHoa_KH_UngPho_ATTT_2026.pdf",
+     "pages": [
+      3,
+      4
+     ],
+     "type": "listItem"
+    },
+    {
+     "file": "ThanhHoa_DT_VBDTPT_2026.pdf",
+     "pages": [
+      3,
+      4
+     ],
+     "type": "listItem"
+    },
+    {
+     "file": "NinhBinh_KH112_2024.pdf",
+     "pages": [
+      5,
+      5
+     ],
+     "type": "listItem"
+    },
+    {
+     "file": "SBV_331375.docx",
+     "pages": [
+      27,
+      27
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "ThanhHoa_DT_VBDTPT_2026.pdf",
+     "pages": [
+      6,
+      7
+     ],
+     "type": "listItem"
+    },
+    {
+     "file": "KhanhHoa_SCT_KH39_2025.pdf",
+     "pages": [
+      3,
+      3
+     ],
+     "type": "listItem"
+    },
+    {
+     "file": "QuyChe_ATTT_THADS_DienBien.pdf",
+     "pages": [
+      16,
+      17
+     ],
+     "type": "listItem"
+    }
+   ],
+   "rank": 1,
+   "recall5": true,
+   "rr": 1.0,
+   "correct": false,
+   "falseRefusal": false,
+   "citeTotal": 1,
+   "citeGood": 0,
+   "citePaged": 1,
+   "citeGoodDoc": 1
+  },
+  {
+   "id": "a052",
+   "type": "text",
+   "question": "Nghị định 13/2023/NĐ-CP quy định bao nhiêu quyền của chủ thể dữ liệu?",
+   "goldFile": "TechForGood_PDPD_vi.pdf",
+   "goldPage": 5,
+   "status": "answered",
+   "answer": "**Nghị định 13/2023/NĐ-CP quy định 11 quyền** của chủ thể dữ liệu. Các quyền cụ thể bao gồm: (1) Quyền được biết; (2) Quyền đồng ý; (3) Quyền truy cập; (4) Quyền rút lại sự đồng ý; (5) Quyền xóa dữ liệu cá nhân; (6) Quyền hạn chế xử lý dữ liệu; (7) Quyền cung cấp dữ liệu cá nhân; (8) Quyền phản đối việc xử lý dữ liệu; (9) Quyền khiếu nại, tố cáo, khởi kiện; (10) Quyền yêu cầu bồi thường thiệt hại; và (11) Quyền tự bảo vệ.",
+   "seconds": 30.0,
+   "citations": [
+    {
+     "file": "TechForGood_PDPD_vi.pdf",
+     "page": 5,
+     "quote": "Nghị định này quy định 11 quyền của chủ thể dữ liệu. Cụ thể là: (1) Quyền được biết; (2) Quyền đồng ý; (3) Quyền truy cập; (4) Quyền rút lại sự đồng ý; (5) Quyề"
+    }
+   ],
+   "retrieved": [
+    {
+     "file": "TechForGood_PDPD_vi.pdf",
+     "pages": [
+      5,
+      5
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "CyStack_ND13_DataSheet.pdf",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "TechForGood_PDPD_vi.pdf",
+     "pages": [
+      6,
+      6
+     ],
+     "type": "listItem"
+    },
+    {
+     "file": "TechForGood_PDPD_vi.pdf",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "CyStack_ND13_DataSheet.pdf",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "CyStack_ND13_DataSheet.pdf",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "KPMG_PDPD_vi.pdf",
+     "pages": [
+      3,
+      3
+     ],
+     "type": "listItem"
+    },
+    {
+     "file": "TechForGood_PDPD_vi.pdf",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "paragraph"
+    }
+   ],
+   "rank": 1,
+   "recall5": true,
+   "rr": 1.0,
+   "correct": true,
+   "falseRefusal": false,
+   "citeTotal": 1,
+   "citeGood": 1,
+   "citePaged": 1,
+   "citeGoodDoc": 1
+  },
+  {
+   "id": "a053",
+   "type": "text",
+   "question": "Doanh nghiệp nhỏ và vừa được miễn trừ quy định chỉ định bộ phận bảo vệ dữ liệu cá nhân trong bao lâu kể từ khi thành lập?",
+   "goldFile": "TechForGood_PDPD_vi.pdf",
+   "goldPage": 6,
+   "status": "partial",
+   "answer": "**Doanh nghiệp siêu nhỏ, doanh nghiệp nhỏ, doanh nghiệp vừa và doanh nghiệp khởi nghiệp** có quyền lựa chọn miễn trừ quy định về chỉ định cá nhân và bộ phận bảo vệ dữ liệu cá nhân trong thời gian **2 năm đầu** kể từ ngày thành lập doanh nghiệp [S1].",
+   "seconds": 35.02,
+   "citations": [
+    {
+     "file": "TechForGood_PDPD_vi.pdf",
+     "page": 6,
+     "quote": "Doanh nghiệp siêu nhỏ, doanh nghiệp nhỏ, doanh nghiệp vừa và doanh nghiệp khởi nghiệp có quyền lựa chọn miễn trừ quy định về chỉ định cá nhân và bộ phận bảo vệ "
+    }
+   ],
+   "retrieved": [
+    {
+     "file": "TechForGood_PDPD_vi.pdf",
+     "pages": [
+      6,
+      6
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "TechForGood_PDPD_vi.pdf",
+     "pages": [
+      6,
+      6
+     ],
+     "type": "listItem"
+    },
+    {
+     "file": "TechForGood_PDPD_vi.pdf",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "DakLak_DeCuong_LuatANM.docx",
+     "pages": [
+      21,
+      21
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "CyStack_ND13_DataSheet.pdf",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "TechForGood_PDPD_vi.pdf",
+     "pages": [
+      6,
+      6
+     ],
+     "type": "listItem"
+    },
+    {
+     "file": "TechForGood_PDPD_vi.pdf",
+     "pages": [
+      7,
+      7
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "Luat_AnNinhMang_2018.pdf",
+     "pages": [
+      13,
+      13
+     ],
+     "type": "listItem"
+    }
+   ],
+   "rank": 1,
+   "recall5": true,
+   "rr": 1.0,
+   "correct": true,
+   "falseRefusal": false,
+   "citeTotal": 1,
+   "citeGood": 1,
+   "citePaged": 1,
+   "citeGoodDoc": 1
+  },
+  {
+   "id": "a054",
+   "type": "text",
+   "question": "Theo tham luận của An Giang, diễn tập thực chiến an toàn thông tin cần duy trì ít nhất bao nhiêu lần trong năm?",
+   "goldFile": "AnGiang_ThamLuan_ATTT_2024.docx",
+   "goldPage": 4,
+   "status": "answered",
+   "answer": "**Duy trì diễn tập thực chiến an toàn thông tin ít nhất 01 lần trong năm**.",
+   "seconds": 18.7,
+   "citations": [
+    {
+     "file": "AnGiang_ThamLuan_ATTT_2024.docx",
+     "page": 4,
+     "quote": "Duy trì diễn tập thực chiến an toàn thông tin ít nhất 01 lần trong năm;"
+    }
+   ],
+   "retrieved": [
+    {
+     "file": "AnGiang_ThamLuan_ATTT_2024.docx",
+     "pages": [
+      4,
+      4
+     ],
+     "type": "listItem"
+    },
+    {
+     "file": "AnGiang_ThamLuan_ATTT_2024.docx",
+     "pages": [
+      3,
+      3
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "AnGiang_ThamLuan_ATTT_2024.docx",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "listItem"
+    },
+    {
+     "file": "AnGiang_ThamLuan_ATTT_2024.docx",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "AnGiang_ThamLuan_ATTT_2024.docx",
+     "pages": [
+      3,
+      3
+     ],
+     "type": "listItem"
+    },
+    {
+     "file": "AnGiang_ThamLuan_ATTT_2024.docx",
+     "pages": [
+      1,
+      2
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "AnGiang_ThamLuan_ATTT_2024.docx",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "AnGiang_ThamLuan_ATTT_2024.docx",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "listItem"
+    }
+   ],
+   "rank": 1,
+   "recall5": true,
+   "rr": 1.0,
+   "correct": true,
+   "falseRefusal": false,
+   "citeTotal": 1,
+   "citeGood": 1,
+   "citePaged": 1,
+   "citeGoodDoc": 1
+  },
+  {
+   "id": "a055",
+   "type": "text",
+   "question": "Theo tài liệu giới thiệu Luật An ninh mạng, luật được thông qua tại kỳ họp thứ mấy của Quốc hội khóa XIV?",
+   "goldFile": "DakLak_DeCuong_LuatANM.docx",
+   "goldPage": 1,
+   "status": "answered",
+   "answer": "**Kỳ họp thứ 5** của Quốc hội khóa XIV.",
+   "seconds": 24.92,
+   "citations": [
+    {
+     "file": "DeCuong_Luat_ANM_CTU.pdf",
+     "page": 1,
+     "quote": "Luật An ninh mạng được Quốc hội khóa XIV, kỳ họp thứ 5 thông qua ngày 12/6/2018."
+    },
+    {
+     "file": "DakLak_DeCuong_LuatANM.docx",
+     "page": 1,
+     "quote": "Ngày 12/6/2018, tại kỳ họp thứ 5, Quốc hội nước Cộng hòa xã hội chủ nghĩa Việt Nam khóa XIV đã thông qua Luật An ninh mạng số 24/2018/QH14"
+    },
+    {
+     "file": "Luat_AnNinhMang_2018.pdf",
+     "page": 17,
+     "quote": "Luật này được Quốc hội nước Cộng hòa xã hội chủ nghĩa Việt Nam khóa XIV, kỳ họp thứ 5 thông qua ngày 12 tháng 6 năm 2018."
+    }
+   ],
+   "retrieved": [
+    {
+     "file": "DeCuong_Luat_ANM_CTU.pdf",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "DakLak_DeCuong_LuatANM.docx",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "Luat_AnNinhMang_2018.pdf",
+     "pages": [
+      17,
+      17
+     ],
+     "type": "listItem"
+    },
+    {
+     "file": "DeCuong_Luat_ANM_CTU.pdf",
+     "pages": [
+      6,
+      6
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "DeCuong_Luat_ANM_CTU.pdf",
+     "pages": [
+      6,
+      6
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "DeCuong_Luat_ANM_CTU.pdf",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "DakLak_DeCuong_LuatANM.docx",
+     "pages": [
+      6,
+      6
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "DeCuong_Luat_ANM_CTU.pdf",
+     "pages": [
+      38,
+      38
+     ],
+     "type": "paragraph"
+    }
+   ],
+   "rank": 2,
+   "recall5": true,
+   "rr": 0.5,
+   "correct": true,
+   "falseRefusal": false,
+   "citeTotal": 3,
+   "citeGood": 1,
+   "citePaged": 3,
+   "citeGoodDoc": 1
+  },
+  {
+   "id": "a056",
+   "type": "text",
+   "question": "Theo dự thảo thông tư của Ngân hàng Nhà nước, danh sách tài sản công nghệ thông tin phải được rà soát, cập nhật tối thiểu bao lâu một lần?",
+   "goldFile": "SBV_331375.docx",
+   "goldPage": 6,
+   "status": "answered",
+   "answer": "**Danh sách tài sản công nghệ thông tin** phải được rà soát và cập nhật **tối thiểu một năm một lần**.",
+   "seconds": 17.4,
+   "citations": [
+    {
+     "file": "SBV_331375.docx",
+     "page": 5,
+     "quote": "Đơn vị thực hiện việc lập danh sách của tất cả các tài sản công nghệ thông tin, rà soát và cập nhật danh sách này tối thiểu một năm một lần."
+    }
+   ],
+   "retrieved": [
+    {
+     "file": "SBV_331375.docx",
+     "pages": [
+      5,
+      6
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "SBV_331375.docx",
+     "pages": [
+      28,
+      28
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "SBV_331375.docx",
+     "pages": [
+      25,
+      25
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "TCVN_11930_2017.pdf",
+     "pages": [
+      26,
+      26
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "SBV_331375.docx",
+     "pages": [
+      5,
+      5
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "SBV_331375.docx",
+     "pages": [
+      9,
+      9
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "SBV_331375.docx",
+     "pages": [
+      30,
+      30
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "SBV_331375.docx",
+     "pages": [
+      27,
+      27
+     ],
+     "type": "paragraph"
+    }
+   ],
+   "rank": 1,
+   "recall5": true,
+   "rr": 1.0,
+   "correct": true,
+   "falseRefusal": false,
+   "citeTotal": 1,
+   "citeGood": 0,
+   "citePaged": 1,
+   "citeGoodDoc": 1
+  },
+  {
+   "id": "a057",
+   "type": "text",
+   "question": "Theo thông tư của Ngân hàng Nhà nước về an toàn hệ thống thông tin, hệ thống thông tin cấp độ 1 là hệ thống như thế nào?",
+   "goldFile": "SBV_331375.docx",
+   "goldPage": 4,
+   "status": "answered",
+   "answer": "**Hệ thống thông tin cấp độ 1** là hệ thống thông tin phục vụ hoạt động nội bộ của đơn vị và chỉ xử lý thông tin công cộng [S1].",
+   "seconds": 29.12,
+   "citations": [
+    {
+     "file": "SBV_331375.docx",
+     "page": 3,
+     "quote": "Hệ thống thông tin cấp độ 1 là hệ thống thông tin phục vụ hoạt động nội bộ của đơn vị và chỉ xử lý thông tin công cộng."
+    }
+   ],
+   "retrieved": [
+    {
+     "file": "SBV_331375.docx",
+     "pages": [
+      3,
+      4
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "TT12_2022_BTTTT.pdf",
+     "pages": [
+      8,
+      8
+     ],
+     "type": "listItem"
+    },
+    {
+     "file": "TT12_2022_BTTTT.pdf",
+     "pages": [
+      4,
+      4
+     ],
+     "type": "listItem"
+    },
+    {
+     "file": "SBV_331375.docx",
+     "pages": [
+      4,
+      4
+     ],
+     "type": "listItem"
+    },
+    {
+     "file": "SBV_331375.docx",
+     "pages": [
+      4,
+      4
+     ],
+     "type": "listItem"
+    },
+    {
+     "file": "TT12_2022_BTTTT.pdf",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "TT12_2022_BTTTT.pdf",
+     "pages": [
+      3,
+      3
+     ],
+     "type": "listItem"
+    },
+    {
+     "file": "SBV_331375.docx",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "paragraph"
+    }
+   ],
+   "rank": 1,
+   "recall5": true,
+   "rr": 1.0,
+   "correct": true,
+   "falseRefusal": false,
+   "citeTotal": 1,
+   "citeGood": 0,
+   "citePaged": 1,
+   "citeGoodDoc": 1
+  },
+  {
+   "id": "a058",
+   "type": "text",
+   "question": "Theo NIST CSF 2.0, chức năng (Function) mới nào được bổ sung và có tổng cộng bao nhiêu chức năng lõi?",
+   "goldFile": "NIST_CSF_2.0.pdf",
+   "goldPage": 8,
+   "status": "partial",
+   "answer": "**NIST CSF 2.0** không bổ sung chức năng (Function) mới nào so với các phiên bản trước; nó vẫn duy trì **6** chức năng lõi: Govern, Identify, Protect, Detect, Respond và Recover.",
+   "seconds": 54.26,
+   "citations": [
+    {
+     "file": "NIST_CSF_2.0.pdf",
+     "page": 31,
+     "quote": "There are six CSF Functions: Govern, Identify, Protect, Detect, Respond, and Recover."
+    },
+    {
+     "file": "NIST_CSF_2.0.pdf",
+     "page": 8,
+     "quote": "The CSF Core Functions - GOVERN, IDENTIFY, PROTECT, DETECT, RESPOND, and RECOVER - organize cybersecurity outcomes at their highest level."
+    }
+   ],
+   "retrieved": [
+    {
+     "file": "NIST_CSF_2.0.pdf",
+     "pages": [
+      31,
+      31
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "NIST_CSF_2.0.pdf",
+     "pages": [
+      8,
+      8
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "NIST_SP800-61r3.pdf",
+     "pages": [
+      9,
+      9
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "NIST_CSF_2.0.pdf",
+     "pages": [
+      5,
+      5
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "NIST_CSF_2.0.pdf",
+     "pages": [
+      20,
+      20
+     ],
+     "type": "table"
+    },
+    {
+     "file": "NIST_CSF_2.0.pdf",
+     "pages": [
+      20,
+      20
+     ],
+     "type": "table"
+    },
+    {
+     "file": "NIST_SP800-61r3.pdf",
+     "pages": [
+      14,
+      14
+     ],
+     "type": "table"
+    },
+    {
+     "file": "NIST_CSF_2.0.pdf",
+     "pages": [
+      8,
+      9
+     ],
+     "type": "listItem"
+    }
+   ],
+   "rank": 2,
+   "recall5": true,
+   "rr": 0.5,
+   "correct": true,
+   "falseRefusal": false,
+   "citeTotal": 2,
+   "citeGood": 1,
+   "citePaged": 2,
+   "citeGoodDoc": 2
+  },
+  {
+   "id": "a059",
+   "type": "text",
+   "question": "NIST SP 800-61 Revision 3 được công bố vào tháng năm nào?",
+   "goldFile": "NIST_SP800-61r3.pdf",
+   "goldPage": 2,
+   "status": "answered",
+   "answer": "**NIST SP 800-61 Revision 3** được phê duyệt bởi Hội đồng xem xét biên tập của NIST vào **2025-03-25** [S1].",
+   "seconds": 19.79,
+   "citations": [
+    {
+     "file": "NIST_SP800-61r3.pdf",
+     "page": 3,
+     "quote": "Approved by the NIST Editorial Review Board on 2025-03-25"
+    }
+   ],
+   "retrieved": [
+    {
+     "file": "NIST_SP800-61r3.pdf",
+     "pages": [
+      3,
+      3
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "NIST_SP800-30r1.pdf",
+     "pages": [
+      50,
+      50
+     ],
+     "type": "listItem"
+    },
+    {
+     "file": "NIST_SP800-61r3.pdf",
+     "pages": [
+      48,
+      48
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "NIST_SP800-61r3.pdf",
+     "pages": [
+      11,
+      11
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "NIST_SP800-30r1.pdf",
+     "pages": [
+      50,
+      50
+     ],
+     "type": "listItem"
+    },
+    {
+     "file": "NIST_SP800-61r3.pdf",
+     "pages": [
+      44,
+      45
+     ],
+     "type": "table"
+    },
+    {
+     "file": "NIST_SP800-61r3.pdf",
+     "pages": [
+      3,
+      3
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "NIST_SP800-61r3.pdf",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "paragraph"
+    }
+   ],
+   "rank": 1,
+   "recall5": true,
+   "rr": 1.0,
+   "correct": false,
+   "falseRefusal": false,
+   "citeTotal": 1,
+   "citeGood": 1,
+   "citePaged": 1,
+   "citeGoodDoc": 1
+  },
+  {
+   "id": "a060",
+   "type": "text",
+   "question": "Trong OWASP Top 10 năm 2017, rủi ro xếp hạng A4 là gì?",
+   "goldFile": "OWASP_Top10_2017.pdf",
+   "goldPage": 2,
+   "status": "answered",
+   "answer": "**A4:2017-XML External Entities (XXE)**",
+   "seconds": 23.52,
+   "citations": [
+    {
+     "file": "OWASP_Top10_2017.pdf",
+     "page": 7,
+     "quote": "A4:2017-XML External Entities (XXE)"
+    },
+    {
+     "file": "OWASP_Top10_2017.pdf",
+     "page": 2,
+     "quote": "A4:2017 - XML External Entities (XXE) = ……………... 10"
+    }
+   ],
+   "retrieved": [
+    {
+     "file": "OWASP_Top10_2017.pdf",
+     "pages": [
+      7,
+      7
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "OWASP_Top10_2017.pdf",
+     "pages": [
+      23,
+      23
+     ],
+     "type": "table"
+    },
+    {
+     "file": "OWASP_Top10_2017.pdf",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "table"
+    },
+    {
+     "file": "OWASP_Top10_2017.pdf",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "table"
+    },
+    {
+     "file": "OWASP_Top10_2017.pdf",
+     "pages": [
+      5,
+      5
+     ],
+     "type": "table"
+    },
+    {
+     "file": "OWASP_Top10_2017.pdf",
+     "pages": [
+      23,
+      23
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "OWASP_Top10_2017.pdf",
+     "pages": [
+      24,
+      24
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "OWASP_Top10_2017.pdf",
+     "pages": [
+      4,
+      4
+     ],
+     "type": "paragraph"
+    }
+   ],
+   "rank": 1,
+   "recall5": true,
+   "rr": 1.0,
+   "correct": true,
+   "falseRefusal": false,
+   "citeTotal": 2,
+   "citeGood": 2,
+   "citePaged": 2,
+   "citeGoodDoc": 2
+  },
+  {
+   "id": "a061",
+   "type": "text",
+   "question": "Rủi ro đứng đầu (A1) trong OWASP Top 10 2017 là gì?",
+   "goldFile": "OWASP_Top10_2017.pdf",
+   "goldPage": 2,
+   "status": "answered",
+   "answer": "**Rủi ro đứng đầu** (A1) trong OWASP Top 10 2017 là **Injection**.",
+   "seconds": 19.48,
+   "citations": [
+    {
+     "file": "OWASP_Top10_2017.pdf",
+     "page": 7,
+     "quote": "A1:2017Injection"
+    },
+    {
+     "file": "OWASP_Top10_2017.pdf",
+     "page": 5,
+     "quote": "A1 - Injection / OWASP Top 10 - 2017 = A1:2017-Injection"
+    }
+   ],
+   "retrieved": [
+    {
+     "file": "OWASP_Top10_2017.pdf",
+     "pages": [
+      7,
+      7
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "OWASP_Top10_2017.pdf",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "table"
+    },
+    {
+     "file": "OWASP_Top10_2017.pdf",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "table"
+    },
+    {
+     "file": "OWASP_Top10_2017.pdf",
+     "pages": [
+      5,
+      5
+     ],
+     "type": "table"
+    },
+    {
+     "file": "OWASP_Top10_2017.pdf",
+     "pages": [
+      4,
+      4
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "OWASP_Top10_2017.pdf",
+     "pages": [
+      7,
+      7
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "OWASP_Top10_2017.pdf",
+     "pages": [
+      7,
+      7
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "OWASP_Top10_2017.pdf",
+     "pages": [
+      7,
+      7
+     ],
+     "type": "paragraph"
+    }
+   ],
+   "rank": 1,
+   "recall5": true,
+   "rr": 1.0,
+   "correct": true,
+   "falseRefusal": false,
+   "citeTotal": 2,
+   "citeGood": 2,
+   "citePaged": 2,
+   "citeGoodDoc": 2
+  },
+  {
+   "id": "a062",
+   "type": "text",
+   "question": "Theo RFC 9116, tệp security.txt phải được đặt tại đường dẫn nào trên website?",
+   "goldFile": "RFC9116_securitytxt.txt",
+   "goldPage": null,
+   "status": "answered",
+   "answer": "**Đường dẫn bắt buộc**: Tệp `security.txt` phải được đặt dưới đường dẫn `/.well-known/`, ví dụ: `https://example.com/.well-known/security.txt` [S1].\n\n**Đường dẫn tương thích ngược**: Có thể đặt tại đường dẫn cấp cao nhất (top-level path) hoặc chuyển hướng đến đường dẫn `/.well-known/` để tương thích với các hệ thống cũ [S1].\n\n**Quy tắc ưu tiên**: Nếu tệp tồn tại ở cả hai vị trí, chỉ sử dụng tệp nằm trong đường dẫn `/.well-known/` [S1].",
+   "seconds": 30.5,
+   "citations": [
+    {
+     "file": "RFC9116_securitytxt.txt",
+     "page": null,
+     "quote": "For web-based services, organizations MUST place the “security.txt” file under the “/.well-known/” path, e.g., https://example.com/.well- known/security.txt"
+    },
+    {
+     "file": "RFC9116_securitytxt.txt",
+     "page": null,
+     "quote": "For legacy compatibility, a “security.txt” file might be placed at the top-level path or redirect (as per Section 6.4 of [RFC7231]) to the “security.txt” file u"
+    },
+    {
+     "file": "RFC9116_securitytxt.txt",
+     "page": null,
+     "quote": "If a “security.txt” file is present in both locations, the one in the “/.well-known/” path MUST be used."
+    }
+   ],
+   "retrieved": [
+    {
+     "file": "RFC9116_securitytxt.txt",
+     "pages": [
+      null,
+      null
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "RFC9116_securitytxt.txt",
+     "pages": [
+      null,
+      null
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "RFC9116_securitytxt.txt",
+     "pages": [
+      null,
+      null
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "RFC9116_securitytxt.txt",
+     "pages": [
+      null,
+      null
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "RFC9116_securitytxt.txt",
+     "pages": [
+      null,
+      null
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "RFC9116_securitytxt.txt",
+     "pages": [
+      null,
+      null
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "RFC9116_securitytxt.txt",
+     "pages": [
+      null,
+      null
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "RFC9116_securitytxt.txt",
+     "pages": [
+      null,
+      null
+     ],
+     "type": "paragraph"
+    }
+   ],
+   "rank": 1,
+   "recall5": true,
+   "rr": 1.0,
+   "correct": true,
+   "falseRefusal": false,
+   "citeTotal": 3,
+   "citeGood": 3,
+   "citePaged": 0,
+   "citeGoodDoc": 3
+  },
+  {
+   "id": "a063",
+   "type": "text",
+   "question": "Theo RFC 9116, ngoài Contact thì trường bắt buộc còn lại trong security.txt là gì?",
+   "goldFile": "RFC9116_securitytxt.txt",
+   "goldPage": null,
+   "status": "refused",
+   "answer": "Không tìm thấy thông tin trong tài liệu.",
+   "seconds": 11.25,
+   "citations": [],
+   "retrieved": [
+    {
+     "file": "RFC9116_securitytxt.txt",
+     "pages": [
+      null,
+      null
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "RFC9116_securitytxt.txt",
+     "pages": [
+      null,
+      null
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "RFC9116_securitytxt.txt",
+     "pages": [
+      null,
+      null
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "RFC9116_securitytxt.txt",
+     "pages": [
+      null,
+      null
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "RFC9116_securitytxt.txt",
+     "pages": [
+      null,
+      null
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "RFC9116_securitytxt.txt",
+     "pages": [
+      null,
+      null
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "RFC9116_securitytxt.txt",
+     "pages": [
+      null,
+      null
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "RFC9116_securitytxt.txt",
+     "pages": [
+      null,
+      null
+     ],
+     "type": "paragraph"
+    }
+   ],
+   "rank": 1,
+   "recall5": true,
+   "rr": 1.0,
+   "correct": false,
+   "falseRefusal": true,
+   "citeTotal": 0,
+   "citeGood": 0,
+   "citePaged": 0,
+   "citeGoodDoc": 0
+  },
+  {
+   "id": "a064",
+   "type": "text",
+   "question": "Theo RFC 3227, loại dữ liệu nào nằm đầu tiên trong thứ tự biến động khi thu thập bằng chứng?",
+   "goldFile": "RFC3227_EvidenceCollection.txt",
+   "goldPage": null,
+   "status": "answered",
+   "answer": "**Registers và cache** là loại dữ liệu nằm đầu tiên trong thứ tự biến động (Order of Volatility) khi thu thập bằng chứng.",
+   "seconds": 13.61,
+   "citations": [
+    {
+     "file": "RFC3227_EvidenceCollection.txt",
+     "page": null,
+     "quote": "registers, cache"
+    }
+   ],
+   "retrieved": [
+    {
+     "file": "RFC3227_EvidenceCollection.txt",
+     "pages": [
+      null,
+      null
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "RFC3227_EvidenceCollection.txt",
+     "pages": [
+      null,
+      null
+     ],
+     "type": "listItem"
+    },
+    {
+     "file": "RFC3227_EvidenceCollection.txt",
+     "pages": [
+      null,
+      null
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "RFC3227_EvidenceCollection.txt",
+     "pages": [
+      null,
+      null
+     ],
+     "type": "listItem"
+    },
+    {
+     "file": "RFC3227_EvidenceCollection.txt",
+     "pages": [
+      null,
+      null
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "RFC3227_EvidenceCollection.txt",
+     "pages": [
+      null,
+      null
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "RFC3227_EvidenceCollection.txt",
+     "pages": [
+      null,
+      null
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "RFC3227_EvidenceCollection.txt",
+     "pages": [
+      null,
+      null
+     ],
+     "type": "paragraph"
+    }
+   ],
+   "rank": 1,
+   "recall5": true,
+   "rr": 1.0,
+   "correct": true,
+   "falseRefusal": false,
+   "citeTotal": 1,
+   "citeGood": 1,
+   "citePaged": 0,
+   "citeGoodDoc": 1
+  },
+  {
+   "id": "a065",
+   "type": "text",
+   "question": "RFC 2350 về kỳ vọng đối với đội ứng cứu sự cố máy tính được công bố năm nào?",
+   "goldFile": "RFC2350_CSIRT.txt",
+   "goldPage": null,
+   "status": "answered",
+   "answer": "**RFC 2350** về kỳ vọng đối với đội ứng cứu sự cố máy tính (Computer Security Incident Response) được công bố vào tháng **6 năm 1998**.",
+   "seconds": 26.11,
+   "citations": [
+    {
+     "file": "RFC2350_CSIRT.txt",
+     "page": null,
+     "quote": "RFC 2350 Expectations for Computer Security Incident Response June 1998"
+    },
+    {
+     "file": "RFC2350_CSIRT.txt",
+     "page": null,
+     "quote": "RFC 2350 Expectations for Computer Security Incident Response June 1998"
+    },
+    {
+     "file": "RFC2350_CSIRT.txt",
+     "page": null,
+     "quote": "RFC 2350 Expectations for Computer Security Incident Response June 1998"
+    },
+    {
+     "file": "RFC2350_CSIRT.txt",
+     "page": null,
+     "quote": "RFC 2350 Expectations for Computer Security Incident Response June 1998"
+    },
+    {
+     "file": "RFC2350_CSIRT.txt",
+     "page": null,
+     "quote": "RFC 2350 Expectations for Computer Security Incident Response June 1998"
+    },
+    {
+     "file": "RFC2350_CSIRT.txt",
+     "page": null,
+     "quote": "RFC 2350 Expectations for Computer Security Incident Response June 1998"
+    }
+   ],
+   "retrieved": [
+    {
+     "file": "RFC2350_CSIRT.txt",
+     "pages": [
+      null,
+      null
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "RFC2350_CSIRT.txt",
+     "pages": [
+      null,
+      null
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "RFC2350_CSIRT.txt",
+     "pages": [
+      null,
+      null
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "RFC2350_CSIRT.txt",
+     "pages": [
+      null,
+      null
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "RFC2350_CSIRT.txt",
+     "pages": [
+      null,
+      null
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "RFC2350_CSIRT.txt",
+     "pages": [
+      null,
+      null
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "RFC2350_CSIRT.txt",
+     "pages": [
+      null,
+      null
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "RFC2350_CSIRT.txt",
+     "pages": [
+      null,
+      null
+     ],
+     "type": "paragraph"
+    }
+   ],
+   "rank": 1,
+   "recall5": true,
+   "rr": 1.0,
+   "correct": true,
+   "falseRefusal": false,
+   "citeTotal": 6,
+   "citeGood": 6,
+   "citePaged": 0,
+   "citeGoodDoc": 6
+  },
+  {
+   "id": "a066",
+   "type": "text",
+   "question": "Báo cáo ENISA Threat Landscape 2024 bao trùm giai đoạn nào?",
+   "goldFile": "ENISA_ThreatLandscape_2024_tr1-60.pdf",
+   "goldPage": 1,
+   "status": "answered",
+   "answer": "**Giai đoạn từ tháng 7 năm 2023 đến tháng 6 năm 2024** [S1][S5].\n\nBáo cáo cũng đề cập đến việc báo cáo kéo dài trong suốt năm 2023 và cả năm 2024, với trọng tâm là giai đoạn sau nửa cuối năm 2023 và nửa đầu năm 2024 [S2][S3].",
+   "seconds": 25.25,
+   "citations": [
+    {
+     "file": "ENISA_ThreatLandscape_2024_tr1-60.pdf",
+     "page": 7,
+     "quote": "The time span of the ETL 2024 report is July 2023 to June 2024 and is referred to as the 'reporting period' throughout the report."
+    },
+    {
+     "file": "ENISA_ThreatLandscape_2024_tr1-60.pdf",
+     "page": 1,
+     "quote": "July 2023 to June 2024"
+    },
+    {
+     "file": "ENISA_ThreatLandscape_2024_tr1-60.pdf",
+     "page": 5,
+     "quote": "Reporting over the course of 2023 and 2024"
+    },
+    {
+     "file": "ENISA_ThreatLandscape_2024_tr1-60.pdf",
+     "page": 7,
+     "quote": "Throughout the latter part of 2023 and the initial half of 2024"
+    }
+   ],
+   "retrieved": [
+    {
+     "file": "ENISA_ThreatLandscape_2024_tr1-60.pdf",
+     "pages": [
+      7,
+      7
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "ENISA_ThreatLandscape_2024_tr1-60.pdf",
+     "pages": [
+      5,
+      5
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "ENISA_ThreatLandscape_2024_tr1-60.pdf",
+     "pages": [
+      7,
+      7
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "ENISA_ThreatLandscape_2024_tr1-60.pdf",
+     "pages": [
+      36,
+      36
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "ENISA_ThreatLandscape_2024_tr1-60.pdf",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "ENISA_ThreatLandscape_2024_tr1-60.pdf",
+     "pages": [
+      7,
+      7
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "ENISA_ThreatLandscape_2024_tr1-60.pdf",
+     "pages": [
+      8,
+      8
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "ENISA_ThreatLandscape_2024_tr1-60.pdf",
+     "pages": [
+      19,
+      19
+     ],
+     "type": "paragraph"
+    }
+   ],
+   "rank": 1,
+   "recall5": true,
+   "rr": 1.0,
+   "correct": true,
+   "falseRefusal": false,
+   "citeTotal": 4,
+   "citeGood": 3,
+   "citePaged": 4,
+   "citeGoodDoc": 4
+  },
+  {
+   "id": "a067",
+   "type": "text",
+   "question": "NIST SP 800-30 Revision 1 hướng dẫn về chủ đề gì?",
+   "goldFile": "NIST_SP800-30r1.pdf",
+   "goldPage": 1,
+   "status": "answered",
+   "answer": "**NIST Special Publication 800-30** (Revision 1) cung cấp hướng dẫn để thực hiện **đánh giá rủi ro** cho các hệ thống thông tin và tổ chức liên bang, đồng thời làm rõ thêm các hướng dẫn trong **Special Publication 800-39**. Tài liệu này mô tả quy trình đánh giá rủi ro bao gồm: chuẩn bị, thực hiện, truyền đạt kết quả và duy trì đánh giá. Ngoài ra, nó còn hướng dẫn xác định các yếu tố rủi ro cụ thể để giám sát liên tục nhằm phát hiện khi rủi ro tăng lên mức không thể chấp nhận được.",
+   "seconds": 26.52,
+   "citations": [
+    {
+     "file": "NIST_SP800-30r1.pdf",
+     "page": 11,
+     "quote": "The purpose of Special Publication 800-30 is to provide guidance for conducting risk assessments of federal information systems and organizations, amplifying th"
+    },
+    {
+     "file": "NIST_SP800-30r1.pdf",
+     "page": 11,
+     "quote": "In particular, this document provides guidance for carrying out each of the steps in the risk assessment process (i.e., preparing for the assessment, conducting"
+    }
+   ],
+   "retrieved": [
+    {
+     "file": "NIST_SP800-30r1.pdf",
+     "pages": [
+      49,
+      50
+     ],
+     "type": "listItem"
+    },
+    {
+     "file": "NIST_SP800-30r1.pdf",
+     "pages": [
+      50,
+      50
+     ],
+     "type": "listItem"
+    },
+    {
+     "file": "NIST_SP800-30r1.pdf",
+     "pages": [
+      11,
+      11
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "NIST_SP800-30r1.pdf",
+     "pages": [
+      50,
+      50
+     ],
+     "type": "listItem"
+    },
+    {
+     "file": "NIST_SP800-30r1.pdf",
+     "pages": [
+      3,
+      3
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "NIST_SP800-30r1.pdf",
+     "pages": [
+      50,
+      51
+     ],
+     "type": "listItem"
+    },
+    {
+     "file": "NIST_CSF_2.0.pdf",
+     "pages": [
+      17,
+      17
+     ],
+     "type": "listItem"
+    },
+    {
+     "file": "NIST_SP800-30r1.pdf",
+     "pages": [
+      56,
+      56
+     ],
+     "type": "table"
+    }
+   ],
+   "rank": 1,
+   "recall5": true,
+   "rr": 1.0,
+   "correct": true,
+   "falseRefusal": false,
+   "citeTotal": 2,
+   "citeGood": 2,
+   "citePaged": 2,
+   "citeGoodDoc": 2
+  },
+  {
+   "id": "a068",
+   "type": "none",
+   "question": "Ngân sách bảo đảm an toàn thông tin năm 2027 của tỉnh Khánh Hòa là bao nhiêu?",
+   "goldFile": null,
+   "goldPage": null,
+   "status": "refused",
+   "answer": "Không tìm thấy thông tin trong tài liệu.",
+   "seconds": 12.18,
+   "citations": [],
+   "retrieved": [
+    {
+     "file": "KhanhHoa_KH_UngPho_ATTT_2026.pdf",
+     "pages": [
+      12,
+      12
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "KhanhHoa_KH_UngPho_ATTT_2026.pdf",
+     "pages": [
+      11,
+      11
+     ],
+     "type": "listItem"
+    },
+    {
+     "file": "KhanhHoa_KH_UngPho_ATTT_2026.pdf",
+     "pages": [
+      10,
+      10
+     ],
+     "type": "listItem"
+    },
+    {
+     "file": "ThanhHoa_DT_VBDTPT_2026.pdf",
+     "pages": [
+      11,
+      11
+     ],
+     "type": "listItem"
+    },
+    {
+     "file": "KhanhHoa_SCT_KH39_2025.pdf",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "KhanhHoa_KH_UngPho_ATTT_2026.pdf",
+     "pages": [
+      11,
+      11
+     ],
+     "type": "listItem"
+    },
+    {
+     "file": "KhanhHoa_KH_UngPho_ATTT_2026.pdf",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "listItem"
+    },
+    {
+     "file": "KhanhHoa_KH_UngPho_ATTT_2026.pdf",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "paragraph"
+    }
+   ],
+   "correct": true
+  },
+  {
+   "id": "a069",
+   "type": "none",
+   "question": "Tháng 3/2025 Việt Nam ghi nhận bao nhiêu vụ tấn công ransomware?",
+   "goldFile": null,
+   "goldPage": null,
+   "status": "refused",
+   "answer": "Không tìm thấy thông tin trong tài liệu.",
+   "seconds": 10.95,
+   "citations": [],
+   "retrieved": [
+    {
+     "file": "ATTT_BoTNMT_2024.pdf",
+     "pages": [
+      4,
+      4
+     ],
+     "type": "listItem"
+    },
+    {
+     "file": "NCSC_BCT_03_2024.pdf",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "ENISA_ThreatLandscape_2024_tr1-60.pdf",
+     "pages": [
+      46,
+      46
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "NCSC_BCT_03_2024.pdf",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "NCSC_BCT_03_2024.pdf",
+     "pages": [
+      6,
+      6
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "ENISA_ThreatLandscape_2024_tr1-60.pdf",
+     "pages": [
+      46,
+      46
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "VCCI_2024_tr1-50.pdf",
+     "pages": [
+      42,
+      42
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "ENISA_ThreatLandscape_2024_tr1-60.pdf",
+     "pages": [
+      8,
+      8
+     ],
+     "type": "paragraph"
+    }
+   ],
+   "correct": true
+  },
+  {
+   "id": "a070",
+   "type": "none",
+   "question": "Lỗ hổng CVE-2025-99999 có điểm CVSS bao nhiêu?",
+   "goldFile": null,
+   "goldPage": null,
+   "status": "refused",
+   "answer": "Không tìm thấy thông tin trong tài liệu.",
+   "seconds": 20.16,
+   "citations": [],
+   "retrieved": [
+    {
+     "file": "CucHangHai_CanhBao_633.pdf",
+     "pages": [
+      3,
+      6
+     ],
+     "type": "table"
+    },
+    {
+     "file": "CucHangHai_CanhBao_633.pdf",
+     "pages": [
+      6,
+      7
+     ],
+     "type": "table"
+    },
+    {
+     "file": "NCSC_BCT_03_2024.pdf",
+     "pages": [
+      4,
+      6
+     ],
+     "type": "table"
+    },
+    {
+     "file": "DongNai_SCT_BC08_2024.pdf",
+     "pages": [
+      5,
+      7
+     ],
+     "type": "table"
+    },
+    {
+     "file": "ENISA_ThreatLandscape_2024_tr1-60.pdf",
+     "pages": [
+      41,
+      41
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "ENISA_ThreatLandscape_2024_tr1-60.pdf",
+     "pages": [
+      35,
+      35
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "NCSC_BCT_03_2024.pdf",
+     "pages": [
+      16,
+      16
+     ],
+     "type": "table"
+    },
+    {
+     "file": "ENISA_ThreatLandscape_2024_tr1-60.pdf",
+     "pages": [
+      37,
+      37
+     ],
+     "type": "paragraph"
+    }
+   ],
+   "correct": true
+  },
+  {
+   "id": "a071",
+   "type": "none",
+   "question": "Thông tư 99/2026/TT-BCA quy định về vấn đề gì?",
+   "goldFile": null,
+   "goldPage": null,
+   "status": "refused",
+   "answer": "Không tìm thấy thông tin trong tài liệu.",
+   "seconds": 11.69,
+   "citations": [],
+   "retrieved": [
+    {
+     "file": "SBV_331375.docx",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "NgheAn_65_870392.pdf",
+     "pages": [
+      3,
+      4
+     ],
+     "type": "listItem"
+    },
+    {
+     "file": "ThanhHoa_DT_VBDTPT_2026.pdf",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "listItem"
+    },
+    {
+     "file": "SBV_331375.docx",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "SBV_331375.docx",
+     "pages": [
+      30,
+      30
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "ThanhHoa_DT_VBDTPT_2026.pdf",
+     "pages": [
+      10,
+      10
+     ],
+     "type": "listItem"
+    },
+    {
+     "file": "HaNoi_QDPQ_29_2026_PL_tr1-40.pdf",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "ThanhHoa_DT_VBDTPT_2026.pdf",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "paragraph"
+    }
+   ],
+   "correct": true
+  },
+  {
+   "id": "a072",
+   "type": "none",
+   "question": "Tỷ lệ phê duyệt hồ sơ đề xuất cấp độ của tỉnh Cà Mau năm 2025 là bao nhiêu?",
+   "goldFile": null,
+   "goldPage": null,
+   "status": "refused",
+   "answer": "Không tìm thấy thông tin trong tài liệu.",
+   "seconds": 13.02,
+   "citations": [],
+   "retrieved": [
+    {
+     "file": "ATTT_BoTNMT_2024.pdf",
+     "pages": [
+      7,
+      7
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "KhanhHoa_SCT_KH39_2025.pdf",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "GioiThieu_TT12_2022.pdf",
+     "pages": [
+      4,
+      4
+     ],
+     "type": "chart"
+    },
+    {
+     "file": "ThachQuang_KH_UngCuu_ATTT_2025.pdf",
+     "pages": [
+      7,
+      7
+     ],
+     "type": "listItem"
+    },
+    {
+     "file": "KhanhHoa_KH_UngPho_ATTT_2026.pdf",
+     "pages": [
+      11,
+      11
+     ],
+     "type": "listItem"
+    },
+    {
+     "file": "TT12_2022_BTTTT.pdf",
+     "pages": [
+      12,
+      12
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "TT12_2022_BTTTT.pdf",
+     "pages": [
+      12,
+      12
+     ],
+     "type": "listItem"
+    },
+    {
+     "file": "AnGiang_PL1_ChiTieu_2024.pdf",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "table"
+    }
+   ],
+   "correct": true
+  },
+  {
+   "id": "a073",
+   "type": "none",
+   "question": "Theo NIST SP 800-999, có bao nhiêu bước ứng cứu sự cố?",
+   "goldFile": null,
+   "goldPage": null,
+   "status": "refused",
+   "answer": "Không tìm thấy thông tin trong tài liệu.",
+   "seconds": 12.79,
+   "citations": [],
+   "retrieved": [
+    {
+     "file": "NIST_SP800-61r3.pdf",
+     "pages": [
+      13,
+      13
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "QuyChe_ATTT_THADS_DienBien.pdf",
+     "pages": [
+      12,
+      12
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "NIST_SP800-61r3.pdf",
+     "pages": [
+      12,
+      12
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "QuyChe_ATTT_THADS_DienBien.pdf",
+     "pages": [
+      12,
+      13
+     ],
+     "type": "listItem"
+    },
+    {
+     "file": "NIST_SP800-61r3.pdf",
+     "pages": [
+      9,
+      9
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "SoTay_UngPho_Ransomware.pdf",
+     "pages": [
+      25,
+      25
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "SoTay_UngPho_Ransomware.pdf",
+     "pages": [
+      10,
+      10
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "ThanhHoa_DT_VBDTPT_2026.pdf",
+     "pages": [
+      5,
+      5
+     ],
+     "type": "listItem"
+    }
+   ],
+   "correct": true
+  },
+  {
+   "id": "a074",
+   "type": "table",
+   "question": "Theo Phụ lục 1 của báo cáo kỹ thuật ATTT tháng 01/2022 ngành BHXH, BHXH Kon Tum có \"số lượng ip cnc kết nối\" là bao nhiêu?",
+   "goldFile": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+   "goldPage": 8,
+   "status": "answered",
+   "answer": "**BHXH Kon Tum** có **số lượng IP CnC kết nối** là **9**.",
+   "seconds": 36.09,
+   "citations": [
+    {
+     "file": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+     "page": 8,
+     "quote": "40 / Mã tỉnh = G24.062\n40 / Tên đơn vị = Kon Tum\n40 / Số lượng IP CnC kết nối = 9"
+    }
+   ],
+   "retrieved": [
+    {
+     "file": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+     "pages": [
+      8,
+      8
+     ],
+     "type": "table"
+    },
+    {
+     "file": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+     "pages": [
+      8,
+      8
+     ],
+     "type": "table"
+    },
+    {
+     "file": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+     "pages": [
+      7,
+      8
+     ],
+     "type": "table"
+    },
+    {
+     "file": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+     "pages": [
+      7,
+      7
+     ],
+     "type": "table"
+    },
+    {
+     "file": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+     "pages": [
+      3,
+      3
+     ],
+     "type": "chart"
+    },
+    {
+     "file": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "chart"
+    },
+    {
+     "file": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+     "pages": [
+      10,
+      10
+     ],
+     "type": "table"
+    }
+   ],
+   "rank": 1,
+   "recall5": true,
+   "rr": 1.0,
+   "correct": true,
+   "falseRefusal": false,
+   "citeTotal": 1,
+   "citeGood": 1,
+   "citePaged": 1,
+   "citeGoodDoc": 1
+  },
+  {
+   "id": "a075",
+   "type": "table",
+   "question": "Theo Phụ lục 1 của báo cáo kỹ thuật ATTT tháng 01/2022 ngành BHXH, BHXH Vĩnh Phúc có \"số lượt kết nối cnc\" là bao nhiêu?",
+   "goldFile": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+   "goldPage": 7,
+   "status": "answered",
+   "answer": "**BHXH tỉnh Vĩnh Phúc** có **19417** số lượt kết nối CnC.",
+   "seconds": 36.34,
+   "citations": [
+    {
+     "file": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+     "page": 7,
+     "quote": "18 / Mã tỉnh = G24.026\n18 / Tên đơn vị = Bắc Ninh\n18 / Số lượng IP LAN kết nối = 10\n18 / Số lượng IP CnC kết nối = 103\n18 / Số lượt kết nối CnC = 90334"
+    }
+   ],
+   "retrieved": [
+    {
+     "file": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+     "pages": [
+      8,
+      8
+     ],
+     "type": "table"
+    },
+    {
+     "file": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+     "pages": [
+      8,
+      8
+     ],
+     "type": "table"
+    },
+    {
+     "file": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+     "pages": [
+      7,
+      8
+     ],
+     "type": "table"
+    },
+    {
+     "file": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+     "pages": [
+      7,
+      7
+     ],
+     "type": "table"
+    },
+    {
+     "file": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "chart"
+    },
+    {
+     "file": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+     "pages": [
+      10,
+      10
+     ],
+     "type": "table"
+    },
+    {
+     "file": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+     "pages": [
+      5,
+      5
+     ],
+     "type": "chart"
+    }
+   ],
+   "rank": 3,
+   "recall5": true,
+   "rr": 0.3333333333333333,
+   "correct": false,
+   "falseRefusal": false,
+   "citeTotal": 1,
+   "citeGood": 1,
+   "citePaged": 1,
+   "citeGoodDoc": 1
+  },
+  {
+   "id": "a076",
+   "type": "table",
+   "question": "Theo Phụ lục 1 của báo cáo kỹ thuật ATTT tháng 01/2022 ngành BHXH, BHXH Đồng Nai có \"số lượt kết nối cnc\" là bao nhiêu?",
+   "goldFile": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+   "goldPage": 8,
+   "status": "answered",
+   "answer": "**BHXH tỉnh Đồng Nai** có **19417** số lượt kết nối CnC [S1].",
+   "seconds": 26.5,
+   "citations": [
+    {
+     "file": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+     "page": 8,
+     "quote": "48 / Mã tỉnh = G24.075\n48 / Tên đơn vị = Đồng Nai\n48 / Số lượng IP LAN kết nối = 12\n48 / Số lượng IP CnC kết nối = 17\n48 / Số lượt kết nối CnC = 3043"
+    }
+   ],
+   "retrieved": [
+    {
+     "file": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+     "pages": [
+      8,
+      8
+     ],
+     "type": "table"
+    },
+    {
+     "file": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+     "pages": [
+      8,
+      8
+     ],
+     "type": "table"
+    },
+    {
+     "file": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+     "pages": [
+      7,
+      8
+     ],
+     "type": "table"
+    },
+    {
+     "file": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+     "pages": [
+      7,
+      7
+     ],
+     "type": "table"
+    },
+    {
+     "file": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "chart"
+    },
+    {
+     "file": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+     "pages": [
+      10,
+      10
+     ],
+     "type": "table"
+    },
+    {
+     "file": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+     "pages": [
+      10,
+      10
+     ],
+     "type": "table"
+    }
+   ],
+   "rank": 1,
+   "recall5": true,
+   "rr": 1.0,
+   "correct": false,
+   "falseRefusal": false,
+   "citeTotal": 1,
+   "citeGood": 1,
+   "citePaged": 1,
+   "citeGoodDoc": 1
+  },
+  {
+   "id": "a077",
+   "type": "table",
+   "question": "Theo Phụ lục 2 của báo cáo kỹ thuật ATTT tháng 01/2022 ngành BHXH, BHXH Đăk Lăk có \"số lượng ip lan kết nối spyware\" là bao nhiêu?",
+   "goldFile": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+   "goldPage": 10,
+   "status": "answered",
+   "answer": "**BHXH Đăk Lăk** có **0** địa chỉ IP LAN kết nối mã độc spyware.",
+   "seconds": 33.81,
+   "citations": [
+    {
+     "file": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+     "page": 10,
+     "quote": "42 / Tên đơn vị = Đăk Lăk\n42 / Số lượng IP LAN kết nối spyware = 0"
+    }
+   ],
+   "retrieved": [
+    {
+     "file": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+     "pages": [
+      10,
+      10
+     ],
+     "type": "table"
+    },
+    {
+     "file": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+     "pages": [
+      10,
+      10
+     ],
+     "type": "table"
+    },
+    {
+     "file": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+     "pages": [
+      9,
+      9
+     ],
+     "type": "table"
+    },
+    {
+     "file": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+     "pages": [
+      9,
+      10
+     ],
+     "type": "table"
+    },
+    {
+     "file": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+     "pages": [
+      3,
+      3
+     ],
+     "type": "chart"
+    },
+    {
+     "file": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+     "pages": [
+      8,
+      8
+     ],
+     "type": "table"
+    },
+    {
+     "file": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "chart"
+    }
+   ],
+   "rank": 1,
+   "recall5": true,
+   "rr": 1.0,
+   "correct": true,
+   "falseRefusal": false,
+   "citeTotal": 1,
+   "citeGood": 1,
+   "citePaged": 1,
+   "citeGoodDoc": 1
+  },
+  {
+   "id": "a078",
+   "type": "table",
+   "question": "Theo Phụ lục 2 của báo cáo kỹ thuật ATTT tháng 01/2022 ngành BHXH, BHXH Hậu Giang có \"số lượt kết nối virus\" là bao nhiêu?",
+   "goldFile": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+   "goldPage": 10,
+   "status": "answered",
+   "answer": "**Số lượt kết nối virus** tại BHXH Hậu Giang là **0** [S1].",
+   "seconds": 35.67,
+   "citations": [
+    {
+     "file": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+     "page": 10,
+     "quote": "60 / Tên đơn vị = Hậu Giang\n60 / Số lượng IP LAN kết nối spyware = 3\n60 / Số lượt kết nối spyware = 52\n60 / Số lượng IP LAN kết nối virus = 0\n60 / Số lượt kết n"
+    }
+   ],
+   "retrieved": [
+    {
+     "file": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+     "pages": [
+      10,
+      10
+     ],
+     "type": "table"
+    },
+    {
+     "file": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+     "pages": [
+      10,
+      10
+     ],
+     "type": "table"
+    },
+    {
+     "file": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+     "pages": [
+      9,
+      9
+     ],
+     "type": "table"
+    },
+    {
+     "file": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+     "pages": [
+      9,
+      10
+     ],
+     "type": "table"
+    },
+    {
+     "file": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+     "pages": [
+      3,
+      3
+     ],
+     "type": "chart"
+    },
+    {
+     "file": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+     "pages": [
+      3,
+      3
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+     "pages": [
+      4,
+      4
+     ],
+     "type": "paragraph"
+    }
+   ],
+   "rank": 1,
+   "recall5": true,
+   "rr": 1.0,
+   "correct": true,
+   "falseRefusal": false,
+   "citeTotal": 1,
+   "citeGood": 1,
+   "citePaged": 1,
+   "citeGoodDoc": 1
+  },
+  {
+   "id": "a079",
+   "type": "table",
+   "question": "Theo Phụ lục 2 của báo cáo kỹ thuật ATTT tháng 01/2022 ngành BHXH, BHXH Quảng Ngãi có \"số lượt kết nối spyware\" là bao nhiêu?",
+   "goldFile": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+   "goldPage": 10,
+   "status": "answered",
+   "answer": "**BHXH Quảng Ngãi** có **36** lượt kết nối spyware.",
+   "seconds": 36.79,
+   "citations": [
+    {
+     "file": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+     "page": 10,
+     "quote": "34 / Mã tỉnh = G24.054\n34 / Tên đơn vị = Phú Yên\n34 / Số lượng IP LAN kết nối spyware = 1\n34 / Số lượt kết nối spyware = 4\n34 / Số lượng IP LAN kết nối virus = "
+    }
+   ],
+   "retrieved": [
+    {
+     "file": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+     "pages": [
+      10,
+      10
+     ],
+     "type": "table"
+    },
+    {
+     "file": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+     "pages": [
+      10,
+      10
+     ],
+     "type": "table"
+    },
+    {
+     "file": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+     "pages": [
+      9,
+      10
+     ],
+     "type": "table"
+    },
+    {
+     "file": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+     "pages": [
+      9,
+      9
+     ],
+     "type": "table"
+    },
+    {
+     "file": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+     "pages": [
+      3,
+      3
+     ],
+     "type": "chart"
+    },
+    {
+     "file": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+     "pages": [
+      4,
+      4
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+     "pages": [
+      3,
+      3
+     ],
+     "type": "paragraph"
+    }
+   ],
+   "rank": 1,
+   "recall5": true,
+   "rr": 1.0,
+   "correct": false,
+   "falseRefusal": false,
+   "citeTotal": 1,
+   "citeGood": 1,
+   "citePaged": 1,
+   "citeGoodDoc": 1
+  },
+  {
+   "id": "a080",
+   "type": "table",
+   "question": "Theo Phụ lục 3 của báo cáo kỹ thuật ATTT tháng 01/2022 ngành BHXH, BHXH Đăk Lăk có \"số lượng máy tính bị mất kết nối\" là bao nhiêu?",
+   "goldFile": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+   "goldPage": 12,
+   "status": "answered",
+   "answer": "**BHXH Đăk Lăk** có **6** máy tính bị mất kết nối [S1].",
+   "seconds": 22.75,
+   "citations": [
+    {
+     "file": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+     "page": 12,
+     "quote": "42 / Tên đơn vị = Đăk Lăk\n42 / Số lượng máy tính bị mất kết nối = 6"
+    }
+   ],
+   "retrieved": [
+    {
+     "file": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+     "pages": [
+      12,
+      13
+     ],
+     "type": "table"
+    },
+    {
+     "file": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+     "pages": [
+      18,
+      18
+     ],
+     "type": "table"
+    },
+    {
+     "file": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+     "pages": [
+      15,
+      16
+     ],
+     "type": "table"
+    },
+    {
+     "file": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+     "pages": [
+      13,
+      13
+     ],
+     "type": "table"
+    },
+    {
+     "file": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+     "pages": [
+      11,
+      12
+     ],
+     "type": "table"
+    },
+    {
+     "file": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+     "pages": [
+      12,
+      12
+     ],
+     "type": "table"
+    },
+    {
+     "file": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+     "pages": [
+      18,
+      18
+     ],
+     "type": "table"
+    },
+    {
+     "file": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+     "pages": [
+      17,
+      17
+     ],
+     "type": "table"
+    }
+   ],
+   "rank": 1,
+   "recall5": true,
+   "rr": 1.0,
+   "correct": true,
+   "falseRefusal": false,
+   "citeTotal": 1,
+   "citeGood": 1,
+   "citePaged": 1,
+   "citeGoodDoc": 1
+  },
+  {
+   "id": "a081",
+   "type": "table",
+   "question": "Theo Phụ lục 3 của báo cáo kỹ thuật ATTT tháng 01/2022 ngành BHXH, BHXH Bắc Kạn có \"tổng số bản quyền\" là bao nhiêu?",
+   "goldFile": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+   "goldPage": 11,
+   "status": "refused",
+   "answer": "Không tìm thấy thông tin trong tài liệu.",
+   "seconds": 52.95,
+   "citations": [],
+   "retrieved": [
+    {
+     "file": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+     "pages": [
+      12,
+      12
+     ],
+     "type": "table"
+    },
+    {
+     "file": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+     "pages": [
+      13,
+      13
+     ],
+     "type": "table"
+    },
+    {
+     "file": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+     "pages": [
+      12,
+      13
+     ],
+     "type": "table"
+    },
+    {
+     "file": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+     "pages": [
+      11,
+      12
+     ],
+     "type": "table"
+    },
+    {
+     "file": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+     "pages": [
+      18,
+      18
+     ],
+     "type": "table"
+    },
+    {
+     "file": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+     "pages": [
+      17,
+      18
+     ],
+     "type": "table"
+    },
+    {
+     "file": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+     "pages": [
+      18,
+      18
+     ],
+     "type": "table"
+    },
+    {
+     "file": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+     "pages": [
+      17,
+      17
+     ],
+     "type": "table"
+    }
+   ],
+   "rank": 4,
+   "recall5": true,
+   "rr": 0.25,
+   "correct": false,
+   "falseRefusal": true,
+   "citeTotal": 0,
+   "citeGood": 0,
+   "citePaged": 0,
+   "citeGoodDoc": 0
+  },
+  {
+   "id": "a082",
+   "type": "table",
+   "question": "Theo Phụ lục 3 của báo cáo kỹ thuật ATTT tháng 01/2022 ngành BHXH, BHXH Kiên Giang có \"số lượng máy đã bật tính năng bảo vệ thời gian thực\" là bao nhiêu?",
+   "goldFile": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+   "goldPage": 13,
+   "status": "answered",
+   "answer": "**BHXH Kiên Giang** có **221** máy đã bật tính năng bảo vệ thời gian thực [S1].",
+   "seconds": 47.28,
+   "citations": [
+    {
+     "file": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+     "page": 13,
+     "quote": "58 / Mã tỉnh = G24.091\n58 / Tên đơn vị = Kiên Giang\n58 / Tổng số bản quyền = 253\n58 / Số lượng máy tính bị mất kết nối = 2\n58 / Số lượng máy đã bật tính năng bả"
+    }
+   ],
+   "retrieved": [
+    {
+     "file": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+     "pages": [
+      12,
+      13
+     ],
+     "type": "table"
+    },
+    {
+     "file": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+     "pages": [
+      13,
+      13
+     ],
+     "type": "table"
+    },
+    {
+     "file": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+     "pages": [
+      12,
+      12
+     ],
+     "type": "table"
+    },
+    {
+     "file": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+     "pages": [
+      11,
+      12
+     ],
+     "type": "table"
+    },
+    {
+     "file": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+     "pages": [
+      3,
+      4
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+     "pages": [
+      18,
+      18
+     ],
+     "type": "table"
+    },
+    {
+     "file": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+     "pages": [
+      4,
+      4
+     ],
+     "type": "chart"
+    },
+    {
+     "file": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+     "pages": [
+      18,
+      18
+     ],
+     "type": "table"
+    }
+   ],
+   "rank": 1,
+   "recall5": true,
+   "rr": 1.0,
+   "correct": true,
+   "falseRefusal": false,
+   "citeTotal": 1,
+   "citeGood": 1,
+   "citePaged": 1,
+   "citeGoodDoc": 1
+  },
+  {
+   "id": "a083",
+   "type": "table",
+   "question": "Theo Phụ lục 4 của báo cáo kỹ thuật ATTT tháng 01/2022 ngành BHXH, BHXH Thừa Thiên Huế có \"số lượt cảnh báo\" là bao nhiêu?",
+   "goldFile": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+   "goldPage": 15,
+   "status": "answered",
+   "answer": "Theo dữ liệu trong báo cáo, số lượt cảnh báo của BHXH Thừa Thiên Huế được ghi nhận như sau:\n\n- **Cảnh báo tiến trình mã độc (MD5/SHA256)**: 0 [S2]\n- **Cảnh báo kết nối domain độc hại/lừa đảo**: 0 [S2]\n- **Cảnh báo thư điện tử có virus**: 0 [S3]\n- **Cảnh báo thư điện tử bị nghi ngờ là thư rác**: 0 [S3]\n- **Cảnh báo thư điện tử đính kèm link giả mạo**: 0 [S3]\n\nTổng cộng, BHXH Thừa Thiên Huế không ghi nhận bất kỳ lượt cảnh báo nào trong các hạng mục trên.",
+   "seconds": 83.25,
+   "citations": [
+    {
+     "file": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+     "page": 15,
+     "quote": "31 / Mã tỉnh = G24.046\n31 / Tên đơn vị = Thừa Thiên Huế\n31 / Số máy tính bị mất kết nối = 6\n31 / Số lượng máy tính có cảnh báo tiến trình mã độc (MD5/SHA256) = "
+    },
+    {
+     "file": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+     "page": 4,
+     "quote": "Hệ thống tường lửa chống virus được phát tán qua thư điện tử của Ngành đã ghi nhận, ngăn chặn số lượng lớn thư điện tử phát hiện có virus: 134 thư điện tử có vi"
+    },
+    {
+     "file": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+     "page": 10,
+     "quote": "61 / Mã tỉnh = G24.094\n61 / Tên đơn vị = Sóc Trăng\n61 / Số lượng IP LAN kết nối spyware = 2\n61 / Số lượt kết nối spyware = 16\n61 / Số lượng IP LAN kết nối virus"
+    }
+   ],
+   "retrieved": [
+    {
+     "file": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+     "pages": [
+      4,
+      4
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+     "pages": [
+      16,
+      16
+     ],
+     "type": "table"
+    },
+    {
+     "file": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+     "pages": [
+      14,
+      15
+     ],
+     "type": "table"
+    },
+    {
+     "file": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+     "pages": [
+      15,
+      16
+     ],
+     "type": "table"
+    },
+    {
+     "file": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+     "pages": [
+      15,
+      15
+     ],
+     "type": "table"
+    },
+    {
+     "file": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+     "pages": [
+      4,
+      5
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+     "pages": [
+      10,
+      10
+     ],
+     "type": "table"
+    }
+   ],
+   "rank": 2,
+   "recall5": true,
+   "rr": 0.5,
+   "correct": true,
+   "falseRefusal": false,
+   "citeTotal": 3,
+   "citeGood": 1,
+   "citePaged": 3,
+   "citeGoodDoc": 3
+  },
+  {
+   "id": "a084",
+   "type": "table",
+   "question": "Theo Phụ lục 4 của báo cáo kỹ thuật ATTT tháng 01/2022 ngành BHXH, BHXH Đồng Tháp có \"số lượng máy tính có kết nối domain độc hại/lừa đảo\" là bao nhiêu?",
+   "goldFile": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+   "goldPage": 16,
+   "status": "answered",
+   "answer": "**BHXH tỉnh Đồng Tháp** có **1 máy tính** có kết nối đến domain độc hại, lừa đảo.",
+   "seconds": 38.52,
+   "citations": [
+    {
+     "file": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+     "page": 16,
+     "quote": "56 / Tên đơn vị = Đồng Tháp\n56 / Số lượng máy tính có kết nối domain độc hại/lừa đảo = 1"
+    }
+   ],
+   "retrieved": [
+    {
+     "file": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+     "pages": [
+      4,
+      4
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+     "pages": [
+      16,
+      16
+     ],
+     "type": "table"
+    },
+    {
+     "file": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+     "pages": [
+      14,
+      15
+     ],
+     "type": "table"
+    },
+    {
+     "file": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+     "pages": [
+      15,
+      16
+     ],
+     "type": "table"
+    },
+    {
+     "file": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+     "pages": [
+      18,
+      18
+     ],
+     "type": "table"
+    },
+    {
+     "file": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+     "pages": [
+      18,
+      18
+     ],
+     "type": "table"
+    },
+    {
+     "file": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+     "pages": [
+      17,
+      18
+     ],
+     "type": "table"
+    },
+    {
+     "file": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+     "pages": [
+      15,
+      15
+     ],
+     "type": "table"
+    }
+   ],
+   "rank": 2,
+   "recall5": true,
+   "rr": 0.5,
+   "correct": true,
+   "falseRefusal": false,
+   "citeTotal": 1,
+   "citeGood": 1,
+   "citePaged": 1,
+   "citeGoodDoc": 1
+  },
+  {
+   "id": "a085",
+   "type": "table",
+   "question": "Theo Phụ lục 4 của báo cáo kỹ thuật ATTT tháng 01/2022 ngành BHXH, BHXH Phú Thọ có \"số máy tính bị mất kết nối\" là bao nhiêu?",
+   "goldFile": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+   "goldPage": 14,
+   "status": "answered",
+   "answer": "**BHXH Phú Thọ** có **91** máy tính bị mất kết nối [S1].",
+   "seconds": 56.16,
+   "citations": [
+    {
+     "file": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+     "page": 11,
+     "quote": "16 / Mã tỉnh = G24.025\n16 / Tên đơn vị = Phú Thọ\n16 / Tổng số bản quyền = 337\n16 / Số lượng máy tính bị mất kết nối = 11"
+    }
+   ],
+   "retrieved": [
+    {
+     "file": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+     "pages": [
+      13,
+      13
+     ],
+     "type": "table"
+    },
+    {
+     "file": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+     "pages": [
+      18,
+      18
+     ],
+     "type": "table"
+    },
+    {
+     "file": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+     "pages": [
+      17,
+      18
+     ],
+     "type": "table"
+    },
+    {
+     "file": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+     "pages": [
+      16,
+      16
+     ],
+     "type": "table"
+    },
+    {
+     "file": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+     "pages": [
+      12,
+      13
+     ],
+     "type": "table"
+    },
+    {
+     "file": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+     "pages": [
+      11,
+      12
+     ],
+     "type": "table"
+    },
+    {
+     "file": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+     "pages": [
+      17,
+      17
+     ],
+     "type": "table"
+    },
+    {
+     "file": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+     "pages": [
+      18,
+      18
+     ],
+     "type": "table"
+    }
+   ],
+   "rank": null,
+   "recall5": false,
+   "rr": 0.0,
+   "correct": false,
+   "falseRefusal": false,
+   "citeTotal": 1,
+   "citeGood": 0,
+   "citePaged": 1,
+   "citeGoodDoc": 1
+  }
+ ]
+}

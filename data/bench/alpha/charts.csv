@@ -1,0 +1,5 @@
+chartId,file,branch,goldType,hasDataLabels,flags,detected,typeOk,points,correct,estimates,allCorrect,pieSumOk,valueSource,predType
+BHXH_T01_2022#c1,BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf,rasterLabeled,bar,True,branch:raster,True,True,10,10,0,True,,textLabel,bar
+BHXH_T01_2022#c2,BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf,rasterLabeled,bar,True,branch:raster,True,True,10,10,0,True,,textLabel,bar
+BHXH_T01_2022#c3,BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf,rasterLabeled,bar,True,branch:raster,True,True,10,10,0,True,,textLabel,bar
+BHXH_T01_2022#c4,BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf,rasterLabeled,bar,True,branch:raster,True,True,10,10,0,True,,textLabel,bar

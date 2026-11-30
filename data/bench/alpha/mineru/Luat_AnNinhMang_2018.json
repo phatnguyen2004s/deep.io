@@ -1,0 +1,6973 @@
+{
+  "metadata": {
+    "file_suffix": "pdf",
+    "producer": {
+      "name": "mineru",
+      "version": "4.2.3"
+    },
+    "document": {
+      "authors": [
+        "dqhoa"
+      ],
+      "languages": [
+        "en"
+      ],
+      "created_at": "2024-01-10T06:36:13-08:00",
+      "modified_at": "2024-01-10T06:36:13-08:00",
+      "creator_application": "Microsoft Word",
+      "page_count": 17,
+      "page_count_kind": "physical"
+    }
+  },
+  "extensions": {
+    "mineru": {
+      "tier": "basic",
+      "parse_mode": "txt"
+    },
+    "docvortex_layout": {
+      "version": 1,
+      "pages": [
+        {
+          "page_idx": 0,
+          "width_pt": 595.25,
+          "height_pt": 842.0
+        },
+        {
+          "page_idx": 1,
+          "width_pt": 595.25,
+          "height_pt": 842.0
+        },
+        {
+          "page_idx": 2,
+          "width_pt": 595.25,
+          "height_pt": 842.0
+        },
+        {
+          "page_idx": 3,
+          "width_pt": 595.25,
+          "height_pt": 842.0
+        },
+        {
+          "page_idx": 4,
+          "width_pt": 595.25,
+          "height_pt": 842.0
+        },
+        {
+          "page_idx": 5,
+          "width_pt": 595.25,
+          "height_pt": 842.0
+        },
+        {
+          "page_idx": 6,
+          "width_pt": 595.25,
+          "height_pt": 842.0
+        },
+        {
+          "page_idx": 7,
+          "width_pt": 595.25,
+          "height_pt": 842.0
+        },
+        {
+          "page_idx": 8,
+          "width_pt": 595.25,
+          "height_pt": 842.0
+        },
+        {
+          "page_idx": 9,
+          "width_pt": 595.25,
+          "height_pt": 842.0
+        },
+        {
+          "page_idx": 10,
+          "width_pt": 595.25,
+          "height_pt": 842.0
+        },
+        {
+          "page_idx": 11,
+          "width_pt": 595.25,
+          "height_pt": 842.0
+        },
+        {
+          "page_idx": 12,
+          "width_pt": 595.25,
+          "height_pt": 842.0
+        },
+        {
+          "page_idx": 13,
+          "width_pt": 595.25,
+          "height_pt": 842.0
+        },
+        {
+          "page_idx": 14,
+          "width_pt": 595.25,
+          "height_pt": 842.0
+        },
+        {
+          "page_idx": 15,
+          "width_pt": 595.25,
+          "height_pt": 842.0
+        },
+        {
+          "page_idx": 16,
+          "width_pt": 595.25,
+          "height_pt": 842.0
+        }
+      ]
+    }
+  },
+  "pages": [
+    {
+      "page_idx": 0,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.158,
+            0.066,
+            0.34,
+            0.109
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "QUỐC HỘI Luật số: 24/2018/QH14"
+            }
+          ]
+        },
+        {
+          "type": "header",
+          "index": 1,
+          "bbox": [
+            0.469,
+            0.065,
+            0.815,
+            0.096
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc"
+            }
+          ]
+        },
+        {
+          "type": "doc_title",
+          "index": 2,
+          "bbox": [
+            0.444,
+            0.146,
+            0.579,
+            0.176
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "LUẬT AN NINH MẠNG"
+            }
+          ],
+          "level": 1
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.175,
+            0.186,
+            0.645,
+            0.202
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Căn cứ Hiến pháp nước Cộng hòa xã hội chủ nghĩa Việt Nam;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.175,
+            0.206,
+            0.475,
+            0.222
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Quốc hội ban hành Luật An ninh mạng."
+            }
+          ]
+        },
+        {
+          "type": "doc_title",
+          "index": 5,
+          "bbox": [
+            0.43,
+            0.233,
+            0.654,
+            0.262
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Chương I NHỮNG QUY ĐỊNH CHUNG"
+            }
+          ],
+          "level": 1
+        },
+        {
+          "type": "paragraph_title",
+          "index": 6,
+          "bbox": [
+            0.175,
+            0.272,
+            0.397,
+            0.289
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Điều 1. Phạm vi điều chỉnh"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.114,
+            0.293,
+            0.908,
+            0.323
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Luật này quy định về hoạt động bảo vệ an ninh quốc gia và bảo đảm trật tự, an toàn xã hội trên không gian mạng; trách nhiệm của cơ quan, tổ chức, cá nhân có liên quan."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 8,
+          "bbox": [
+            0.175,
+            0.326,
+            0.38,
+            0.342
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Điều 2. Giải thích từ ngữ"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.175,
+            0.347,
+            0.611,
+            0.363
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Trong Luật này, các từ ngữ dưới đây được hiểu như sau:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.113,
+            0.367,
+            0.908,
+            0.398
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1. An ninh mạng là sự bảo đảm hoạt động trên không gian mạng không gây phương hại đến an ninh quốc gia, trật tự, an toàn xã hội, quyền và lợi ích hợp pháp của cơ quan, tổ chức, cá nhân."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.113,
+            0.401,
+            0.908,
+            0.432
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2. Bảo vệ an ninh mạng là phòng ngừa, phát hiện, ngăn chặn, xử lý hành vi xâm phạm an ninh mạng."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.113,
+            0.434,
+            0.909,
+            0.478
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3. Không gian mạng là mạng lưới kết nối của cơ sở hạ tầng công nghệ thông tin, bao gồm mạng viễn thông, mạng Internet, mạng máy tính, hệ thống thông tin, hệ thống xử lý và điều khiển thông tin, cơ sở dữ liệu; là nơi con người thực hiện các hành vi xã hội không bị giới hạn bởi không gian và thời gian."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.174,
+            0.481,
+            0.882,
+            0.499
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "4. Không gian mạng quốc gia là không gian mạng do Chính phủ xác lập, quản lý và kiểm soát."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.114,
+            0.501,
+            0.908,
+            0.532
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "5. Cơ sở hạ tầng không gian mạng quốc gia là hệ thống cơ sở vật chất, kỹ thuật để tạo lập, truyền đưa, thu thập, xử lý, lưu trữ và trao đổi thông tin trên không gian mạng quốc gia, bao gồm:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 15,
+          "bbox": [
+            0.113,
+            0.535,
+            0.909,
+            0.58
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "a) Hệ thống truyền dẫn bao gồm hệ thống truyền dẫn quốc gia, hệ thống truyền dẫn kết nối quốc tế, hệ thống vệ tinh, hệ thống truyền dẫn của doanh nghiệp cung cấp dịch vụ trên mạng viễn thông, mạng Internet, các dịch vụ gia tăng trên không gian mạng;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 16,
+          "bbox": [
+            0.113,
+            0.582,
+            0.909,
+            0.64
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "b) Hệ thống các dịch vụ lõi bao gồm hệ thống phân luồng và điều hướng thông tin quốc gia, hệ thống phân giải tên miền quốc gia (DNS), hệ thống chứng thực quốc gia (PKI/CA) và hệ thống cung cấp dịch vụ kết nối, truy cập Internet của doanh nghiệp cung cấp dịch vụ trên mạng viễn thông, mạng Internet, các dịch vụ gia tăng trên không gian mạng;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 17,
+          "bbox": [
+            0.113,
+            0.643,
+            0.909,
+            0.686
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "c) Dịch vụ, ứng dụng công nghệ thông tin bao gồm dịch vụ trực tuyến; ứng dụng công nghệ thông tin có kết nối mạng phục vụ quản lý, điều hành của cơ quan, tổ chức, tập đoàn kinh tế, tài chính quan trọng; cơ sở dữ liệu quốc gia."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 18,
+          "bbox": [
+            0.114,
+            0.689,
+            0.908,
+            0.72
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Dịch vụ trực tuyến bao gồm chính phủ điện tử, thương mại điện tử, trang thông tin điện tử, diễn đàn trực tuyến, mạng xã hội, blog;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 19,
+          "bbox": [
+            0.113,
+            0.723,
+            0.909,
+            0.754
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "d) Cơ sở hạ tầng công nghệ thông tin của đô thị thông minh, Internet vạn vật, hệ thống phức hợp thực - ảo, điện toán đám mây, hệ thống dữ liệu lớn, hệ thống dữ liệu nhanh và hệ thống trí tuệ nhân tạo."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 20,
+          "bbox": [
+            0.113,
+            0.757,
+            0.909,
+            0.787
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "6. Cổng kết nối mạng quốc tế là nơi diễn ra hoạt động chuyển nhận tín hiệu mạng qua lại giữa Việt Nam và các quốc gia, vùng lãnh thổ khác."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 21,
+          "bbox": [
+            0.114,
+            0.791,
+            0.908,
+            0.821
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "7. Tội phạm mạng là hành vi sử dụng không gian mạng, công nghệ thông tin hoặc phương tiện điện tử để thực hiện tội phạm được quy định tại Bộ luật Hình sự."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 22,
+          "bbox": [
+            0.113,
+            0.824,
+            0.909,
+            0.869
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "8. Tấn công mạng là hành vi sử dụng không gian mạng, công nghệ thông tin hoặc phương tiện điện tử để phá hoại, gây gián đoạn hoạt động của mạng viễn thông, mạng Internet, mạng máy tính, hệ thống thông tin, hệ thống xử lý và điều khiển thông tin, cơ sở dữ liệu, phương tiện điện tử."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 23,
+          "bbox": [
+            0.114,
+            0.871,
+            0.908,
+            0.902
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "9. Khủng bố mạng là việc sử dụng không gian mạng, công nghệ thông tin hoặc phương tiện điện tử để thực hiện hành vi khủng bố, tài trợ khủng bố."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 24,
+          "bbox": [
+            0.113,
+            0.905,
+            0.909,
+            0.936
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "10. Gián điệp mạng là hành vi cố ý vượt qua cảnh báo, mã truy cập, mật mã, tường lửa, sử dụng quyền quản trị của người khác hoặc bằng phương thức khác để chiếm đoạt, thu thập trái phép thông tin,"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 1,
+      "blocks": [
+        {
+          "type": "text",
+          "index": 0,
+          "bbox": [
+            0.113,
+            0.066,
+            0.908,
+            0.096
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "tài nguyên thông tin trên mạng viễn thông, mạng Internet, mạng máy tính, hệ thống thông tin, hệ thống xử lý và điều khiển thông tin, cơ sở dữ liệu, phương tiện điện tử của cơ quan, tổ chức, cá nhân."
+            }
+          ],
+          "continues_prev": true
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.114,
+            0.1,
+            0.907,
+            0.13
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "11. Tài khoản số là thông tin dùng để chứng thực, xác thực, phân quyền sử dụng các ứng dụng, dịch vụ trên không gian mạng."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.113,
+            0.133,
+            0.909,
+            0.177
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "12. Nguy cơ đe dọa an ninh mạng là tình trạng không gian mạng xuất hiện dấu hiệu đe dọa xâm phạm an ninh quốc gia, gây tổn hại nghiêm trọng trật tự, an toàn xã hội, quyền và lợi ích hợp pháp của cơ quan, tổ chức, cá nhân."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.114,
+            0.18,
+            0.909,
+            0.211
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "13. Sự cố an ninh mạng là sự việc bất ngờ xảy ra trên không gian mạng xâm phạm an ninh quốc gia, trật tự, an toàn xã hội, quyền và lợi ích hợp pháp của cơ quan, tổ chức, cá nhân."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.114,
+            0.214,
+            0.909,
+            0.257
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "14. Tình huống nguy hiểm về an ninh mạng là sự việc xảy ra trên không gian mạng khi có hành vi xâm phạm nghiêm trọng an ninh quốc gia, gây tổn hại đặc biệt nghiêm trọng trật tự, an toàn xã hội, quyền và lợi ích hợp pháp của cơ quan, tổ chức, cá nhân."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 5,
+          "bbox": [
+            0.175,
+            0.262,
+            0.589,
+            0.277
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Điều 3. Chính sách của Nhà nước về an ninh mạng"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.114,
+            0.281,
+            0.907,
+            0.312
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1. Ưu tiên bảo vệ an ninh mạng trong quốc phòng, an ninh, phát triển kinh tế - xã hội, khoa học, công nghệ và đối ngoại."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.114,
+            0.316,
+            0.907,
+            0.345
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2. Xây dựng không gian mạng lành mạnh, không gây phương hại đến an ninh quốc gia, trật tự, an toàn xã hội, quyền và lợi ích hợp pháp của cơ quan, tổ chức, cá nhân."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.114,
+            0.349,
+            0.909,
+            0.392
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3. Ưu tiên nguồn lực xây dựng lực lượng chuyên trách bảo vệ an ninh mạng; nâng cao năng lực cho lực lượng bảo vệ an ninh mạng và tổ chức, cá nhân tham gia bảo vệ an ninh mạng; ưu tiên đầu tư cho nghiên cứu, phát triển khoa học, công nghệ để bảo vệ an ninh mạng."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.113,
+            0.396,
+            0.909,
+            0.44
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "4. Khuyến khích, tạo điều kiện để tổ chức, cá nhân tham gia bảo vệ an ninh mạng, xử lý các nguy cơ đe dọa an ninh mạng; nghiên cứu, phát triển công nghệ, sản phẩm, dịch vụ, ứng dụng nhằm bảo vệ an ninh mạng; phối hợp với cơ quan chức năng trong bảo vệ an ninh mạng."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.174,
+            0.443,
+            0.548,
+            0.46
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "5. Tăng cường hợp tác quốc tế về an ninh mạng."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 11,
+          "bbox": [
+            0.175,
+            0.463,
+            0.506,
+            0.479
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Điều 4. Nguyên tắc bảo vệ an ninh mạng"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.114,
+            0.484,
+            0.907,
+            0.513
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1. Tuân thủ Hiến pháp và pháp luật; bảo đảm lợi ích của Nhà nước, quyền và lợi ích hợp pháp của cơ quan, tổ chức, cá nhân."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.114,
+            0.517,
+            0.909,
+            0.56
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2. Đặt dưới sự lãnh đạo của Đảng Cộng sản Việt Nam, sự quản lý thống nhất của Nhà nước; huy động sức mạnh tổng hợp của hệ thống chính trị và toàn dân tộc; phát huy vai trò nòng cốt của lực lượng chuyên trách bảo vệ an ninh mạng."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.113,
+            0.564,
+            0.909,
+            0.608
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3. Kết hợp chặt chẽ giữa nhiệm vụ bảo vệ an ninh mạng, bảo vệ hệ thống thông tin quan trọng về an ninh quốc gia với nhiệm vụ phát triển kinh tế - xã hội, bảo đảm quyền con người, quyền công dân, tạo điều kiện cho cơ quan, tổ chức, cá nhân hoạt động trên không gian mạng."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 15,
+          "bbox": [
+            0.113,
+            0.611,
+            0.909,
+            0.655
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "4. Chủ động phòng ngừa, phát hiện, ngăn chặn, đấu tranh, làm thất bại mọi hoạt động sử dụng không gian mạng xâm phạm an ninh quốc gia, trật tự, an toàn xã hội, quyền và lợi ích hợp pháp của cơ quan, tổ chức, cá nhân; sẵn sàng ngăn chặn các nguy cơ đe dọa an ninh mạng."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 16,
+          "bbox": [
+            0.114,
+            0.658,
+            0.908,
+            0.688
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "5. Triển khai hoạt động bảo vệ an ninh mạng đối với cơ sở hạ tầng không gian mạng quốc gia; áp dụng các biện pháp bảo vệ hệ thống thông tin quan trọng về an ninh quốc gia."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 17,
+          "bbox": [
+            0.113,
+            0.691,
+            0.909,
+            0.735
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "6. Hệ thống thông tin quan trọng về an ninh quốc gia được thẩm định, chứng nhận đủ điều kiện về an ninh mạng trước khi đưa vào vận hành, sử dụng; thường xuyên kiểm tra, giám sát về an ninh mạng trong quá trình sử dụng và kịp thời ứng phó, khắc phục sự cố an ninh mạng."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 18,
+          "bbox": [
+            0.174,
+            0.739,
+            0.845,
+            0.755
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "7. Mọi hành vi vi phạm pháp luật về an ninh mạng phải được xử lý kịp thời, nghiêm minh."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 19,
+          "bbox": [
+            0.175,
+            0.759,
+            0.496,
+            0.776
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Điều 5. Biện pháp bảo vệ an ninh mạng"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 20,
+          "bbox": [
+            0.175,
+            0.779,
+            0.513,
+            0.796
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1. Biện pháp bảo vệ an ninh mạng bao gồm:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 21,
+          "bbox": [
+            0.175,
+            0.8,
+            0.394,
+            0.816
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "a) Thẩm định an ninh mạng;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 22,
+          "bbox": [
+            0.175,
+            0.82,
+            0.453,
+            0.837
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "b) Đánh giá điều kiện an ninh mạng;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 23,
+          "bbox": [
+            0.175,
+            0.841,
+            0.377,
+            0.857
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "c) Kiểm tra an ninh mạng;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 24,
+          "bbox": [
+            0.175,
+            0.861,
+            0.38,
+            0.877
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "d) Giám sát an ninh mạng;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 25,
+          "bbox": [
+            0.175,
+            0.881,
+            0.512,
+            0.898
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "đ) Ứng phó, khắc phục sự cố an ninh mạng;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 26,
+          "bbox": [
+            0.175,
+            0.902,
+            0.443,
+            0.918
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "e) Đấu tranh bảo vệ an ninh mạng;"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 2,
+      "blocks": [
+        {
+          "type": "text",
+          "index": 0,
+          "bbox": [
+            0.174,
+            0.066,
+            0.527,
+            0.083
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "g) Sử dụng mật mã để bảo vệ thông tin mạng;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.113,
+            0.087,
+            0.909,
+            0.13
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "h) Ngăn chặn, yêu cầu tạm ngừng, ngừng cung cấp thông tin mạng; đình chỉ, tạm đình chỉ các hoạt động thiết lập, cung cấp và sử dụng mạng viễn thông, mạng Internet, sản xuất và sử dụng thiết bị phát, thu phát sóng vô tuyến theo quy định của pháp luật;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.113,
+            0.133,
+            0.909,
+            0.177
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "i) Yêu cầu xóa bỏ, truy cập xóa bỏ thông tin trái pháp luật hoặc thông tin sai sự thật trên không gian mạng xâm phạm an ninh quốc gia, trật tự, an toàn xã hội, quyền và lợi ích hợp pháp của cơ quan, tổ chức, cá nhân;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.113,
+            0.18,
+            0.908,
+            0.211
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "k) Thu thập dữ liệu điện tử liên quan đến hoạt động xâm phạm an ninh quốc gia, trật tự, an toàn xã hội, quyền và lợi ích hợp pháp của cơ quan, tổ chức, cá nhân trên không gian mạng;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.113,
+            0.214,
+            0.908,
+            0.245
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "l) Phong tỏa, hạn chế hoạt động của hệ thống thông tin; đình chỉ, tạm đình chỉ hoặc yêu cầu ngừng hoạt động của hệ thống thông tin, thu hồi tên miền theo quy định của pháp luật;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.173,
+            0.248,
+            0.762,
+            0.264
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "m) Khởi tố, điều tra, truy tố, xét xử theo quy định của Bộ luật Tố tụng hình sự;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.113,
+            0.268,
+            0.909,
+            0.298
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "n) Biện pháp khác theo quy định của pháp luật về an ninh quốc gia, pháp luật về xử lý vi phạm hành chính."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.114,
+            0.302,
+            0.908,
+            0.332
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2. Chính phủ quy định trình tự, thủ tục áp dụng biện pháp bảo vệ an ninh mạng, trừ biện pháp quy định tại điểm m và điểm n khoản 1 Điều này."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 8,
+          "bbox": [
+            0.175,
+            0.335,
+            0.516,
+            0.352
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Điều 6. Bảo vệ không gian mạng quốc gia"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.113,
+            0.356,
+            0.909,
+            0.399
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Nhà nước áp dụng các biện pháp để bảo vệ không gian mạng quốc gia; phòng ngừa, xử lý hành vi xâm phạm an ninh quốc gia, trật tự, an toàn xã hội, quyền và lợi ích hợp pháp của cơ quan, tổ chức, cá nhân trên không gian mạng."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 10,
+          "bbox": [
+            0.175,
+            0.403,
+            0.508,
+            0.419
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Điều 7. Hợp tác quốc tế về an ninh mạng"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.114,
+            0.423,
+            0.908,
+            0.453
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1. Hợp tác quốc tế về an ninh mạng được thực hiện trên cơ sở tôn trọng độc lập, chủ quyền và toàn vẹn lãnh thổ, không can thiệp vào công việc nội bộ của nhau, bình đẳng và cùng có lợi."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.174,
+            0.457,
+            0.594,
+            0.474
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2. Nội dung hợp tác quốc tế về an ninh mạng bao gồm:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.174,
+            0.478,
+            0.557,
+            0.494
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "a) Nghiên cứu, phân tích xu hướng an ninh mạng;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.114,
+            0.498,
+            0.908,
+            0.528
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "b) Xây dựng cơ chế, chính sách nhằm đẩy mạnh hợp tác giữa tổ chức, cá nhân Việt Nam với tổ chức, cá nhân nước ngoài, tổ chức quốc tế hoạt động về an ninh mạng;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 15,
+          "bbox": [
+            0.174,
+            0.531,
+            0.9,
+            0.549
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "c) Chia sẻ thông tin, kinh nghiệm; hỗ trợ đào tạo, trang thiết bị, công nghệ bảo vệ an ninh mạng;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 16,
+          "bbox": [
+            0.114,
+            0.552,
+            0.908,
+            0.582
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "d) Phòng, chống tội phạm mạng, hành vi xâm phạm an ninh mạng; ngăn ngừa các nguy cơ đe dọa an ninh mạng;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 17,
+          "bbox": [
+            0.174,
+            0.585,
+            0.652,
+            0.602
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "đ) Tư vấn, đào tạo và phát triển nguồn nhân lực an ninh mạng;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 18,
+          "bbox": [
+            0.174,
+            0.606,
+            0.683,
+            0.622
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "e) Tổ chức hội nghị, hội thảo và diễn đàn quốc tế về an ninh mạng;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 19,
+          "bbox": [
+            0.174,
+            0.626,
+            0.759,
+            0.643
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "g) Ký kết và thực hiện điều ước quốc tế, thỏa thuận quốc tế về an ninh mạng;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 20,
+          "bbox": [
+            0.174,
+            0.647,
+            0.689,
+            0.663
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "h) Thực hiện chương trình, dự án hợp tác quốc tế về an ninh mạng;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 21,
+          "bbox": [
+            0.175,
+            0.667,
+            0.569,
+            0.684
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "i) Hoạt động hợp tác quốc tế khác về an ninh mạng."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 22,
+          "bbox": [
+            0.114,
+            0.687,
+            0.908,
+            0.718
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3. Bộ Công an chịu trách nhiệm trước Chính phủ chủ trì, phối hợp thực hiện hợp tác quốc tế về an ninh mạng, trừ hoạt động hợp tác quốc tế của Bộ Quốc phòng."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 23,
+          "bbox": [
+            0.113,
+            0.721,
+            0.908,
+            0.752
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Bộ Quốc phòng chịu trách nhiệm trước Chính phủ thực hiện hợp tác quốc tế về an ninh mạng trong phạm vi quản lý."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 24,
+          "bbox": [
+            0.114,
+            0.755,
+            0.909,
+            0.785
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Bộ Ngoại giao có trách nhiệm phối hợp với Bộ Công an, Bộ Quốc phòng trong hoạt động hợp tác quốc tế về an ninh mạng."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 25,
+          "bbox": [
+            0.114,
+            0.788,
+            0.908,
+            0.818
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Trường hợp hợp tác quốc tế về an ninh mạng có liên quan đến trách nhiệm của nhiều Bộ, ngành do Chính phủ quyết định."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 26,
+          "bbox": [
+            0.114,
+            0.822,
+            0.909,
+            0.852
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "4. Hoạt động hợp tác quốc tế về an ninh mạng của Bộ, ngành khác, của địa phương phải có văn bản tham gia ý kiến của Bộ Công an trước khi triển khai, trừ hoạt động hợp tác quốc tế của Bộ Quốc phòng."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 27,
+          "bbox": [
+            0.174,
+            0.856,
+            0.598,
+            0.873
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Điều 8. Các hành vi bị nghiêm cấm về an ninh mạng"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 28,
+          "bbox": [
+            0.175,
+            0.876,
+            0.625,
+            0.893
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1. Sử dụng không gian mạng để thực hiện hành vi sau đây:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 29,
+          "bbox": [
+            0.175,
+            0.897,
+            0.583,
+            0.913
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "a) Hành vi quy định tại khoản 1 Điều 18 của Luật này;"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 3,
+      "blocks": [
+        {
+          "type": "text",
+          "index": 0,
+          "bbox": [
+            0.114,
+            0.066,
+            0.907,
+            0.096
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "b) Tổ chức, hoạt động, câu kết, xúi giục, mua chuộc, lừa gạt, lôi kéo, đào tạo, huấn luyện người chống Nhà nước Cộng hòa xã hội chủ nghĩa Việt Nam;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.114,
+            0.1,
+            0.908,
+            0.13
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "c) Xuyên tạc lịch sử, phủ nhận thành tựu cách mạng, phá hoại khối đại đoàn kết toàn dân tộc, xúc phạm tôn giáo, phân biệt đối xử về giới, phân biệt chủng tộc;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.113,
+            0.133,
+            0.908,
+            0.177
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "d) Thông tin sai sự thật gây hoang mang trong Nhân dân, gây thiệt hại cho hoạt động kinh tế - xã hội, gây khó khăn cho hoạt động của cơ quan nhà nước hoặc người thi hành công vụ, xâm phạm quyền và lợi ích hợp pháp của cơ quan, tổ chức, cá nhân khác;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.114,
+            0.18,
+            0.908,
+            0.21
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "đ) Hoạt động mại dâm, tệ nạn xã hội, mua bán người; đăng tải thông tin dâm ô, đồi trụy, tội ác; phá hoại thuần phong, mỹ tục của dân tộc, đạo đức xã hội, sức khỏe của cộng đồng;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.175,
+            0.215,
+            0.564,
+            0.23
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "e) Xúi giục, lôi kéo, kích động người khác phạm tội."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.114,
+            0.234,
+            0.908,
+            0.278
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2. Thực hiện tấn công mạng, khủng bố mạng, gián điệp mạng, tội phạm mạng; gây sự cố, tấn công, xâm nhập, chiếm quyền điều khiển, làm sai lệch, gián đoạn, ngưng trệ, tê liệt hoặc phá hoại hệ thống thông tin quan trọng về an ninh quốc gia."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.113,
+            0.281,
+            0.909,
+            0.365
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3. Sản xuất, đưa vào sử dụng công cụ, phương tiện, phần mềm hoặc có hành vi cản trở, gây rối loạn hoạt động của mạng viễn thông, mạng Internet, mạng máy tính, hệ thống thông tin, hệ thống xử lý và điều khiển thông tin, phương tiện điện tử; phát tán chương trình tin học gây hại cho hoạt động của mạng viễn thông, mạng Internet, mạng máy tính, hệ thống thông tin, hệ thống xử lý và điều khiển thông tin, phương tiện điện tử; xâm nhập trái phép vào mạng viễn thông, mạng máy tính, hệ thống thông tin, hệ thống xử lý và điều khiển thông tin, cơ sở dữ liệu, phương tiện điện tử của người khác."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.114,
+            0.369,
+            0.907,
+            0.398
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "4. Chống lại hoặc cản trở hoạt động của lực lượng bảo vệ an ninh mạng; tấn công, vô hiệu hóa trái pháp luật làm mất tác dụng biện pháp bảo vệ an ninh mạng."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.114,
+            0.402,
+            0.908,
+            0.445
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "5. Lợi dụng hoặc lạm dụng hoạt động bảo vệ an ninh mạng để xâm phạm chủ quyền, lợi ích, an ninh quốc gia, trật tự, an toàn xã hội, quyền và lợi ích hợp pháp của cơ quan, tổ chức, cá nhân hoặc để trục lợi."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.175,
+            0.449,
+            0.535,
+            0.465
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "6. Hành vi khác vi phạm quy định của Luật này."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.175,
+            0.469,
+            0.57,
+            0.485
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Điều 9. Xử lý vi phạm pháp luật về an ninh mạng",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.114,
+            0.49,
+            0.908,
+            0.534
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Người nào có hành vi vi phạm quy định của Luật này thì tùy theo tính chất, mức độ vi phạm mà bị xử lý kỷ luật, xử lý vi phạm hành chính hoặc bị truy cứu trách nhiệm hình sự, nếu gây thiệt hại thì phải bồi thường theo quy định của pháp luật."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 12,
+          "bbox": [
+            0.31,
+            0.543,
+            0.773,
+            0.586
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Chương II BẢO VỆ AN NINH MẠNG ĐỐI VỚI HỆ THỐNG THÔNG TIN QUAN TRỌNG VỀ AN NINH QUỐC GIA"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "paragraph_title",
+          "index": 13,
+          "bbox": [
+            0.175,
+            0.602,
+            0.655,
+            0.619
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Điều 10. Hệ thống thông tin quan trọng về an ninh quốc gia"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.114,
+            0.624,
+            0.908,
+            0.666
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1. Hệ thống thông tin quan trọng về an ninh quốc gia là hệ thống thông tin khi bị sự cố, xâm nhập, chiếm quyền điều khiển, làm sai lệch, gián đoạn, ngưng trệ, tê liệt, tấn công hoặc phá hoại sẽ xâm phạm nghiêm trọng an ninh mạng."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 15,
+          "bbox": [
+            0.174,
+            0.67,
+            0.65,
+            0.687
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2. Hệ thống thông tin quan trọng về an ninh quốc gia bao gồm:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 16,
+          "bbox": [
+            0.174,
+            0.691,
+            0.625,
+            0.707
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "a) Hệ thống thông tin quân sự, an ninh, ngoại giao, cơ yếu;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 17,
+          "bbox": [
+            0.174,
+            0.711,
+            0.689,
+            0.728
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "b) Hệ thống thông tin lưu trữ, xử lý thông tin thuộc bí mật nhà nước;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 18,
+          "bbox": [
+            0.174,
+            0.732,
+            0.883,
+            0.748
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "c) Hệ thống thông tin phục vụ lưu giữ, bảo quản hiện vật, tài liệu có giá trị đặc biệt quan trọng;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 19,
+          "bbox": [
+            0.114,
+            0.752,
+            0.907,
+            0.782
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "d) Hệ thống thông tin phục vụ bảo quản vật liệu, chất đặc biệt nguy hiểm đối với con người, môi trường sinh thái;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 20,
+          "bbox": [
+            0.114,
+            0.785,
+            0.908,
+            0.816
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "đ) Hệ thống thông tin phục vụ bảo quản, chế tạo, quản lý cơ sở vật chất đặc biệt quan trọng khác liên quan đến an ninh quốc gia;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 21,
+          "bbox": [
+            0.174,
+            0.819,
+            0.84,
+            0.836
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "e) Hệ thống thông tin quan trọng phục vụ hoạt động của cơ quan, tổ chức ở trung ương;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 22,
+          "bbox": [
+            0.114,
+            0.839,
+            0.907,
+            0.87
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "g) Hệ thống thông tin quốc gia thuộc lĩnh vực năng lượng, tài chính, ngân hàng, viễn thông, giao thông vận tải, tài nguyên và môi trường, hóa chất, y tế, văn hóa, báo chí;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 23,
+          "bbox": [
+            0.114,
+            0.873,
+            0.909,
+            0.904
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "h) Hệ thống điều khiển và giám sát tự động tại công trình quan trọng liên quan đến an ninh quốc gia, mục tiêu quan trọng về an ninh quốc gia."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 4,
+      "blocks": [
+        {
+          "type": "text",
+          "index": 0,
+          "bbox": [
+            0.113,
+            0.066,
+            0.909,
+            0.097
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3. Thủ tướng Chính phủ ban hành và sửa đổi, bổ sung Danh mục hệ thống thông tin quan trọng về an ninh quốc gia."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.112,
+            0.1,
+            0.909,
+            0.144
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "4. Chính phủ quy định việc phối hợp giữa Bộ Công an, Bộ Quốc phòng, Bộ Thông tin và Truyền thông, Ban Cơ yếu Chính phủ, các Bộ, ngành chức năng trong việc thẩm định, đánh giá, kiểm tra, giám sát, ứng phó, khắc phục sự cố đối với hệ thống thông tin quan trọng về an ninh quốc gia."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 2,
+          "bbox": [
+            0.174,
+            0.146,
+            0.908,
+            0.163
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Điều 11. Thẩm định an ninh mạng đối với hệ thống thông tin quan trọng về an ninh quốc gia"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.113,
+            0.168,
+            0.908,
+            0.198
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1. Thẩm định an ninh mạng là hoạt động xem xét, đánh giá những nội dung về an ninh mạng để làm cơ sở cho việc quyết định xây dựng hoặc nâng cấp hệ thống thông tin."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.113,
+            0.201,
+            0.908,
+            0.231
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2. Đối tượng thẩm định an ninh mạng đối với hệ thống thông tin quan trọng về an ninh quốc gia bao gồm:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.113,
+            0.234,
+            0.908,
+            0.264
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "a) Báo cáo nghiên cứu tiền khả thi, hồ sơ thiết kế thi công dự án đầu tư xây dựng hệ thống thông tin trước khi phê duyệt;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.173,
+            0.268,
+            0.615,
+            0.285
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "b) Đề án nâng cấp hệ thống thông tin trước khi phê duyệt."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.114,
+            0.288,
+            0.908,
+            0.319
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3. Nội dung thẩm định an ninh mạng đối với hệ thống thông tin quan trọng về an ninh quốc gia bao gồm:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.174,
+            0.322,
+            0.66,
+            0.339
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "a) Việc tuân thủ quy định, điều kiện an ninh mạng trong thiết kế;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.113,
+            0.342,
+            0.908,
+            0.373
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "b) Sự phù hợp với phương án bảo vệ, ứng phó, khắc phục sự cố và bố trí nhân lực bảo vệ an ninh mạng."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.113,
+            0.376,
+            0.908,
+            0.407
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "4. Thẩm quyền thẩm định an ninh mạng đối với hệ thống thông tin quan trọng về an ninh quốc gia được quy định như sau:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.113,
+            0.41,
+            0.909,
+            0.454
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "a) Lực lượng chuyên trách bảo vệ an ninh mạng thuộc Bộ Công an thẩm định an ninh mạng đối với hệ thống thông tin quan trọng về an ninh quốc gia, trừ trường hợp quy định tại điểm b và điểm c khoản này;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.113,
+            0.457,
+            0.909,
+            0.487
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "b) Lực lượng chuyên trách bảo vệ an ninh mạng thuộc Bộ Quốc phòng thẩm định an ninh mạng đối với hệ thống thông tin quân sự;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.113,
+            0.49,
+            0.909,
+            0.522
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "c) Ban Cơ yếu Chính phủ thẩm định an ninh mạng đối với hệ thống thông tin cơ yếu thuộc Ban Cơ yếu Chính phủ."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 14,
+          "bbox": [
+            0.113,
+            0.524,
+            0.908,
+            0.555
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Điều 12. Đánh giá điều kiện an ninh mạng đối với hệ thống thông tin quan trọng về an ninh quốc gia"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 15,
+          "bbox": [
+            0.113,
+            0.558,
+            0.908,
+            0.588
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1. Đánh giá điều kiện về an ninh mạng là hoạt động xem xét sự đáp ứng về an ninh mạng của hệ thống thông tin trước khi đưa vào vận hành, sử dụng."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 16,
+          "bbox": [
+            0.173,
+            0.591,
+            0.873,
+            0.608
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2. Hệ thống thông tin quan trọng về an ninh quốc gia phải đáp ứng các điều kiện sau đây về:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 17,
+          "bbox": [
+            0.174,
+            0.612,
+            0.907,
+            0.629
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "a) Quy định, quy trình và phương án bảo đảm an ninh mạng; nhân sự vận hành, quản trị hệ thống;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 18,
+          "bbox": [
+            0.174,
+            0.632,
+            0.89,
+            0.649
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "b) Bảo đảm an ninh mạng đối với trang thiết bị, phần cứng, phần mềm là thành phần hệ thống;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 19,
+          "bbox": [
+            0.113,
+            0.652,
+            0.909,
+            0.697
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "c) Biện pháp kỹ thuật để giám sát, bảo vệ an ninh mạng; biện pháp bảo vệ hệ thống điều khiển và giám sát tự động, Internet vạn vật, hệ thống phức hợp thực - ảo, điện toán đám mây, hệ thống dữ liệu lớn, hệ thống dữ liệu nhanh, hệ thống trí tuệ nhân tạo;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 20,
+          "bbox": [
+            0.113,
+            0.699,
+            0.908,
+            0.73
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "d) Biện pháp bảo đảm an ninh vật lý bao gồm cách ly cô lập đặc biệt, chống rò rỉ dữ liệu, chống thu tin, kiểm soát ra vào."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 21,
+          "bbox": [
+            0.114,
+            0.733,
+            0.908,
+            0.764
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3. Thẩm quyền đánh giá điều kiện an ninh mạng đối với hệ thống thông tin quan trọng về an ninh quốc gia được quy định như sau:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 22,
+          "bbox": [
+            0.113,
+            0.767,
+            0.909,
+            0.811
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "a) Lực lượng chuyên trách bảo vệ an ninh mạng thuộc Bộ Công an đánh giá, chứng nhận đủ điều kiện an ninh mạng đối với hệ thống thông tin quan trọng về an ninh quốc gia, trừ trường hợp quy định tại điểm b và điểm c khoản này;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 23,
+          "bbox": [
+            0.114,
+            0.814,
+            0.908,
+            0.845
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "b) Lực lượng chuyên trách bảo vệ an ninh mạng thuộc Bộ Quốc phòng đánh giá, chứng nhận đủ điều kiện an ninh mạng đối với hệ thống thông tin quân sự;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 24,
+          "bbox": [
+            0.113,
+            0.847,
+            0.908,
+            0.879
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "c) Ban Cơ yếu Chính phủ đánh giá, chứng nhận đủ điều kiện an ninh mạng đối với hệ thống thông tin cơ yếu thuộc Ban Cơ yếu Chính phủ."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 25,
+          "bbox": [
+            0.114,
+            0.881,
+            0.908,
+            0.912
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "4. Hệ thống thông tin quan trọng về an ninh quốc gia được đưa vào vận hành, sử dụng sau khi được chứng nhận đủ điều kiện an ninh mạng."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 26,
+          "bbox": [
+            0.174,
+            0.915,
+            0.541,
+            0.932
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "5. Chính phủ quy định chi tiết khoản 2 Điều này."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 5,
+      "blocks": [
+        {
+          "type": "paragraph_title",
+          "index": 0,
+          "bbox": [
+            0.174,
+            0.066,
+            0.901,
+            0.083
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Điều 13. Kiểm tra an ninh mạng đối với hệ thống thông tin quan trọng về an ninh quốc gia"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.113,
+            0.087,
+            0.909,
+            0.144
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1. Kiểm tra an ninh mạng là hoạt động xác định thực trạng an ninh mạng của hệ thống thông tin, cơ sở hạ tầng hệ thống thông tin hoặc thông tin được lưu trữ, xử lý, truyền đưa trong hệ thống thông tin nhằm phòng ngừa, phát hiện, xử lý nguy cơ đe dọa an ninh mạng và đưa ra các phương án, biện pháp bảo đảm hoạt động bình thường của hệ thống thông tin."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.113,
+            0.147,
+            0.908,
+            0.177
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2. Kiểm tra an ninh mạng đối với hệ thống thông tin quan trọng về an ninh quốc gia được thực hiện trong trường hợp sau đây:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.113,
+            0.18,
+            0.908,
+            0.21
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "a) Khi đưa phương tiện điện tử, dịch vụ an toàn thông tin mạng vào sử dụng trong hệ thống thông tin;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.174,
+            0.214,
+            0.536,
+            0.231
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "b) Khi có thay đổi hiện trạng hệ thống thông tin;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.175,
+            0.234,
+            0.406,
+            0.251
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "c) Kiểm tra định kỳ hằng năm;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.113,
+            0.255,
+            0.908,
+            0.298
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "d) Kiểm tra đột xuất khi xảy ra sự cố an ninh mạng, hành vi xâm phạm an ninh mạng; khi có yêu cầu quản lý nhà nước về an ninh mạng; khi hết thời hạn khắc phục điểm yếu, lỗ hổng bảo mật theo khuyến cáo của lực lượng chuyên trách bảo vệ an ninh mạng."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.114,
+            0.301,
+            0.908,
+            0.332
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3. Đối tượng kiểm tra an ninh mạng đối với hệ thống thông tin quan trọng về an ninh quốc gia bao gồm:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.174,
+            0.335,
+            0.824,
+            0.352
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "a) Hệ thống phần cứng, phần mềm, thiết bị số được sử dụng trong hệ thống thông tin;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.174,
+            0.357,
+            0.52,
+            0.373
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "b) Quy định, biện pháp bảo vệ an ninh mạng;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.174,
+            0.376,
+            0.695,
+            0.393
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "c) Thông tin được lưu trữ, xử lý, truyền đưa trong hệ thống thông tin;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.174,
+            0.397,
+            0.844,
+            0.414
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "d) Phương án ứng phó, khắc phục sự cố an ninh mạng của chủ quản hệ thống thông tin;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.113,
+            0.417,
+            0.908,
+            0.447
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "đ) Biện pháp bảo vệ bí mật nhà nước và phòng, chống lộ, mất bí mật nhà nước qua các kênh kỹ thuật;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.174,
+            0.451,
+            0.437,
+            0.467
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "e) Nhân lực bảo vệ an ninh mạng."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.113,
+            0.471,
+            0.909,
+            0.541
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "4. Chủ quản hệ thống thông tin quan trọng về an ninh quốc gia có trách nhiệm kiểm tra an ninh mạng đối với hệ thống thông tin thuộc phạm vi quản lý trong trường hợp quy định tại các điểm a, b và c khoản 2 Điều này; thông báo kết quả kiểm tra bằng văn bản trước tháng 10 hằng năm cho lực lượng chuyên trách bảo vệ an ninh mạng thuộc Bộ Công an hoặc lực lượng chuyên trách bảo vệ an ninh mạng thuộc Bộ Quốc phòng đối với hệ thống thông tin quân sự."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 15,
+          "bbox": [
+            0.113,
+            0.545,
+            0.909,
+            0.575
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "5. Kiểm tra an ninh mạng đột xuất đối với hệ thống thông tin quan trọng về an ninh quốc gia được quy định như sau:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 16,
+          "bbox": [
+            0.113,
+            0.578,
+            0.909,
+            0.649
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "a) Trước thời điểm tiến hành kiểm tra, lực lượng chuyên trách bảo vệ an ninh mạng có trách nhiệm thông báo bằng văn bản cho chủ quản hệ thống thông tin ít nhất là 12 giờ trong trường hợp xảy ra sự cố an ninh mạng, hành vi xâm phạm an ninh mạng; ít nhất là 72 giờ trong trường hợp có yêu cầu quản lý nhà nước về an ninh mạng hoặc hết thời hạn khắc phục điểm yếu, lỗ hổng bảo mật theo khuyến cáo của lực lượng chuyên trách bảo vệ an ninh mạng;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 17,
+          "bbox": [
+            0.113,
+            0.652,
+            0.909,
+            0.708
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "b) Trong thời hạn 30 ngày kể từ ngày kết thúc kiểm tra, lực lượng chuyên trách bảo vệ an ninh mạng thông báo kết quả kiểm tra và đưa ra yêu cầu đối với chủ quản hệ thống thông tin trong trường hợp phát hiện điểm yếu, lỗ hổng bảo mật; hướng dẫn hoặc tham gia khắc phục khi có đề nghị của chủ quản hệ thống thông tin;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 18,
+          "bbox": [
+            0.113,
+            0.712,
+            0.91,
+            0.769
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "c) Lực lượng chuyên trách bảo vệ an ninh mạng thuộc Bộ Công an kiểm tra an ninh mạng đột xuất đối với hệ thống thông tin quan trọng về an ninh quốc gia, trừ hệ thống thông tin quân sự do Bộ Quốc phòng quản lý, hệ thống thông tin cơ yếu thuộc Ban Cơ yếu Chính phủ và sản phẩm mật mã do Ban Cơ yếu Chính phủ cung cấp để bảo vệ thông tin thuộc bí mật nhà nước."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 19,
+          "bbox": [
+            0.113,
+            0.773,
+            0.909,
+            0.802
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Lực lượng chuyên trách bảo vệ an ninh mạng thuộc Bộ Quốc phòng kiểm tra an ninh mạng đột xuất đối với hệ thống thông tin quân sự."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 20,
+          "bbox": [
+            0.113,
+            0.805,
+            0.909,
+            0.849
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Ban Cơ yếu Chính phủ kiểm tra an ninh mạng đột xuất đối với hệ thống thông tin cơ yếu thuộc Ban Cơ yếu Chính phủ và sản phẩm mật mã do Ban Cơ yếu Chính phủ cung cấp để bảo vệ thông tin thuộc bí mật nhà nước;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 21,
+          "bbox": [
+            0.113,
+            0.853,
+            0.909,
+            0.883
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "d) Chủ quản hệ thống thông tin quan trọng về an ninh quốc gia có trách nhiệm phối hợp với lực lượng chuyên trách bảo vệ an ninh mạng tiến hành kiểm tra an ninh mạng đột xuất."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 22,
+          "bbox": [
+            0.173,
+            0.886,
+            0.756,
+            0.903
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "6. Kết quả kiểm tra an ninh mạng được bảo mật theo quy định của pháp luật."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 23,
+          "bbox": [
+            0.174,
+            0.906,
+            0.904,
+            0.924
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Điều 14. Giám sát an ninh mạng đối với hệ thống thông tin quan trọng về an ninh quốc gia",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 6,
+      "blocks": [
+        {
+          "type": "text",
+          "index": 0,
+          "bbox": [
+            0.114,
+            0.066,
+            0.908,
+            0.109
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1. Giám sát an ninh mạng là hoạt động thu thập, phân tích tình hình nhằm xác định nguy cơ đe dọa an ninh mạng, sự cố an ninh mạng, điểm yếu, lỗ hổng bảo mật, mã độc, phần cứng độc hại để cảnh báo, khắc phục, xử lý."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.113,
+            0.113,
+            0.909,
+            0.184
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2. Chủ quản hệ thống thông tin quan trọng về an ninh quốc gia chủ trì, phối hợp với lực lượng chuyên trách bảo vệ an ninh mạng có thẩm quyền thường xuyên thực hiện giám sát an ninh mạng đối với hệ thống thông tin thuộc phạm vi quản lý; xây dựng cơ chế tự cảnh báo và tiếp nhận cảnh báo về nguy cơ đe dọa an ninh mạng, sự cố an ninh mạng, điểm yếu, lỗ hổng bảo mật, mã độc, phần cứng độc hại và đề ra phương án ứng phó, khắc phục khẩn cấp."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.113,
+            0.187,
+            0.909,
+            0.257
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3. Lực lượng chuyên trách bảo vệ an ninh mạng thực hiện giám sát an ninh mạng đối với hệ thống thông tin quan trọng về an ninh quốc gia thuộc phạm vi quản lý; cảnh báo và phối hợp với chủ quản hệ thống thông tin trong khắc phục, xử lý các nguy cơ đe dọa an ninh mạng, sự cố an ninh mạng, điểm yếu, lỗ hổng bảo mật, mã độc, phần cứng độc hại xảy ra đối với hệ thống thông tin quan trọng về an ninh quốc gia."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.114,
+            0.259,
+            0.907,
+            0.29
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Điều 15. Ứng phó, khắc phục sự cố an ninh mạng đối với hệ thống thông tin quan trọng về an ninh quốc gia",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.114,
+            0.294,
+            0.907,
+            0.324
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1. Hoạt động ứng phó, khắc phục sự cố an ninh mạng đối với hệ thống thông tin quan trọng về an ninh quốc gia bao gồm:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.174,
+            0.328,
+            0.502,
+            0.344
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "a) Phát hiện, xác định sự cố an ninh mạng;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.175,
+            0.348,
+            0.499,
+            0.364
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "b) Bảo vệ hiện trường, thu thập chứng cứ;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.114,
+            0.368,
+            0.907,
+            0.398
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "c) Phong tỏa, giới hạn phạm vi xảy ra sự cố an ninh mạng, hạn chế thiệt hại do sự cố an ninh mạng gây ra;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.174,
+            0.402,
+            0.591,
+            0.418
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "d) Xác định mục tiêu, đối tượng, phạm vi cần ứng cứu;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.174,
+            0.423,
+            0.66,
+            0.439
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "đ) Xác minh, phân tích, đánh giá, phân loại sự cố an ninh mạng;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.174,
+            0.443,
+            0.675,
+            0.459
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "e) Triển khai phương án ứng phó, khắc phục sự cố an ninh mạng;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.174,
+            0.463,
+            0.545,
+            0.479
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "g) Xác minh nguyên nhân và truy tìm nguồn gốc;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.175,
+            0.484,
+            0.521,
+            0.499
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "h) Điều tra, xử lý theo quy định của pháp luật."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.113,
+            0.504,
+            0.908,
+            0.56
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2. Chủ quản hệ thống thông tin quan trọng về an ninh quốc gia xây dựng phương án ứng phó, khắc phục sự cố an ninh mạng đối với hệ thống thông tin thuộc phạm vi quản lý; triển khai phương án ứng phó, khắc phục khi sự cố an ninh mạng xảy ra và kịp thời báo cáo với lực lượng chuyên trách bảo vệ an ninh mạng có thẩm quyền."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.113,
+            0.564,
+            0.907,
+            0.595
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3. Điều phối hoạt động ứng phó, khắc phục sự cố an ninh mạng đối với hệ thống thông tin quan trọng về an ninh quốc gia được quy định như sau:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 15,
+          "bbox": [
+            0.113,
+            0.598,
+            0.909,
+            0.668
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "a) Lực lượng chuyên trách bảo vệ an ninh mạng thuộc Bộ Công an chủ trì điều phối hoạt động ứng phó, khắc phục sự cố an ninh mạng xảy ra đối với hệ thống thông tin quan trọng về an ninh quốc gia, trừ trường hợp quy định tại điểm b và điểm c khoản này; tham gia ứng phó, khắc phục sự cố an ninh mạng đối với hệ thống thông tin quan trọng về an ninh quốc gia khi có yêu cầu; thông báo cho chủ quản hệ thống thông tin khi phát hiện có tấn công mạng, sự cố an ninh mạng;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 16,
+          "bbox": [
+            0.114,
+            0.671,
+            0.907,
+            0.702
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "b) Lực lượng chuyên trách bảo vệ an ninh mạng thuộc Bộ Quốc phòng chủ trì điều phối hoạt động ứng phó, khắc phục sự cố an ninh mạng xảy ra đối với hệ thống thông tin quân sự;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 17,
+          "bbox": [
+            0.113,
+            0.705,
+            0.907,
+            0.735
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "c) Ban Cơ yếu Chính phủ chủ trì điều phối hoạt động ứng phó, khắc phục sự cố an ninh mạng xảy ra đối với hệ thống thông tin cơ yếu thuộc Ban Cơ yếu Chính phủ."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 18,
+          "bbox": [
+            0.113,
+            0.739,
+            0.908,
+            0.782
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "4. Cơ quan, tổ chức, cá nhân có trách nhiệm tham gia ứng phó, khắc phục sự cố an ninh mạng xảy ra đối với hệ thống thông tin quan trọng về an ninh quốc gia khi có yêu cầu của lực lượng chủ trì điều phối."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 19,
+          "bbox": [
+            0.496,
+            0.792,
+            0.588,
+            0.806
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Chương III"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "paragraph_title",
+          "index": 20,
+          "bbox": [
+            0.299,
+            0.804,
+            0.785,
+            0.821
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "PHÒNG NGỪA, XỬ LÝ HÀNH VI XÂM PHẠM AN NINH MẠNG"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 21,
+          "bbox": [
+            0.114,
+            0.831,
+            0.907,
+            0.875
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Điều 16. Phòng ngừa, xử lý thông tin trên không gian mạng có nội dung tuyên truyền chống Nhà nước Cộng hòa xã hội chủ nghĩa Việt Nam; kích động gây bạo loạn, phá rối an ninh, gây rối trật tự công cộng; làm nhục, vu khống; xâm phạm trật tự quản lý kinh tế",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 22,
+          "bbox": [
+            0.114,
+            0.879,
+            0.907,
+            0.909
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1. Thông tin trên không gian mạng có nội dung tuyên truyền chống Nhà nước Cộng hòa xã hội chủ nghĩa Việt Nam bao gồm:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 23,
+          "bbox": [
+            0.174,
+            0.912,
+            0.627,
+            0.929
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "a) Tuyên truyền xuyên tạc, phỉ báng chính quyền nhân dân;"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 7,
+      "blocks": [
+        {
+          "type": "text",
+          "index": 0,
+          "bbox": [
+            0.114,
+            0.066,
+            0.908,
+            0.097
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "b) Chiến tranh tâm lý, kích động chiến tranh xâm lược, chia rẽ, gây thù hận giữa các dân tộc, tôn giáo và nhân dân các nước;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.174,
+            0.1,
+            0.907,
+            0.117
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "c) Xúc phạm dân tộc, quốc kỳ, quốc huy, quốc ca, vĩ nhân, lãnh tụ, danh nhân, anh hùng dân tộc."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.114,
+            0.12,
+            0.909,
+            0.151
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2. Thông tin trên không gian mạng có nội dung kích động gây bạo loạn, phá rối an ninh, gây rối trật tự công cộng bao gồm:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.113,
+            0.154,
+            0.909,
+            0.185
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "a) Kêu gọi, vận động, xúi giục, đe dọa, gây chia rẽ, tiến hành hoạt động vũ trang hoặc dùng bạo lực nhằm chống chính quyền nhân dân;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.114,
+            0.188,
+            0.908,
+            0.218
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "b) Kêu gọi, vận động, xúi giục, đe dọa, lôi kéo tụ tập đông người gây rối, chống người thi hành công vụ, cản trở hoạt động của cơ quan, tổ chức gây mất ổn định về an ninh, trật tự."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.174,
+            0.221,
+            0.756,
+            0.239
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3. Thông tin trên không gian mạng có nội dung làm nhục, vu khống bao gồm:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.174,
+            0.242,
+            0.719,
+            0.258
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "a) Xúc phạm nghiêm trọng danh dự, uy tín, nhân phẩm của người khác;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.114,
+            0.262,
+            0.907,
+            0.292
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "b) Thông tin bịa đặt, sai sự thật xâm phạm danh dự, uy tín, nhân phẩm hoặc gây thiệt hại đến quyền và lợi ích hợp pháp của cơ quan, tổ chức, cá nhân khác."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.174,
+            0.295,
+            0.851,
+            0.313
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "4. Thông tin trên không gian mạng có nội dung xâm phạm trật tự quản lý kinh tế bao gồm:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.114,
+            0.316,
+            0.909,
+            0.346
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "a) Thông tin bịa đặt, sai sự thật về sản phẩm, hàng hóa, tiền, trái phiếu, tín phiếu, công trái, séc và các loại giấy tờ có giá khác;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.114,
+            0.35,
+            0.908,
+            0.38
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "b) Thông tin bịa đặt, sai sự thật trong lĩnh vực tài chính, ngân hàng, thương mại điện tử, thanh toán điện tử, kinh doanh tiền tệ, huy động vốn, kinh doanh đa cấp, chứng khoán."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.114,
+            0.383,
+            0.909,
+            0.428
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "5. Thông tin trên không gian mạng có nội dung bịa đặt, sai sự thật gây hoang mang trong Nhân dân, gây thiệt hại cho hoạt động kinh tế - xã hội, gây khó khăn cho hoạt động của cơ quan nhà nước hoặc người thi hành công vụ, xâm phạm quyền và lợi ích hợp pháp của cơ quan, tổ chức, cá nhân khác."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.113,
+            0.431,
+            0.909,
+            0.487
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "6. Chủ quản hệ thống thông tin có trách nhiệm triển khai biện pháp quản lý, kỹ thuật để phòng ngừa, phát hiện, ngăn chặn, gỡ bỏ thông tin có nội dung quy định tại các khoản 1, 2, 3, 4 và 5 Điều này trên hệ thống thông tin thuộc phạm vi quản lý khi có yêu cầu của lực lượng chuyên trách bảo vệ an ninh mạng."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.114,
+            0.491,
+            0.909,
+            0.534
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "7. Lực lượng chuyên trách bảo vệ an ninh mạng và cơ quan có thẩm quyền áp dụng biện pháp quy định tại các điểm h, i và l khoản 1 Điều 5 của Luật này để xử lý thông tin trên không gian mạng có nội dung quy định tại các khoản 1, 2, 3, 4 và 5 Điều này."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.113,
+            0.538,
+            0.909,
+            0.581
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "8. Doanh nghiệp cung cấp dịch vụ trên mạng viễn thông, mạng Internet, các dịch vụ gia tăng trên không gian mạng và chủ quản hệ thống thông tin có trách nhiệm phối hợp với cơ quan chức năng xử lý thông tin trên không gian mạng có nội dung quy định tại các khoản 1, 2, 3, 4 và 5 Điều này."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 15,
+          "bbox": [
+            0.113,
+            0.585,
+            0.909,
+            0.628
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "9. Tổ chức, cá nhân soạn thảo, đăng tải, phát tán thông tin trên không gian mạng có nội dung quy định tại các khoản 1, 2, 3, 4 và 5 Điều này phải gỡ bỏ thông tin khi có yêu cầu của lực lượng chuyên trách bảo vệ an ninh mạng và chịu trách nhiệm theo quy định của pháp luật."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 16,
+          "bbox": [
+            0.114,
+            0.631,
+            0.909,
+            0.662
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Điều 17. Phòng, chống gián điệp mạng; bảo vệ thông tin thuộc bí mật nhà nước, bí mật công tác, bí mật kinh doanh, bí mật cá nhân, bí mật gia đình và đời sống riêng tư trên không gian mạng",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 17,
+          "bbox": [
+            0.114,
+            0.666,
+            0.909,
+            0.696
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1. Hành vi gián điệp mạng; xâm phạm bí mật nhà nước, bí mật công tác, bí mật kinh doanh, bí mật cá nhân, bí mật gia đình và đời sống riêng tư trên không gian mạng bao gồm:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 18,
+          "bbox": [
+            0.113,
+            0.699,
+            0.909,
+            0.743
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "a) Chiếm đoạt, mua bán, thu giữ, cố ý làm lộ thông tin thuộc bí mật nhà nước, bí mật công tác, bí mật kinh doanh, bí mật cá nhân, bí mật gia đình và đời sống riêng tư gây ảnh hưởng đến danh dự, uy tín, nhân phẩm, quyền và lợi ích hợp pháp của cơ quan, tổ chức, cá nhân;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 19,
+          "bbox": [
+            0.113,
+            0.746,
+            0.909,
+            0.79
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "b) Cố ý xóa, làm hư hỏng, thất lạc, thay đổi thông tin thuộc bí mật nhà nước, bí mật công tác, bí mật kinh doanh, bí mật cá nhân, bí mật gia đình và đời sống riêng tư được truyền đưa, lưu trữ trên không gian mạng;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 20,
+          "bbox": [
+            0.113,
+            0.793,
+            0.909,
+            0.836
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "c) Cố ý thay đổi, hủy bỏ hoặc làm vô hiệu hóa biện pháp kỹ thuật được xây dựng, áp dụng để bảo vệ thông tin thuộc bí mật nhà nước, bí mật công tác, bí mật kinh doanh, bí mật cá nhân, bí mật gia đình và đời sống riêng tư;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 21,
+          "bbox": [
+            0.114,
+            0.84,
+            0.909,
+            0.87
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "d) Đưa lên không gian mạng những thông tin thuộc bí mật nhà nước, bí mật công tác, bí mật kinh doanh, bí mật cá nhân, bí mật gia đình và đời sống riêng tư trái quy định của pháp luật;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 22,
+          "bbox": [
+            0.174,
+            0.873,
+            0.633,
+            0.89
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "đ) Cố ý nghe, ghi âm, ghi hình trái phép các cuộc đàm thoại;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 23,
+          "bbox": [
+            0.114,
+            0.894,
+            0.909,
+            0.923
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "e) Hành vi khác cố ý xâm phạm bí mật nhà nước, bí mật công tác, bí mật kinh doanh, bí mật cá nhân, bí mật gia đình và đời sống riêng tư."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 8,
+      "blocks": [
+        {
+          "type": "text",
+          "index": 0,
+          "bbox": [
+            0.174,
+            0.066,
+            0.597,
+            0.083
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2. Chủ quản hệ thống thông tin có trách nhiệm sau đây:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.113,
+            0.086,
+            0.909,
+            0.13
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "a) Kiểm tra an ninh mạng nhằm phát hiện, loại bỏ mã độc, phần cứng độc hại, khắc phục điểm yếu, lỗ hổng bảo mật; phát hiện, ngăn chặn và xử lý các hoạt động xâm nhập bất hợp pháp hoặc nguy cơ khác đe dọa an ninh mạng;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.114,
+            0.133,
+            0.909,
+            0.177
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "b) Triển khai biện pháp quản lý, kỹ thuật để phòng ngừa, phát hiện, ngăn chặn hành vi gián điệp mạng, xâm phạm bí mật nhà nước, bí mật công tác, bí mật kinh doanh, bí mật cá nhân, bí mật gia đình và đời sống riêng tư trên hệ thống thông tin và kịp thời gỡ bỏ thông tin liên quan đến hành vi này;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.114,
+            0.18,
+            0.909,
+            0.224
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "c) Phối hợp, thực hiện yêu cầu của lực lượng chuyên trách an ninh mạng về phòng, chống gián điệp mạng, bảo vệ thông tin thuộc bí mật nhà nước, bí mật công tác, bí mật kinh doanh, bí mật cá nhân, bí mật gia đình và đời sống riêng tư trên hệ thống thông tin."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.114,
+            0.228,
+            0.909,
+            0.271
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3. Cơ quan soạn thảo, lưu trữ thông tin, tài liệu thuộc bí mật nhà nước có trách nhiệm bảo vệ bí mật nhà nước được soạn thảo, lưu giữ trên máy tính, thiết bị khác hoặc trao đổi trên không gian mạng theo quy định của pháp luật về bảo vệ bí mật nhà nước."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 5,
+          "bbox": [
+            0.174,
+            0.274,
+            0.817,
+            0.29
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "4. Bộ Công an có trách nhiệm sau đây, trừ quy định tại khoản 5 và khoản 6 Điều này:"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.114,
+            0.295,
+            0.909,
+            0.339
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "a) Kiểm tra an ninh mạng đối với hệ thống thông tin quan trọng về an ninh quốc gia nhằm phát hiện, loại bỏ mã độc, phần cứng độc hại, khắc phục điểm yếu, lỗ hổng bảo mật; phát hiện, ngăn chặn, xử lý hoạt động xâm nhập bất hợp pháp;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.114,
+            0.341,
+            0.907,
+            0.372
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "b) Kiểm tra an ninh mạng đối với thiết bị, sản phẩm, dịch vụ thông tin liên lạc, thiết bị kỹ thuật số, thiết bị điện tử trước khi đưa vào sử dụng trong hệ thống thông tin quan trọng về an ninh quốc gia;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.113,
+            0.376,
+            0.909,
+            0.406
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "c) Giám sát an ninh mạng đối với hệ thống thông tin quan trọng về an ninh quốc gia nhằm phát hiện, xử lý hoạt động thu thập trái phép thông tin thuộc bí mật nhà nước;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.114,
+            0.409,
+            0.908,
+            0.44
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "d) Phát hiện, xử lý các hành vi đăng tải, lưu trữ, trao đổi trái phép thông tin, tài liệu có nội dung thuộc bí mật nhà nước trên không gian mạng;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.113,
+            0.443,
+            0.909,
+            0.473
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "đ) Tham gia nghiên cứu, sản xuất sản phẩm lưu trữ, truyền đưa thông tin, tài liệu có nội dung thuộc bí mật nhà nước; sản phẩm mã hóa thông tin trên không gian mạng theo chức năng, nhiệm vụ được giao;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.113,
+            0.477,
+            0.908,
+            0.507
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "e) Thanh tra, kiểm tra công tác bảo vệ bí mật nhà nước trên không gian mạng của cơ quan nhà nước và bảo vệ an ninh mạng của chủ quản hệ thống thông tin quan trọng về an ninh quốc gia;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.113,
+            0.51,
+            0.909,
+            0.554
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "g) Tổ chức đào tạo, tập huấn nâng cao nhận thức và kiến thức về bảo vệ bí mật nhà nước trên không gian mạng, phòng, chống tấn công mạng, bảo vệ an ninh mạng đối với lực lượng bảo vệ an ninh mạng quy định tại khoản 2 Điều 30 của Luật này."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.114,
+            0.557,
+            0.908,
+            0.587
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "5. Bộ Quốc phòng có trách nhiệm thực hiện các nội dung quy định tại các điểm a, b, c, d, đ và e khoản 4 Điều này đối với hệ thống thông tin quân sự."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.114,
+            0.59,
+            0.909,
+            0.621
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "6. Ban Cơ yếu Chính phủ có trách nhiệm tổ chức thực hiện các quy định của pháp luật trong việc sử dụng mật mã để bảo vệ thông tin thuộc bí mật nhà nước được lưu trữ, trao đổi trên không gian mạng."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 15,
+          "bbox": [
+            0.114,
+            0.625,
+            0.909,
+            0.655
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Điều 18. Phòng, chống hành vi sử dụng không gian mạng, công nghệ thông tin, phương tiện điện tử để vi phạm pháp luật về an ninh quốc gia, trật tự, an toàn xã hội",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 16,
+          "bbox": [
+            0.113,
+            0.658,
+            0.908,
+            0.688
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1. Hành vi sử dụng không gian mạng, công nghệ thông tin, phương tiện điện tử để vi phạm pháp luật về an ninh quốc gia, trật tự, an toàn xã hội bao gồm:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 17,
+          "bbox": [
+            0.114,
+            0.692,
+            0.908,
+            0.722
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "a) Đăng tải, phát tán thông tin trên không gian mạng có nội dung quy định tại các khoản 1, 2, 3, 4 và 5 Điều 16 và hành vi quy định tại khoản 1 Điều 17 của Luật này;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 18,
+          "bbox": [
+            0.114,
+            0.725,
+            0.908,
+            0.756
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "b) Chiếm đoạt tài sản; tổ chức đánh bạc, đánh bạc qua mạng Internet; trộm cắp cước viễn thông quốc tế trên nền Internet; vi phạm bản quyền và sở hữu trí tuệ trên không gian mạng;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 19,
+          "bbox": [
+            0.113,
+            0.759,
+            0.909,
+            0.803
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "c) Giả mạo trang thông tin điện tử của cơ quan, tổ chức, cá nhân; làm giả, lưu hành, trộm cắp, mua bán, thu thập, trao đổi trái phép thông tin thẻ tín dụng, tài khoản ngân hàng của người khác; phát hành, cung cấp, sử dụng trái phép các phương tiện thanh toán;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 20,
+          "bbox": [
+            0.113,
+            0.806,
+            0.908,
+            0.836
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "d) Tuyên truyền, quảng cáo, mua bán hàng hóa, dịch vụ thuộc danh mục cấm theo quy định của pháp luật;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 21,
+          "bbox": [
+            0.174,
+            0.84,
+            0.654,
+            0.856
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "đ) Hướng dẫn người khác thực hiện hành vi vi phạm pháp luật;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 22,
+          "bbox": [
+            0.114,
+            0.86,
+            0.909,
+            0.89
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "e) Hành vi khác sử dụng không gian mạng, công nghệ thông tin, phương tiện điện tử để vi phạm pháp luật về an ninh quốc gia, trật tự, an toàn xã hội."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 9,
+      "blocks": [
+        {
+          "type": "text",
+          "index": 0,
+          "bbox": [
+            0.113,
+            0.067,
+            0.909,
+            0.109
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2. Lực lượng chuyên trách bảo vệ an ninh mạng có trách nhiệm phòng, chống hành vi sử dụng không gian mạng, công nghệ thông tin, phương tiện điện tử để vi phạm pháp luật về an ninh quốc gia, trật tự, an toàn xã hội."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 1,
+          "bbox": [
+            0.175,
+            0.113,
+            0.489,
+            0.13
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Điều 19. Phòng, chống tấn công mạng"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.175,
+            0.133,
+            0.776,
+            0.15
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1. Hành vi tấn công mạng và hành vi có liên quan đến tấn công mạng bao gồm:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.114,
+            0.154,
+            0.908,
+            0.185
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "a) Phát tán chương trình tin học gây hại cho mạng viễn thông, mạng Internet, mạng máy tính, hệ thống thông tin, hệ thống xử lý và điều khiển thông tin, cơ sở dữ liệu, phương tiện điện tử;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.114,
+            0.188,
+            0.909,
+            0.231
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "b) Gây cản trở, rối loạn, làm tê liệt, gián đoạn, ngưng trệ hoạt động, ngăn chặn trái phép việc truyền đưa dữ liệu của mạng viễn thông, mạng Internet, mạng máy tính, hệ thống thông tin, hệ thống xử lý và điều khiển thông tin, phương tiện điện tử;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.114,
+            0.235,
+            0.909,
+            0.278
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "c) Xâm nhập, làm tổn hại, chiếm đoạt dữ liệu được lưu trữ, truyền đưa qua mạng viễn thông, mạng Internet, mạng máy tính, hệ thống thông tin, hệ thống xử lý và điều khiển thông tin, cơ sở dữ liệu, phương tiện điện tử;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.113,
+            0.281,
+            0.909,
+            0.312
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "d) Xâm nhập, tạo ra hoặc khai thác điểm yếu, lỗ hổng bảo mật và dịch vụ hệ thống để chiếm đoạt thông tin, thu lợi bất chính;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.113,
+            0.315,
+            0.909,
+            0.358
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "đ) Sản xuất, mua bán, trao đổi, tặng cho công cụ, thiết bị, phần mềm có tính năng tấn công mạng viễn thông, mạng Internet, mạng máy tính, hệ thống thông tin, hệ thống xử lý và điều khiển thông tin, cơ sở dữ liệu, phương tiện điện tử để sử dụng vào mục đích trái pháp luật;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.113,
+            0.362,
+            0.909,
+            0.405
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "e) Hành vi khác gây ảnh hưởng đến hoạt động bình thường của mạng viễn thông, mạng Internet, mạng máy tính, hệ thống thông tin, hệ thống xử lý và điều khiển thông tin, cơ sở dữ liệu, phương tiện điện tử."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.113,
+            0.409,
+            0.909,
+            0.453
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2. Chủ quản hệ thống thông tin có trách nhiệm áp dụng biện pháp kỹ thuật để phòng ngừa, ngăn chặn hành vi quy định tại các điểm a, b, c, d và e khoản 1 Điều này đối với hệ thống thông tin thuộc phạm vi quản lý."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.112,
+            0.456,
+            0.91,
+            0.54
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3. Khi xảy ra tấn công mạng xâm phạm hoặc đe dọa xâm phạm chủ quyền, lợi ích, an ninh quốc gia, gây tổn hại nghiêm trọng trật tự, an toàn xã hội, lực lượng chuyên trách bảo vệ an ninh mạng chủ trì, phối hợp với chủ quản hệ thống thông tin và tổ chức, cá nhân có liên quan áp dụng biện pháp xác định nguồn gốc tấn công mạng, thu thập chứng cứ; yêu cầu doanh nghiệp cung cấp dịch vụ trên mạng viễn thông, mạng Internet, các dịch vụ gia tăng trên không gian mạng chặn lọc thông tin để ngăn chặn, loại trừ hành vi tấn công mạng và cung cấp đầy đủ, kịp thời thông tin, tài liệu liên quan."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 11,
+          "bbox": [
+            0.174,
+            0.543,
+            0.701,
+            0.559
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "4. Trách nhiệm phòng, chống tấn công mạng được quy định như sau:"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.112,
+            0.563,
+            0.909,
+            0.62
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "a) Bộ Công an chủ trì, phối hợp với Bộ, ngành có liên quan thực hiện công tác phòng ngừa, phát hiện, xử lý hành vi quy định tại khoản 1 Điều này xâm phạm hoặc đe dọa xâm phạm chủ quyền, lợi ích, an ninh quốc gia, gây tổn hại nghiêm trọng trật tự, an toàn xã hội trên phạm vi cả nước, trừ trường hợp quy định tại điểm b và điểm c khoản này;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.113,
+            0.624,
+            0.907,
+            0.654
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "b) Bộ Quốc phòng chủ trì, phối hợp với Bộ, ngành có liên quan thực hiện công tác phòng ngừa, phát hiện, xử lý hành vi quy định tại khoản 1 Điều này đối với hệ thống thông tin quân sự;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.113,
+            0.657,
+            0.909,
+            0.7
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "c) Ban Cơ yếu Chính phủ chủ trì, phối hợp với Bộ, ngành có liên quan thực hiện công tác phòng ngừa, phát hiện, xử lý hành vi quy định tại khoản 1 Điều này đối với hệ thống thông tin cơ yếu thuộc Ban Cơ yếu Chính phủ."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 15,
+          "bbox": [
+            0.175,
+            0.704,
+            0.494,
+            0.72
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Điều 20. Phòng, chống khủng bố mạng"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 16,
+          "bbox": [
+            0.113,
+            0.725,
+            0.909,
+            0.768
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1. Cơ quan nhà nước có thẩm quyền có trách nhiệm áp dụng biện pháp theo quy định của Luật này, Điều 29 của Luật An toàn thông tin mạng và pháp luật về phòng, chống khủng bố để xử lý khủng bố mạng."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 17,
+          "bbox": [
+            0.113,
+            0.772,
+            0.908,
+            0.802
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2. Chủ quản hệ thống thông tin thường xuyên rà soát, kiểm tra hệ thống thông tin thuộc phạm vi quản lý nhằm loại trừ nguy cơ khủng bố mạng."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 18,
+          "bbox": [
+            0.113,
+            0.805,
+            0.909,
+            0.849
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3. Khi phát hiện dấu hiệu, hành vi khủng bố mạng, cơ quan, tổ chức, cá nhân phải kịp thời báo cho lực lượng bảo vệ an ninh mạng. Cơ quan tiếp nhận tin báo có trách nhiệm tiếp nhận đầy đủ tin báo về khủng bố mạng và kịp thời thông báo cho lực lượng chuyên trách bảo vệ an ninh mạng."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 19,
+          "bbox": [
+            0.113,
+            0.852,
+            0.91,
+            0.908
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "4. Bộ Công an chủ trì, phối hợp với Bộ, ngành có liên quan triển khai công tác phòng, chống khủng bố mạng, áp dụng biện pháp vô hiệu hóa nguồn khủng bố mạng, xử lý khủng bố mạng, hạn chế đến mức thấp nhất hậu quả xảy ra đối với hệ thống thông tin, trừ trường hợp quy định tại khoản 5 và khoản 6 Điều này."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 10,
+      "blocks": [
+        {
+          "type": "text",
+          "index": 0,
+          "bbox": [
+            0.114,
+            0.066,
+            0.908,
+            0.097
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "5. Bộ Quốc phòng chủ trì, phối hợp với Bộ, ngành có liên quan triển khai công tác phòng, chống khủng bố mạng, áp dụng biện pháp xử lý khủng bố mạng xảy ra đối với hệ thống thông tin quân sự."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.114,
+            0.1,
+            0.908,
+            0.143
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "6. Ban Cơ yếu Chính phủ chủ trì, phối hợp với Bộ, ngành có liên quan triển khai công tác phòng, chống khủng bố mạng, áp dụng biện pháp xử lý khủng bố mạng xảy ra đối với hệ thống thông tin cơ yếu thuộc Ban Cơ yếu Chính phủ."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 2,
+          "bbox": [
+            0.174,
+            0.147,
+            0.719,
+            0.164
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Điều 21. Phòng ngừa, xử lý tình huống nguy hiểm về an ninh mạng"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.175,
+            0.167,
+            0.6,
+            0.184
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1. Tình huống nguy hiểm về an ninh mạng bao gồm:",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.114,
+            0.188,
+            0.907,
+            0.218
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "a) Xuất hiện thông tin kích động trên không gian mạng có nguy cơ xảy ra bạo loạn, phá rối an ninh, khủng bố;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.174,
+            0.221,
+            0.684,
+            0.239
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "b) Tấn công vào hệ thống thông tin quan trọng về an ninh quốc gia;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.174,
+            0.242,
+            0.698,
+            0.258
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "c) Tấn công nhiều hệ thống thông tin trên quy mô lớn, cường độ cao;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.114,
+            0.262,
+            0.908,
+            0.292
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "d) Tấn công mạng nhằm phá hủy công trình quan trọng về an ninh quốc gia, mục tiêu quan trọng về an ninh quốc gia;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.114,
+            0.295,
+            0.909,
+            0.326
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "đ) Tấn công mạng xâm phạm nghiêm trọng chủ quyền, lợi ích, an ninh quốc gia; gây tổn hại đặc biệt nghiêm trọng trật tự, an toàn xã hội, quyền và lợi ích hợp pháp của cơ quan, tổ chức, cá nhân."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.174,
+            0.329,
+            0.87,
+            0.346
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2. Trách nhiệm phòng ngừa tình huống nguy hiểm về an ninh mạng được quy định như sau:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.114,
+            0.35,
+            0.908,
+            0.394
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "a) Lực lượng chuyên trách bảo vệ an ninh mạng phối hợp với chủ quản hệ thống thông tin quan trọng về an ninh quốc gia triển khai các giải pháp kỹ thuật, nghiệp vụ để phòng ngừa, phát hiện, xử lý tình huống nguy hiểm về an ninh mạng;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.114,
+            0.397,
+            0.909,
+            0.454
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "b) Doanh nghiệp viễn thông, Internet, công nghệ thông tin, doanh nghiệp cung cấp dịch vụ trên mạng viễn thông, mạng Internet, các dịch vụ gia tăng trên không gian mạng và cơ quan, tổ chức, cá nhân có liên quan có trách nhiệm phối hợp với lực lượng chuyên trách bảo vệ an ninh mạng thuộc Bộ Công an trong phòng ngừa, phát hiện, xử lý tình huống nguy hiểm về an ninh mạng."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.174,
+            0.457,
+            0.689,
+            0.474
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3. Biện pháp xử lý tình huống nguy hiểm về an ninh mạng bao gồm:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.114,
+            0.478,
+            0.908,
+            0.508
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "a) Triển khai ngay phương án phòng ngừa, ứng phó khẩn cấp về an ninh mạng, ngăn chặn, loại trừ hoặc giảm nhẹ thiệt hại do tình huống nguy hiểm về an ninh mạng gây ra;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.174,
+            0.511,
+            0.617,
+            0.528
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "b) Thông báo đến cơ quan, tổ chức, cá nhân có liên quan;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 15,
+          "bbox": [
+            0.114,
+            0.531,
+            0.908,
+            0.563
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "c) Thu thập thông tin liên quan; theo dõi, giám sát liên tục đối với tình huống nguy hiểm về an ninh mạng;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 16,
+          "bbox": [
+            0.113,
+            0.565,
+            0.908,
+            0.596
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "d) Phân tích, đánh giá thông tin, dự báo khả năng, phạm vi ảnh hưởng và mức độ thiệt hại do tình huống nguy hiểm về an ninh mạng gây ra;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 17,
+          "bbox": [
+            0.173,
+            0.598,
+            0.865,
+            0.616
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "đ) Ngừng cung cấp thông tin mạng tại khu vực cụ thể hoặc ngắt cổng kết nối mạng quốc tế;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 18,
+          "bbox": [
+            0.174,
+            0.619,
+            0.863,
+            0.636
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "e) Bố trí lực lượng, phương tiện ngăn chặn, loại bỏ tình huống nguy hiểm về an ninh mạng;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 19,
+          "bbox": [
+            0.174,
+            0.64,
+            0.628,
+            0.656
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "g) Biện pháp khác theo quy định của Luật An ninh quốc gia."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 20,
+          "bbox": [
+            0.174,
+            0.66,
+            0.755,
+            0.677
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "4. Việc xử lý tình huống nguy hiểm về an ninh mạng được quy định như sau:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 21,
+          "bbox": [
+            0.114,
+            0.68,
+            0.909,
+            0.723
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "a) Khi phát hiện tình huống nguy hiểm về an ninh mạng, cơ quan, tổ chức, cá nhân kịp thời thông báo cho lực lượng chuyên trách bảo vệ an ninh mạng và áp dụng ngay các biện pháp quy định tại điểm a và điểm b khoản 3 Điều này;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 22,
+          "bbox": [
+            0.113,
+            0.727,
+            0.908,
+            0.77
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "b) Thủ tướng Chính phủ xem xét, quyết định hoặc ủy quyền cho Bộ trưởng Bộ Công an xem xét, quyết định, xử lý tình huống nguy hiểm về an ninh mạng trong phạm vi cả nước hoặc từng địa phương hoặc đối với một mục tiêu cụ thể."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 23,
+          "bbox": [
+            0.113,
+            0.774,
+            0.909,
+            0.818
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Thủ tướng Chính phủ xem xét, quyết định hoặc ủy quyền cho Bộ trưởng Bộ Quốc phòng xem xét, quyết định, xử lý tình huống nguy hiểm về an ninh mạng đối với hệ thống thông tin quân sự và hệ thống thông tin cơ yếu thuộc Ban Cơ yếu Chính phủ;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 24,
+          "bbox": [
+            0.113,
+            0.821,
+            0.909,
+            0.865
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "c) Lực lượng chuyên trách bảo vệ an ninh mạng chủ trì, phối hợp với cơ quan, tổ chức, cá nhân có liên quan áp dụng các biện pháp quy định tại khoản 3 Điều này để xử lý tình huống nguy hiểm về an ninh mạng;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 25,
+          "bbox": [
+            0.114,
+            0.868,
+            0.908,
+            0.899
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "d) Cơ quan, tổ chức, cá nhân có liên quan có trách nhiệm phối hợp với lực lượng chuyên trách bảo vệ an ninh mạng thực hiện biện pháp nhằm ngăn chặn, xử lý tình huống nguy hiểm về an ninh mạng."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 26,
+          "bbox": [
+            0.175,
+            0.902,
+            0.503,
+            0.918
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Điều 22. Đấu tranh bảo vệ an ninh mạng"
+            }
+          ],
+          "level": 2
+        }
+      ]
+    },
+    {
+      "page_idx": 11,
+      "blocks": [
+        {
+          "type": "text",
+          "index": 0,
+          "bbox": [
+            0.113,
+            0.066,
+            0.909,
+            0.108
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1. Đấu tranh bảo vệ an ninh mạng là hoạt động có tổ chức do lực lượng chuyên trách bảo vệ an ninh mạng thực hiện trên không gian mạng nhằm bảo vệ an ninh quốc gia và bảo đảm trật tự, an toàn xã hội."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.174,
+            0.113,
+            0.582,
+            0.13
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2. Nội dung đấu tranh bảo vệ an ninh mạng bao gồm:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.174,
+            0.133,
+            0.768,
+            0.15
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "a) Tổ chức nắm tình hình có liên quan đến hoạt động bảo vệ an ninh quốc gia;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.113,
+            0.153,
+            0.908,
+            0.185
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "b) Phòng, chống tấn công và bảo vệ hoạt động ổn định của hệ thống thông tin quan trọng về an ninh quốc gia;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.114,
+            0.188,
+            0.908,
+            0.218
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "c) Làm tê liệt hoặc hạn chế hoạt động sử dụng không gian mạng nhằm gây phương hại an ninh quốc gia hoặc gây tổn hại đặc biệt nghiêm trọng trật tự, an toàn xã hội;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.114,
+            0.221,
+            0.908,
+            0.251
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "d) Chủ động tấn công vô hiệu hóa mục tiêu trên không gian mạng nhằm bảo vệ an ninh quốc gia và bảo đảm trật tự, an toàn xã hội."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.113,
+            0.255,
+            0.909,
+            0.286
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3. Bộ Công an chủ trì, phối hợp với Bộ, ngành có liên quan thực hiệnđấu tranh bảo vệ an ninh mạng."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 7,
+          "bbox": [
+            0.386,
+            0.295,
+            0.697,
+            0.325
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Chương IV HOẠT ĐỘNG BẢO VỆ AN NINH MẠNG"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "paragraph_title",
+          "index": 8,
+          "bbox": [
+            0.113,
+            0.341,
+            0.908,
+            0.372
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Điều 23. Triển khai hoạt động bảo vệ an ninh mạng trong cơ quan nhà nước, tổ chức chính trị ở trung ương và địa phương"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.175,
+            0.375,
+            0.658,
+            0.392
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1. Nội dung triển khai hoạt động bảo vệ an ninh mạng bao gồm:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.113,
+            0.396,
+            0.909,
+            0.439
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "a) Xây dựng, hoàn thiện quy định, quy chế sử dụng mạng máy tính nội bộ, mạng máy tính có kết nối mạng Internet; phương án bảo đảm an ninh mạng đối với hệ thống thông tin; phương án ứng phó, khắc phục sự cố an ninh mạng;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.114,
+            0.442,
+            0.908,
+            0.486
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "b) Ứng dụng, triển khai phương án, biện pháp, công nghệ bảo vệ an ninh mạng đối với hệ thống thông tin và thông tin, tài liệu được lưu trữ, soạn thảo, truyền đưa trên hệ thống thông tin thuộc phạm vi quản lý;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.114,
+            0.489,
+            0.908,
+            0.52
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "c) Tổ chức bồi dưỡng kiến thức về an ninh mạng cho cán bộ, công chức, viên chức, người lao động; nâng cao năng lực bảo vệ an ninh mạng cho lực lượng bảo vệ an ninh mạng;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.113,
+            0.523,
+            0.908,
+            0.566
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "d) Bảo vệ an ninh mạng trong hoạt động cung cấp dịch vụ công trên không gian mạng, cung cấp, trao đổi, thu thập thông tin với cơ quan, tổ chức, cá nhân, chia sẻ thông tin trong nội bộ và với cơ quan khác hoặc trong hoạt động khác theo quy định của Chính phủ;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.113,
+            0.57,
+            0.907,
+            0.601
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "đ) Đầu tư, xây dựng hạ tầng cơ sở vật chất phù hợp với điều kiện bảo đảm triển khai hoạt động bảo vệ an ninh mạng đối với hệ thống thông tin;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 15,
+          "bbox": [
+            0.114,
+            0.604,
+            0.907,
+            0.634
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "e) Kiểm tra an ninh mạng đối với hệ thống thông tin; phòng, chống hành vi vi phạm pháp luật về an ninh mạng; ứng phó, khắc phục sự cố an ninh mạng."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 16,
+          "bbox": [
+            0.113,
+            0.638,
+            0.908,
+            0.668
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2. Người đứng đầu cơ quan, tổ chức có trách nhiệm triển khai hoạt động bảo vệ an ninh mạng thuộc quyền quản lý."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 17,
+          "bbox": [
+            0.114,
+            0.671,
+            0.908,
+            0.702
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Điều 24. Kiểm tra an ninh mạng đối với hệ thống thông tin của cơ quan, tổ chức không thuộc Danh mục hệ thống thông tin quan trọng về an ninh quốc gia",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 18,
+          "bbox": [
+            0.113,
+            0.705,
+            0.909,
+            0.735
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1. Kiểm tra an ninh mạng đối với hệ thống thông tin của cơ quan, tổ chức không thuộc Danh mục hệ thống thông tin quan trọng về an ninh quốc gia trong trường hợp sau đây:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 19,
+          "bbox": [
+            0.114,
+            0.738,
+            0.908,
+            0.769
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "a) Khi có hành vi vi phạm pháp luật về an ninh mạng xâm phạm an ninh quốc gia hoặc gây tổn hại nghiêm trọng trật tự, an toàn xã hội;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 20,
+          "bbox": [
+            0.174,
+            0.772,
+            0.557,
+            0.789
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "b) Khi có đề nghị của chủ quản hệ thống thông tin."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 21,
+          "bbox": [
+            0.174,
+            0.793,
+            0.523,
+            0.809
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2. Đối tượng kiểm tra an ninh mạng bao gồm:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 22,
+          "bbox": [
+            0.174,
+            0.813,
+            0.824,
+            0.83
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "a) Hệ thống phần cứng, phần mềm, thiết bị số được sử dụng trong hệ thống thông tin;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 23,
+          "bbox": [
+            0.174,
+            0.834,
+            0.696,
+            0.85
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "b) Thông tin được lưu trữ, xử lý, truyền đưa trong hệ thống thông tin;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 24,
+          "bbox": [
+            0.114,
+            0.855,
+            0.908,
+            0.884
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "c) Biện pháp bảo vệ bí mật nhà nước và phòng, chống lộ, mất bí mật nhà nước qua các kênh kỹ thuật."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 25,
+          "bbox": [
+            0.113,
+            0.888,
+            0.909,
+            0.93
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3. Chủ quản hệ thống thông tin có trách nhiệm thông báo cho lực lượng chuyên trách bảo vệ an ninh mạng thuộc Bộ Công an khi phát hiện hành vi vi phạm pháp luật về an ninh mạng trên hệ thống thông tin thuộc phạm vi quản lý."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 12,
+      "blocks": [
+        {
+          "type": "text",
+          "index": 0,
+          "bbox": [
+            0.114,
+            0.066,
+            0.908,
+            0.097
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "4. Lực lượng chuyên trách bảo vệ an ninh mạng thuộc Bộ Công an tiến hành kiểm tra an ninh mạng đối với hệ thống thông tin của cơ quan, tổ chức trong các trường hợp quy định tại khoản 1 Điều này."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.113,
+            0.1,
+            0.908,
+            0.13
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "5. Trước thời điểm tiến hành kiểm tra, lực lượng chuyên trách bảo vệ an ninh mạng thông báo bằng văn bản cho chủ quản hệ thống thông tin ít nhất là 12 giờ."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.113,
+            0.133,
+            0.909,
+            0.19
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Trong thời hạn 30 ngày kể từ ngày kết thúc kiểm tra, lực lượng chuyên trách bảo vệ an ninh mạng thông báo kết quả kiểm tra và đưa ra yêu cầu đối với chủ quản hệ thống thông tin trong trường hợp phát hiện điểm yếu, lỗ hổng bảo mật; hướng dẫn hoặc tham gia khắc phục khi có đề nghị của chủ quản hệ thống thông tin."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.174,
+            0.194,
+            0.756,
+            0.21
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "6. Kết quả kiểm tra an ninh mạng được bảo mật theo quy định của pháp luật."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.174,
+            0.214,
+            0.803,
+            0.23
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "7. Chính phủ quy định trình tự, thủ tục kiểm tra an ninh mạng quy định tại Điều này."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.114,
+            0.234,
+            0.909,
+            0.265
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Điều 25. Bảo vệ an ninh mạng đối với cơ sở hạ tầng không gian mạng quốc gia, cổng kết nối mạng quốc tế",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.113,
+            0.268,
+            0.909,
+            0.325
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1. Bảo vệ an ninh mạng đối với cơ sở hạ tầng không gian mạng quốc gia, cổng kết nối mạng quốc tế phải bảo đảm kết hợp chặt chẽ giữa yêu cầu bảo vệ an ninh mạng với yêu cầu phát triển kinh tế - xã hội; khuyến khích cổng kết nối quốc tế đặt trên lãnh thổ Việt Nam; khuyến khích tổ chức, cá nhân tham gia đầu tư xây dựng cơ sở hạ tầng không gian mạng quốc gia."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.113,
+            0.328,
+            0.908,
+            0.359
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2. Cơ quan, tổ chức, cá nhân quản lý, khai thác cơ sở hạ tầng không gian mạng quốc gia, cổng kết nối mạng quốc tế có trách nhiệm sau đây:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.113,
+            0.362,
+            0.909,
+            0.392
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "a) Bảo vệ an ninh mạng thuộc quyền quản lý; chịu sự quản lý, thanh tra, kiểm tra và thực hiện các yêu cầu về bảo vệ an ninh mạng của cơ quan nhà nước có thẩm quyền;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.114,
+            0.396,
+            0.909,
+            0.426
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "b) Tạo điều kiện, thực hiện các biện pháp kỹ thuật, nghiệp vụ cần thiết để cơ quan nhà nước có thẩm quyền thực hiện nhiệm vụ bảo vệ an ninh mạng khi có đề nghị."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 10,
+          "bbox": [
+            0.175,
+            0.43,
+            0.645,
+            0.446
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Điều 26. Bảo đảm an ninh thông tin trên không gian mạng"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.113,
+            0.45,
+            0.908,
+            0.493
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1. Trang thông tin điện tử, cổng thông tin điện tử hoặc chuyên trang trên mạng xã hội của cơ quan, tổ chức, cá nhân không được cung cấp, đăng tải, truyền đưa thông tin có nội dung quy định tại các khoản 1, 2, 3, 4 và 5 Điều 16 của Luật này và thông tin khác có nội dung xâm phạm an ninh quốc gia."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.114,
+            0.497,
+            0.907,
+            0.527
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2. Doanh nghiệp trong nước và ngoài nước cung cấp dịch vụ trên mạng viễn thông, mạng Internet, các dịch vụ gia tăng trên không gian mạng tại Việt Nam có trách nhiệm sau đây:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.113,
+            0.531,
+            0.909,
+            0.574
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "a) Xác thực thông tin khi người dùng đăng ký tài khoản số; bảo mật thông tin, tài khoản của người dùng; cung cấp thông tin người dùng cho lực lượng chuyên trách bảo vệ an ninh mạng thuộc Bộ Công an khi có yêu cầu bằn văn bản để phục vụ điều tra, xử lý hành vi vi phạm pháp luật về an ninh mạng;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.113,
+            0.578,
+            0.909,
+            0.648
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "b) Ngăn chặn việc chia sẻ thông tin, xóa bỏ thông tin có nội dung quy định tại các khoản 1, 2, 3, 4 và 5 Điều 16 của Luật này trên dịch vụ hoặc hệ thống thông tin do cơ quan, tổ chức trực tiếp quản lý chậm nhất là 24 giờ kể từ thời điểm có yêu cầu của lực lượng chuyên trách bảo vệ an ninh mạng thuộc Bộ Công an hoặc cơ quan có thẩm quyền của Bộ Thông tin và Truyền thông và lưu nhật ký hệ thống để phục vụ điều tra, xử lý hành vi vi phạm pháp luật về an ninh mạng trong thời gian theo quy định của Chính phủ;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 15,
+          "bbox": [
+            0.113,
+            0.652,
+            0.909,
+            0.708
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "c) Không cung cấp hoặc ngừng cung cấp dịch vụ trên mạng viễn thông, mạng Internet, các dịch vụ gia tăng cho tổ chức, cá nhân đăng tải trên không gian mạng thông tin có nội dung quy định tại các khoản 1, 2, 3, 4 và 5 Điều 16 của Luật này khi có yêu cầu của lực lượng chuyên trách bảo vệ an ninh mạng thuộc Bộ Công an hoặc cơ quan có thẩm quyền của Bộ Thông tin và Truyền thông."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 16,
+          "bbox": [
+            0.113,
+            0.711,
+            0.909,
+            0.781
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3. Doanh nghiệp trong nước và ngoài nước cung cấp dịch vụ trên mạng viễn thông, mạng Internet, các dịch vụ gia tăng trên không gian mạng tại Việt Nam có hoạt động thu thập, khai thác, phân tích, xử lý dữ liệu về thông tin cá nhân, dữ liệu về mối quan hệ của người sử dụng dịch vụ, dữ liệu do người sử dụng dịch vụ tại Việt Nam tạo ra phải lưu trữ dữ liệu này tại Việt Nam trong thời gian theo quy định của Chính phủ."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 17,
+          "bbox": [
+            0.113,
+            0.785,
+            0.908,
+            0.814
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Doanh nghiệp ngoài nước quy định tại khoản này phải đặt chi nhánh hoặc văn phòng đại diện tại Việt Nam."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 18,
+          "bbox": [
+            0.174,
+            0.818,
+            0.541,
+            0.834
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "4. Chính phủ quy định chi tiết khoản 3 Điều này."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 19,
+          "bbox": [
+            0.175,
+            0.839,
+            0.545,
+            0.855
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Điều 27. Nghiên cứu, phát triển an ninh mạng"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 20,
+          "bbox": [
+            0.175,
+            0.859,
+            0.619,
+            0.876
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1. Nội dung nghiên cứu, phát triển an ninh mạng bao gồm:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 21,
+          "bbox": [
+            0.175,
+            0.879,
+            0.698,
+            0.896
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "a) Xây dựng hệ thống phần mềm, trang thiết bị bảo vệ an ninh mạng;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 22,
+          "bbox": [
+            0.114,
+            0.9,
+            0.909,
+            0.93
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "b) Phương pháp thẩm định phần mềm, trang thiết bị bảo vệ an ninh mạng đạt chuẩn và hạn chế tồn tại điểm yếu, lỗ hổng bảo mật, phần mềm độc hại;"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 13,
+      "blocks": [
+        {
+          "type": "text",
+          "index": 0,
+          "bbox": [
+            0.174,
+            0.066,
+            0.867,
+            0.083
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "c) Phương pháp kiểm tra phần cứng, phần mềm được cung cấp thực hiện đúng chức năng;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.114,
+            0.087,
+            0.908,
+            0.117
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "d) Phương pháp bảo vệ bí mật nhà nước, bí mật công tác, bí mật kinh doanh, bí mật cá nhân, bí mật gia đình và đời sống riêng tư; khả năng bảo mật khi truyền đưa thông tin trên không gian mạng;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.174,
+            0.121,
+            0.756,
+            0.137
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "đ) Xác định nguồn gốc của thông tin được truyền đưa trên không gian mạng;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.175,
+            0.141,
+            0.511,
+            0.157
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "e) Giải quyết nguy cơ đe dọa an ninh mạng;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.174,
+            0.162,
+            0.708,
+            0.178
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "g) Xây dựng thao trường mạng, môi trường thử nghiệm an ninh mạng;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.175,
+            0.182,
+            0.697,
+            0.198
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "h) Sáng kiến kỹ thuật nâng cao nhận thức, kỹ năng về an ninh mạng;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.175,
+            0.203,
+            0.364,
+            0.218
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "i) Dự báo an ninh mạng;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.175,
+            0.222,
+            0.602,
+            0.239
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "k) Nghiên cứu thực tiễn, phát triển lý luận an ninh mạng."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.175,
+            0.242,
+            0.847,
+            0.26
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2. Cơ quan, tổ chức, cá nhân có liên quan có quyền nghiên cứu, phát triển an ninh mạng."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 9,
+          "bbox": [
+            0.175,
+            0.263,
+            0.599,
+            0.279
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Điều 28. Nâng cao năng lực tự chủ về an ninh mạng"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.114,
+            0.283,
+            0.907,
+            0.327
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1. Nhà nước khuyến khích, tạo điều kiện để cơ quan, tổ chức, cá nhân nâng cao năng lực tự chủ về an ninh mạng và nâng cao khả năng sản xuất, kiểm tra, đánh giá, kiểm định thiết bị số, dịch vụ mạng, ứng dụng mạng."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.114,
+            0.33,
+            0.907,
+            0.36
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2. Chính phủ thực hiện các biện pháp sau đây để nâng cao năng lực tự chủ về an ninh mạng cho cơ quan, tổ chức, cá nhân:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.114,
+            0.364,
+            0.907,
+            0.395
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "a) Thúc đẩy chuyển giao, nghiên cứu, làm chủ và phát triển công nghệ, sản phẩm, dịch vụ, ứng dụng để bảo vệ an ninh mạng;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.174,
+            0.398,
+            0.833,
+            0.415
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "b) Thúc đẩy ứng dụng công nghệ mới, công nghệ tiên tiến liên quan đến an ninh mạng;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.174,
+            0.419,
+            0.674,
+            0.434
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "c) Tổ chức đào tạo, phát triển và sử dụng nhân lực an ninh mạng;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 15,
+          "bbox": [
+            0.114,
+            0.439,
+            0.907,
+            0.468
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "d) Tăng cường môi trường kinh doanh, cải thiện điều kiện cạnh tranh hỗ trợ doanh nghiệp nghiên cứu, sản xuất sản phẩm, dịch vụ, ứng dụng để bảo vệ an ninh mạng."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 16,
+          "bbox": [
+            0.175,
+            0.472,
+            0.542,
+            0.489
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Điều 29. Bảo vệ trẻ em trên không gian mạng"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 17,
+          "bbox": [
+            0.114,
+            0.493,
+            0.907,
+            0.523
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1. Trẻ em có quyền được bảo vệ, tiếp cận thông tin, tham gia hoạt động xã hội, vui chơi, giải trí, giữ bí mật cá nhân, đời sống riêng tư và các quyền khác khi tham gia trên không gian mạng."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 18,
+          "bbox": [
+            0.113,
+            0.526,
+            0.909,
+            0.609
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2. Chủ quản hệ thống thông tin, doanh nghiệp cung cấp dịch vụ trên mạng viễn thông, mạng Internet, các dịch vụ gia tăng trên không gian mạng có trách nhiệm kiểm soát nội dung thông tin trên hệ thống thông tin hoặc trên dịch vụ do doanh nghiệp cung cấp để không gây nguy hại cho trẻ em, xâm phạm đến trẻ em, quyền trẻ em; ngăn chặn việc chia sẻ và xóa bỏ thông tin có nội dung gây nguy hại cho trẻ em, xâm phạm đến trẻ em, quyền trẻ em; kịp thời thông báo, phối hợp với lực lượng chuyên trách bảo vệ an ninh mạng thuộc Bộ Công an để xử lý."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 19,
+          "bbox": [
+            0.113,
+            0.613,
+            0.909,
+            0.657
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3. Cơ quan, tổ chức, cá nhân tham gia hoạt động trên không gian mạng có trách nhiệm phối hợp với cơ quan có thẩm quyền trong bảo đảm quyền của trẻ em trên không gian mạng, ngăn chặn thông tin có nội dung gây nguy hại cho trẻ em theo quy định của Luật này và pháp luật về trẻ em."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 20,
+          "bbox": [
+            0.113,
+            0.66,
+            0.909,
+            0.703
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "4. Cơ quan, tổ chức, cha mẹ, giáo viên, người chăm sóc trẻ em và cá nhân khác liên quan có trách nhiệm bảo đảm quyền của trẻ em, bảo vệ trẻ em khi tham gia không gian mạng theo quy định của pháp luật về trẻ em."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 21,
+          "bbox": [
+            0.113,
+            0.707,
+            0.909,
+            0.751
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "5. Lực lượng chuyên trách bảo vệ an ninh mạng và các cơ quan chức năng có trách nhiệm áp dụng biện pháp để phòng ngừa, phát hiện, ngăn chặn, xử lý nghiêm hành vi sử dụng không gian mạng gây nguy hại cho trẻ em, xâm phạm đến trẻ em, quyền trẻ em."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 22,
+          "bbox": [
+            0.498,
+            0.761,
+            0.588,
+            0.774
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Chương V"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "paragraph_title",
+          "index": 23,
+          "bbox": [
+            0.345,
+            0.773,
+            0.739,
+            0.789
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "BẢO ĐẢM HOẠT ĐỘNG BẢO VỆ AN NINH MẠNG"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "paragraph_title",
+          "index": 24,
+          "bbox": [
+            0.175,
+            0.8,
+            0.51,
+            0.817
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Điều 30. Lực lượng bảo vệ an ninh mạng"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 25,
+          "bbox": [
+            0.175,
+            0.82,
+            0.876,
+            0.837
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1. Lực lượng chuyên trách bảo vệ an ninh mạng được bố trí tại Bộ Công an, Bộ Quốc phòng."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 26,
+          "bbox": [
+            0.114,
+            0.841,
+            0.907,
+            0.87
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2. Lực lượng bảo vệ an ninh mạng được bố trí tại Bộ, ngành, Ủy ban nhân dân cấp tỉnh, cơ quan, tổ chức quản lý trực tiếp hệ thống thông tin quan trọng về an ninh quốc gia."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 27,
+          "bbox": [
+            0.175,
+            0.875,
+            0.686,
+            0.891
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3. Tổ chức, cá nhân được huy động tham gia bảo vệ an ninh mạng."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 28,
+          "bbox": [
+            0.175,
+            0.895,
+            0.628,
+            0.912
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Điều 31. Bảo đảm nguồn nhân lực bảo vệ an ninh mạng",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 14,
+      "blocks": [
+        {
+          "type": "text",
+          "index": 0,
+          "bbox": [
+            0.113,
+            0.067,
+            0.908,
+            0.096
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1. Công dân Việt Nam có kiến thức về an ninh mạng, an toàn thông tin mạng, công nghệ thông tin là nguồn lực cơ bản, chủ yếu bảo vệ an ninh mạng."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.174,
+            0.1,
+            0.907,
+            0.116
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2. Nhà nước có chương trình, kế hoạch xây dựng, phát triển nguồn nhân lực bảo vệ an ninh mạng."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.113,
+            0.121,
+            0.909,
+            0.163
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3. Khi xảy ra tình huống nguy hiểm về an ninh mạng, khủng bố mạng, tấn công mạng, sự cố an ninh mạng hoặc nguy cơ đe dọa an ninh mạng, cơ quan nhà nước có thẩm quyền quyết định huy động nhân lực bảo vệ an ninh mạng."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.113,
+            0.168,
+            0.909,
+            0.21
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Thẩm quyền, trách nhiệm, trình tự, thủ tục huy động nhân lực bảo vệ an ninh mạng được thực hiện theo quy định của Luật An ninh quốc gia, Luật Quốc phòng, Luật Công an nhân dân và quy định khác của pháp luật có liên quan."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 4,
+          "bbox": [
+            0.175,
+            0.214,
+            0.758,
+            0.23
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Điều 32. Tuyển chọn, đào tạo, phát triển lực lượng bảo vệ an ninh mạng"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.114,
+            0.234,
+            0.909,
+            0.277
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1. Công dân Việt Nam có đủ tiêu chuẩn về phẩm chất đạo đức, sức khỏe, trình độ, kiến thức về an ninh mạng, an toàn thông tin mạng, công nghệ thông tin, có nguyện vọng thì có thể được tuyển chọn vào lực lượng bảo vệ an ninh mạng."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.175,
+            0.282,
+            0.78,
+            0.298
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2. Ưu tiên đào tạo, phát triển lực lượng bảo vệ an ninh mạng có chất lượng cao."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.114,
+            0.302,
+            0.907,
+            0.332
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3. Ưu tiên phát triển cơ sở đào tạo an ninh mạng đạt tiêu chuẩn quốc tế; khuyến khích liên kết, tạo cơ hội hợp tác về an ninh mạng giữa khu vực nhà nước và khu vực tư nhân, trong nước và ngoài nước."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 8,
+          "bbox": [
+            0.175,
+            0.336,
+            0.701,
+            0.351
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Điều 33. Giáo dục, bồi dưỡng kiến thức, nghiệp vụ an ninh mạng"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.114,
+            0.357,
+            0.909,
+            0.399
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1. Nội dung giáo dục, bồi dưỡng kiến thức an ninh mạng được đưa vào môn học giáo dục quốc phòng và an ninh trong nhà trường, chương trình bồi dưỡng kiến thức quốc phòng và an ninh theo quy định của Luật Giáo dục ,quốc phòng và an ninh."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.113,
+            0.403,
+            0.909,
+            0.446
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2. Bộ Công an chủ trì, phối hợp với Bộ, ngành có liên quan tổ chức bồi dưỡng nghiệp vụ an ninh mạng cho lực lượng bảo vệ an ninh mạng và công chức, viên chức, người lao động tham gia bảo vệ an ninh mạng."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.114,
+            0.449,
+            0.908,
+            0.479
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Bộ Quốc phòng, Ban Cơ yếu Chính phủ tổ chức bồi dưỡng nghiệp vụ an ninh mạng cho đối tượng thuộc phạm vi quản lý."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 12,
+          "bbox": [
+            0.176,
+            0.484,
+            0.541,
+            0.499
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Điều 34. Phổ biến kiến thức về an ninh mạng"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.114,
+            0.504,
+            0.908,
+            0.547
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1. Nhà nước có chính sách phổ biến kiến thức về an ninh mạng trong phạm vi cả nước, khuyến khích cơ quan nhà nước phối hợp với tổ chức tư nhân, cá nhân thực hiện chương trình giáo dục và nâng cao nhận thức về an ninh mạng."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.114,
+            0.55,
+            0.908,
+            0.593
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2. Bộ, ngành, cơ quan, tổ chức có trách nhiệm xây dựng và triển khai hoạt động phổ biến kiến thức về an ninh mạng cho cán bộ, công chức, viên chức, người lao động trong Bộ, ngành, cơ quan, tổ chức."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 15,
+          "bbox": [
+            0.114,
+            0.597,
+            0.907,
+            0.628
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3. Ủy ban nhân dân cấp tỉnh có trách nhiệm xây dựng và triển khai hoạt động phổ biến kiến thức, nâng cao nhận thức về an ninh mạng cho cơ quan, tổ chức, cá nhân của địa phương."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 16,
+          "bbox": [
+            0.175,
+            0.632,
+            0.491,
+            0.648
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Điều 35. Kinh phí bảo vệ an ninh mạng"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 17,
+          "bbox": [
+            0.114,
+            0.652,
+            0.909,
+            0.695
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1. Kinh phí bảo vệ an ninh mạng của cơ quan nhà nước, tổ chức chính trị do ngân sách nhà nước bảo đảm, được bố trí trong dự toán ngân sách nhà nước hằng năm. Việc quản lý, sử dụng kinh phí từ ngân sách nhà nước thực hiện theo quy định của pháp luật về ngân sách nhà nước."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 18,
+          "bbox": [
+            0.114,
+            0.699,
+            0.908,
+            0.729
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2. Kinh phí bảo vệ an ninh mạng cho hệ thống thông tin của cơ quan, tổ chức ngoài quy định tại khoản 1 Điều này do cơ quan, tổ chức tự bảo đảm."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 19,
+          "bbox": [
+            0.328,
+            0.739,
+            0.755,
+            0.768
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Chương VI TRÁCH NHIỆM CỦA CƠ QUAN, TỔ CHỨC, CÁ NHÂN"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "paragraph_title",
+          "index": 20,
+          "bbox": [
+            0.175,
+            0.779,
+            0.484,
+            0.794
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Điều 36. Trách nhiệm của Bộ Công an"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 21,
+          "bbox": [
+            0.113,
+            0.799,
+            0.908,
+            0.842
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Bộ Công an chịu trách nhiệm trước Chính phủ thực hiện quản lý nhà nước về an ninh mạng và có nhiệm vụ, quyền hạn sau đây, trừ nội dung thuộc trách nhiệm của Bộ Quốc phòng và Ban Cơ yếu Chính phủ:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 22,
+          "bbox": [
+            0.113,
+            0.846,
+            0.908,
+            0.876
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1. Ban hành hoặc trình cơ quan nhà nước có thẩm quyền ban hành và hướng dẫn thi hành văn bản quy phạm pháp luật về an ninh mạng;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 23,
+          "bbox": [
+            0.113,
+            0.88,
+            0.908,
+            0.91
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2. Xây dựng, đề xuất chiến lược, chủ trương, chính sách, kế hoạch và phương án bảo vệ an ninh mạng;"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 15,
+      "blocks": [
+        {
+          "type": "text",
+          "index": 0,
+          "bbox": [
+            0.114,
+            0.066,
+            0.907,
+            0.097
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3. Phòng ngừa, đấu tranh với hoạt động sử dụng không gian mạng xâm phạm chủ quyền, lợi ích, an ninh quốc gia, trật tự, an toàn xã hội và phòng, chống tội phạm mạng;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.113,
+            0.1,
+            0.907,
+            0.13
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "4. Bảo đảm an ninh thông tin trên không gian mạng; xây dựng cơ chế xác thực thông tin đăng ký tài khoản số; cảnh báo, chia sẻ thông tin an ninh mạng, nguy cơ đe dọa an ninh mạng;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.113,
+            0.133,
+            0.909,
+            0.177
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "5. Tham mưu, đề xuất Chính phủ, Thủ tướng Chính phủ xem xét, quyết định việc phân công, phối hợp thực hiện các biện pháp bảo vệ an ninh mạng, phòng ngừa, xử lý hành vi xâm phạm an ninh mạng trong trường hợp nội dung quản lý nhà nước liên quan đến phạm vi quản lý của nhiều Bộ, ngành;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.114,
+            0.18,
+            0.908,
+            0.211
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "6. Tổ chức diễn tập phòng, chống tấn công mạng; diễn tập ứng phó, khắc phục sự cố an ninh mạng đối với hệ thống thông tin quan trọng về an ninh quốc gia;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.174,
+            0.214,
+            0.882,
+            0.231
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "7. Kiểm tra, thanh tra, giải quyết khiếu nại, tố cáo và xử lý vi phạm pháp luật về an ninh mạng."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 5,
+          "bbox": [
+            0.175,
+            0.234,
+            0.516,
+            0.251
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Điều 37. Trách nhiệm của Bộ Quốc phòng"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.114,
+            0.255,
+            0.908,
+            0.285
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Bộ Quốc phòng chịu trách nhiệm trước Chính phủ thực hiện quản lý nhà nước về an ninh mạng trong phạm vi quản lý và có nhiệm vụ, quyền hạn sau đây:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.114,
+            0.289,
+            0.908,
+            0.319
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1. Ban hành hoặc trình cơ quan nhà nước có thẩm quyền ban hành và hướng dẫn thi hành văn bản quy phạm pháp luật về an ninh mạng trong phạm vi quản lý;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.114,
+            0.322,
+            0.907,
+            0.353
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2. Xây dựng, đề xuất chiến lược, chủ trương, chính sách, kế hoạch và phương án bảo vệ an ninh mạng trong phạm vi quản lý;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.114,
+            0.356,
+            0.908,
+            0.386
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3. Phòng ngừa, đấu tranh với các hoạt động sử dụng không gian mạng xâm phạm an ninh quốc gia trong phạm vi quản lý;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.114,
+            0.389,
+            0.909,
+            0.434
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "4. Phối hợp với Bộ Công an tổ chức diễn tập phòng, chống tấn công mạng, diễn tập ứng phó, khắc phục sự cố an ninh mạng đối với hệ thống thông tin quan trọng về an ninh quốc gia, triển khai thực hiện công tác bảo vệ an ninh mạng;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.114,
+            0.437,
+            0.908,
+            0.467
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "5. Kiểm tra, thanh tra, giải quyết khiếu nại, tố cáo và xử lý vi phạm pháp luật về an ninh mạng trong phạm vi quản lý."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 12,
+          "bbox": [
+            0.174,
+            0.47,
+            0.63,
+            0.487
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Điều 38. Trách nhiệm của Bộ Thông tin và Truyền thông"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.175,
+            0.49,
+            0.726,
+            0.507
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1. Phối hợp với Bộ Công an, Bộ Quốc phòng trong bảo vệ an ninh mạng."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.114,
+            0.51,
+            0.908,
+            0.541
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2. Phối hợp với các cơ quan liên quan tổ chức tuyên truyền, phản bác thông tin có nội dung chống Nhà nước Cộng hòa xã hội chủ nghĩa Việt Nam quy định tại khoản 1 Điều 16 của Luật này."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 15,
+          "bbox": [
+            0.114,
+            0.545,
+            0.909,
+            0.588
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3. Yêu cầu doanh nghiệp cung cấp dịch vụ trên mạng viễn thông, mạng Internet, các dịch vụ gia tăng trên không gian mạng, chủ quản hệ thống thông tin loại bỏ thông tin có nội dung vi phạm pháp luật về an ninh mạng trên dịch vụ, hệ thống thông tin do doanh nghiệp, cơ quan, tổ chức trực tiếp quản lý."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 16,
+          "bbox": [
+            0.175,
+            0.592,
+            0.573,
+            0.608
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Điều 39. Trách nhiệm của Ban Cơ yếu Chính phủ"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 17,
+          "bbox": [
+            0.113,
+            0.612,
+            0.908,
+            0.656
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1. Tham mưu, đề xuất Bộ trưởng Bộ Quốc phòng ban hành hoặc trìn cơ quan có thẩm quyền ban hành và tổ chức thực hiện văn bản quy phạm pháp luật, chương trình, kế hoạch về mật mã để bảo vệ an ninh mạng thuộc phạm vi Ban Cơ yếu Chính phủ quản lý."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 18,
+          "bbox": [
+            0.113,
+            0.659,
+            0.908,
+            0.69
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2. Bảo vệ an ninh mạng đối với hệ thống thông tin cơ yếu thuộc Ban Cơ yếu Chính phủ và sản phẩm mật mã do Ban Cơ yếu Chính phủ cung cấp theo quy định của Luật này."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 19,
+          "bbox": [
+            0.114,
+            0.692,
+            0.908,
+            0.723
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3. Thống nhất quản lý nghiên cứu khoa học, công nghệ mật mã; sản xuất, sử dụng, cung cấp sản phẩm mật mã để bảo vệ thông tin thuộc bí mật nhà nước được lưu trữ, trao đổi trên không gian mạng."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 20,
+          "bbox": [
+            0.174,
+            0.726,
+            0.687,
+            0.743
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Điều 40. Trách nhiệm của Bộ, ngành, Ủy ban nhân dân cấp tỉnh"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 21,
+          "bbox": [
+            0.113,
+            0.747,
+            0.909,
+            0.79
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Trong phạm vi nhiệm vụ, quyền hạn của mình, Bộ, ngành, Ủy ban nhân dân cấp tỉnh có trách nhiệm thực hiện công tác bảo vệ an ninh mạng đối với thông tin, hệ thống thông tin thuộc phạm vi quản lý; phối hợp với Bộ Công an thực hiện quản lý nhà nước về an ninh mạng của Bộ, ngành, địa phương."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 22,
+          "bbox": [
+            0.174,
+            0.794,
+            0.819,
+            0.811
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Điều 41. Trách nhiệm của doanh nghiệp cung cấp dịch vụ trênkhông gian mạng"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 23,
+          "bbox": [
+            0.175,
+            0.814,
+            0.883,
+            0.831
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1. Doanh nghiệp cung cấp dịch vụ trên không gian mạng tại Việt Nam có trách nhiệm sau đây:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 24,
+          "bbox": [
+            0.114,
+            0.835,
+            0.907,
+            0.865
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "a) Cảnh báo khả năng mất an ninh mạng trong việc sử dụng dịch vụ trên không gian mạng do mình cung cấp và hướng dẫn biện pháp phòng ngừa;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 25,
+          "bbox": [
+            0.113,
+            0.868,
+            0.909,
+            0.925
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "b) Xây dựng phương án, giải pháp phản ứng nhanh với sự cố an ninh mạng, xử lý ngay điểm yếu, lỗ hổng bảo mật, mã độc, tấn công mạng, xâm nhập mạng và rủi ro an ninh khác; khi xảy ra sự cố an ninh mạng, ngay lập tức triển khai phương án khẩn cấp, biện pháp ứng phó thích hợp, đồng thời báo cáo với lực lượng chuyên trách bảo vệ an ninh mạng theo quy định của Luật này;"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 16,
+      "blocks": [
+        {
+          "type": "text",
+          "index": 0,
+          "bbox": [
+            0.113,
+            0.066,
+            0.909,
+            0.137
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "c) Áp dụng các giải pháp kỹ thuật và các biện pháp cần thiết khác nhằm bảo đảm an ninh cho quá trình thu thập thông tin, ngăn chặn nguy cơ lộ, lọt, tổn hại hoặc mất dữ liệu; trường hợp xảy ra hoặc có nguy cơ xảy ra sự cố lộ, lọt, tổn hại hoặc mất dữ liệu thông tin người sử dụng, cần lập tức đưa ra giải pháp ứng phó, đồng thời thông báo đến người sử dụng và báo cáo với lực lượng chuyên trách bảo vệ an ninh mạng theo quy định của Luật này;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.114,
+            0.14,
+            0.907,
+            0.17
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "d) Phối hợp, tạo điều kiện cho lực lượng chuyên trách bảo vệ an ninh mạng trong bảo vệ an ninh mạng."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.114,
+            0.173,
+            0.908,
+            0.216
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2. Doanh nghiệp cung cấp dịch vụ trên mạng viễn thông, mạng Internet, các dịch vụ gia tăng trên không gian mạng tại Việt Nam có trách nhiệm thực hiện quy định tại khoản 1 Điều này, khoản 2 và khoản 3 Điều 26 của Luật này."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 3,
+          "bbox": [
+            0.175,
+            0.22,
+            0.815,
+            0.237
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Điều 42. Trách nhiệm của cơ quan, tổ chức, cá nhân sử dụng không gian mạng"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.176,
+            0.241,
+            0.575,
+            0.257
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1. Tuân thủ quy định của pháp luật về an ninh mạng."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.114,
+            0.262,
+            0.906,
+            0.291
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2. Kịp thời cung cấp thông tin liên quan đến bảo vệ an ninh mạng, nguy cơ đe dọa an ninh mạng, hành vi xâm phạm an ninh mạng cho cơ quan có thẩm quyền, lực lượng bảo vệ an ninh mạng."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.114,
+            0.295,
+            0.908,
+            0.338
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3. Thực hiện yêu cầu và hướng dẫn của cơ quan có thẩm quyền trong bảo vệ an ninh mạng; giúp đỡ, tạo điều kiện cho cơ quan, tổ chức và người có trách nhiệm tiến hành các biện pháp bảo vệ an ninh mạng."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 7,
+          "bbox": [
+            0.443,
+            0.348,
+            0.641,
+            0.378
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Chương VII ĐIỀU KHOẢN THI HÀNH"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "paragraph_title",
+          "index": 8,
+          "bbox": [
+            0.175,
+            0.388,
+            0.389,
+            0.404
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Điều 43. Hiệu lực thi hành"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.176,
+            0.408,
+            0.654,
+            0.424
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1. Luật này có hiệu lực thi hành từ ngày 01 tháng 01 năm 2019."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.114,
+            0.428,
+            0.908,
+            0.499
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2. Hệ thống thông tin đang vận hành, sử dụng được đưa vào Danh mục hệ thống thông tin quan trọng về an ninh quốc gia thì trong thời hạn 12 tháng kể từ ngày Luật này có hiệu lực, chủ quản hệ thống thông tin có trách nhiệm bảo đảm đủ điều kiện an ninh mạng, lực lượng chuyên trách bảo vệ an ninh mạng đánh giá điều kiện an ninh mạng theo quy định tại Điều 12 của Luật này; trường hợp cần gia hạn do Thủ tướng Chính phủ quyết định nhưng không quá 12 tháng."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.114,
+            0.501,
+            0.909,
+            0.573
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3. Hệ thống thông tin đang vận hành, sử dụng được bổ sung vào Danh mục hệ thống thông tin quan trọng về an ninh quốc gia thì trong thời hạn 12 tháng kể từ ngày được bổ sung, chủ quản hệ thống thông tin có trách nhiệm bảo đảm đủ điều kiện an ninh mạng, lực lượng chuyên trách bảo vệ an ninh mạng đánh giá điều kiện an ninh mạng theo quy định tại Điều 12 của Luật này; trường hợp cần gia hạn do Thủ tướng Chính phủ quyết định nhưng không quá 12 tháng."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.115,
+            0.596,
+            0.907,
+            0.626
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Luật này được Quốc hội nước Cộng hòa xã hội chủ nghĩa Việt Nam khóa XIV, kỳ họp thứ 5 thông qua ngày 12 tháng 6 năm 2018."
+            }
+          ]
+        },
+        {
+          "type": "footer",
+          "index": 13,
+          "bbox": [
+            0.595,
+            0.655,
+            0.77,
+            0.673
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "CHỦ TỊCH QUỐC HỘI"
+            }
+          ]
+        },
+        {
+          "type": "footer",
+          "index": 14,
+          "bbox": [
+            0.568,
+            0.722,
+            0.748,
+            0.74
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Nguyễn Thị Kim Ngân"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "is_full_document": true,
+  "schema": "docvortex.middle",
+  "schema_version": "2.0"
+}

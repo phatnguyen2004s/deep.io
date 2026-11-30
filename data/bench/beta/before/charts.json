@@ -1,0 +1,131 @@
+{
+ "all": {
+  "n": 30,
+  "detected": 22,
+  "typeOk": 19,
+  "relaxedAccuracy": 0.6351,
+  "chartsAllCorrect": 18,
+  "points": 148,
+  "estimateShare": 0.2095
+ },
+ "byBranch": {
+  "chartXml": {
+   "n": 7,
+   "detected": 3,
+   "typeOk": 0,
+   "relaxedAccuracy": 0.0,
+   "chartsAllCorrect": 0,
+   "points": 34,
+   "estimateShare": 0.0
+  },
+  "vector": {
+   "n": 9,
+   "detected": 8,
+   "typeOk": 8,
+   "relaxedAccuracy": 0.9091,
+   "chartsAllCorrect": 8,
+   "points": 44,
+   "estimateShare": 0.1136
+  },
+  "rasterLabeled": {
+   "n": 9,
+   "detected": 6,
+   "typeOk": 6,
+   "relaxedAccuracy": 0.6744,
+   "chartsAllCorrect": 6,
+   "points": 43,
+   "estimateShare": 0.0
+  },
+  "rasterUnlabeled": {
+   "n": 5,
+   "detected": 5,
+   "typeOk": 5,
+   "relaxedAccuracy": 0.9259,
+   "chartsAllCorrect": 4,
+   "points": 27,
+   "estimateShare": 0.963
+  }
+ },
+ "byType": {
+  "bar": {
+   "n": 9,
+   "detected": 7,
+   "typeOk": 5,
+   "relaxedAccuracy": 0.5714,
+   "chartsAllCorrect": 5,
+   "points": 42,
+   "estimateShare": 0.3333
+  },
+  "stackedBar": {
+   "n": 4,
+   "detected": 4,
+   "typeOk": 3,
+   "relaxedAccuracy": 0.75,
+   "chartsAllCorrect": 3,
+   "points": 36,
+   "estimateShare": 0.25
+  },
+  "line": {
+   "n": 7,
+   "detected": 5,
+   "typeOk": 5,
+   "relaxedAccuracy": 0.6333,
+   "chartsAllCorrect": 4,
+   "points": 30,
+   "estimateShare": 0.2667
+  },
+  "pie": {
+   "n": 10,
+   "detected": 6,
+   "typeOk": 6,
+   "relaxedAccuracy": 0.6,
+   "chartsAllCorrect": 6,
+   "points": 40,
+   "estimateShare": 0.0
+  }
+ },
+ "confusion": {
+  "bar": {
+   "bar": 5,
+   "pie": 2,
+   "none": 2
+  },
+  "pie": {
+   "pie": 6,
+   "none": 4
+  },
+  "stackedBar": {
+   "stackedBar": 3,
+   "line": 1
+  },
+  "line": {
+   "line": 5,
+   "none": 2
+  }
+ },
+ "pieSumOk": {
+  "ok": 6,
+  "n": 6
+ },
+ "nonChartFigures": {
+  "n": 3,
+  "rejected": 0,
+  "rows": [
+   {
+    "figureId": "ChinhSach_MatKhau#f1",
+    "file": "ChinhSach_MatKhau.pdf",
+    "predicted": "missing"
+   },
+   {
+    "figureId": "QuyDinh_KiemSoat_TruyCap#f1",
+    "file": "QuyDinh_KiemSoat_TruyCap.pdf",
+    "predicted": "missing"
+   },
+   {
+    "figureId": "QuyDinh_SaoLuu#f1",
+    "file": "QuyDinh_SaoLuu.pdf",
+    "predicted": "missing"
+   }
+  ]
+ }
+}

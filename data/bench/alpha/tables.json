@@ -1,0 +1,159 @@
+{
+ "nGold": 5,
+ "nPdfView": 5,
+ "tools": {
+  "docling": {
+   "all": {
+    "n": 5,
+    "teds": 0.5633,
+    "tedsStruct": 0.5633,
+    "adjF1": 0.6933,
+    "contentF1": 0.6968,
+    "shapeOk": 1,
+    "found": 5
+   },
+   "multiPage": {
+    "n": 4,
+    "teds": 0.4541,
+    "tedsStruct": 0.4541,
+    "adjF1": 0.6166,
+    "contentF1": 0.621,
+    "shapeOk": 0,
+    "found": 4
+   },
+   "singlePage": {
+    "n": 1,
+    "teds": 1.0,
+    "tedsStruct": 1.0,
+    "adjF1": 1.0,
+    "contentF1": 1.0,
+    "shapeOk": 1,
+    "found": 1
+   },
+   "mergedCells": {
+    "n": 0
+   },
+   "stitchRate": {
+    "ok": 0,
+    "n": 4,
+    "rate": 0.0
+   }
+  },
+  "deepio": {
+   "all": {
+    "n": 5,
+    "teds": 1.0,
+    "tedsStruct": 1.0,
+    "adjF1": 1.0,
+    "contentF1": 1.0,
+    "shapeOk": 5,
+    "found": 5
+   },
+   "multiPage": {
+    "n": 4,
+    "teds": 1.0,
+    "tedsStruct": 1.0,
+    "adjF1": 1.0,
+    "contentF1": 1.0,
+    "shapeOk": 4,
+    "found": 4
+   },
+   "singlePage": {
+    "n": 1,
+    "teds": 1.0,
+    "tedsStruct": 1.0,
+    "adjF1": 1.0,
+    "contentF1": 1.0,
+    "shapeOk": 1,
+    "found": 1
+   },
+   "mergedCells": {
+    "n": 0
+   },
+   "stitchRate": {
+    "ok": 4,
+    "n": 4,
+    "rate": 1.0
+   }
+  },
+  "mineru": {
+   "all": {
+    "n": 5,
+    "teds": 0.5633,
+    "tedsStruct": 0.5633,
+    "adjF1": 0.6933,
+    "contentF1": 0.6968,
+    "shapeOk": 1,
+    "found": 5
+   },
+   "multiPage": {
+    "n": 4,
+    "teds": 0.4541,
+    "tedsStruct": 0.4541,
+    "adjF1": 0.6166,
+    "contentF1": 0.621,
+    "shapeOk": 0,
+    "found": 4
+   },
+   "singlePage": {
+    "n": 1,
+    "teds": 1.0,
+    "tedsStruct": 1.0,
+    "adjF1": 1.0,
+    "contentF1": 1.0,
+    "shapeOk": 1,
+    "found": 1
+   },
+   "mergedCells": {
+    "n": 0
+   },
+   "stitchRate": {
+    "ok": 0,
+    "n": 4,
+    "rate": 0.0
+   }
+  }
+ },
+ "native": {
+  "n": 0,
+  "rows": []
+ },
+ "nativeByFormat": {
+  "docx": {
+   "n": 0
+  },
+  "txt": {
+   "n": 0
+  }
+ },
+ "seconds": {
+  "docling": 46.6,
+  "deepio": 54.5,
+  "mineru": 0.0
+ },
+ "deepioChecks": {
+  "totalsOk": 0,
+  "totalMismatch": 0,
+  "withTotals": 0,
+  "numberFormatVi": 0,
+  "numberFormatMixed": 0,
+  "unparsedNumber": 0,
+  "rowSequenceGap": 0
+ },
+ "expectFlags": {
+  "n": 0,
+  "ok": 0,
+  "rows": []
+ },
+ "imageTables": {
+  "docling": {
+   "n": 0
+  },
+  "deepio": {
+   "n": 0
+  },
+  "mineru": {
+   "n": 0
+  }
+ }
+}

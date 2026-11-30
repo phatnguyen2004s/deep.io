@@ -1,0 +1,3172 @@
+{
+  "metadata": {
+    "file_suffix": "pdf",
+    "producer": {
+      "name": "mineru",
+      "version": "4.2.3"
+    },
+    "document": {
+      "languages": [
+        "vi"
+      ],
+      "created_at": "2024-06-05T14:23:21+07:00",
+      "modified_at": "2024-06-05T16:38:36+07:00",
+      "creator_application": "Microsoft® Word 2021",
+      "producer_application": "pdf",
+      "page_count": 11,
+      "page_count_kind": "physical"
+    }
+  },
+  "extensions": {
+    "mineru": {
+      "tier": "basic",
+      "parse_mode": "txt"
+    },
+    "docvortex_layout": {
+      "version": 1,
+      "pages": [
+        {
+          "page_idx": 0,
+          "width_pt": 595.3200073242188,
+          "height_pt": 842.0399780273438
+        },
+        {
+          "page_idx": 1,
+          "width_pt": 595.3200073242188,
+          "height_pt": 842.0399780273438
+        },
+        {
+          "page_idx": 2,
+          "width_pt": 595.3200073242188,
+          "height_pt": 842.0399780273438
+        },
+        {
+          "page_idx": 3,
+          "width_pt": 595.3200073242188,
+          "height_pt": 842.0399780273438
+        },
+        {
+          "page_idx": 4,
+          "width_pt": 595.3200073242188,
+          "height_pt": 842.0399780273438
+        },
+        {
+          "page_idx": 5,
+          "width_pt": 595.3200073242188,
+          "height_pt": 842.0399780273438
+        },
+        {
+          "page_idx": 6,
+          "width_pt": 595.3200073242188,
+          "height_pt": 842.0399780273438
+        },
+        {
+          "page_idx": 7,
+          "width_pt": 595.3200073242188,
+          "height_pt": 842.0399780273438
+        },
+        {
+          "page_idx": 8,
+          "width_pt": 595.3200073242188,
+          "height_pt": 842.0399780273438
+        },
+        {
+          "page_idx": 9,
+          "width_pt": 595.3200073242188,
+          "height_pt": 842.0399780273438
+        },
+        {
+          "page_idx": 10,
+          "width_pt": 595.3200073242188,
+          "height_pt": 842.0399780273438
+        }
+      ]
+    }
+  },
+  "pages": [
+    {
+      "page_idx": 0,
+      "blocks": [
+        {
+          "type": "text",
+          "index": 0,
+          "bbox": [
+            0.156,
+            0.121,
+            0.193,
+            0.142
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Số:"
+            }
+          ]
+        },
+        {
+          "type": "header",
+          "index": 1,
+          "bbox": [
+            0.156,
+            0.065,
+            0.368,
+            0.104
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "UỶ BAN NHÂN DÂN TỈNH NINH BÌNH"
+            }
+          ]
+        },
+        {
+          "type": "header",
+          "index": 2,
+          "bbox": [
+            0.442,
+            0.065,
+            0.904,
+            0.107
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc"
+            }
+          ]
+        },
+        {
+          "type": "header",
+          "index": 3,
+          "bbox": [
+            0.246,
+            0.124,
+            0.368,
+            0.142
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "/KH-UBND"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.482,
+            0.122,
+            0.642,
+            0.143
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Ninh Bình, ngày"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.687,
+            0.122,
+            0.866,
+            0.143
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "tháng 6 năm 2024"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 6,
+          "bbox": [
+            0.309,
+            0.173,
+            0.8,
+            0.235
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "KẾ HOẠCH Ứng phó sự cố, bảo đảm an toàn thông tin mạng trên địa bàn tỉnh Ninh Bình"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.184,
+            0.259,
+            0.669,
+            0.28
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Căn cứ Luật Công nghệ thông tin ngày 29/6/2006;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.185,
+            0.286,
+            0.71,
+            0.307
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Căn cứ Luật An toàn thông tin mạng ngày 19/11/2015;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.137,
+            0.313,
+            0.922,
+            0.355
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Căn cứ Nghị định số 85/2016/NĐ-CP ngày 01/7/2016 của Chính phủ về bảo đảm an toàn hệ thống thông tin theo cấp độ;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.137,
+            0.36,
+            0.923,
+            0.423
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Căn cứ Thông tư số 20/2017/TT-BTTTT ngày 12/9/2017 của Bộ Thông tin và Truyền thông quy định về điều phối, ứng cứu sự cố an toàn thông tin mạng trên toàn quốc;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.137,
+            0.428,
+            0.924,
+            0.511
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Căn cứ Thông tư số 12/2022/TT-BTTTT ngày 12/8/2022 của Bộ Thông tin và Truyền thông quy định chi tiết và hướng dẫn một số điều của Nghị định 85/2016/NĐ-CP ngày 01/7/2016 của Chính phủ về bảo đảm an toàn hệ thống thông tin theo cấp độ;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.137,
+            0.516,
+            0.923,
+            0.579
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Căn cứ Quyết định số 05/2017/QĐ-TTg ngày 16/3/2017 của Thủ tướng Chính phủ về ban hành quy định về hệ thống phương án ứng cứu khẩn cấp bảo đảm an toàn thông tin mạng quốc gia;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.136,
+            0.584,
+            0.924,
+            0.667
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Căn cứ Quyết định số 1622/QĐ-TTg ngày 25/10/2017 của Thủ tướng Chính phủ phê duyệt Đề án Đẩy mạnh hoạt động của mạng lưới ứng cứu sự cố, tăng cường năng lực cho các cán bộ, bộ phận chuyên trách ứng cứu sự cố an toàn thông tin mạng trên toàn quốc đến 2020, định hướng đến 2025;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.137,
+            0.672,
+            0.924,
+            0.735
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Căn cứ Quyết định số 1017/QĐ-TTg ngày 14/8/2018 của Thủ tướng Chính phủ phê duyệt Đề án giám sát an toàn thông tin mạng đối với hệ thống, dịch vụ công nghệ thông tin phục vụ Chính phủ đến năm 2020, định hướng đến năm 2025;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 15,
+          "bbox": [
+            0.137,
+            0.739,
+            0.923,
+            0.802
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Căn cứ Quyết định số 964/QĐ-TTg ngày 10/8/2022 của Thủ tướng Chính phủ phê duyệt Chiến lược An toàn, An ninh mạng quốc gia, chủ động ứng phó với các thách thức không gian mạng đến năm 2025, tầm nhìn 2030;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 16,
+          "bbox": [
+            0.137,
+            0.806,
+            0.923,
+            0.85
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Căn cứ Chỉ thị số 14/CT-TTg ngày 25/5/2018 của Thủ tướng Chính phủ về việc nâng cao năng lực phòng chống phần mềm độc hại;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 17,
+          "bbox": [
+            0.137,
+            0.854,
+            0.924,
+            0.916
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Chỉ thị số 14/CT-TTg ngày 07/6/2019 của Thủ tướng Chính phủ về việc tăng cường bảo đảm an toàn, an ninh mạng nhằm cải thiện chỉ số xếp hạng của Việt Nam;"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 1,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.523,
+            0.035,
+            0.539,
+            0.049
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.137,
+            0.068,
+            0.923,
+            0.111
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Căn cứ Chỉ thị số 18/CT-TTg ngày 13/10/2022 của Thủ tướng Chính phủ về đẩy mạnh triển khai các hoạt động ứng cứu sự cố an toàn thông tin mạng Việt Nam;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.137,
+            0.115,
+            0.924,
+            0.177
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Căn cứ Chỉ thị số 09/CT-TTg ngày 23/02/2024 của Thủ tướng Chính phủ về tuân thủ quy định pháp luật và tăng cường bảo đảm an toàn hệ thống thông tin theo cấp độ;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.137,
+            0.183,
+            0.923,
+            0.226
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Căn cứ Chỉ thị số 60/CT-BTTTT ngày 16/9/2021 của Bộ Thông tin và Truyền thông về việc tổ chức triển khai diễn tập thực chiến bảo đảm an toàn thông tin mạng;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.136,
+            0.231,
+            0.924,
+            0.354
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Thực hiện Công điện số 33/CĐ-TTg ngày 07/4/2024 của Thủ tướng Chính phủ về tăng cường bảo đảm an toàn thông tin mạng; Văn bản số 1337/BTTTT-CATTT ngày 12/4/2024 của Bộ Thông tin và truyền thông hướng dẫn rà soát, đánh giá tình hình bảo đảm an toàn thông tin mạng đối với các hệ thống thông tin thuộc phạm vi quản lý; UBND tỉnh Ninh Bình ban hành Kế hoạch Ứng phó sự cố, bảo đảm an toàn thông tin mạng trên địa bàn tỉnh Ninh Bình năm 2024, như sau:"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 5,
+          "bbox": [
+            0.185,
+            0.358,
+            0.439,
+            0.38
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "I. MỤC ĐÍCH, YÊU CẦU"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "paragraph_title",
+          "index": 6,
+          "bbox": [
+            0.187,
+            0.387,
+            0.314,
+            0.407
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1. Mục đích"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.136,
+            0.414,
+            0.924,
+            0.517
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Bảo đảm an toàn thông tin cho các hệ thống thông tin quan trọng trên địa bàn tỉnh; bảo đảm khả năng thích ứng một cách chủ động, linh hoạt và giảm thiểu các nguy cơ, đe dọa mất an toàn thông tin trên mạng, kịp thời khắc phục các tồn tại, lỗ hổng, điểm yếu nhằm phòng ngừa các sự cố tấn công mạng; đề ra các giải pháp ứng phó khi gặp sự cố mất an toàn thông tin mạng."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.137,
+            0.521,
+            0.922,
+            0.564
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Tạo chuyển biến mạnh mẽ trong nhận thức về an toàn thông tin đối với cán bộ, công chức, viên chức trong các cơ quan nhà nước của tỉnh."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.136,
+            0.569,
+            0.923,
+            0.631
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Xây dựng, phát triển Đội ứng cứu sự cố an toàn thông tin mạng có đầy đủ kiến thức, kỹ năng xử lý sự cố an toàn thông tin mạng đảm bảo linh hoạt, hiệu quả, phù hợp với yêu cầu thực tế."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.137,
+            0.636,
+            0.923,
+            0.679
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Đảm bảo các nguồn lực và các điều kiện cần thiết để sẵn sàng triển khai kịp thời, hiệu quả các phương án ứng cứu khẩn cấp sự cố an toàn thông tin mạng."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 11,
+          "bbox": [
+            0.191,
+            0.683,
+            0.306,
+            0.704
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2. Yêu cầu"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.137,
+            0.711,
+            0.924,
+            0.794
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Các hệ thống thông tin của các cơ quan, đơn vị, địa phương phải được đánh giá hiện trạng và khả năng bảo đảm an toàn thông tin (ATTT) mạng, dự báo các nguy cơ, sự cố, tấn công mạng có thể xảy ra để đưa ra phương án ứng phó, ứng cứu sự cố kịp thời, phù hợp."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.136,
+            0.799,
+            0.924,
+            0.862
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Hoạt động ứng cứu sự cố ATTT mạng phải chuyển từ bị động sang chủ động, bao gồm: Chủ động thực hiện săn lùng mối nguy hại và rà quét lỗ hổng trên các hệ thống thông tin trong phạm vi quản lý."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.137,
+            0.866,
+            0.924,
+            0.909
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Xác định cụ thể các nguồn lực, giải pháp tổ chức thực hiện và kinh phí để triển khai các nội dung của Kế hoạch, bảo đảm khả thi, hiệu quả."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 2,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.524,
+            0.035,
+            0.538,
+            0.049
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.136,
+            0.068,
+            0.924,
+            0.17
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Thường xuyên trao đổi thông tin, chia sẻ kinh nghiệm trong công tác đảm bảo ATTT giữa các cơ quan nhà nước trên địa bàn tỉnh; tăng cường sự phối hợp, hỗ trợ của cơ quan điều phối quốc gia về ứng cứu sự cố (Trung tâm Ứng cứu khẩn cấp không gian mạng Việt Nam, Cục An toàn thông tin thuộc Bộ Thông tin và Truyền thông)."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.137,
+            0.176,
+            0.924,
+            0.239
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Tham gia thường xuyên, đầy đủ các chương trình diễn tập tình huống hoặc thực chiến về ứng cứu sự cố ATTT mạng do Bộ Thông tin và Truyền thông và Sở Thông tin và Truyền thông tổ chức, hoặc tự tổ chức (nếu có)."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 3,
+          "bbox": [
+            0.186,
+            0.243,
+            0.473,
+            0.264
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "II. CÁC QUY ĐỊNH CHUNG"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "paragraph_title",
+          "index": 4,
+          "bbox": [
+            0.186,
+            0.271,
+            0.441,
+            0.292
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1. Phạm vi và đối tượng"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.136,
+            0.298,
+            0.923,
+            0.381
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Kế hoạch này để ứng phó sự cố, bảo đảm an toàn thông tin mạng đối với các hệ thống thông tin của tỉnh, áp dụng cho các sở, ban, ngành, đoàn thể của tỉnh; UBND các huyện, thành phố; UBND các xã, phường thị trấn; các cơ quan, đơn vị, doanh nghiệp có liên quan (gọi tắt là cơ quan, đơn vị)."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 6,
+          "bbox": [
+            0.185,
+            0.386,
+            0.628,
+            0.408
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2. Nguyên tắc, phương châm ứng phó sự cố"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.185,
+            0.413,
+            0.906,
+            0.435
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Tuân thủ các quy định pháp luật về điều phối, ứng cứu sự cố ATTT mạng."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.137,
+            0.441,
+            0.922,
+            0.482
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Chủ động, kịp thời, nhanh chóng, chính xác, đồng bộ và hiệu quả; phối hợp chặt chẽ, chính xác, đồng bộ và hiệu quả giữa các cơ quan, đơn vị."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.137,
+            0.487,
+            0.921,
+            0.53
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Ứng cứu sự cố trước hết phải được thực hiện, xử lý bằng lực lượng tại chỗ và trách nhiệm chính của chủ quản hệ thống thông tin."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.137,
+            0.536,
+            0.922,
+            0.578
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Thông tin trao đổi trong mạng lưới phải được kiểm tra, xác thực đối tượng trước khi thực hiện các bước tác nghiệp tiếp theo."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.137,
+            0.584,
+            0.923,
+            0.644
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Bảo đảm bí mật thông tin khi tham gia, thực hiện các hoạt động ứng cứu sự cố theo yêu cầu của cơ quan điều phối quốc gia hoặc cơ quan, tổ chức, cá nhân gặp sự cố."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 12,
+          "bbox": [
+            0.185,
+            0.652,
+            0.599,
+            0.673
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3. Các lực lượng tham gia ứng phó sự cố"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.186,
+            0.678,
+            0.614,
+            0.699
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Ban Chỉ đạo chuyển đổi số tỉnh Ninh Bình."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.137,
+            0.705,
+            0.922,
+            0.747
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Các sở, ban, ngành, đoàn thể của tỉnh; UBND các huyện, thành phố; các cơ quan, đơn vị, doanh nghiệp có liên quan."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 15,
+          "bbox": [
+            0.185,
+            0.753,
+            0.593,
+            0.774
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Đội ứng cứu sự cố ATTT mạng của tỉnh."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 16,
+          "bbox": [
+            0.185,
+            0.78,
+            0.909,
+            0.802
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Chủ quản hệ thống thông tin; Đơn vị quản lý, vận hành hệ thống thông tin."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 17,
+          "bbox": [
+            0.138,
+            0.808,
+            0.922,
+            0.85
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Trung tâm Công nghệ thông tin và Truyền thông thuộc Sở Thông tin và Truyền thông (đơn vị vận hành Trung tâm Dữ liệu tỉnh)."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 18,
+          "bbox": [
+            0.185,
+            0.855,
+            0.883,
+            0.877
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Doanh nghiệp cung cấp dịch vụ ATTT mạng (trường hợp thuê dịch vụ)."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 19,
+          "bbox": [
+            0.137,
+            0.882,
+            0.923,
+            0.925
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Trong trường hợp cần thiết, mời các cơ quan Trung ương có chức năng về ứng cứu sự cố cùng tham gia."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 3,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.523,
+            0.035,
+            0.539,
+            0.049
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "4"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.137,
+            0.068,
+            0.922,
+            0.109
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "4. Chức năng, nhiệm vụ, trách nhiệm và cơ chế, quy trình phối hợp giữa các cơ quan, đơn vị",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.136,
+            0.115,
+            0.924,
+            0.178
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Ban Chỉ đạo chuyển đổi số tỉnh: Đảm nhiệm chức năng chỉ đạo ứng cứu sự cố ATTT mạng trong phạm vi địa bàn tỉnh. Có trách nhiệm và quyền hạn được quy định tại khoản 2 Điều 5 Quyết định số 05/2017/QĐ-TTg."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.136,
+            0.183,
+            0.924,
+            0.286
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Sở Thông tin và Truyền thông: Cơ quan thường trực của Ban chỉ đạo chuyển đổi số tỉnh; đơn vị chuyên trách ứng cứu sự cố ATTT mạng của tỉnh; thực hiện chỉ đạo, tổ chức triển khai hoạt động ứng phó sự cố ATTT mạng đầy đủ, kịp thời theo quy định tại Quyết định số 05/2017/QĐ-TTg, Thông tư số 20/2017/TT-BTTTT và các và các nhiệm vụ khác khi xảy ra sự cố."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.136,
+            0.292,
+            0.924,
+            0.374
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Đội ứng cứu sự cố ATTT mạng của tỉnh: Lực lượng chính tham gia các hoạt động ứng cứu sự cố ATTT mạng; thực hiện nhiệm vụ theo Quy chế hoạt động của Đội; tham gia hoạt động ứng cứu khẩn cấp bảo đảm ATTT mạng quốc gia khi có yêu cầu từ Bộ Thông tin và Truyền thông hoặc các bộ, ngành có liên quan."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.136,
+            0.379,
+            0.924,
+            0.481
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Trung tâm Công nghệ thông tin và Truyền thông: Đơn vị chuyên trách về ATTT mạng của Trung tâm Dữ liệu tỉnh; chịu trách nhiệm xây dựng, thực thi các quy định về an toàn bảo mật thông tin mạng, quản lý, khai thác và vận hành Trung tâm Dữ liệu; tham gia, là đội ngũ nòng cốt trong Đội ứng cứu sự cố ATTT mạng của tỉnh."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.136,
+            0.487,
+            0.924,
+            0.57
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Các cơ quan, đơn vị: Có trách nhiệm cử cán bộ, công chức, viên chức phụ trách ATTT tham gia Đội ứng cứu sự cố ATTT mạng của tỉnh khi xử lý sự cố. Phối hợp với đơn vị chuyên trách ứng cứu sự cố ATTT mạng của tỉnh trong công tác ứng phó, xử lý các sự cố."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.136,
+            0.575,
+            0.924,
+            0.658
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Doanh nghiệp cung cấp, xây dựng các hệ thống thông tin: phối hợp với Sở Thông tin và Truyền thông, chủ quản hệ thống thông tin, đơn vị quản lý, vận hành hệ thống thông tin trong công tác ứng phó, xử lý các sự cố ATTT liên quan hệ thống thông tin do mình xây dựng hoặc cung cấp."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 8,
+          "bbox": [
+            0.186,
+            0.663,
+            0.473,
+            0.683
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "III. NỘI DUNG THỰC HIỆN"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "paragraph_title",
+          "index": 9,
+          "bbox": [
+            0.186,
+            0.69,
+            0.628,
+            0.712
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1. Đánh giá các nguy cơ, sự cố ATTT mạng"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.135,
+            0.718,
+            0.925,
+            0.841
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "a) Nội dung thực hiện: Đánh giá hiện trạng và khả năng bảo đảm ATTT mạng của hệ thống thông tin và các đối tượng cần bảo vệ; đánh giá, dự báo các nguy cơ, sự cố, tấn công mạng có thể xảy ra với các hệ thống thông tin và các đối tượng cần bảo vệ; đánh giá, dự báo các hậu quả, thiệt hại, tác động nếu xảy ra sự cố; đánh giá về hiện trạng phương tiện, trang thiết bị, công cụ hỗ trợ nhân lực, vật lực phục vụ đối phó, ứng cứu, khắc phục sự cố (bao gồm cả đơn vị cung cấp dịch vụ nếu có)."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.184,
+            0.846,
+            0.773,
+            0.867
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Đơn vị chủ trì: Đơn vị quản lý, vận hành hệ thống thông tin."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.137,
+            0.872,
+            0.924,
+            0.916
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Đơn vị phối hợp: Sở Thông tin và Truyền thông; Đội ứng cứu sự cố ATTT mạng của tỉnh; Trung tâm Công nghệ thông tin và Truyền thông; các doanh nghiệp"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 4,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.524,
+            0.035,
+            0.538,
+            0.049
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "5"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.137,
+            0.068,
+            0.923,
+            0.109
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "cung cấp dịch vụ ATTT mạng (trường hợp thuê dịch vụ) và các cơ quan, đơn vị khác có liên quan."
+            }
+          ],
+          "continues_prev": true
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.186,
+            0.115,
+            0.548,
+            0.137
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Thời gian thực hiện: Thường xuyên."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.137,
+            0.142,
+            0.923,
+            0.225
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "b) Nội dung thực hiện: Chủ động thực hiện săn lùng mối nguy hại và rà quét lỗ hổng trên các hệ thống thông tin trong phạm vi quản lý; khắc phục các lỗ hổng, điểm yếu theo cảnh báo của cơ quan chức năng (thực hiện theo quy định tại Chỉ thị số 18/CT-TTg ngày 13/10/2022 của Thủ tướng Chính phủ)."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.186,
+            0.231,
+            0.773,
+            0.252
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Đơn vị chủ trì: Đơn vị quản lý, vận hành hệ thống thông tin."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.137,
+            0.257,
+            0.923,
+            0.32
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Đơn vị phối hợp: Sở Thông tin và Truyền thông; Đội ứng cứu sự cố ATTT mạng của tỉnh; Trung tâm Công nghệ thông tin và Truyền thông; doanh nghiệp cung cấp dịch vụ ATTT mạng (nếu có) và các cơ quan, đơn vị khác có liên quan."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.186,
+            0.325,
+            0.753,
+            0.347
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Thời gian thực hiện: hàng năm (tối thiểu 01 lần/06 tháng)."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 7,
+          "bbox": [
+            0.186,
+            0.351,
+            0.889,
+            0.374
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2. Phương án đối phó, ứng cứu đối với một số tình huống sự cố cụ thể"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.137,
+            0.38,
+            0.923,
+            0.504
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Đối với mỗi hệ thống thông tin, chương trình ứng dụng, cần xây dựng tình huống, kịch bản sự cố cụ thể và đưa ra phương án đối phó, ứng cứu sự cố tương ứng. Trong phương án đối phó, ứng cứu phải đặt ra được các tiêu chí để có thể nhanh chóng xác định được tính chất, mức độ của sự cố khi sự cố xảy ra. Việc xây dựng phương án đối phó, ứng cứu sự cố và tuân thủ theo các quy định, hướng dẫn của Bộ thông tin và Truyền thông đảm bảo các nội dung sau:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.137,
+            0.508,
+            0.923,
+            0.572
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "a) Quy trình triển khai và các bước ưu tiên ứng cứu ban đầu khi hệ thống thông tin gặp sự cố, có phân theo các loại sự cố thực hiện theo mục 3, Phần III. Triển khai hoạt động thường trực, điều phối, xử lý, ứng cứu sự cố của Kế hoạch này."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.137,
+            0.577,
+            0.923,
+            0.638
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "b) Phương pháp, cách thức để xác định nhanh chóng, kịp thời nguyên nhân, nguồn gốc sự cố nhằm áp dụng phương án đối phó, ứng cứu, khắc phục sự cố phù hợp. Các sự cố thường gặp:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.186,
+            0.643,
+            0.464,
+            0.665
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Sự cố do bị tấn công mạng."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.137,
+            0.67,
+            0.923,
+            0.713
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Sự cố do lỗi của hệ thống, thiết bị, phần mềm, hạ tầng kỹ thuật hoặc do lỗi đường điện, đường truyền, hosting..."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.186,
+            0.718,
+            0.69,
+            0.74
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Sự cố do lỗi của người quản trị, vận hành hệ thống."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.137,
+            0.746,
+            0.922,
+            0.788
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Sự cố liên quan đến các thảm họa tự nhiên như bão, lụt, động đất, hỏa hoạn và các sự cố gây mất ATTT mạng khác."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 15,
+          "bbox": [
+            0.184,
+            0.792,
+            0.895,
+            0.815
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "c) Phương án đối phó, khắc phục sự cố đối với một hoặc nhiều tình huống."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 16,
+          "bbox": [
+            0.186,
+            0.82,
+            0.577,
+            0.842
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Tình huống sự cố do bị tấn công mạng:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 17,
+          "bbox": [
+            0.186,
+            0.847,
+            0.456,
+            0.869
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "+ Tấn công từ chối dịch vụ;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 18,
+          "bbox": [
+            0.185,
+            0.875,
+            0.389,
+            0.897
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "+ Tấn công giả mạo;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 19,
+          "bbox": [
+            0.186,
+            0.903,
+            0.463,
+            0.924
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "+ Tấn công sử dụng mã độc;"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 5,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.523,
+            0.035,
+            0.539,
+            0.05
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "6"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.184,
+            0.066,
+            0.716,
+            0.09
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "+ Tấn công truy cập trái phép, chiếm quyền điều khiển;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.186,
+            0.094,
+            0.484,
+            0.117
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "+ Tấn công thay đổi giao diện;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.187,
+            0.121,
+            0.643,
+            0.144
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "+ Tấn công mã hóa phần mềm, dữ liệu, thiết bị;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.185,
+            0.148,
+            0.674,
+            0.171
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "+ Tấn công phá hoại thông tin, dữ liệu, phần mềm;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.185,
+            0.176,
+            0.756,
+            0.199
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "+ Tấn công nghe trộm, gián điệp, lấy cắp thông tin, dữ liệu;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.186,
+            0.203,
+            0.709,
+            0.226
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "+ Tấn công tổng hợp sử dụng kết hợp nhiều hình thức;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.186,
+            0.232,
+            0.545,
+            0.253
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "+ Các hình thức tấn công mạng khác."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.186,
+            0.257,
+            0.915,
+            0.281
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Tình huống sự cố do lỗi của hệ thống, thiết bị, phần mềm, hạ tầng kỹ thuật:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.187,
+            0.285,
+            0.386,
+            0.307
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "+ Sự cố nguồn điện;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.186,
+            0.312,
+            0.49,
+            0.334
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "+ Sự cố đường kết nối Internet;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.185,
+            0.339,
+            0.865,
+            0.363
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "+ Sự cố do lỗi phần mềm, phần cứng, ứng dụng của hệ thống thông tin;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.185,
+            0.367,
+            0.564,
+            0.389
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "+ Sự cố liên quan đến quá tải hệ thống;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.184,
+            0.394,
+            0.859,
+            0.417
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "+ Sự cố khác do lỗi của hệ thống, thiết bị, phần mềm, hạ tầng kỹ thuật."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.185,
+            0.422,
+            0.803,
+            0.444
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Tình huống sự cố do lỗi của người quản trị, vận hành hệ thống:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 15,
+          "bbox": [
+            0.185,
+            0.449,
+            0.678,
+            0.472
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "+ Lỗi trong cập nhật, thay đổi, cấu hình phần cứng;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 16,
+          "bbox": [
+            0.185,
+            0.476,
+            0.678,
+            0.499
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "+ Lỗi trong cập nhật, thay đổi, cấu hình phần mềm;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 17,
+          "bbox": [
+            0.185,
+            0.504,
+            0.656,
+            0.525
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "+ Lỗi liên quan đến chính sách và thủ tục ATTT;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 18,
+          "bbox": [
+            0.187,
+            0.531,
+            0.724,
+            0.554
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "+ Lỗi liên quan đến việc dừng dịch vụ vì lý do bắt buộc;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 19,
+          "bbox": [
+            0.184,
+            0.558,
+            0.758,
+            0.581
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "+ Lỗi khác liên quan đến người quản trị, vận hành hệ thống."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 20,
+          "bbox": [
+            0.137,
+            0.586,
+            0.921,
+            0.629
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Tình huống sự cố liên quan đến các thiên tai, thảm họa tự nhiên, như bão, lụt, động đất, hỏa hoạn và các sự cố gây mất ATTT mạng khác."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 21,
+          "bbox": [
+            0.137,
+            0.634,
+            0.923,
+            0.676
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "d) Công tác tổ chức, điều hành, phối hợp giữa các lực lượng, các tổ chức trong đối phó, ngăn chặn, ứng cứu, khắc phục sự cố."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 22,
+          "bbox": [
+            0.137,
+            0.681,
+            0.923,
+            0.724
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Đơn vị chủ trì: Ban Chỉ đạo chuyển đổi số tỉnh Ninh Bình (Sở Thông tin và Truyền thông là đơn vị thường trực)."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 23,
+          "bbox": [
+            0.136,
+            0.728,
+            0.924,
+            0.833
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Đơn vị phối hợp: Cơ quan điều phối quốc gia (Trung tâm Ứng cứu khẩn cấp không gian mạng Việt Nam - VNCERT/CC); các sở, ban, ngành, đoàn thể của tỉnh; UBND các huyện, thành phố; Đội ứng cứu sự cố ATTT mạng của tỉnh; Trung tâm Công nghệ thông tin và Truyền thông; doanh nghiệp cung cấp dịch vụ ATTT mạng (nếu có); các cơ quan, đơn vị khác có liên quan."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 24,
+          "bbox": [
+            0.185,
+            0.838,
+            0.647,
+            0.859
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Thời gian thực hiện: Thường xuyên hàng năm."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 25,
+          "bbox": [
+            0.137,
+            0.864,
+            0.924,
+            0.926
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "đ) Phương án về nhân lực, trang thiết bị, phần mềm, phương tiện, công cụ, và dự kiến kinh phí để thực hiện, đối phó, ứng cứu, xử lý đối với từng tình huống sự cố cụ thể."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 6,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.524,
+            0.035,
+            0.538,
+            0.049
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "7"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.137,
+            0.068,
+            0.922,
+            0.11
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Đơn vị chủ trì: Các sở, ban, ngành, đoàn thể của tỉnh; UBND các huyện, thành phố."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.136,
+            0.115,
+            0.924,
+            0.178
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Đơn vị phối hợp: Sở Thông tin và Truyền thông; Đội ứng cứu sự cố ATTT mạng của tỉnh; Trung tâm Công nghệ thông tin và Truyền thông; doanh nghiệp cung cấp dịch vụ ATTT mạng (nếu có); các cơ quan, đơn vị khác có liên quan."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.185,
+            0.184,
+            0.648,
+            0.205
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Thời gian thực hiện: Thường xuyên hàng năm."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 4,
+          "bbox": [
+            0.184,
+            0.209,
+            0.876,
+            0.232
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3. Triển khai hoạt động thường trực, điều phối, xử lý, ứng cứu sự cố"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.137,
+            0.238,
+            0.922,
+            0.301
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "a) Báo cáo sự cố ATTT mạng theo quy định tại Điều 11 Quyết định số 05/2017/QĐ-TTg của Thủ tướng Chính phủ, Điều 9 Thông tư số 20/2017/TT-BTTTT của Bộ trưởng Bộ Thông tin và Truyền thông."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.186,
+            0.306,
+            0.374,
+            0.326
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Đơn vị thực hiện:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.137,
+            0.333,
+            0.924,
+            0.415
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "+ Đơn vị quản lý, vận hành hệ thống thông tin báo cáo cơ quan Chủ quản hệ thống thông tin, Sở Thông tin và Truyền thông, Đội ứng cứu sự cố ATTT mạng của tỉnh, đồng gửi Cơ quan điều phối quốc gia (Trung tâm ứng cứu khẩn cấp máy tính Việt Nam - VNCERT)."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.137,
+            0.42,
+            0.923,
+            0.483
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "+ Sở Thông tin và Truyền thông báo cáo cơ quan Chủ quản hệ thống thông tin, Ban Chỉ đạo chuyển đổi số tỉnh Ninh Bình, Cơ quan điều phối quốc gia và báo cáo Cơ quan thường trực và Ban Chỉ đạo quốc gia về ứng cứu sự cố."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.137,
+            0.488,
+            0.923,
+            0.53
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Thời gian thực hiện: Ngay khi xảy ra sự cố và được duy trì trong suốt quá trình ứng cứu sự cố."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.137,
+            0.535,
+            0.923,
+            0.599
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "b) Tiếp nhận, phát hiện, phân loại và xử lý ban đầu sự cố ATTT mạng theo quy định tại Điều 12 Quyết định số 05/2017/QĐ-TTg của Thủ tướng Chính phủ và Điều 10 Thông tư 20/2017/TT-BTTTT của Bộ trưởng Bộ Thông tin và Truyền thông."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.137,
+            0.603,
+            0.923,
+            0.667
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Đơn vị chủ trì: Sở Thông tin và Truyền thông; Đơn vị quản lý, vận hành hệ thống thông tin (các cơ quan, đơn vị); Đội ứng cứu sự cố ATTT mạng của tỉnh; Trung tâm Công nghệ thông tin và Truyền thông."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.137,
+            0.671,
+            0.924,
+            0.754
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Đơn vị phối hợp: Cơ quan điều phối quốc gia (Trung tâm ứng cứu khẩn cấp máy tính Việt Nam - VNCERT); tổ chức, cá nhân gửi thông báo, báo cáo sự cố; doanh nghiệp cung cấp dịch vụ ATTT mạng (nếu có); các cơ quan, đơn vị chức năng liên quan."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.136,
+            0.759,
+            0.923,
+            0.801
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Thời gian thực hiện: Ngay sau khi phát hiện sự cố hoặc nhận được thông báo, báo cáo sự cố của tổ chức, cá nhân."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.137,
+            0.807,
+            0.924,
+            0.889
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "c) Quy trình ứng cứu sự cố ATTT mạng thông thường và nghiêm trọng theo quy định tại Điều 13 và Điều 14 Quyết định số 05/2017/QĐ-TTg của Thủ tướng Chính phủ và Điều 11 Thông tư 20/2017/TT-BTTTT của Bộ trưởng Bộ Thông tin và Truyền thông."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 15,
+          "bbox": [
+            0.185,
+            0.894,
+            0.642,
+            0.916
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Đơn vị chủ trì: Sở Thông tin và Truyền thông."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 7,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.524,
+            0.035,
+            0.538,
+            0.049
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "8"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.137,
+            0.068,
+            0.923,
+            0.131
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Đơn vị phối hợp: Các sở, ban, ngành, đoàn thể của tỉnh; UBND các huyện, thành phố; Đơn vị quản lý, vận hành hệ thống thông tin; Đội ứng cứu sự cố ATTT mạng của tỉnh; Trung tâm Công nghệ thông tin và Truyền thông."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.186,
+            0.136,
+            0.507,
+            0.157
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Thời gian thực hiện: Hàng năm."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 3,
+          "bbox": [
+            0.137,
+            0.162,
+            0.922,
+            0.205
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "4. Triển khai huấn luyện, diễn tập, phòng ngừa sự cố, giám sát phát hiện, bảo đảm các điều kiện sẵn sàng đối phó, ứng cứu, khắc phục sự cố"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.137,
+            0.21,
+            0.923,
+            0.313
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Xây dựng các nội dung, nhiệm vụ cụ thể cần triển khai nhằm phòng ngừa sự cố, giám sát phát hiện, huấn luyện, diễn tập, bảo đảm các điều kiện sẵn sàng đối phó, ứng cứu, khắc phục sự cố. Đồng thời cần đáp ứng đúng theo quy định tại Chỉ thị số 60/CT-BTTTT ngày 16/9/2021 của Bộ Thông tin và Truyền thông về việc tổ chức triển khai diễn tập thực chiến bảo đảm an toàn thông tin mạng, bao gồm:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.184,
+            0.318,
+            0.681,
+            0.339
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "a) Triển khai các chương trình huấn luyện, diễn tập."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.137,
+            0.345,
+            0.924,
+            0.429
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Nội dung thực hiện: Tổ chức diễn tập các phương án đối phó, ứng cứu sự cố tương ứng với các kịch bản, tình huống sự cố cụ thể; huấn luyện, diễn tập nâng cao kỹ năng, nghiệp vụ phối hợp, ứng cứu, chống tấn công, xử lý mã độc, khắc phục sự cố; tham gia huấn luyện, diễn tập vùng, miền, quốc gia, quốc tế."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.186,
+            0.433,
+            0.921,
+            0.455
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Đơn vị chủ trì: Sở Thông tin và Truyền thông; Đội ứng cứu sự cố ATTT của tỉnh."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.137,
+            0.46,
+            0.923,
+            0.543
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Đơn vị phối hợp: Đơn vị quản lý, vận hành hệ thống thông tin, Cơ quan điều phối quốc gia (Trung tâm Ứng cứu khẩn cấp không gian mạng Việt Nam - VNCERT/CC); doanh nghiệp cung cấp dịch vụ ATTT (nếu có); các cơ quan, đơn vị chức năng có liên quan."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.186,
+            0.549,
+            0.507,
+            0.57
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Thời gian thực hiện: Hàng năm."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.185,
+            0.575,
+            0.869,
+            0.598
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "b) Triển khai nhiệm vụ nhằm phòng ngừa sự cố và phát hiện sớm sự cố."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.136,
+            0.604,
+            0.924,
+            0.727
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Nội dung thực hiện: Thực hiện nghiêm công tác giám sát, phát hiện sớm nguy cơ, sự cố; kiểm tra, đánh giá an toàn thông tin mạng và rà quét, bóc gỡ, phân tích, xử lý mã độc; phòng ngừa sự cố, quản lý rủi ro; nghiên cứu, phân tích, xác minh, cảnh báo sự cố, rủi ro an toàn thông tin mạng, phần mềm độc hại; xây dựng, áp dụng quy trình, quy định, tiêu chuẩn an toàn thông tin; tuyên truyền, nâng cao nhận thức về nguy cơ, sự cố, tấn công mạng."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.137,
+            0.732,
+            0.923,
+            0.794
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Đơn vị chủ trì: Sở Thông tin và Truyền thông; Đơn vị quản lý, vận hành hệ thống thông tin; Đội ứng cứu sự cố ATTT mạng của tỉnh; Trung tâm Công nghệ thông tin và Truyền thông."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.137,
+            0.798,
+            0.923,
+            0.842
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Đơn vị phối hợp: cơ quan điều phối quốc gia (Trung tâm Ứng cứu khẩn cấp không gian mạng Việt Nam - VNCERT/CC); các cơ quan, đơn vị chức năng có liên quan."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.19,
+            0.847,
+            0.659,
+            0.868
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Thời gian thực hiện: Thường xuyên, hàng năm."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 15,
+          "bbox": [
+            0.138,
+            0.874,
+            0.923,
+            0.915
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "c) Các nội dung, nhiệm vụ nhằm bảo đảm các điều kiện sẵn sàng đối phó, ứng cứu, khắc phục sự cố."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 8,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.524,
+            0.035,
+            0.538,
+            0.049
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "9"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.136,
+            0.067,
+            0.924,
+            0.191
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Nội dung thực hiện: Mua sắm, nâng cấp, gia hạn bản quyền trang thiết bị, phần mềm, công cụ, phương tiện phục vụ ứng cứu, khắc phục sự cố; chuẩn bị các điều kiện bảo đảm, dự phòng nhân lực, vật lực, tài chính để sẵn sàng đối phó, ứng cứu, khắc phục khi sự cố xảy ra; tổ chức hoạt động của đội ứng cứu sự cố, bộ phận ứng cứu sự cố; thuê dịch vụ kỹ thuật và tổ chức, duy trì đội chuyên gia ứng cứu sự cố; tổ chức và tham gia các hoạt động của mạng lưới ứng cứu sự cố."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.137,
+            0.196,
+            0.923,
+            0.238
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Đơn vị chủ trì: Sở Thông tin và Truyền thông; các sở, ban, ngành, đoàn thể của tỉnh; UBND các huyện, thành phố."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.137,
+            0.242,
+            0.923,
+            0.307
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Đơn vị phối hợp: Cơ quan điều phối quốc gia (Trung tâm Ứng cứu khẩn cấp không gian mạng Việt Nam - VNCERT/CC); Trung tâm Giám sát an toàn không gian mạng quốc gia; các cơ quan, đơn vị chức năng có liên quan."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.19,
+            0.312,
+            0.514,
+            0.333
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Thời gian thực hiện: Hàng năm."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 5,
+          "bbox": [
+            0.186,
+            0.339,
+            0.464,
+            0.359
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "IV. KINH PHÍ THỰC HIỆN"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.137,
+            0.365,
+            0.924,
+            0.448
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Nguồn kinh phí thực hiện Kế hoạch được bố trí từ nguồn ngân sách nhà nước theo phân cấp ngân sách hiện hành; lồng ghép với kinh phí thực hiện các chương trình, kế hoạch, đề án khác có liên quan và các nguồn kinh phí hợp pháp khác theo quy định của pháp luật."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 7,
+          "bbox": [
+            0.186,
+            0.454,
+            0.456,
+            0.474
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "V. TỔ CHỨC THỰC HIỆN"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "paragraph_title",
+          "index": 8,
+          "bbox": [
+            0.186,
+            0.481,
+            0.894,
+            0.502
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1. Các sở, ban, ngành, đoàn thể của tỉnh, UBND các huyện, thành phố"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.137,
+            0.508,
+            0.924,
+            0.632
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Căn cứ nội dung Kế hoạch này và tình hình thực tế tại cơ quan, đơn vị, địa phương xây dựng, ban hành Kế hoạch Ứng phó sự cố, bảo đảm ATTT mạng, nội dung theo hướng dẫn tại Phụ lục 3 của Thông tư 20/2017/TT-BTTTT ngày 12/9/2017 của Bộ trưởng Bộ Thông tin và Truyền thông theo thẩm quyền quản lý và tổ chức triển khai các nhiệm vụ về ứng phó sự cố, bảo đảm ATTT mạng theo đúng tiến độ, chất lượng, hiệu quả."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.137,
+            0.637,
+            0.924,
+            0.72
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Xây dựng nội dung, lập dự toán kinh phí thực hiện các nhiệm vụ về ứng phó sự cố, bảo đảm ATTT mạng của cơ quan, đơn vị, địa phương mình lồng ghép trong Kế hoạch chuyển đổi số hàng năm để tổ chức triển khai thực hiện tránh chồng chéo, lãng phí."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.137,
+            0.724,
+            0.923,
+            0.767
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Phân công lãnh đạo phụ trách, thành lập hoặc chỉ định bộ phận đầu mối chịu trách nhiệm về ATTT mạng tại cơ quan, đơn vị, địa phương theo thẩm quyền quản lý."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.136,
+            0.772,
+            0.924,
+            0.875
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Thực hiện bố trí cán bộ, công chức, viên chức chuyên trách về ATTT mạng tại cơ quan, đơn vị, địa phương mình; kịp thời thông báo về Sở Thông tin và Truyền thông khi có sự thay đổi cán bộ, công chức, viên chức chuyên trách về ATTT mạng tại cơ quan, đơn vị hoặc đang là thành viên tham gia Đội ứng cứu sự cố ATTT mạng của tỉnh."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.137,
+            0.88,
+            0.924,
+            0.923
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Thực hiện đánh giá, xác định cấp độ, lập hồ sơ đề xuất cấp độ an toàn hệ thống thông tin theo quy định tại Điều 13, Điều 14 và Điều 15 Nghị định"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 9,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.519,
+            0.035,
+            0.544,
+            0.049
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "10"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.137,
+            0.067,
+            0.922,
+            0.11
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "số 85/2016/NĐ-CP ngày 01/7/2016 của Chính phủ và Thông tư số 12/2022/TT-BTTTT ngày 12/8/2022 của Bộ Thông tin và Truyền thông."
+            }
+          ],
+          "continues_prev": true
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.136,
+            0.115,
+            0.923,
+            0.178
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Định kỳ 06 tháng và hàng năm, hoặc đột xuất báo cáo tình hình ứng phó sự cố, bảo đảm ATTT mạng tại cơ quan, đơn vị, địa phương về Sở Thông tin và Truyền thông để tổng hợp báo cáo các cơ quan cấp trên theo quy định."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.137,
+            0.183,
+            0.923,
+            0.245
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Cử cán bộ tham gia các chương trình huấn luyện, diễn tập và khóa đào tạo, tập huấn về ứng cứu sự cố, bảo đảm ATTT mạng để nâng cao kỹ năng và công tác tham mưu, triển khai giám sát, bảo đảm ATTT mạng."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.136,
+            0.25,
+            0.924,
+            0.375
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Triển khai tổ chức tuyên truyền, phổ biến các văn bản quy phạm pháp luật, tài liệu hướng dẫn chuyên môn, các hoạt động liên quan đến đảm bảo ATTT mạng của tỉnh, của cơ quan đơn vị trên Trang thông tin điện tử, các phương tiện thông tin đại chúng: nội dung của Luật An toàn thông tin mạng; Nghị định số 85/2016/NĐ- CP; Thông tư số 12/2022/TT-BTTTT; các Công điện, Chỉ thị của Thủ tướng Chính phủ và các Chỉ thị, văn bản của Bộ Thông tin và Truyền thông.."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.137,
+            0.379,
+            0.923,
+            0.421
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Tích cực phối hợp với cơ quan, đơn vị chủ trì thực hiện các nhiệm vụ được giao theo Kế hoạch này."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 6,
+          "bbox": [
+            0.185,
+            0.426,
+            0.522,
+            0.448
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2. Sở Thông tin và Truyền thông"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.138,
+            0.453,
+            0.923,
+            0.496
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Tham mưu, trình UBND tỉnh quyết định kiện toàn lại Đội ứng cứu sự cố ATTT mạng tỉnh Ninh Bình."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.137,
+            0.501,
+            0.923,
+            0.544
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Là thành viên Mạng lưới ứng cứu sự cố ATTT mạng quốc gia, thực hiện trách nhiệm, quyền hạn theo quy định tại Thông tư số 20/2017/TT-BTTTT."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.137,
+            0.549,
+            0.923,
+            0.611
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Tham mưu, tổ chức thực thi, đôn đốc, kiểm tra, đánh giá, giám sát, hướng dẫn công tác bảo đảm ATTT định kỳ hàng năm hoặc theo chỉ đạo của UBND tỉnh đối với các cơ quan nhà nước trên địa bàn tỉnh."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.137,
+            0.616,
+            0.924,
+            0.699
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Thẩm định, phê duyệt hoặc cho ý kiến về mặt chuyên môn đối với hồ sơ đề xuất cấp độ an toàn hệ thống thông tin theo thẩm quyền quy định tại khoản 1, 2 Điều 12, khoản 5 Điều 15 của Nghị định số 85/2016/NĐ-CP và theo hướng dẫn tại Thông tư số 12/2022/TT-BTTTT."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.137,
+            0.704,
+            0.923,
+            0.767
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Định kỳ 06 tháng và hàng năm hoặc đột xuất tổng hợp báo cáo kết quả thực hiện ứng phó sự cố, bảo đảm ATTT mạng trên địa bàn tỉnh gửi UBND tỉnh, Bộ Thông tin và Truyền thông theo quy định."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.137,
+            0.771,
+            0.923,
+            0.815
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Xây dựng chuyên mục về ATTT, đồng thời tổ chức tuyên truyền các hoạt động ứng phó sự cố, bảo đảm ATTT mạng trên trang Chuyển đổi số của tỉnh."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.137,
+            0.82,
+            0.923,
+            0.862
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Xây dựng nội dung, lập dự toán kinh phí bảo đảm cho hoạt động của Đơn vị chuyên trách ứng cứu sự cố và Đội ứng cứu sự cố ATTT mạng của tỉnh."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 14,
+          "bbox": [
+            0.185,
+            0.867,
+            0.347,
+            0.887
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3. Sở Tài chính"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 15,
+          "bbox": [
+            0.184,
+            0.894,
+            0.922,
+            0.917
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Căn cứ khả năng cân đối ngân sách tỉnh, chủ trì, phối hợp với các cơ quan,"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 10,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.519,
+            0.035,
+            0.542,
+            0.05
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "11"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.135,
+            0.068,
+            0.924,
+            0.13
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "đơn vị có liên quan tham mưu cho UBND tỉnh bố trí kinh phí chi thường xuyên để thực hiện Kế hoạch theo quy định của Luật Ngân sách nhà nước và các văn bản hướng dẫn có liên quan."
+            }
+          ],
+          "continues_prev": true
+        },
+        {
+          "type": "paragraph_title",
+          "index": 2,
+          "bbox": [
+            0.185,
+            0.135,
+            0.452,
+            0.156
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "4. Sở Kế hoạch và Đầu tư"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.136,
+            0.163,
+            0.924,
+            0.226
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Thực hiện việc rà soát, kiểm tra, hướng dẫn thực hiện nhiệm vụ, dự án hoặc các chương trình, kế hoạch hàng năm của tỉnh về công tác ứng phó sự cố, bảo đảm ATTT mạng có sử dụng nguồn đầu tư công theo đúng quy định pháp luật hiện hành."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.135,
+            0.23,
+            0.924,
+            0.333
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Trên đây là Kế hoạch Ứng phó sự cố, bảo đảm ATTT mạng trên địa bàn tỉnh Ninh Bình, UBND tỉnh yêu cầu các cơ quan, đơn vị, địa phương nghiêm túc triển khai thực hiện. Trong quá trình thực hiện nếu có vướng mắc, khó khăn, các đơn vị, địa phương phản ánh, kiến nghị về Sở Thông tin và Truyền thông để tổng hợp báo cáo UBND tỉnh xem xét, quyết định./."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.146,
+            0.365,
+            0.244,
+            0.383
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Nơi nhận:",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.146,
+            0.381,
+            0.398,
+            0.399
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Bộ Thông tin và Truyền thông;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.146,
+            0.396,
+            0.335,
+            0.413
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Lãnh đạo UBND tỉnh;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.579,
+            0.354,
+            0.86,
+            0.418
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "TM. UỶ BAN NHÂN DÂN KT. CHỦ TỊCH PHÓ CHỦ TỊCH",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.146,
+            0.412,
+            0.386,
+            0.429
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Các sở, ban, ngành, đoàn thể;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.146,
+            0.427,
+            0.386,
+            0.445
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- UBND các huyện, thành phố;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.146,
+            0.443,
+            0.278,
+            0.473
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Lưu: VT, VP6. HP_VP6_KH"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.625,
+            0.53,
+            0.815,
+            0.555
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Tống Quang Thìn",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "is_full_document": true,
+  "schema": "docvortex.middle",
+  "schema_version": "2.0"
+}

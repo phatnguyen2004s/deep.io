@@ -1,0 +1,21 @@
+/Users/macintosh/iDo/deep.io/.venv/lib/python3.11/site-packages/fitz/__init__.py:17: FutureWarning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+  warnings.warn(
+{
+ "citations": 137,
+ "goodDoc": 125,
+ "goodPage": 103,
+ "wrongPage": 22,
+ "byCategory": {
+  "otherPassage": 13,
+  "goldIncomplete": 3,
+  "paraphrase": 3,
+  "tableCell": 2,
+  "laterElement": 1
+ },
+ "byStage": {
+  "Truy hồi và sinh": 13,
+  "Gold": 3,
+  "Gắn trích dẫn": 3,
+  "Sinh": 3
+ }
+}

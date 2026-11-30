@@ -1,0 +1,6123 @@
+{
+  "metadata": {
+    "file_suffix": "pdf",
+    "producer": {
+      "name": "mineru",
+      "version": "4.2.3"
+    },
+    "document": {
+      "created_at": "2026-07-24T13:54:05+07:00",
+      "modified_at": "2026-07-24T13:56:21+07:00",
+      "producer_application": "iText® 5.5.7 ©2000-2015 iText Group NV (AGPL-version); modified using iText® Core 7.2.3 (AGPL version) ©2000-2022 iText Group NV; modified using iText® Core 7.2.3 (AGPL version) ©2000-2022 iText Group NV; modified using iText® Core 7.2.3 (AGPL version) ©2000-2022 iText Group NV",
+      "page_count": 19,
+      "page_count_kind": "physical"
+    }
+  },
+  "extensions": {
+    "mineru": {
+      "tier": "basic",
+      "parse_mode": "txt"
+    },
+    "docvortex_layout": {
+      "version": 1,
+      "pages": [
+        {
+          "page_idx": 0,
+          "width_pt": 595.0,
+          "height_pt": 842.0
+        },
+        {
+          "page_idx": 1,
+          "width_pt": 595.0,
+          "height_pt": 842.0
+        },
+        {
+          "page_idx": 2,
+          "width_pt": 595.0,
+          "height_pt": 842.0
+        },
+        {
+          "page_idx": 3,
+          "width_pt": 595.0,
+          "height_pt": 842.0
+        },
+        {
+          "page_idx": 4,
+          "width_pt": 595.0,
+          "height_pt": 842.0
+        },
+        {
+          "page_idx": 5,
+          "width_pt": 595.0,
+          "height_pt": 842.0
+        },
+        {
+          "page_idx": 6,
+          "width_pt": 595.0,
+          "height_pt": 842.0
+        },
+        {
+          "page_idx": 7,
+          "width_pt": 595.0,
+          "height_pt": 842.0
+        },
+        {
+          "page_idx": 8,
+          "width_pt": 595.0,
+          "height_pt": 842.0
+        },
+        {
+          "page_idx": 9,
+          "width_pt": 595.0,
+          "height_pt": 842.0
+        },
+        {
+          "page_idx": 10,
+          "width_pt": 595.0,
+          "height_pt": 842.0
+        },
+        {
+          "page_idx": 11,
+          "width_pt": 595.0,
+          "height_pt": 842.0
+        },
+        {
+          "page_idx": 12,
+          "width_pt": 595.0,
+          "height_pt": 842.0
+        },
+        {
+          "page_idx": 13,
+          "width_pt": 595.0,
+          "height_pt": 842.0
+        },
+        {
+          "page_idx": 14,
+          "width_pt": 595.0,
+          "height_pt": 842.0
+        },
+        {
+          "page_idx": 15,
+          "width_pt": 595.0,
+          "height_pt": 842.0
+        },
+        {
+          "page_idx": 16,
+          "width_pt": 595.0,
+          "height_pt": 842.0
+        },
+        {
+          "page_idx": 17,
+          "width_pt": 595.0,
+          "height_pt": 842.0
+        },
+        {
+          "page_idx": 18,
+          "width_pt": 595.0,
+          "height_pt": 842.0
+        }
+      ]
+    }
+  },
+  "pages": [
+    {
+      "page_idx": 0,
+      "blocks": [
+        {
+          "type": "doc_title",
+          "index": 0,
+          "bbox": [
+            0.293,
+            0.068,
+            0.755,
+            0.109
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc"
+            }
+          ],
+          "level": 1
+        },
+        {
+          "type": "doc_title",
+          "index": 1,
+          "bbox": [
+            0.466,
+            0.142,
+            0.582,
+            0.164
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "QUY CHẾ"
+            }
+          ],
+          "level": 1
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.137,
+            0.166,
+            0.909,
+            0.225
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Bảo đảm an toàn thông tin, an ninh mạng cho các hệ thống thông tin, phần mềm ứng dụng và Nền tảng số trong lĩnh vực thi hành án dân sự trong cơ quan Thi hành án dân sự tỉnh Điện Biên",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.139,
+            0.225,
+            0.909,
+            0.266
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "(Ban hành kèm theo Quyết định số /QĐ-THADS ngày tháng 7 năm 2026 của Thi hành án dân sự tỉnh Điện Biên)"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 4,
+          "bbox": [
+            0.413,
+            0.268,
+            0.635,
+            0.305
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Chương I QUY ĐỊNH CHUNG"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "paragraph_title",
+          "index": 5,
+          "bbox": [
+            0.195,
+            0.306,
+            0.696,
+            0.328
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Điều 1. Phạm vi điều chỉnh và đối tượng áp dụng"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "paragraph_title",
+          "index": 6,
+          "bbox": [
+            0.198,
+            0.329,
+            0.411,
+            0.348
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1. Phạm vi điều chỉnh"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.134,
+            0.35,
+            0.912,
+            0.427
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Quy chế này quy định các chính sách quản lý và các biện pháp nhằm bảo đảm an toàn thông tin, an ninh mạng cho các hệ thống thông tin, phần mềm ứng dụng và Nền tảng số trong lĩnh vực thi hành án dân sự (THADS) của THADS tỉnh Điện Biên."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 8,
+          "bbox": [
+            0.197,
+            0.429,
+            0.408,
+            0.45
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2. Đối tượng áp dụng"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.134,
+            0.451,
+            0.912,
+            0.51
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "a) Cơ quan THADS tỉnh, các Phòng chuyên môn tham mưu và các Phòng THADS khu vực trực thuộc tham gia sử dụng, khai thác hệ thống thông tin, phần mềm ứng dụng và Nền tảng số trong lĩnh vực THADS của THADS tỉnh Điện Biên;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.134,
+            0.51,
+            0.912,
+            0.569
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "b) Cơ quan, tổ chức, cá nhân tham gia kết nối, sử dụng, khai thác hệ thống thông tin, phần mềm ứng dụng và Nền tảng số trong lĩnh vực THADS của THADS tỉnh Điện Biên;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.134,
+            0.57,
+            0.912,
+            0.647
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "c) Cơ quan, tổ chức, cá nhân tham gia cung cấp dịch vụ quản lý, vận hành, duy trì, phát triển mở rộng và bảo đảm an toàn thông tin mạng phục vụ hoạt động của hệ thống thông tin, phần mềm ứng dụng và Nền tảng số trong lĩnh vực THADS của THADS tỉnh Điện Biên."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 12,
+          "bbox": [
+            0.198,
+            0.649,
+            0.457,
+            0.669
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Điều 2. Giải thích từ ngữ"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.198,
+            0.67,
+            0.773,
+            0.691
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Trong Quy chế này, các từ ngữ dưới đây được hiểu như sau:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.134,
+            0.691,
+            0.912,
+            0.77
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1. An toàn thông tin mạng là sự bảo vệ thông tin, hệ thống thông tin, phần mềm ứng dụng, Nền tảng số trong lĩnh vực THADS trên mạng tránh bị truy cập, sử dụng, tiết lộ, gián đoạn, sửa đổi hoặc phá hoại trái phép nhằm bảo đảm tính nguyên vẹn, tính bảo mật và tính khả dụng của thông tin."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 15,
+          "bbox": [
+            0.134,
+            0.771,
+            0.912,
+            0.829
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2. An ninh mạng là sự bảo đảm hoạt động trên không gian mạng không gây phương hại đến an ninh quốc gia, trật tự, an toàn xã hội, quyền và lợi ích hợp pháp của cơ quan, tổ chức, cá nhân."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 16,
+          "bbox": [
+            0.134,
+            0.83,
+            0.912,
+            0.871
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3. Mạng là môi trường trong đó thông tin được cung cấp, truyền đưa, thu thập, xử lý, lưu trữ và trao đổi thông qua mạng viễn thông và mạng máy tính."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 17,
+          "bbox": [
+            0.134,
+            0.871,
+            0.912,
+            0.912
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "4. Hạ tầng kỹ thuật là tập hợp các thiết bị tính toán (máy chủ, máy trạm), thiết bị lưu trữ, thiết bị ngoại vi, thiết bị kết nối mạng, thiết bị phụ trợ, đường"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 1,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.535,
+            0.039,
+            0.552,
+            0.056
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.134,
+            0.07,
+            0.509,
+            0.092
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "truyền, mạng nội bộ, mạng diện rộng..."
+            }
+          ],
+          "continues_prev": true
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.134,
+            0.092,
+            0.912,
+            0.151
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "5. Hệ thống thông tin là tập hợp phần cứng, phần mềm và cơ sở dữ liệu được thiết lập phục vụ mục đích tạo lập, cung cấp, truyền đưa, thu thập, xử lý, lưu trữ và trao đổi thông tin trên mạng."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.134,
+            0.152,
+            0.912,
+            0.212
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "6. Phần mềm độc hại là phần mềm có khả năng gây ra hoạt động không bình thường cho một phần hay toàn bộ hệ thống thông tin hoặc thực hiện sao chép, sửa đổi, xóa bỏ trái phép thông tin lưu trữ trong hệ thống thông tin."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.134,
+            0.212,
+            0.912,
+            0.271
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "7. Thiết bị đầu cuối là các thiết bị như điện thoại cố định, điện thoại di động, máy tính, máy fax, USB, các thiết bị Bluetooth... có nhiệm vụ giải mã những tín hiệu và mã do tổng đài hoặc trung tâm chuyển mạch chuyển đến."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.134,
+            0.272,
+            0.912,
+            0.312
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "8. Các thành phần của hệ thống thông tin, phần mềm ứng dụng và Nền tảng số trong lĩnh vực THADS, bao gồm:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.134,
+            0.313,
+            0.913,
+            0.428
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "a) Hạ tầng kỹ thuật bao gồm thiết bị mạng, thiết bị/giải pháp an toàn thông tin, máy chủ ứng dụng, máy chủ cơ sở dữ liệu và các thiết bị phần cứng khác tại THADS tỉnh, đơn vị cung cấp dịch vụ công nghệ thông tin tham gia phục vụ cài đặt, vận hành, bảo đảm an toàn thông tin, an ninh mạng cho hệ thống thông tin, phần mềm ứng dụng và Nền tảng số trong lĩnh vực THADS của THADS tỉnh Điện Biên;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.194,
+            0.429,
+            0.701,
+            0.45
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "b) Các phần mềm ứng dụng trong lĩnh vực THADS;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.134,
+            0.45,
+            0.91,
+            0.491
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "c) Cơ sở dữ liệu và các tập tin, dữ liệu của hệ thống thông tin, phần mềm ứng dụng và Nền tảng số trong lĩnh vực THADS của THADS tỉnh Điện Biên."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 9,
+          "bbox": [
+            0.196,
+            0.492,
+            0.816,
+            0.512
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Điều 3. Nguyên tắc bảo đảm an toàn thông tin, an ninh mạng"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.134,
+            0.513,
+            0.913,
+            0.61
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1. Việc bảo đảm an toàn thông tin, an ninh mạng cho hệ thống thông tin, phần mềm ứng dụng và Nền tảng số trong lĩnh vực THADS của THADS tỉnh Điện Biên phải tuân thủ các quy định của pháp luật về an toàn thông tin, an ninh mạng, bảo vệ bí mật nhà nước, bí mật công tác, thông tin, dữ liệu cá nhân và các quy định của Bộ Tư pháp, Cục Quản lý THADS có liên quan."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.133,
+            0.611,
+            0.913,
+            0.842
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2. Việc tổ chức triển khai bảo đảm an toàn thông tin theo cấp độ cho hệ thống thông tin, phần mềm ứng dụng và Nền tảng số trong lĩnh vực THADS của THADS tỉnh Điện Biên là yêu cầu bắt buộc, phải được thực hiện thường xuyên, liên tục từ khâu thiết kế, xây dựng, trong quá trình vận hành, khai thác, nâng cấp, phát triển mở rộng, cho đến hủy bỏ hệ thống, tuân thủ các quy định tại Nghị định số 85/2016/NĐ-CP ngày 01 tháng 7 năm 2016 của Chính phủ về bảo đảm an toàn hệ thống thông tin theo cấp độ, Thông tư số 12/2022/TT-BTTTT ngày 12 tháng 8 năm 2022 của Bộ trưởng Bộ Thông tin và Truyền thông Quy định chi tiết và hướng dẫn một số điều của Nghị định số 85/2016/NĐ-CP ngày 01 tháng 7 năm 2016 của Chính phủ về bảo đảm an toàn hệ thống thông tin theo cấp độ và Tiêu chuẩn quốc gia Việt Nam TCVN11930:2017 về công nghệ thông tin - các kỹ thuật an toàn - yêu cầu cơ bản về an toàn hệ thống thông tin theo cấp độ."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.133,
+            0.843,
+            0.913,
+            0.923
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3. Việc đầu tư, mua sắm, thuê các trang thiết bị, giải pháp phục vụ bảo đảm an toàn thông tin, an ninh mạng cho hệ thống thông tin, phần mềm ứng dụng và Nền tảng số trong lĩnh vực THADS của THADS tỉnh Điện Biên phải được thực hiện theo đúng hướng dẫn, chỉ đạo của Bộ Tư pháp, Cục Quản lý THADS và được"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 2,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.536,
+            0.039,
+            0.552,
+            0.056
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.134,
+            0.071,
+            0.91,
+            0.111
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "thực hiện một cách tổng thể, đồng bộ, tập trung, có sự dùng chung, chia sẻ tài nguyên để tối ưu hiệu năng, tránh đầu tư thừa, trùng lặp."
+            }
+          ],
+          "continues_prev": true
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.133,
+            0.112,
+            0.913,
+            0.304
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "4. Các thông tin có nội dung bí mật nhà nước, phải thực hiện nghiêm theo quy định của Quy chế bảo vệ bí mật nhà nước của Bộ Tư pháp (ban hành kèm theo Quyết định số 1326/QĐ-BTP ngày 18/8/2021 của Bộ trưởng Bộ Tư pháp); Quy chế Bảo đảm an toàn thông tin, an ninh mạng cho các hệ thống thông tin, phần mềm ứng dụng và Nền tảng số trong lĩnh vực thi hành án dân sự (ban hành theo Quyết định số 2750/QĐ-BTP ngày 04/9/2025 của Bộ trưởng Bộ Tư pháp); Quy chế bảo vệ bí mật nhà nước trên địa bàn tỉnh Điện Biên (ban hành theo Quyết định số 49/2026/QĐ-UBND ngày 03/7/2026 của UBND tỉnh) và Quyết định số 731/QĐ-THADS ngày 05/9/2025 của THADS tỉnh ban hành Nội quy bảo vệ bí mật Nhà nước của THADS tỉnh Điện Biên."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.134,
+            0.305,
+            0.913,
+            0.403
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "5. Cơ quan, tổ chức, cá nhân thuộc đối tượng áp dụng Quy chế này có trách nhiệm thực hiện bảo đảm an toàn thông tin, an ninh mạng cho hệ thống thông tin, phần mềm ứng dụng và Nền tảng số trong lĩnh vực THADS của THADS tỉnh Điện Biên trong phạm vi chức năng, nhiệm vụ theo quy định của pháp luật, hướng dẫn của cơ quan, đơn vị có thẩm quyền và quy định tại Quy chế này."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 4,
+          "bbox": [
+            0.195,
+            0.403,
+            0.555,
+            0.422
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Điều 4. Các hành vi bị nghiêm cấm"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.134,
+            0.425,
+            0.91,
+            0.464
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Tuân thủ quy định về các hành vi bị nghiêm cấm tại Điều 7 Luật An toàn thông tin mạng và Điều 8 Luật An ninh mạng."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.134,
+            0.464,
+            0.911,
+            0.505
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Điều 5. Phối hợp với những cơ quan/tổ chức có thẩm quyền quản lý về an toàn thông tin và hỗ trợ điều phối xử lý sự cố an toàn thông tin",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.134,
+            0.505,
+            0.91,
+            0.546
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1. Đầu mối liên hệ, phối hợp với các cơ quan, tổ chức có thẩm quyền quản lý về an toàn thông tin:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.134,
+            0.546,
+            0.912,
+            0.625
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "a) THADS tỉnh là đầu mối liên hệ, phối hợp với Đội ứng cứu sự cố an toàn thông tin mạng tỉnh và các cơ quan, tổ chức có thẩm quyền quản lý về an toàn thông tin phục vụ việc bảo đảm an toàn thông tin, an ninh mạng cho các Hệ thống thông tin của THADS tỉnh Điện Biên."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.134,
+            0.625,
+            0.912,
+            0.684
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "b) Giao Công chức phụ trách Công nghệ thông tin làm đầu mối, tổ chức thực hiện việc tiếp nhận và xử lý các sự cố về an toàn thông tin đối với các Hệ thống thông tin của THADS tỉnh Điện Biên."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.134,
+            0.685,
+            0.911,
+            0.726
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2. Giao Công chức phụ trách Công nghệ thông tin tham gia các hoạt động, công tác bảo đảm an toàn thông tin khi có yêu cầu của tổ chức có thẩm quyền."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 11,
+          "bbox": [
+            0.195,
+            0.726,
+            0.534,
+            0.746
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Điều 6. Bảo đảm nguồn nhân lực"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.134,
+            0.747,
+            0.912,
+            0.825
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1. Cán bộ được tuyển dụng, bố trí vào vị trí làm về an toàn thông tin có trình độ, năng lực về lĩnh vực công nghệ thông tin, an toàn thông tin, phù hợp với vị trí tuyển dụng được lồng ghép trong quy trình tuyển dụng cán bộ và điều kiện tuyển dụng cán bộ."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.134,
+            0.826,
+            0.912,
+            0.885
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2. Xây dựng kế hoạch và định kỳ hằng năm tổ chức đào tạo hoặc tham gia đào tạo về an toàn thông tin cho 03 nhóm đối tượng bao gồm: cán bộ kỹ thuật, cán bộ quản lý và người sử dụng trong hệ thống."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.134,
+            0.886,
+            0.911,
+            0.926
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3. Trách nhiệm bảo đảm an toàn thông tin cho cán bộ quản lý và vận hành hệ thống"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 3,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.536,
+            0.04,
+            0.552,
+            0.056
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "4"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.134,
+            0.071,
+            0.912,
+            0.13
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "a) Cán bộ chuyên trách phải thiết lập phương pháp hạn chế truy cập mạng không dây, giám sát và điều khiển truy cập không dây, tổ chức sử dụng chứng thực và mã hóa để bảo vệ truy cập không dây tới hệ thống thông tin."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.135,
+            0.13,
+            0.91,
+            0.171
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "b) Cán bộ chuyên trách phải tổ chức quản lý định danh đối với tất cả người dùng tham gia sử dụng hệ thống thông tin."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.134,
+            0.171,
+            0.912,
+            0.23
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "c) Các bộ phận, cá nhân tham gia sử dụng các dịch vụ của hệ thống phải tuân thủ các quy định về bảo đảm an toàn, an ninh thông tin và chịu trách nhiệm đối với mọi hoạt động trên tài khoản truy cập của mình đã được cấp trên hệ thống."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.134,
+            0.231,
+            0.913,
+            0.329
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "d) Tài khoản quản trị hệ thống (mạng, hệ điều hành, thiết bị kết nối mạng, phần mềm, ứng dụng, cơ sở dữ liệu) phải tách biệt với tài khoản truy nhập của người sử dụng thông thường. Tài khoản quản trị hệ thống phải được giao đích danh cá nhân làm công tác quản trị. Phân quyền sử dụng tài khoản quản trị theo chức năng nhiệm vụ của cá nhân trong công tác vận hành quản trị hệ thống."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 5,
+          "bbox": [
+            0.195,
+            0.33,
+            0.411,
+            0.349
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "4. Với người sử dụng:"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.134,
+            0.351,
+            0.912,
+            0.409
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "a) Người sử dụng có trách nhiệm đảm bảo ATTT đối với từng vị trí công việc. Trước khi tham gia vào hệ thống phải được kiểm tra khả năng đáp ứng các yêu cầu về ATTT."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.134,
+            0.41,
+            0.911,
+            0.451
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "b) Phải được thường xuyên tổ chức quán triệt các quy định về ATTT, nhằm nâng cao nhận thức về trách nhiệm đảm bảo ATTT."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.134,
+            0.451,
+            0.911,
+            0.51
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "c) Chỉ truy nhập vào các trang/cổng thông tin điện tử, ứng dụng trực tuyến tin cậy và các thông tin phù hợp với chức năng, trách nhiệm, quyền hạn của mình; không truy nhập, mở các trang tin, thư điện tử không rõ nguồn gốc."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.134,
+            0.511,
+            0.912,
+            0.608
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "d) Có trách nhiệm bảo mật tài khoản truy nhập thông tin, không chia sẻ mật khẩu với người khác. Đặt mật khẩu với độ an toàn cao và thay đổi mật khẩu tối thiểu 01 lần/tháng hoặc khi có nghi ngờ bị lộ thông tin; các tài khoản đăng nhập các hệ thống phải được đăng xuất khi không sử dụng. Thực hiện các biện pháp mã hóa đối với các tài khoản, mật khẩu được lưu trữ trên thiết bị."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.134,
+            0.608,
+            0.91,
+            0.648
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "e) Khóa máy tính khi tạm thời rời khỏi nơi đặt máy tính; tắt máy tính khi rời khỏi cơ quan."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.134,
+            0.649,
+            0.911,
+            0.689
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "5. Quy định đối với công chức, người lao động nghỉ hoặc thay đổi công việc, trong tối đa 05 ngày làm việc:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.134,
+            0.689,
+            0.912,
+            0.749
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "a) Công chức, người lao động nghỉ hoặc thay đổi công việc phải thu hồi thẻ truy cập, thông tin được lưu trên các phương tiện lưu trữ, các trang thiết bị máy móc, phần cứng, phần mềm và các tài sản khác thuộc sở hữu của tổ chức."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.195,
+            0.749,
+            0.91,
+            0.77
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Quy định đối với công chức, người lao động nghỉ hoặc thay đổi công việc:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.135,
+            0.771,
+            0.91,
+            0.811
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "+ Xác định rõ trách nhiệm của công chức, người lao động và các bên liên quan về hệ thống thông tin;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 15,
+          "bbox": [
+            0.195,
+            0.812,
+            0.806,
+            0.832
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "+ Làm biên bản bàn giao tài sản với công chức, người lao động;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 16,
+          "bbox": [
+            0.134,
+            0.832,
+            0.912,
+            0.91
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "+ Thu hồi quyền truy cập các hệ thống thông tin khi nghỉ việc, điều chuyển công việc, việc thu hồi quyền truy cập phải được thực hiện trong vòng 24 giờ kể từ khi có quyết định nghỉ việc hoặc có quyết định điều chuyển công việc chính thức;"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 4,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.536,
+            0.04,
+            0.552,
+            0.056
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "5"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.134,
+            0.07,
+            0.911,
+            0.111
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "+ Thay đổi quyền truy cập hệ thống thông tin của công chức, người lao động cho phù hợp với công việc được điều chuyển."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.195,
+            0.111,
+            0.704,
+            0.132
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Quy định về ATTT quản lý nguồn nhân lực đối tác:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.134,
+            0.133,
+            0.91,
+            0.172
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "+ Yêu cầu đối tác bàn giao lại tài sản sử dụng của đơn vị trong quá trình triển khai công việc."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.134,
+            0.173,
+            0.912,
+            0.231
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "+ Thu hồi quyền truy cập hệ thống thông tin đã được cấp cho đối tác ngay sau khi kết thúc công việc. Thực hiện loại bỏ các thông tin của THADS tỉnh trên các thiết bị của đối tác trước khi hoàn trả."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.195,
+            0.233,
+            0.733,
+            0.253
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "+ Thay đổi các khóa, mật khẩu nhận bàn giao từ đối tác."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.134,
+            0.255,
+            0.91,
+            0.295
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "b) Cán bộ quản trị phải vô hiệu hóa tất cả các quyền ra, vào, truy cập tài nguyên, quản trị hệ thống sau khi cán bộ thôi việc."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.195,
+            0.296,
+            0.765,
+            0.316
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Quy định đối với công chức nghỉ hoặc thay đổi công việc:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.134,
+            0.317,
+            0.911,
+            0.357
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "+ Xác định rõ trách nhiệm của công chức và các bên liên quan về hệ thống thông tin;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.195,
+            0.358,
+            0.647,
+            0.378
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "+ Làm biên bản bàn giao tài sản với nhân viên;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.134,
+            0.378,
+            0.912,
+            0.456
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "+ Thu hồi quyền truy cập các hệ thống thông tin khi nghỉ việc, điều chuyển công việc, việc thu hồi quyền truy cập phải được thực hiện trong vòng 24 giờ kể từ khi có quyết định nghỉ việc hoặc có quyết định điều chuyển công việc chính thức;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.134,
+            0.457,
+            0.91,
+            0.497
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "+ Thay đổi quyền truy cập hệ thống thông tin của công chức cho phù hợp với công việc được điều chuyển."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.195,
+            0.498,
+            0.704,
+            0.519
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Quy định về ATTT quản lý nguồn nhân lực đối tác:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.134,
+            0.52,
+            0.91,
+            0.559
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "+ Yêu cầu đối tác bàn giao lại tài sản sử dụng của đơn vị trong quá trình triển khai công việc;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.134,
+            0.56,
+            0.911,
+            0.619
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "+ Thu hồi quyền truy cập hệ thống thông tin đã được cấp cho đối tác ngay sau khi kết thúc công việc. Thực hiện loại bỏ các thông tin của THADS tỉnh trên các thiết bị của đối tác trước khi hoàn trả;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 15,
+          "bbox": [
+            0.195,
+            0.62,
+            0.733,
+            0.64
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "+ Thay đổi các khóa, mật khẩu nhận bàn giao từ đối tác."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 16,
+          "bbox": [
+            0.195,
+            0.64,
+            0.91,
+            0.681
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Chương II: BẢO ĐẢM AN TOÀN THÔNG TIN TRONG THIẾT KẾ, XÂY DỰNG HỆ THỐNG THÔNG TIN"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "paragraph_title",
+          "index": 17,
+          "bbox": [
+            0.134,
+            0.681,
+            0.912,
+            0.741
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Điều 7. Thiết kế, xây dựng hệ thống thông tin khi thực hiện triển khai đầu tư, nâng cấp, mở rộng hệ thống thông tin, cần thực hiện xây dựng các tài liệu mô tả các yêu cầu sau:"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 18,
+          "bbox": [
+            0.134,
+            0.742,
+            0.911,
+            0.782
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1. Xây dựng các tài liệu mô tả quy mô, phạm vi và đối tượng sử dụng, khai thác, quản lý vận hành hệ thống thông tin."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 19,
+          "bbox": [
+            0.134,
+            0.782,
+            0.912,
+            0.822
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2. Xây dựng các tài liệu mô tả thiết kế và các thành phần của hệ thống thông tin."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 20,
+          "bbox": [
+            0.134,
+            0.824,
+            0.911,
+            0.863
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3. Xây dựng các tài liệu mô tả phương án lựa chọn giải pháp công nghệ bảo đảm an toàn thông tin."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 21,
+          "bbox": [
+            0.135,
+            0.864,
+            0.911,
+            0.903
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "4. Xây dựng các tài liệu mô tả phương án bảo đảm an toàn thông tin theo cấp độ."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 22,
+          "bbox": [
+            0.195,
+            0.904,
+            0.912,
+            0.926
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "5. Khi có thay đổi thiết kế, đánh giá lại tính phù hợp của phương án thiết kế"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 5,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.536,
+            0.04,
+            0.553,
+            0.056
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "6"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.134,
+            0.069,
+            0.625,
+            0.091
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "đối với các yêu cầu an toàn đặt ra đối với hệ thống."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 2,
+          "bbox": [
+            0.196,
+            0.093,
+            0.647,
+            0.113
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Điều 8. Thử nghiệm và nghiệm thu hệ thống"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.134,
+            0.114,
+            0.911,
+            0.172
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1. Khi phát triển phần mềm nội bộ, đối với các hệ thống thông tin theo yêu cầu bắt buộc phải kiểm tra, thử nghiệm theo quy định của pháp luật, trước khi đưa vào sử dụng phải kiểm thử để đảm bảo an toàn thông tin."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.134,
+            0.174,
+            0.912,
+            0.249
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2. Các hệ thống hạ tầng kỹ thuật khác phải tuân thủ vận hành thử, nghiệm thu trước khi đưa vào sử dụng, đơn vị chủ trì có trách nhiệm phối hợp với đơn vị tư vấn triển khai và các tổ chức, cá nhân liên quan tổ chức vận hành thử và nghiệm thu."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.195,
+            0.251,
+            0.819,
+            0.273
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3. Hồ sơ phục vụ kiểm định hệ thống thông tin (HTTT) bao gồm:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.195,
+            0.274,
+            0.724,
+            0.294
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Văn bản đề nghị kiểm định, phiếu đăng ký kiểm định."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.195,
+            0.296,
+            0.594,
+            0.316
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Tài liệu ma trận lưu vết yêu cầu (RTM)."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.195,
+            0.317,
+            0.619,
+            0.337
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Tài liệu đặc tả yêu cầu người dùng (URD)."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.196,
+            0.339,
+            0.602,
+            0.358
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Tài liệu đặc tả yêu cầu phần mềm (SRS)."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.196,
+            0.36,
+            0.77,
+            0.381
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Tài liệu thiết kế tổng thể/kiến trúc phần mềm (HLD/SAD)."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.196,
+            0.381,
+            0.51,
+            0.401
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Tài liệu thiết kế chi tiết (LLD)."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.196,
+            0.403,
+            0.517,
+            0.423
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Tài liệu mô tả sản phẩm (PRD)."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.196,
+            0.425,
+            0.54,
+            0.444
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Tài liệu hướng dẫn sử dụng (UM)."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.195,
+            0.446,
+            0.514,
+            0.466
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Tài liệu hướng dẫn cài đặt (IG)."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 15,
+          "bbox": [
+            0.195,
+            0.468,
+            0.632,
+            0.488
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Tài liệu hướng dẫn vận hành, quản trị (OA)."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 16,
+          "bbox": [
+            0.195,
+            0.49,
+            0.372,
+            0.508
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Tài liệu định cỡ."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 17,
+          "bbox": [
+            0.195,
+            0.51,
+            0.688,
+            0.531
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Tài liệu kế hoạch kiểm thử phần mềm (Test plan)."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 18,
+          "bbox": [
+            0.135,
+            0.532,
+            0.91,
+            0.571
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Tài liệu Kịch bản và test script chức năng (mô tả các tình huống, kịch bản, dữ liệu mẫu, kết quả kiểm thử, ...)."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 19,
+          "bbox": [
+            0.196,
+            0.573,
+            0.385,
+            0.592
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Bộ cài đặt HTTT."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 20,
+          "bbox": [
+            0.195,
+            0.593,
+            0.779,
+            0.614
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Bộ cài đặt phần mềm/thư viện đặc thù liên quan đến HTTT."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 21,
+          "bbox": [
+            0.134,
+            0.616,
+            0.91,
+            0.654
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Link lưu trữ bộ cài đặt/ thư viện HTTT trên các công cụ như SCM, Jenkins, Nexus, SonarQube."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 22,
+          "bbox": [
+            0.195,
+            0.656,
+            0.829,
+            0.676
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Link lưu trữ tài liệu trên các hệ thống lưu trữ tài liệu KMS, Jira..."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 23,
+          "bbox": [
+            0.195,
+            0.679,
+            0.379,
+            0.697
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Thoả thuận SLA."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 24,
+          "bbox": [
+            0.195,
+            0.699,
+            0.544,
+            0.719
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Tài liệu phục vụ kiểm định ATTT:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 25,
+          "bbox": [
+            0.195,
+            0.719,
+            0.768,
+            0.74
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "+ Hồ sơ đề xuất cấp độ (hoặc hồ sơ đề xuất cấp độ dự kiến)."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 26,
+          "bbox": [
+            0.133,
+            0.742,
+            0.912,
+            0.858
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "+ Mã nguồn của phiên bản đem đi kiểm định ATTT dưới dạng bản điện tử. Mã nguồn cung cấp cần khớp với phiên bản đem đi kiểm định ATTT và đã loại bỏ các phần mã nguồn thừa. Trường hợp không cung cấp mã nguồn, trong văn bản đề nghị kiểm định, Lãnh đạo đơn vị cần xác nhận về việc không cung cấp mã nguồn và hoàn toàn chịu trách nhiệm khi phát hiện các điểm yếu, lỗ hổng có nguồn gốc từ mã nguồn."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 27,
+          "bbox": [
+            0.195,
+            0.859,
+            0.748,
+            0.879
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "+ Bản đóng gói đã được cài đặt trên môi trưởng kiểm thử."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 28,
+          "bbox": [
+            0.134,
+            0.881,
+            0.911,
+            0.921
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "+ Các tài khoản có khả năng truy cập ứng dụng (ví dụ tài khoản khách, người dùng hỗ trợ, quản trị ứng dụng và các tài khoản khác nếu có)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 6,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.537,
+            0.04,
+            0.552,
+            0.055
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "7"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.135,
+            0.071,
+            0.91,
+            0.109
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "+ Thông tin các máy chủ (IP, phiên bản hệ điều hành, tài khoản có đặc quyền administrator/root)."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.195,
+            0.111,
+            0.507,
+            0.131
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "+ Thiết lập kết nối theo yêu cầu."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.195,
+            0.133,
+            0.498,
+            0.153
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "+ Các thông tin khác (nếu cần)."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.196,
+            0.155,
+            0.463,
+            0.174
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Các tài liệu khác (nếu có)."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 5,
+          "bbox": [
+            0.195,
+            0.175,
+            0.613,
+            0.195
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Điều 9. Phát triển phần mềm thuê khoán"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.134,
+            0.198,
+            0.911,
+            0.237
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1. Có điều khoản hợp đồng và các cam kết đối với bên thuê khoán khi thực hiện các nội dung liên quan đến việc phát triển phần mềm thuê khoán."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.134,
+            0.239,
+            0.912,
+            0.277
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2. Các nhà phát triển cung cấp mã nguồn phần mềm sau khi đưa vào sử dụng."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.134,
+            0.279,
+            0.912,
+            0.319
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3. Phần mềm thuê khoán phải được kiểm thử phần mềm trên môi trường thử nghiệm trước khi bàn giao và đưa vào sử dụng."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.134,
+            0.319,
+            0.912,
+            0.378
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "a) Bên triển khai xây dựng kế hoạch, nội dung thử nghiệm hệ thống, trình cấp có thẩm quyền phê duyệt, trước khi thực hiện thử nghiệm và nghiệm thu hệ thống."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.134,
+            0.379,
+            0.911,
+            0.419
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "b) Hệ thống phải được thực hiện kiểm thử hệ thống trước khi đưa vào vận hành, khai thác sử dụng theo nội dung, kế hoạch được phê duyệt."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.134,
+            0.42,
+            0.911,
+            0.459
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "4. Phần mềm thuê khoán phải được kiểm tra, đánh giá an toàn thông tin, trước khi đưa vào sử dụng."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.134,
+            0.46,
+            0.912,
+            0.519
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "a) Bên triển khai xây dựng kế hoạch, nội dung đánh giá, kiểm tra hệ thống theo quy định, trình cấp có thẩm quyền phê duyệt, trước khi thực hiện kiểm tra, đánh giá an toàn thông tin."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.134,
+            0.52,
+            0.912,
+            0.56
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "b) Hệ thống phải được thực hiện kiểm tra, đánh giá an toàn thông tin trước khi đưa vào vận hành, khai thác sử dụng theo nội dung, kế hoạch được phê duyệt."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.133,
+            0.561,
+            0.912,
+            0.619
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "5. Trong quá trình thực hiện thử nghiệm và nghiệm thu hệ thống, giao cho bộ phận chuyên trách an toàn thông tin mạng làm đầu mối phối hợp với đơn vị phát triển để triển khai thực hiện."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 15,
+          "bbox": [
+            0.201,
+            0.619,
+            0.904,
+            0.659
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Chương III BẢO ĐẢM AN TOÀN THÔNG TIN TRONG QUẢN LÝ VẬN HÀNH HỆ THỐNG HỆ THỐNG THÔNG TIN"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "paragraph_title",
+          "index": 16,
+          "bbox": [
+            0.196,
+            0.661,
+            0.599,
+            0.681
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Điều 10. Quản lý an toàn hạ tầng mạng"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 17,
+          "bbox": [
+            0.197,
+            0.683,
+            0.797,
+            0.703
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1. Quản lý, vận hành hoạt động bình thường của hạ tầng mạng."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 18,
+          "bbox": [
+            0.134,
+            0.705,
+            0.91,
+            0.744
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "a) Thực hiện việc quản lý và kiểm soát mạng nhằm ngăn ngừa các nguy cơ, rủi ro và duy trì an toàn cho các máy tính, ứng dụng sử dụng mạng:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 19,
+          "bbox": [
+            0.134,
+            0.744,
+            0.912,
+            0.803
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Có sơ đồ logic và vật lý về hệ thống mạng, tổ chức quản lý định danh, xác thực đối với tất cả người sử dụng nhằm mục đích quản lý hệ thống chặt chẽ, bảo đảm an toàn và bảo mật."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 20,
+          "bbox": [
+            0.134,
+            0.804,
+            0.912,
+            0.901
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Sử dụng thiết bị tường lửa, thiết bị phát hiện và kiểm soát truy cập từ bên ngoài mạng và phân chia hệ thống mạng thành các vùng mạng quản lý theo chính sách an toàn thông tin riêng; Kiểm soát truy cập từ bên trong mạng; Kết nối về hệ thống giám sát tập trung; Phòng chống xâm nhập giữa các vùng mạng; Phòng chống phần mềm độc hại trên môi trường mạng."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 21,
+          "bbox": [
+            0.194,
+            0.902,
+            0.911,
+            0.924
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "b) Thiết lập, cấu hình đầy đủ các tính năng của thiết bị mạng. Thường xuyên,"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 7,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.537,
+            0.039,
+            0.552,
+            0.055
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "8"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.133,
+            0.069,
+            0.912,
+            0.15
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "kiểm tra phiên bản hệ điều hành của thiết bị mạng để cập nhật, vá lỗi khi cần thiết. Sử dụng các công cụ để dò tìm và phát hiện kịp thời các điểm yếu, lỗ hổng bảo mật và các truy cập bất hợp pháp vào hệ thống mạng. Thường xuyên kiểm tra, phát hiện những kết nối, trang thiết bị, phần mềm cài đặt bất hợp pháp vào mạng."
+            }
+          ],
+          "continues_prev": true
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.134,
+            0.15,
+            0.912,
+            0.209
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "c) Xác định và ghi rõ các tính năng an toàn, các mức độ bảo mật của dịch vụ và yêu cầu quản lý trong các thỏa thuận về dịch vụ mạng do bên thứ ba cung cấp."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.134,
+            0.209,
+            0.912,
+            0.249
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "d) Mạng không dây (WIFI), thiết lập các thông số an toàn và định kỳ ít nhất 03 tháng thay đổi mật khẩu truy cập nhằm tăng cường công tác bảo mật."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.195,
+            0.251,
+            0.83,
+            0.271
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Hệ thống mạng không dây phải được bảo vệ bởi mật khẩu an toàn."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.195,
+            0.272,
+            0.809,
+            0.292
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2. Cập nhật, sao lưu dự phòng và khôi phục sau khi xảy ra sự cố"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.134,
+            0.292,
+            0.91,
+            0.333
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Phải có phương án dự phòng đường truyền mạng, thiết bị mạng để đảm bảo tính sẵn sàng đáp ứng yêu cầu hoạt động của hệ thống mạng."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.135,
+            0.334,
+            0.912,
+            0.391
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Triển khai hệ thống/phương tiện lưu trữ độc lập để lưu trữ các thông tin cấu hình thiết bị mạng, kết nối, định danh trong mạng để khôi phục sau khi xảy ra sự cố."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 8,
+          "bbox": [
+            0.196,
+            0.393,
+            0.59,
+            0.414
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3. Truy cập và quản lý cấu hình hệ thống"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.134,
+            0.416,
+            0.912,
+            0.475
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "a) Công chức quản lý, nhân viên vận hành truy cập, khai thác thông tin theo trách nhiệm và phân quyền được quy định; việc khai thác thông tin phải bảo đảm nguyên tắc bảo mật, không được tự ý cung cấp thông tin ra bên ngoài."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.134,
+            0.475,
+            0.912,
+            0.552
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "b) Công chức quản lý, nhân viên vận hành có trách nhiệm theo dõi và phát hiện các trường hợp truy cập hệ thống trái phép hoặc thao tác vượt quá giới hạn, báo cáo cho công chức quản lý để tiến hành ngăn chặn, thu hồi, khóa quyền truy cập của các tài khoản vi phạm."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.135,
+            0.553,
+            0.911,
+            0.593
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "c) Cấu hình tối ưu, tăng cường bảo mật cho thiết bị hệ thống (cứng hóa) trước khi đưa vào vận hành, khai thác."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.133,
+            0.594,
+            0.912,
+            0.672
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "d) Quy trình kết nối thiết bị đầu cuối của người sử dụng vào hệ thống mạng; truy nhập và quản lý cấu hình hệ thống; cấu hình tối ưu, tăng cường bảo mật cho thiết bị mạng, bảo mật (cứng hóa) trong hệ thống và thực hiện quy trình trước khi đưa hệ thống vào vận hành khai thác."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 13,
+          "bbox": [
+            0.196,
+            0.673,
+            0.517,
+            0.693
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Điều 11. Quản lý an toàn mạng"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.134,
+            0.695,
+            0.912,
+            0.752
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1. Công chức, người lao động trong cơ quan khi sử dụng máy tính trong nội bộ không được tự ý thay đổi địa chỉ IP và địa chỉ Default gateway đã được mặc định."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 15,
+          "bbox": [
+            0.134,
+            0.755,
+            0.912,
+            0.795
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2. Không được tự ý lắp đặt thiết bị thu, phát sóng Wifi (Access Point Router Wifi) vào mạng khi chưa thống nhất với công chức phụ trách công nghệ thông tin."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 16,
+          "bbox": [
+            0.134,
+            0.795,
+            0.912,
+            0.854
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3. Thiết bị không dây trong mạng nội bộ phải được đặt mật khẩu truy cập, thường xuyên thay đổi; Sao lưu các tập tin cấu hình hệ thống của các thiết bị quan trọng để sẵn sàng khôi phục khi xảy ra sự cố."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 17,
+          "bbox": [
+            0.134,
+            0.855,
+            0.911,
+            0.894
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "4. Không cung cấp mật khẩu của các thiết bị phát sóng Wifi trong mạng nội bộ ra bên ngoài, trừ các đoàn trực tiếp đến làm việc tại đơn vị."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 18,
+          "bbox": [
+            0.195,
+            0.895,
+            0.912,
+            0.916
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "5. Việc sử dụng mạng riêng ảo (VPN- Vitual Private Network) khi có nhu"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 8,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.535,
+            0.039,
+            0.552,
+            0.055
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "9"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.134,
+            0.069,
+            0.91,
+            0.111
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "cầu cần làm việc từ xa, bắt buộc phải đặt mật khẩu với độ an toàn cao và thay đổi mật khẩu tối thiểu 03 lần/tháng."
+            }
+          ],
+          "continues_prev": true
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.134,
+            0.112,
+            0.912,
+            0.171
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "6. Hạn chế tối đa sử dụng chức năng chia sẻ tài nguyên trên các máy tính cá nhân(sharing), trừ máy in. Trường hợp cần thiết sử dụng chức năng này, bắt buộc phải thiết lập mật khẩu và thực hiện việc thu hồi chức năng này khi sử dụng xong."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.195,
+            0.171,
+            0.691,
+            0.191
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "7. Không tự ý cắm usb khi máy tính đã nhiễm virut."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.134,
+            0.192,
+            0.911,
+            0.27
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "8. Hệ thống mạng phải được thiết kế thống nhất, cùng kết hợp và hỗ trợ, tương tác hoạt động với nhau, được tổ chức quản lý định danh, xác thực đối với tất cả người sử dụng nhằm mục đích quản lý hệ thống chặt chẽ, bảo đảm an toàn và bảo mật."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.134,
+            0.271,
+            0.912,
+            0.35
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "9. Hệ thống mạng phải được thiết lập cấu hình để: Kiểm soát truy cập từ bên ngoài mạng; kiểm soát truy cập từ bên trong mạng; kết nối về hệ thống giám sát tập trung; Phòng chống xâm nhập giữa các vùng mạng; phòng chống phần mềm độc hại trên môi trường mạng."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 6,
+          "bbox": [
+            0.195,
+            0.351,
+            0.678,
+            0.371
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Điều 12. Quản lý an toàn máy chủ và ứng dụng"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.134,
+            0.372,
+            0.91,
+            0.411
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1. Quản lý, vận hành hoạt động bình thường của hệ thống máy chủ và dịch vụ"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.134,
+            0.413,
+            0.911,
+            0.452
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "a) Bảo đảm cho hệ điều hành, phần mềm cài đặt trên máy chủ hoạt động liên tục, ổn định và an toàn."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.134,
+            0.453,
+            0.911,
+            0.493
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "b) Thường xuyên kiểm tra cấu hình, các file nhật ký hoạt động của hệ điều hành, phần mềm nhằm kịp thời phát hiện và xử lý những sự cố nếu có."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.194,
+            0.493,
+            0.872,
+            0.515
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "c) Quản lý các thay đổi cấu hình kỹ thuật của hệ điều hành, phần mềm."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.134,
+            0.516,
+            0.911,
+            0.555
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Thường xuyên cập nhật các bản vá lỗi hệ điều hành, phần mềm từ nhà cung cấp.."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.134,
+            0.555,
+            0.911,
+            0.596
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Loại bỏ các thành phần của hệ điều hành, phần mềm không cần thiết hoặc không còn nhu cầu sử dụng."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.134,
+            0.596,
+            0.911,
+            0.636
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Các bản quyền phần mềm cần được thống kê, quản lý thời gian hạn phục vụ cho việc gia hạn."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.134,
+            0.637,
+            0.912,
+            0.696
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2. Truy cập mạng của máy chủ Bảo đảm các kết nối mạng trên máy chủ hoạt động liên tục, ổn định và an toàn. Cấu hình, kiểm soát các kết nối, các cổng dịch vụ từ bên trong đi ra cũng nhưng bên ngoài vào hệ thống."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 15,
+          "bbox": [
+            0.195,
+            0.698,
+            0.629,
+            0.717
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3. Truy cập và quản trị máy chủ và ứng dụng"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 16,
+          "bbox": [
+            0.134,
+            0.718,
+            0.91,
+            0.759
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "a) Thay đổi các tài khoản, mật khẩu mặc định ngay khi đưa hệ điều hành, phần mềm vào sử dụng."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 17,
+          "bbox": [
+            0.134,
+            0.759,
+            0.911,
+            0.798
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "b) Cấp quyền quản lý truy cập của người sử dụng trên máy chủ cài đặt hệ điều hành."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 18,
+          "bbox": [
+            0.133,
+            0.8,
+            0.912,
+            0.897
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "c) Toàn bộ máy chủ và thiết bị công nghệ thông tin không phải máy tính ngoại trừ các hệ thống bắt buộc phải có giao tiếp với Internet (các hệ thống phục vụ truy cập Internet; cung cấp giao diện ra Internet của trang tin điện tử, dịch vụ công, thư điện tử; phục vụ cập nhật bản vá hệ điều hành, mẫu mã độc, mẫu điểm yếu, mẫu tấn công) không được kết nối Internet."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 19,
+          "bbox": [
+            0.194,
+            0.897,
+            0.912,
+            0.919
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "4. Cập nhật, sao lưu dự phòng và khôi phục sau khi xảy ra sự cố Triển khai"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 9,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.537,
+            0.039,
+            0.564,
+            0.056
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "10"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.133,
+            0.07,
+            0.912,
+            0.168
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "hệ thống/phương tiện lưu trữ độc lập với hệ thống lưu trữ trên các máy chủ dịch vụ để sao lưu dự phòng; phân loại và quản lý thông tin, dữ liệu được lưu trữ theo từng loại/nhóm thông tin được gán nhãn khác nhau; thực hiện sao lưu, dự phòng các thông tin, dữ liệu cơ bản sau: tập tin cấu hình hệ thống, ảnh hệ điều hành máy chủ, cơ sở dữ liệu; dữ liệu, thông tin nghiệp vụ."
+            }
+          ],
+          "continues_prev": true
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.134,
+            0.169,
+            0.912,
+            0.266
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "5. Cài đặt, gỡ bỏ hệ điều hành, dịch vụ, phần mềm trên hệ thống máy chủ và ứng dụng Đơn vị/bộ phận chuyên trách về công nghệ thông tin của đơn vị chịu trách nhiệm cài đặt phần mềm cho máy tính phục vụ công việc. Người dùng không được can thiệp vào các phần mềm đã cài đặt trên máy tính (thay đổi, gỡ bỏ...) khi chưa được sự đồng ý của bộ phận công nghệ thông tin của đơn vị."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.134,
+            0.266,
+            0.912,
+            0.325
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "6. Kết nối và gỡ bỏ hệ thống máy chủ và dịch vụ khỏi hệ thống Cấu hình tối ưu và tăng cường bảo mật (cứng hóa) cho hệ thống máy chủ trước khi đưa vào vận hành, khai thác."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.134,
+            0.326,
+            0.911,
+            0.366
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "7. Các máy chủ trước khi đưa vào vận hành khai thác cần triển khai một số yêu cầu tối ưu và tăng cường bảo mật (cứng hóa) như:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.194,
+            0.368,
+            0.69,
+            0.388
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "a) Sử dụng hệ điều hành bảo đảm an toàn thông tin."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.195,
+            0.389,
+            0.706,
+            0.409
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "b) Loại bỏ hoặc tắt tất cả các dịch vụ không cần thiết."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.195,
+            0.411,
+            0.627,
+            0.431
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "c) Sử dụng các phiên bản phần mềm an toàn."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.134,
+            0.432,
+            0.911,
+            0.49
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "d) Kiểm soát truy cập và ghi nhận lại hoạt động (log) của tất cả các dịch vụ. Cấm tất cả các truy cập từ bên ngoài vào hệ thống, chỉ cấp quyền truy cập xác đáng cho các người dùng tin cậy."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.195,
+            0.491,
+            0.74,
+            0.512
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "e) Kiểm soát truy cập ở cấp người dùng cho mỗi dịch vụ."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 10,
+          "bbox": [
+            0.197,
+            0.513,
+            0.53,
+            0.533
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Điều 13. Quản lý an toàn dữ liệu"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.197,
+            0.534,
+            0.658,
+            0.555
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1. Yêu cầu an toàn đối với phương pháp mã hóa"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.134,
+            0.557,
+            0.912,
+            0.614
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "a) Đơn vị xây dựng và áp dụng quy định sử dụng các phương thức mã hóa thích hợp theo các chuẩn quốc gia hoặc quốc tế đã được công nhận để bảo vệ thông tin."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.134,
+            0.616,
+            0.912,
+            0.655
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "b) Phải có biện pháp quản lý khóa mã hóa thích hợp để hỗ trợ việc sử dụng các kỹ thuật mã hóa."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.194,
+            0.657,
+            0.802,
+            0.677
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2. Phân loại, quản lý và sử dụng khóa bí mật và dữ liệu mã hóa."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 15,
+          "bbox": [
+            0.195,
+            0.678,
+            0.754,
+            0.698
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3. Cơ chế mã hóa và kiểm tra tính nguyên vẹn của dữ liệu."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 16,
+          "bbox": [
+            0.195,
+            0.699,
+            0.813,
+            0.72
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "4. Trao đổi dữ liệu qua môi trường mạng và phương tiện lưu trữ;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 17,
+          "bbox": [
+            0.134,
+            0.721,
+            0.912,
+            0.799
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "a) Ban hành quy định về trao đổi thông tin tối thiểu gồm: Phân loại thông tin theo mức độ nhạy cảm; quyền và trách nhiệm của cá nhân khi tiếp cận thông tin; biện pháp đảm bảo tính toàn vẹn, bảo mật khi truyền nhận, xử lý, lưu trữ thông tin; chế độ bảo quản thông tin."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 18,
+          "bbox": [
+            0.134,
+            0.8,
+            0.911,
+            0.84
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "b) Các thông tin, tài liệu, dữ liệu nhạy cảm phải được mã hóa trước khi trao đổi, truyền nhận qua mạng máy tính."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 19,
+          "bbox": [
+            0.134,
+            0.841,
+            0.912,
+            0.898
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "c) Thực hiện các biện pháp quản lý, giám sát và kiểm soát chặt chẽ các trang/cổng thông tin điện tử cung cấp thông tin, dịch vụ, giao dịch trực tuyến cho các tổ chức, cá nhân bên ngoài."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 20,
+          "bbox": [
+            0.194,
+            0.9,
+            0.912,
+            0.922
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "d) Thực hiện biện pháp bảo vệ trang thiết bị, phần mềm phục vụ trao đổi"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 10,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.537,
+            0.039,
+            0.563,
+            0.056
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "11"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.134,
+            0.071,
+            0.912,
+            0.11
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "thông tin nội bộ nhằm hạn chế việc xâm nhập, khai thác bất hợp pháp các thông tin nhạy cảm."
+            }
+          ],
+          "continues_prev": true
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.134,
+            0.112,
+            0.912,
+            0.17
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "5. Sao lưu dự phòng và khôi phục dữ liệu (tần suất sao lưu dự phòng, phương tiện lưu trữ, thời gian lưu trữ; nơi lưu trữ, phương thức lưu trữ và phương thức lấy dữ liệu ra khỏi phương tiện lưu trữ."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.134,
+            0.171,
+            0.912,
+            0.23
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "a) Lập danh sách các dữ liệu, phần mềm cần được sao lưu, có phân loại theo thời gian lưu trữ, thời gian sao lưu, phương pháp sao lưu và thời gian kiểm tra phục hồi hệ thống từ dữ liệu sao lưu."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.134,
+            0.231,
+            0.912,
+            0.29
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "b) Xây dựng tài liệu, quy trình hướng dẫn sao lưu/phục hồi dữ liệu của hệ thống: Đơn vị quản trị hệ thống thực hiện xây dựng Tài liệu hướng dẫn sao lưu cụ thể đối với từng hệ thống cung cấp dịch vụ, hệ thống điều hành mà đơn vị quản lý."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.134,
+            0.291,
+            0.912,
+            0.33
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "6. Cập nhật đồng bộ thông tin, dữ liệu giữa hệ thống sao lưu dự phòng chính và hệ thống phụ."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.134,
+            0.332,
+            0.912,
+            0.391
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "a) Định kỳ hoặc khi có thay đổi cấu hình trên hệ thống thực hiện quy trình sao lưu dự phòng: tập tin cấu hình hệ thống, dữ liệu, thông tin nghiệp vụ và các thông tin, dữ liệu quan trọng khác trên hệ thống (nếu có)."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.134,
+            0.392,
+            0.91,
+            0.431
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "b) Thực hiện sao lưu dữ liệu định kỳ: Công chức phụ trách sao lưu thực hiện sao lưu định kỳ theo phương án sao lưu đã được phê duyệt."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.134,
+            0.432,
+            0.912,
+            0.49
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "c) Kiểm tra định kỳ: Dữ liệu sao lưu phải được lưu trữ an toàn và được kiểm tra thường xuyên đảm bảo sẵn sàng cho việc sử dụng khi cần. Kiểm tra, phục hồi hệ thống từ dữ liệu sao lưu."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 9,
+          "bbox": [
+            0.196,
+            0.491,
+            0.624,
+            0.511
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Điều 14. Quản lý an toàn thiết bị đầu cuối"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.196,
+            0.513,
+            0.76,
+            0.534
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1. Quy định về quản lý truy cập, sử dụng tài nguyên nội bộ"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.134,
+            0.534,
+            0.912,
+            0.575
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "a. Cán bộ chuyên trách công nghệ thông tin có trách nhiệm quản lý các thiết bị công nghệ thông tin phục vụ công việc, hoạt động chung của THADS tỉnh."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.134,
+            0.575,
+            0.912,
+            0.615
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "b. Công chức, người lao động có trách nhiệm sử dụng và bảo quản các thiết bị công nghệ thông tin được cấp để phục vụ công việc hàng ngày."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.134,
+            0.616,
+            0.912,
+            0.675
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "c. Trang thiết bị công nghệ thông tin có lưu trữ dữ liệu, tài liệu khi thay đổi mục đích sử dụng hoặc thanh lý, phải thực hiện các biện pháp xóa, tiêu hủy dữ liệu đó đảm bảo không có khả năng phục hồi."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.134,
+            0.676,
+            0.913,
+            0.753
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "d. Thiết bị công nghệ thông tin có bộ phận lưu trữ dữ liệu khi mang đi bảo hành, bảo dưỡng, sửa chữa bên ngoài hoặc ngừng sử dụng phải tháo bộ phận lưu trữ khỏi thiết bị hoặc xóa thông tin, dữ liệu lưu trữ trên thiết bị (trừ trường hợp để khôi phục dữ liệu)."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 15,
+          "bbox": [
+            0.134,
+            0.754,
+            0.912,
+            0.794
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "đ. Người sử dụng được cấp tài khoản truy cập hệ thống khi có yêu cầu của lãnh đạo, dưới sự giám sát, phân quyền của cán bộ chuyên trách."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 16,
+          "bbox": [
+            0.134,
+            0.796,
+            0.912,
+            0.835
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "e. Cài đặt tường lửa cá nhân để chặn các truy cập từ bên ngoài trái với quy định của cơ quan;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 17,
+          "bbox": [
+            0.134,
+            0.836,
+            0.913,
+            0.894
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "g. Cấu hình máy tính cá nhân chỉ được phép truy cập các thư mục lưu trữ dữ liệu của mình, không truy cập các thư mục lưu trữ dữ liệu của cá nhân khác trên máy tính dùng chung;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 18,
+          "bbox": [
+            0.194,
+            0.895,
+            0.912,
+            0.917
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "h. Sử dụng chức năng mã hóa dữ liệu, khóa thư mục để đề phòng trường"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 11,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.537,
+            0.039,
+            0.564,
+            0.056
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "12"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.135,
+            0.07,
+            0.372,
+            0.091
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "hợp dữ liệu bị đánh cắp;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.134,
+            0.091,
+            0.911,
+            0.132
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "i. Hiển thị đầy đủ phần mở rộng của tập tin để không kích hoạt nhầm tập tin thực thi mà tập tin đó có thể là phần mềm có hại hoặc có chứa mã độc."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 3,
+          "bbox": [
+            0.195,
+            0.133,
+            0.707,
+            0.153
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Điều 15. Phân nhóm sự cố an toàn thông tin mạng"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.134,
+            0.154,
+            0.91,
+            0.194
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1. Sự cố an toàn thông tin mạng nghiêm trọng là sự cố đáp ứng đồng thời các tiêu chí sau:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.133,
+            0.195,
+            0.912,
+            0.293
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "a. Hệ thống thông tin bị sự cố là hệ thống thông tin của THADS tỉnh, các bộ phận thuộc THADS tỉnh và bị một trong số các sự cố sau: Dữ liệu quan trọng của hệ thống không bảo đảm tính toàn vẹn và không có khả năng khôi phục được; Hệ thống bị mất quyền điều khiển; Sự cố có khả năng xảy ra trên diện rộng hoặc gây ra các ảnh hưởng dây chuyền, làm tổn hại cho các hệ thống thông tin;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.134,
+            0.293,
+            0.911,
+            0.331
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "b. Chủ quản hệ thống thông tin không đủ khả năng tự kiểm soát, xử lý sự cố."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.195,
+            0.333,
+            0.565,
+            0.354
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2. Sự cố an toàn thông tin thường gặp:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.195,
+            0.355,
+            0.485,
+            0.375
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "a. Sự cố do bị tấn công mạng;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.134,
+            0.376,
+            0.91,
+            0.416
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "b. Sự cố do lỗi hệ thống, thiết bị, phần mềm, hạ tầng kỹ thuật hoặc do lỗi đường truyền, hosting,...;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.194,
+            0.417,
+            0.74,
+            0.438
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "c. Sự cố do lỗi của người quản trị, vận hành hệ thống, ...;"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 11,
+          "bbox": [
+            0.195,
+            0.439,
+            0.779,
+            0.459
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Điều 16. Quy trình ứng cứu sự cố an toàn thông tin mạng"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.134,
+            0.46,
+            0.911,
+            0.538
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Bước 1: Thông báo sự cố công chức, người lao động tại các phòng thuộc THADS tỉnh, khi gặp sự cố trong quá trình sử dụng máy tính có kết nối mạng thực hiện thông báo ngay cho bộ phận đầu mối/công chức chuyên trách/bán chuyên trách công nghệ thông tin tại đơn vị (Bộ phận ứng cứu sự cố)."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.134,
+            0.538,
+            0.91,
+            0.579
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Bước 2: Tiếp nhận sự cố Bộ phận ứng cứu sự cố tiếp nhận thông tin về sự cố qua các phương thức: điện thoại, trực tiếp,"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.134,
+            0.578,
+            0.91,
+            0.619
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Bước 3: Xác minh/xác nhận sự cố Bộ phận ứng cứu sự cố triển khai tiến hành Xác minh/xác nhận sự cố bao gồm các thông tin như sau:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 15,
+          "bbox": [
+            0.195,
+            0.62,
+            0.829,
+            0.641
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Tình trạng (Sự cố sẽ xảy ra; Sự cố đang xảy ra; Sự cố đã xảy ra);"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 16,
+          "bbox": [
+            0.195,
+            0.642,
+            0.693,
+            0.662
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Mức độ (Sự cố nghiêm trọng; Sự cố bình thường);"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 17,
+          "bbox": [
+            0.195,
+            0.663,
+            0.883,
+            0.684
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Phạm vi (Sự cố diện rộng; Sự cố mạng máy tính; Sự cố một máy tính);"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 18,
+          "bbox": [
+            0.196,
+            0.685,
+            0.458,
+            0.705
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Và địa điểm xảy ra sự cố."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 19,
+          "bbox": [
+            0.134,
+            0.706,
+            0.911,
+            0.745
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Bước 4: Phân loại sự cố Bộ phận ứng cứu sự cố có trách nhiệm phân loại sự cố:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 20,
+          "bbox": [
+            0.134,
+            0.745,
+            0.91,
+            0.787
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Sự cố do lỗi hệ thống, thiết bị, phần mềm, hạ tầng kỹ thuật hoặc do lỗi đường truyền, hosting,.;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 21,
+          "bbox": [
+            0.195,
+            0.787,
+            0.701,
+            0.808
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Sự cố do lỗi của người quản trị, vận hành hệ thống;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 22,
+          "bbox": [
+            0.195,
+            0.808,
+            0.91,
+            0.829
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Sự cố do bị tấn công mạng nhưng trên phạm vi 01 máy tính, có thể khắc"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 23,
+          "bbox": [
+            0.135,
+            0.829,
+            0.647,
+            0.849
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "phục. - Sự cố về tấn công thay đổi giao diện (deface);"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 24,
+          "bbox": [
+            0.195,
+            0.849,
+            0.572,
+            0.87
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Sự cố về tấn công lừa đảo (phishing);"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 25,
+          "bbox": [
+            0.195,
+            0.87,
+            0.65,
+            0.891
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Sự cố về tấn công phát tán mã độc (malware);"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 26,
+          "bbox": [
+            0.195,
+            0.892,
+            0.668,
+            0.914
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Sự cố về tấn công từ chối dịch vụ (DoS/DDoS);"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 12,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.537,
+            0.039,
+            0.564,
+            0.056
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "13"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.195,
+            0.069,
+            0.647,
+            0.092
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Sự cố có yếu tố nước ngoài (hợp tác quốc tế);"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.196,
+            0.092,
+            0.414,
+            0.113
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Sự cố tấn công khác."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.134,
+            0.114,
+            0.911,
+            0.173
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Bước 5: Báo cáo lãnh đạo, xin ý kiến chỉ đạo Ngay sau khi phân loại được sự Bộ phận ứng cứu sự cố có trách nhiệm báo cáo Lãnh đạo đơn vị để xem xét loại sự cố và tuỳ theo đối tượng sẽ tiến hành xử lý."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.134,
+            0.174,
+            0.912,
+            0.271
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Trường hợp sự cố được phân loại thông thường thì Bộ phận ứng cứu sự cố báo cho các bên liên quan để tiếp tục triển khai theo phương án ứng cứu sự cố an toàn thông tin mạng thông thường theo quy trình ứng cứu sự cố thông thường của Thông tư số 20/2017/TT-BTTTT ngày 12/9/2017; báo cáo sự cố đến Đội ứng cứu sự cố an toàn thông tin mạng tỉnh để phối hợp xử lý."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.133,
+            0.271,
+            0.912,
+            0.408
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Trường hợp sự cố được phân loại nghiêm trọng thì gửi báo cáo sự cố đến Đội ứng cứu sự cố an toàn thông tin mạng tỉnh về sự cố nghiêm trọng để có phương án ứng cứu; và tổ chức ứng cứu, xử lý sự cố: các đơn vị tham gia lực lượng ứng cứu; nguồn lực cần thiết để ứng cứu sự cố; dự kiến triệu tập bộ phận tác nghiệp ứng cứu khẩn cấp và thực hiện tiếp các bước tiếp theo quy định tại Điều 14 Quyết định số 05/2017/QĐ-TTg ngày 16/3/2017 của Thủ tướng Chính phủ quy định về hệ thống phương án ứng cứu khẩn cấp bảo đảm an toàn thông tin mạng quốc gia."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.134,
+            0.408,
+            0.912,
+            0.466
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Bước 6: Phối hợp với Đội ứng cứu sự cố an toàn thông tin mạng tỉnh: Thu thập thông tin phục vụ phân tích sự cố; Phân tích sự cố; Xử lý sự cố; Khôi phục, kiểm tra, báo cáo, tổng kết, đánh giá."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 7,
+          "bbox": [
+            0.195,
+            0.467,
+            0.774,
+            0.488
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Điều 17. Kế hoạch ứng phó sự cố an toàn thông tin mạng"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.196,
+            0.489,
+            0.716,
+            0.51
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1. Điều kiện, nguyên tắc, phương châm ứng phó sự cố"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.134,
+            0.51,
+            0.911,
+            0.55
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "a. Tuân thủ các quy định pháp luật về điều phối, ứng cứu sự cố an toàn thông tin (ATTT) mạng."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.195,
+            0.551,
+            0.848,
+            0.572
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "b. Chủ động, kịp thời, nhanh chóng, chính xác, đồng bộ và hiệu quả."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.134,
+            0.573,
+            0.912,
+            0.631
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "c. Phối hợp chặt chẽ, chính xác, đồng bộ và hiệu quả giữa các cơ quan, đơn vị, ứng cứu sự cố trước hết phải được thực hiện, xử lý bằng lực lượng tại chỗ và trách nhiệm chính của chủ quản hệ thống thông tin."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.134,
+            0.632,
+            0.912,
+            0.673
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "d. Tuân thủ các điều kiện, nguyên tắc ưu tiên về duy trì hoạt động của hệ thống thông tin đã được cấp thẩm quyền phê duyệt trong kế hoạch ứng phó sự cố."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.134,
+            0.674,
+            0.912,
+            0.713
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "e. Thông tin trao đổi trong mạng lưới phải được kiểm tra, xác thực đối tượng trước khi thực hiện các bước tác nghiệp tiếp theo."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.134,
+            0.714,
+            0.911,
+            0.752
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "f. Bảo đảm bí mật thông tin khi tham gia, thực hiện các hoạt động ứng cứu sự cố."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 15,
+          "bbox": [
+            0.133,
+            0.754,
+            0.913,
+            0.91
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2. Các bộ phận vận hành, quản lý hệ thống thông tin cần thực hiện thường xuyên việc đánh giá hiện trạng và khả năng bảo đảm ATTT mạng của hệ thống thông tin và các đối tượng cần bảo vệ; đánh giá, dự báo các nguy cơ, sự cố, tấn công mạng có thể xảy ra với các hệ thống thông tin và các đối tượng cần bảo vệ; đánh giá, dự báo các hậu quả, thiệt hại, tác động có thể có nếu xảy ra sự cố; đánh giá về hiện trạng phương tiện, trang thiết bị, công cụ hỗ trợ nhân lực, vật lực phục vụ đối phó, ứng cứu, khắc phục sự cố (bao gồm cả đơn vị đã ký hợp đồng cung cấp dịch vụ nếu có)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 13,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.537,
+            0.039,
+            0.565,
+            0.056
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "14"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.134,
+            0.07,
+            0.912,
+            0.111
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3. Triển khai các nội dung phương án, kịch bản ứng cứu sự cố cho hệ thống thông tin."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.134,
+            0.111,
+            0.912,
+            0.152
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "4. Các bộ phận quản lý, vận hành hệ thống thông tin tổ chức triển khai hoạt động thường trực, điều phối, xử lý, ứng cứu sự cố theo quy định."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.134,
+            0.152,
+            0.913,
+            0.248
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "5. Đầu tư trang thiết bị bảo đảm các điều kiện sẵn sàng đối phó, ứng cứu, khắc phục sự cố: Căn cứ điều kiện, tình hình thực tế tại đơn vị từ đó chủ động trang bị thiết bị, công cụ, phương tiện cần thiết để phục vụ ứng phó sự cố ATTT mạng; chuẩn bị các điều kiện bảo đảm, sẵn sàng đối phó, ứng cứu, khắc phục khi sự cố xảy ra."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 4,
+          "bbox": [
+            0.195,
+            0.251,
+            0.735,
+            0.271
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Điều 18. Quản lý giám sát an toàn hệ thống thông tin"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.134,
+            0.271,
+            0.912,
+            0.33
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1. Công chức và người lao động khi phát hiện dấu hiệu tấn công hoặc sự cố an toàn thông tin mạng cần nhanh chóng báo cho cán bộ chuyên trách/bán chuyên trách của các đơn vị để kịp thời xử lý."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.133,
+            0.332,
+            0.912,
+            0.39
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2. Có phương án và điều động nhân lực có kinh nghiệm thực hiện giám sát, phát hiện và cảnh báo sự cố an toàn thông tin, phối hợp với các đơn vị chuyên trách về ATTT đưa ra cảnh bảo sớm về nguy cơ mất ATTT trong hệ thống."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.194,
+            0.39,
+            0.874,
+            0.412
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3. Phối hợp tích cực trong suốt quá trình giải quyết và khắc phục sự cố."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 8,
+          "bbox": [
+            0.195,
+            0.413,
+            0.701,
+            0.433
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Điều 19. Quản lý phòng chống phần mềm độc hại"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.134,
+            0.434,
+            0.911,
+            0.493
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1. Tất cả các máy trạm phải được trang bị phần mềm phòng chống mã độc. Các phần mềm phòng chống mã độc phải được thiết lập chế độ tự động cập nhật; chế độ tự động quét mã độc khi sao chép, mở các tập tin."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.134,
+            0.494,
+            0.913,
+            0.572
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2. Khi gửi văn bản điện tử gửi qua hệ thống thư điện tử phải có định dạng theo Danh mục tiêu chuẩn kỹ thuật về ứng dụng CNTT trong cơ quan nhà nước như: (.txt), (.doc), (.odt), (.pdf) và các định dạng khác theo quy định, không được gửi các file thực thi (.com), (.bat), (.exe)"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.134,
+            0.573,
+            0.913,
+            0.651
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3. Các công chức, viên chức, người lao động trong đơn vị phải được hướng dẫn về phòng chống mã độc, các rủi ro do mã độc gây ra; không được tự ý cài đặt hoặc gỡ bỏ các phần mềm trên máy trạm khi chưa có sự đồng ý của người có thẩm quyền theo quy định của cơ quan."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.134,
+            0.651,
+            0.912,
+            0.692
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "4. Tất cả các máy tính của đơn vị phải được cấu hình nhằm vô hiệu hóa tính năng tự động thực thi (autoplay) các tập tin trên các thiết bị lưu trữ di động."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.133,
+            0.693,
+            0.912,
+            0.77
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "5. Khi phát hiện ra bất kỳ dấu hiện nào liên quan đến việc bị nhiễm mã độc trên máy trạm (ví dụ: máy hoạt động chậm bất thường, cảnh báo từ phần mềm phòng chống mã độc, mất dữ liệu…), người sử dụng phải báo trực tiếp cho bộ phận có trách nhiệm của đơn vị để xử lý."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.134,
+            0.771,
+            0.912,
+            0.83
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "6. Phần mềm ứng dụng trước khi được cài đặt, sử dụng phải được kiểm tra xem có phần mềm độc hại tồn tại hay không. Tất cả các tập tin, thư mục phải được quét mã độc trước khi sao chép, sử dụng."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 15,
+          "bbox": [
+            0.134,
+            0.831,
+            0.913,
+            0.89
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "7. Định kỳ hằng năm thực hiện kiểm tra và dò quét phần mềm độc hại trên toàn bộ hệ thống; Thực hiện kiểm tra và xử lý phần mềm độc hại khi phát hiện dấu hiệu hoặc cảnh báo về dấu hiệu phần mềm độc hại xuất hiện trên hệ thống."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 16,
+          "bbox": [
+            0.194,
+            0.891,
+            0.736,
+            0.912
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Điều 20. Quản lý giám sát an toàn hệ thống thông tin",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 14,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.537,
+            0.039,
+            0.564,
+            0.056
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "15"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.133,
+            0.07,
+            0.911,
+            0.111
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1. Triển khai hệ thống giám sát trung tâm phải đáp ứng yêu cầu tại khoản 1, Điều 5 Thông tư số 31/2017/TT-BTTTT."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.134,
+            0.112,
+            0.912,
+            0.171
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2. Thông tin giám sát và danh mục các đối tượng giám sát phải đáp ứng yêu cầu tại khoản 2, Điều 5 Thông tư số 31/2017/TT-BTTTT. Kết nối và gửi nhật ký hệ thống từ đối tượng giám sát về hệ thống giám sát."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.134,
+            0.171,
+            0.912,
+            0.211
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3. Thực thi nhiệm vụ giám sát theo quy định tại khoản 3, Điều 5 Thông tư số 31/2017/TT-BTTTT."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.134,
+            0.212,
+            0.911,
+            0.252
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "4. Định kỳ hằng năm tổ chức nâng cao năng lực hoạt động giám sát theo quy định tại Điều 9 Thông tư số 31/2017/TT-BTTTT."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.134,
+            0.253,
+            0.912,
+            0.292
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "5. Chủ quản hệ thống thông tin có trách nhiệm giám sát an toàn thông tin theo quy định tại Điều 14 Thông tư số 31/2017/TT-BTTTT."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 6,
+          "bbox": [
+            0.195,
+            0.293,
+            0.649,
+            0.313
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Điều 21. Quản lý điểm yếu an toàn thông tin"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.196,
+            0.315,
+            0.767,
+            0.334
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1. Cán bộ chuyên trách về an toàn thông tin có trách nhiệm:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.134,
+            0.336,
+            0.912,
+            0.414
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "a) Quản lý thông tin điểm yếu an toàn thông tin đối với từng thành phần có trong hệ thống (hệ điều hành, máy chủ, ứng dụng, dịch vụ…); Phân loại mức độ nguy hiểm của điểm yếu; Xây dựng phương án và quy trình xử lý đối với từng mức độ nguy hiểm của điểm yếu."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.134,
+            0.415,
+            0.912,
+            0.494
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "b) Báo cáo Lãnh đạo THADS tỉnh ngay khi phát hiện điểm yếu an toàn thông tin ở mức độ nghiêm trọng. Thực hiện cảnh báo và xử lý điểm yếu an toàn thông tin theo chỉ đạo. Việc xử lý điểm yếu an toàn thông tin phải bảo đảm không giảm ảnh hưởng/gián đoạn hoạt động của hệ thống."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.134,
+            0.494,
+            0.912,
+            0.552
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "c) Xây dựng phương án xử lý tạm thời đối với trường hợp điểm yếu an toàn thông tin chưa được khắc phục và phương án khôi phục hệ thống trong trường hợp xử lý điểm yếu thất bại."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.134,
+            0.554,
+            0.912,
+            0.611
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "d) Có trách nhiệm phối hợp với các nhóm chuyên gia, bên cung cấp dịch vụ hỗ trợ trong việc xử lý, khắc phục điểm yếu an toàn thông tin đối với các điểm yếu khi cần thiết."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.134,
+            0.612,
+            0.912,
+            0.672
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2. Đối với hệ thống/hệ thống thành phần được đề xuất là cấp độ 3 trở lên phải thực hiện kiểm tra, đánh giá và xử lý điểm yếu an toàn thông tin cho thiết bị hệ thống, máy chủ, dịch vụ trước khi đưa vào sử dụng."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.134,
+            0.673,
+            0.912,
+            0.751
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3. Định kỳ hằng năm kiểm tra, đánh giá điểm yếu an toàn thông tin cho toàn bộ hệ thống thông tin; Thực hiện quy trình kiểm tra, đánh giá, xử lý điểm yếu an toàn thông tin khi có thông tin hoặc nhận được cảnh báo về điểm yếu an toàn thông tin đối với thành phần cụ thể trong hệ thống."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.134,
+            0.752,
+            0.912,
+            0.811
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "4. Hoạt động đánh giá phát hiện mã độc, lỗ hổng, điểm yếu, thử nghiệm xâm nhập hệ thống thực hiện theo quy định tại điểm c khoản 2 Điều 20 Nghị định số 85/2016/NĐ-CP và Điều 11 Thông tư số 12/2022/TT-BTTTT."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 15,
+          "bbox": [
+            0.196,
+            0.811,
+            0.698,
+            0.832
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Điều 22. Quản lý an toàn người sử dụng đầu cuối"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 16,
+          "bbox": [
+            0.197,
+            0.834,
+            0.644,
+            0.854
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1. Quản lý truy cập, sử dụng tài nguyên nội bộ"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 17,
+          "bbox": [
+            0.134,
+            0.855,
+            0.912,
+            0.914
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "a) Người sử dụng khi truy cập, sử dụng tài nguyên nội bộ, truy cập mạng và tài nguyên trên Internet phải tuân thủ các quy định của pháp luật về bảo đảm an toàn thông tin và các quy định của cơ quan, tổ chức."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 15,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.537,
+            0.039,
+            0.564,
+            0.056
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "16"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.135,
+            0.07,
+            0.911,
+            0.111
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "b) Khi cài đặt, kết nối máy tính/thiết bị đầu cuối phải thực hiện theo hướng dẫn/quy trình dưới sự giám sát của bộ phận chuyên trách về an toàn thông tin."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.135,
+            0.112,
+            0.91,
+            0.151
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "c) Máy tính/thiết bị đầu cuối phải được xử lý điểm yếu an toàn thông tin, cấu hình cứng hóa bảo mật trước khi kết nối vào hệ thống."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.134,
+            0.153,
+            0.912,
+            0.23
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "d) Không sử dụng các máy tính thuộc sở hữu cá nhân (máy xách tay của cá nhân, thiết bị di động thông minh) hoặc những thiết bị lưu trữ di động cá nhân vào mục đích riêng. Hạn chế tối đa việc sử dụng các thiết bị lưu trữ ngoài để sao chép, di chuyển dữ liệu."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.134,
+            0.231,
+            0.912,
+            0.289
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "e) Việc sử dụng các thiết bị lưu trữ ngoài như ổ cứng di động, các loại thẻ nhớ, thiết bị lưu trữ USB,... phải thường xuyên quét mã độc trước khi đọc hoặc sao chép dữ liệu."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.195,
+            0.292,
+            0.699,
+            0.311
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2. Quản lý truy cập mạng và tài nguyên trên Internet"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.135,
+            0.313,
+            0.912,
+            0.372
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "a) Nghiêm túc chấp hành các quy chế, quy trình nội bộ và các quy định khác của pháp luật về an toàn thông tin mạng. Chịu trách nhiệm bảo đảm an toàn thông tin mạng trong phạm vi trách nhiệm và quyền hạn được giao."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.135,
+            0.372,
+            0.911,
+            0.412
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "b) Có trách nhiệm tự quản lý, bảo quản thiết bị, tài khoản, ứng dụng mà mình được giao sử dụng."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.134,
+            0.413,
+            0.912,
+            0.471
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "c) Khi phát hiện nguy cơ hoặc sự cố mất an toàn thông tin mạng phải báo cáo ngay với cấp trên và bộ phận phụ trách công nghệ thông tin của cơ quan, đơn vị để kịp thời ngăn chặn và xử lý."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.134,
+            0.472,
+            0.911,
+            0.512
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "d) Tham gia các chương trình đào tạo, hội nghị về an toàn thông tin mạng được tỉnh hoặc đơn vị chuyên môn tổ chức."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.134,
+            0.513,
+            0.912,
+            0.552
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Điều 23. Kết thúc vận hành, khai thác, thanh lý, hủy bỏ hệ thống thông tin",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.134,
+            0.553,
+            0.912,
+            0.612
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1. Khi kết thúc vận hành, khai thác, thanh lý, hủy bỏ hệ thống phải được bộ phận chuyên trách an toàn thông tin thực hiện kiểm tra, đánh giá bảo đảm an toàn thông tin."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.134,
+            0.613,
+            0.912,
+            0.672
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2. Quá trình xử lý thông tin trên hệ thống phải được thực hiện khi thay đổi mục đích sử dụng hoặc gỡ bỏ theo phương án kỹ thuật được lãnh đạo THADS tỉnh phê duyệt."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 13,
+          "bbox": [
+            0.218,
+            0.671,
+            0.888,
+            0.711
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Chương IV: KIỂM TRA, ĐÁNH GIÁ VÀ QUẢN LÝ RỦI RO AN TOÀN THÔNG TIN"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "paragraph_title",
+          "index": 14,
+          "bbox": [
+            0.201,
+            0.713,
+            0.69,
+            0.734
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Điều 23. Nội dung, hình thức kiểm tra, đánh giá"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 15,
+          "bbox": [
+            0.197,
+            0.735,
+            0.498,
+            0.755
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1. Nội dung kiểm tra, đánh giá:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 16,
+          "bbox": [
+            0.134,
+            0.757,
+            0.91,
+            0.796
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "a) Kiểm tra việc tuân thủ quy định của pháp luật về bảo đảm an toàn hệ thống thông tin theo cấp độ;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 17,
+          "bbox": [
+            0.194,
+            0.797,
+            0.883,
+            0.818
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "b) Đánh giá hiệu quả của biện pháp bảo đảm an toàn hệ thống thông tin;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 18,
+          "bbox": [
+            0.135,
+            0.819,
+            0.91,
+            0.858
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "c) Đánh giá phát hiện mã độc, lỗ hổng, điểm yếu, thử nghiệm xâm nhập hệ thống;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 19,
+          "bbox": [
+            0.195,
+            0.859,
+            0.847,
+            0.88
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "d) Kiểm tra, đánh giá khác do chủ quản hệ thống thông tin quy định."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 20,
+          "bbox": [
+            0.195,
+            0.881,
+            0.504,
+            0.901
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2. Hình thức kiểm tra, đánh giá:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 21,
+          "bbox": [
+            0.195,
+            0.902,
+            0.911,
+            0.924
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "a) Kiểm tra, đánh giá định kỳ theo kế hoạch của chủ quản hệ thống thông"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 16,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.537,
+            0.039,
+            0.564,
+            0.056
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "17"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.135,
+            0.072,
+            0.175,
+            0.09
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "tin;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.194,
+            0.091,
+            0.838,
+            0.114
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "b) Kiểm tra, đánh giá đột xuất theo yêu cầu của cấp có thẩm quyền."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.195,
+            0.114,
+            0.671,
+            0.135
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3. Cấp có thẩm quyền yêu cầu kiểm tra, đánh giá:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.194,
+            0.136,
+            0.576,
+            0.156
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "a) Đơn vị chuyên trách ATTT của tỉnh;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.194,
+            0.157,
+            0.677,
+            0.177
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "b) Đội ứng cứu sự cố an toàn thông tin mạng tỉnh;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.134,
+            0.177,
+            0.911,
+            0.218
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "4. Đơn vị chủ trì kiểm tra, đánh giá là đơn vị được cấp có thẩm quyền giao nhiệm vụ hoặc được lựa chọn để thực hiện nhiệm vụ kiểm tra, đánh giá."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.134,
+            0.219,
+            0.911,
+            0.259
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "5. Đối tượng kiểm tra, đánh giá là chủ quản hệ thống thông tin hoặc đơn vị vận hành hệ thống thông tin và các hệ thống thông tin có liên quan."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.134,
+            0.26,
+            0.91,
+            0.3
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Điều 24. Kiểm tra việc tuân thủ quy định về an toàn thông tin và hiệu quả của biện pháp bảo đảm an toàn thông tin",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.197,
+            0.301,
+            0.493,
+            0.321
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1. Nội dung kiểm tra, đánh giá"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.134,
+            0.321,
+            0.912,
+            0.381
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "a) Kiểm tra việc xác định cấp độ an toàn hệ thống thông tin và triển khai phương án bảo đảm an toàn thông tin; Kiểm tra hiệu quả của các biện pháp bảo đảm an toàn thông tin."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.133,
+            0.381,
+            0.912,
+            0.42
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "b) Kiểm tra công tác giám sát an toàn thông tin; ứng cứu sự cố an toàn thông tin."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.194,
+            0.421,
+            0.601,
+            0.442
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "c) Kiểm tra các nội dung khác tại quy chế."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.195,
+            0.443,
+            0.431,
+            0.463
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2. Thẩm quyền kiểm tra"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.195,
+            0.466,
+            0.574,
+            0.485
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "a) Đơn vị chuyên trách ATTT của tỉnh;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 15,
+          "bbox": [
+            0.195,
+            0.487,
+            0.439,
+            0.507
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "b) Ủy ban nhân dân tỉnh;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 16,
+          "bbox": [
+            0.195,
+            0.509,
+            0.681,
+            0.528
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "c) Các đơn vị khác tự kiểm tra trong nội bộ đơn vị."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 17,
+          "bbox": [
+            0.133,
+            0.53,
+            0.913,
+            0.645
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3. Hoạt động kiểm tra về an toàn thông tin do THADS tỉnh thực hiện tại các đơn vị trực thuộc công tác ứng dụng công nghệ thông tin hằng năm, theo kế hoạch được phê duyệt. Hoạt động kiểm tra về an toàn thông tin do các cơ quan, đơn vị trong địa bàn tỉnh thực hiện có thể lồng ghép trong chương trình kiểm tra công tác ứng dụng công nghệ thông tin hàng năm, theo kế hoạch được Lãnh đạo đơn vị phê duyệt."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 18,
+          "bbox": [
+            0.195,
+            0.647,
+            0.615,
+            0.667
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Điều 25. Quản lý rủi ro an toàn thông tin"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "paragraph_title",
+          "index": 19,
+          "bbox": [
+            0.197,
+            0.669,
+            0.419,
+            0.687
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1. Xác định mức rủi ro"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 20,
+          "bbox": [
+            0.133,
+            0.689,
+            0.912,
+            0.787
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "a) Nhận biết tài sản thông qua xác định và thu thập thông tin đầy đủ về tài sản của mình đang quản lý, đặc biệt là các thông tin liên quan đến đặc điểm, nơi lưu trữ, mức độ quan trọng và giá trị, đặc thù của tài sản. Đánh giá các nguy cơ, điểm yếu đối với tài sản đó, từ đó có thể đánh giá xem mỗi tài sản khi gặp rủi ro thì sẽ gây ra hậu quả, mức độ ảnh hưởng thế nào đối với cơ quan, tổ chức"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 21,
+          "bbox": [
+            0.132,
+            0.787,
+            0.914,
+            0.925
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "b) Phân loại nhóm các điểm yếu: Nhóm các điểm yếu liên quan đến tồn tại lỗ hổng, điểm yếu an toàn thông tin trong hệ thống; Nhóm các điểm yếu liên quan đến thiếu hoặc không đáp ứng các biện pháp quản lý: Không có quy định về sử dụng mật khẩu an toàn; không có quy định về lưu trữ có mã hóa, không có quy định về quy trình xử lý sự cố, không có quy định về bảo đảm an toàn thông tin phía người sử dụng.v.v.; Nhóm các điểm yếu liên quan đến thiếu hoặc không đáp ứng các biện pháp kỹ thuật: Không có biện pháp phòng chống xâm nhập, không"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 17,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.537,
+            0.039,
+            0.564,
+            0.056
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "18"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.134,
+            0.071,
+            0.912,
+            0.129
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "có biện pháp phòng chống mã độc, không có biện pháp phòng chống tấn công.v.v.; Nhóm các điểm yếu khác liên quan đến các nguy cơ mất an toàn thông tin từ bên thứ ba."
+            }
+          ],
+          "continues_prev": true
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.134,
+            0.13,
+            0.912,
+            0.209
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "c) Phân loại các mối đe dọa: Nhóm các mối đe dọa từ việc tồn tại, điểm yếu, lỗ hổng trong hệ thống; Nhóm các mối đe dọa từ việc thiếu hoặc không đáp ứng 20 các biện pháp quản lý; Nhóm các mối đe dọa từ việc thiếu hoặc không đáp ứng các biện pháp kỹ thuật."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.134,
+            0.209,
+            0.91,
+            0.249
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "d) Đánh giá hậu quả và khả năng xảy ra sự cố, xác định mức rủi ro bao gồm các mức thấp, trung bình, cao, rất cao, cực cao."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.134,
+            0.25,
+            0.912,
+            0.309
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2. Quy trình đánh giá và quản lý rủi ro bao gồm 04 bước: (1) Thiết lập bối cảnh; (2) Đánh giá rủi ro; (3) Xử lý rủi ro; (4) Chấp nhận rủi ro và 02 quá trình cần thực hiện song song: Truyền thông và tư vấn rủi ro, Giám sát và soát xét rủi ro."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.134,
+            0.31,
+            0.912,
+            0.368
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3. Biện pháp kiểm soát rủi ro được thực hiện theo yêu cầu an toàn cơ bản trong Hồ sơ đề xuất cấp độ của Hệ thống thông tin được cấp có thẩm quyền phê duyệt."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 6,
+          "bbox": [
+            0.194,
+            0.369,
+            0.866,
+            0.412
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Chương V: TRÁCH NHIỆM BẢO ĐẢM AN NINH MẠNG Điều 26. Triển khai hoạt động bảo vệ an ninh mạng trong cơ quan"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.196,
+            0.413,
+            0.807,
+            0.434
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1. Nội dung triển khai hoạt động bảo vệ an ninh mạng bao gồm:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.134,
+            0.434,
+            0.91,
+            0.474
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "a) Xây dựng phương án bảo đảm an ninh mạng đối với hệ thống thông tin; phương án ứng phó, khắc phục sự cố an ninh mạng."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.134,
+            0.475,
+            0.912,
+            0.534
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "b) Ứng dụng, triển khai phương án, biện pháp, công nghệ bảo vệ an ninh mạng đối với hệ thống thông tin và thông tin, tài liệu được lưu trữ, soạn thảo, truyền đưa trên hệ thống thông tin thuộc phạm vi quản lý."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.134,
+            0.534,
+            0.912,
+            0.593
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "c) Tổ chức bồi dưỡng kiến thức về an ninh mạng cho công chức, viên chức, người lao động; nâng cao năng lực bảo vệ an ninh mạng cho lực lượng bảo vệ an ninh mạng;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.134,
+            0.594,
+            0.912,
+            0.653
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "d) Bảo vệ an ninh mạng trong hoạt động cung cấp dịch vụ trực tuyến, cung cấp, trao đổi, thu thập thông tin với cơ quan, tổ chức, cá nhân, chia sẻ thông tin trong nội bộ và với cơ quan khác"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.134,
+            0.654,
+            0.912,
+            0.712
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "đ) Triển khai kiểm tra an ninh mạng đối với hệ thống thông tin; phòng, chống hành vi vi phạm pháp luật về an ninh mạng; ứng phó, khắc phục sự cố an ninh mạng."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.134,
+            0.714,
+            0.911,
+            0.753
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2. Người đứng đầu cơ quan, đơn vị có trách nhiệm triển khai hoạt động bảo vệ an ninh mạng thuộc quyền quản lý."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.194,
+            0.755,
+            0.699,
+            0.775
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3. Lực lượng bảo vệ an ninh mạng của THADS tỉnh."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 15,
+          "bbox": [
+            0.359,
+            0.776,
+            0.747,
+            0.796
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Chương VI: TỔ CHỨC THỰC HIỆN"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "paragraph_title",
+          "index": 16,
+          "bbox": [
+            0.195,
+            0.796,
+            0.569,
+            0.817
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Điều 27. Tổ chức triển khai Quy chế"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 17,
+          "bbox": [
+            0.197,
+            0.819,
+            0.769,
+            0.839
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1. Quy chế này có hiệu lực thi hành kể từ ngày ký ban hành."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 18,
+          "bbox": [
+            0.134,
+            0.841,
+            0.911,
+            0.879
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2. Các phòng, tổ chức thuộc THADS tỉnh tổ chức phổ biến, quán triệt và triển khai thực hiện Quy chế này."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 19,
+          "bbox": [
+            0.195,
+            0.88,
+            0.75,
+            0.901
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Điều 28. Xây dựng, rà soát, cập nhật, bổ sung Quy chế"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 20,
+          "bbox": [
+            0.197,
+            0.903,
+            0.911,
+            0.923
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1. Định kỳ 03 năm hoặc khi Quy chế bảo đảm an toàn thông tin không còn"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 18,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.537,
+            0.039,
+            0.564,
+            0.055
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "19"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.134,
+            0.071,
+            0.911,
+            0.13
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "phù hợp với tình hình thực tế thì tiến hành rà soát, cập nhật, bổ sung, ban hành Quy chế mới. Quy chế được thông qua Lãnh đạo THADS tỉnh, các phòng, đơn vị trực thuộc trước khi công bố áp dụng."
+            }
+          ],
+          "continues_prev": true
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.134,
+            0.13,
+            0.912,
+            0.189
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2. Trong quá trình thực hiện nếu có vấn đề phát sinh, vướng mắc, các phòng đơn vị trực thuộc phản ánh kịp thời về THADS tỉnh (qua Văn phòng) để xem xét, bổ sung, sửa đổi."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 3,
+          "bbox": [
+            0.195,
+            0.191,
+            0.721,
+            0.211
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Điều 29. Bộ phận chuyên trách về an toàn thông tin"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.135,
+            0.212,
+            0.91,
+            0.252
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1. Giao cán bộ quản trị mạng là công chức Văn phòng THADS tỉnh, là bộ phận chuyên trách về ATTT cho hệ thống."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.134,
+            0.252,
+            0.912,
+            0.33
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2. Văn phòng THADS tỉnh chủ trì, phối hợp với các phòng, tổ chức, đơn vị thuộc THADS tỉnh và đơn vị trực thuộc tiến hành kiểm tra công tác bảo đảm an toàn thông tin mạng định kỳ hằng năm hoặc theo chỉ đạo của Trưởng THADS tỉnh./."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "is_full_document": true,
+  "schema": "docvortex.middle",
+  "schema_version": "2.0"
+}

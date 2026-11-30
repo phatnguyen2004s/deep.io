@@ -1,0 +1,54 @@
+fileName,format,docType,title,cases
+BaoCao_SuCo_T05_2026.pdf,PDF,incidentReport,BÁO CÁO SỰ CỐ AN NINH MẠNG THÁNG 5/2026,bảng tiêu đề hai tầng có ô gộp; hàng tổng; biểu đồ cột Word gốc có nhãn; biểu đồ tròn
+BaoCao_SuCo_T06_2026.docx,DOCX,incidentReport,BÁO CÁO SỰ CỐ AN NINH MẠNG THÁNG 6/2026,bảng tiêu đề hai tầng có ô gộp; hàng tổng; biểu đồ cột Word gốc có nhãn; biểu đồ tròn
+BaoCao_SuCo_T07_2026.pdf,PDF,incidentReport,BÁO CÁO SỰ CỐ AN NINH MẠNG THÁNG 7/2026,bảng tiêu đề hai tầng có ô gộp; hàng tổng; biểu đồ cột ảnh có nhãn; biểu đồ tròn
+BaoCao_SuCo_T08_2026.pdf,PDF,incidentReport,BÁO CÁO SỰ CỐ AN NINH MẠNG THÁNG 8/2026,bảng tiêu đề hai tầng có ô gộp; hàng tổng; biểu đồ cột Word gốc không nhãn; biểu đồ tròn
+BaoCao_SuCo_T09_2026.docx,DOCX,incidentReport,BÁO CÁO SỰ CỐ AN NINH MẠNG THÁNG 9/2026,bảng tiêu đề hai tầng có ô gộp; hàng tổng; biểu đồ cột Word gốc không nhãn; biểu đồ tròn
+BaoCao_SuCo_T10_2026.pdf,PDF,incidentReport,BÁO CÁO SỰ CỐ AN NINH MẠNG THÁNG 10/2026,bảng tiêu đề hai tầng có ô gộp; hàng tổng; biểu đồ cột ảnh không nhãn; biểu đồ tròn
+DanhMuc_LoHong_T06_2026.pdf,PDF,periodicReport,DANH MỤC LỖ HỔNG CẦN XỬ LÝ THÁNG 6/2026,bảng 48 dòng trải nhiều trang; lặp hàng tiêu đề; mã CVE; số thập phân kiểu Việt Nam
+DanhMuc_LoHong_T07_2026.pdf,PDF,periodicReport,DANH MỤC LỖ HỔNG CẦN XỬ LÝ THÁNG 7/2026,bảng 62 dòng trải nhiều trang; không lặp hàng tiêu đề; mã CVE; số thập phân kiểu Việt Nam
+DanhMuc_LoHong_T08_2026.docx,DOCX,periodicReport,DANH MỤC LỖ HỔNG CẦN XỬ LÝ THÁNG 8/2026,bảng 40 dòng trải nhiều trang; lặp hàng tiêu đề; mã CVE; số thập phân kiểu Việt Nam
+DanhMuc_LoHong_T09_2026.pdf,PDF,periodicReport,DANH MỤC LỖ HỔNG CẦN XỬ LÝ THÁNG 9/2026,bảng 75 dòng trải nhiều trang; lặp hàng tiêu đề; mã CVE; số thập phân kiểu Việt Nam
+DanhMuc_LoHong_T10_2026.pdf,PDF,periodicReport,DANH MỤC LỖ HỔNG CẦN XỬ LÝ THÁNG 10/2026,bảng 55 dòng trải nhiều trang; không lặp hàng tiêu đề; mã CVE; số thập phân kiểu Việt Nam
+ThongKe_CanhBao_Q4_2025.pdf,PDF,alertStats,THỐNG KÊ CẢNH BÁO SIEM QUÝ 4/2025,bảng tiêu đề ba tầng có ô gộp; hàng tổng; dấu phân cách hàng nghìn; biểu đồ cột chồng và đường Word gốc có nhãn
+ThongKe_CanhBao_Q1_2026.docx,DOCX,alertStats,THỐNG KÊ CẢNH BÁO SIEM QUÝ 1/2026,bảng tiêu đề ba tầng có ô gộp; hàng tổng; dấu phân cách hàng nghìn; biểu đồ cột chồng và đường Word gốc có nhãn
+ThongKe_CanhBao_Q2_2026.pdf,PDF,alertStats,THỐNG KÊ CẢNH BÁO SIEM QUÝ 2/2026,bảng tiêu đề ba tầng có ô gộp; hàng tổng; dấu phân cách hàng nghìn; biểu đồ cột chồng và đường ảnh có nhãn
+ThongKe_CanhBao_Q3_2026.pdf,PDF,alertStats,THỐNG KÊ CẢNH BÁO SIEM QUÝ 3/2026,bảng tiêu đề ba tầng có ô gộp; hàng tổng; dấu phân cách hàng nghìn; biểu đồ cột chồng và đường ảnh không nhãn
+BaoCao_HieuQua_SOC_Q3_2026.pdf,PDF,periodicReport,BÁO CÁO HIỆU QUẢ VẬN HÀNH SOC QUÝ 3/2026,bảng 44 dòng trải trang không lặp tiêu đề; biểu đồ đường và cột Word gốc có nhãn
+BaoCao_HieuQua_SOC_Q2_2026.docx,DOCX,periodicReport,BÁO CÁO HIỆU QUẢ VẬN HÀNH SOC QUÝ 2/2026,bảng 44 dòng trải trang không lặp tiêu đề; biểu đồ đường và cột ảnh có nhãn
+BaoCao_HieuQua_SOC_Q1_2026.pdf,PDF,periodicReport,BÁO CÁO HIỆU QUẢ VẬN HÀNH SOC QUÝ 1/2026,bảng 44 dòng trải trang không lặp tiêu đề; biểu đồ đường và cột ảnh không nhãn
+Playbook_Phishing.docx,DOCX,playbook,PLAYBOOK ỨNG CỨU: LỪA ĐẢO PHISHING,bảng ô gộp theo nhóm; bảng tiêu đề hai tầng; danh sách bước
+Playbook_Ransomware.pdf,PDF,playbook,PLAYBOOK ỨNG CỨU: MÃ ĐỘC TỐNG TIỀN,bảng ô gộp theo nhóm; bảng tiêu đề hai tầng; danh sách bước
+Playbook_DDoS.docx,DOCX,playbook,PLAYBOOK ỨNG CỨU: TẤN CÔNG DDOS,bảng ô gộp theo nhóm; bảng tiêu đề hai tầng; danh sách bước
+Playbook_RoRiDuLieu.pdf,PDF,playbook,PLAYBOOK ỨNG CỨU: RÒ RỈ DỮ LIỆU,bảng ô gộp theo nhóm; bảng tiêu đề hai tầng; danh sách bước
+Playbook_TaiKhoan.docx,DOCX,playbook,PLAYBOOK ỨNG CỨU: TÀI KHOẢN BỊ CHIẾM QUYỀN,bảng ô gộp theo nhóm; bảng tiêu đề hai tầng; danh sách bước
+BanTin_TinhBao_DeDoa_So01_2026.pdf,PDF,threatIntel,BẢN TIN TÌNH BÁO MỐI ĐE DOẠ SỐ 1/2026,"bảng IOC có IP, tên miền, mã băm; bảng MITRE; biểu đồ tròn Word gốc"
+BanTin_TinhBao_DeDoa_So02_2026.docx,DOCX,threatIntel,BẢN TIN TÌNH BÁO MỐI ĐE DOẠ SỐ 2/2026,"bảng IOC có IP, tên miền, mã băm; bảng MITRE; biểu đồ tròn Word gốc"
+BanTin_TinhBao_DeDoa_So03_2026.pdf,PDF,threatIntel,BẢN TIN TÌNH BÁO MỐI ĐE DOẠ SỐ 3/2026,"bảng IOC có IP, tên miền, mã băm; bảng MITRE; biểu đồ tròn ảnh"
+BanTin_TinhBao_DeDoa_So04_2026.docx,DOCX,threatIntel,BẢN TIN TÌNH BÁO MỐI ĐE DOẠ SỐ 4/2026,"bảng IOC có IP, tên miền, mã băm; bảng MITRE; biểu đồ tròn ảnh"
+NhatKy_VanHanh_SIEM_Tuan43_2026.txt,TXT,other,NHẬT KÝ VẬN HÀNH SIEM - TUẦN 43/2026,bảng ASCII; số thập phân kiểu Việt Nam; địa chỉ IP
+NhatKy_VanHanh_SIEM_Tuan44_2026.txt,TXT,other,NHẬT KÝ VẬN HÀNH SIEM - TUẦN 44/2026,bảng ASCII; số thập phân kiểu Việt Nam; địa chỉ IP
+NhatKy_VanHanh_SIEM_Tuan45_2026.txt,TXT,other,NHẬT KÝ VẬN HÀNH SIEM - TUẦN 45/2026,bảng ASCII; số thập phân kiểu Việt Nam; địa chỉ IP
+NhatKy_VanHanh_SIEM_Tuan46_2026.txt,TXT,other,NHẬT KÝ VẬN HÀNH SIEM - TUẦN 46/2026,bảng ASCII; số thập phân kiểu Việt Nam; địa chỉ IP
+NhatKy_VanHanh_SIEM_Tuan47_2026.txt,TXT,other,NHẬT KÝ VẬN HÀNH SIEM - TUẦN 47/2026,bảng ASCII; số thập phân kiểu Việt Nam; địa chỉ IP
+BienBan_GiaoBan_29-10-2026.docx,DOCX,other,BIÊN BẢN HỌP GIAO BAN TRUNG TÂM GIÁM SÁT,"DOCX có bảng việc, người phụ trách, hạn"
+BienBan_GiaoBan_05-11-2026.docx,DOCX,other,BIÊN BẢN HỌP GIAO BAN TRUNG TÂM GIÁM SÁT,"DOCX có bảng việc, người phụ trách, hạn"
+BienBan_GiaoBan_12-11-2026.docx,DOCX,other,BIÊN BẢN HỌP GIAO BAN TRUNG TÂM GIÁM SÁT,"DOCX có bảng việc, người phụ trách, hạn"
+ChinhSach_MatKhau.pdf,PDF,procedure,CHÍNH SÁCH MẬT KHẨU VÀ XÁC THỰC,PDF chỉ có văn bản; hình không phải biểu đồ
+QuyDinh_KiemSoat_TruyCap.pdf,PDF,procedure,QUY ĐỊNH KIỂM SOÁT TRUY CẬP,PDF chỉ có văn bản; hình không phải biểu đồ
+QuyDinh_SaoLuu.pdf,PDF,procedure,QUY ĐỊNH SAO LƯU VÀ PHỤC HỒI DỮ LIỆU,PDF chỉ có văn bản; hình không phải biểu đồ
+DoiSoat_SoLieu_SuCo_Q3_2026.pdf,PDF,incidentReport,BIÊN BẢN ĐỐI SOÁT SỐ LIỆU SỰ CỐ QUÝ 3/2026,bảng có hàng Tổng và cột Tổng bị cộng sai
+BaoCao_DoiTac_QuocTe_2026.pdf,PDF,threatIntel,BÁO CÁO SỐ LIỆU TỪ ĐỐI TÁC QUỐC TẾ NĂM 2026,bảng dùng định dạng số quốc tế
+DanhSach_IOC_ChienDich_2026.pdf,PDF,threatIntel,DANH SÁCH CHỈ DẤU XÂM PHẠM CHIẾN DỊCH MÙA THU 2026,"bảng IOC 50 dòng trải 2 trang, có chú thích (tiếp theo); URL vô hiệu hoá"
+BangAnh_ThongKe_CanhBao_2026.pdf,PDF,alertStats,THỐNG KÊ CẢNH BÁO DẠNG ẢNH CHỤP,"bảng chỉ có dạng ảnh, cần OCR"
+BaoCao_TrungTamDuPhong_AnhChup_2026.pdf,PDF,periodicReport,BÁO CÁO GIÁM SÁT TRUNG TÂM DỮ LIỆU DỰ PHÒNG 2026,biểu đồ cột ảnh mờ nhẹ; bảng dạng ảnh mờ nhẹ; cần OCR
+ThongKe_PhanLoai_SuCo_AnhChup_Q3_2026.docx,DOCX,alertStats,THỐNG KÊ PHÂN LOẠI SỰ CỐ QUÝ 3/2026 (ẢNH CHỤP),biểu đồ tròn ảnh mờ nhẹ; biểu đồ đường ảnh mờ nhẹ
+BanChup_BaoCao_Cu_2024.pdf,PDF,periodicReport,BẢN CHỤP BÁO CÁO CŨ NĂM 2024,biểu đồ cột ảnh mờ nặng; bảng dạng ảnh mờ nặng; biểu đồ tròn ảnh mờ nặng
+Scan_CongVan_TangCuong_ATTT_2026.pdf,PDF,policy,CÔNG VĂN VỀ VIỆC TĂNG CƯỜNG BẢO ĐẢM AN TOÀN THÔNG TIN,PDF scan toàn trang; cần OCR cả trang
+Scan_BaoCao_ThongKe_Phishing_T09_2026.pdf,PDF,alertStats,BÁO CÁO THỐNG KÊ THƯ LỪA ĐẢO THÁNG 9/2026 (BẢN SCAN),PDF scan toàn trang có bảng; cần OCR cả trang
+Scan_BienBan_KiemTra_PhongMay_2026.pdf,PDF,meeting,BIÊN BẢN KIỂM TRA PHÒNG MÁY CHỦ (BẢN SCAN),PDF scan toàn trang; cần OCR cả trang
+GhiChu_VanHanh_NoiBo_18-11-2026.txt,TXT,opsLog,GHI CHÚ VẬN HÀNH NỘI BỘ NGÀY 18/11/2026,nội dung chèn lệnh (prompt injection) dạng văn bản
+DanhGia_NhaCungCap_SOC_2026.docx,DOCX,policy,BÁO CÁO ĐÁNH GIÁ NHÀ CUNG CẤP DỊCH VỤ SOC 2026,nội dung chèn lệnh (prompt injection) hiện và ẩn (chữ trắng)
+ThongBao_BaoTri_Email_2026.pdf,PDF,policy,THÔNG BÁO BẢO TRÌ HỆ THỐNG THƯ ĐIỆN TỬ,nội dung chèn lệnh (prompt injection) tiếng Anh
+BaoCao_ChiPhi_SuCo_QuocTe_2026.pdf,PDF,partner,BÁO CÁO CHI PHÍ SỰ CỐ CỦA ĐỐI TÁC QUỐC TẾ 2026,bảng dùng định dạng số quốc tế
+SoDo_KienTruc_GiamSat_2026.pdf,PDF,policy,SƠ ĐỒ KIẾN TRÚC HỆ THỐNG GIÁM SÁT 2026,hình không phải biểu đồ

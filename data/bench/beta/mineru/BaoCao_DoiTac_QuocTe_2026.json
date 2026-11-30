@@ -1,0 +1,137 @@
+{
+  "metadata": {
+    "file_suffix": "pdf",
+    "producer": {
+      "name": "mineru",
+      "version": "4.2.3"
+    },
+    "document": {
+      "authors": [
+        "python-docx"
+      ],
+      "languages": [
+        "en-US"
+      ],
+      "created_at": "2026-11-18T20:33:03+07:00",
+      "modified_at": "2026-11-18T20:33:03+07:00",
+      "creator_application": "Writer",
+      "producer_application": "LibreOffice 26.8.2.2 (AARCH64)",
+      "page_count": 1,
+      "page_count_kind": "physical"
+    }
+  },
+  "extensions": {
+    "mineru": {
+      "tier": "basic",
+      "parse_mode": "txt"
+    },
+    "docvortex_layout": {
+      "version": 1,
+      "pages": [
+        {
+          "page_idx": 0,
+          "width_pt": 612.0,
+          "height_pt": 792.0
+        }
+      ]
+    }
+  },
+  "pages": [
+    {
+      "page_idx": 0,
+      "blocks": [
+        {
+          "type": "doc_title",
+          "index": 0,
+          "bbox": [
+            0.099,
+            0.063,
+            0.895,
+            0.142
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "BÁO CÁO SỐ LIỆU TỪ ĐỐI TÁC QUỐC TẾ NĂM 2026"
+            }
+          ],
+          "level": 1
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.096,
+            0.176,
+            0.889,
+            0.217
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Dữ liệu mẫu phục vụ thử nghiệm hệ thống deep.io. Mọi số liệu, tên người, mã CVE và địa chỉ trong tài liệu là giả lập."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.096,
+            0.229,
+            0.885,
+            0.27
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Số liệu do đối tác nước ngoài cung cấp, giữ nguyên định dạng số quốc tế: dấu phẩy phân cách hàng nghìn, dấu chấm thập phân."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.097,
+            0.281,
+            0.68,
+            0.302
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Bảng 1. Số cuộc tấn công theo khu vực năm 2026 (định dạng số quốc tế)."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 4,
+          "bbox": [
+            0.198,
+            0.313,
+            0.802,
+            0.395
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 4,
+              "bbox": [
+                0.198,
+                0.313,
+                0.802,
+                0.395
+              ],
+              "content": "<table><tbody><tr><td>Khu vực</td><td>Số cuộc tấn công</td><td>Tăng trưởng (%)</td></tr><tr><td>Đông Nam Á</td><td>21,675</td><td>11.05</td></tr><tr><td>Đông Á</td><td>97,484</td><td>18.96</td></tr><tr><td>Nam Á</td><td>70,680</td><td>18.63</td></tr><tr><td>Châu Đại Dương</td><td>23,916</td><td>13.06</td></tr></tbody></table>"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "is_full_document": true,
+  "schema": "docvortex.middle",
+  "schema_version": "2.0"
+}

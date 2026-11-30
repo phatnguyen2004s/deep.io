@@ -1,0 +1,2559 @@
+{
+  "metadata": {
+    "file_suffix": "pdf",
+    "producer": {
+      "name": "mineru",
+      "version": "4.2.3"
+    },
+    "document": {
+      "languages": [
+        "en-US"
+      ],
+      "created_at": "2026-04-20T08:16:00Z",
+      "modified_at": "2026-06-12T07:49:00Z",
+      "creator_application": "Microsoft Office Word",
+      "producer_application": "Aspose.Words for .NET 21.5.0",
+      "page_count": 10,
+      "page_count_kind": "physical"
+    }
+  },
+  "extensions": {
+    "mineru": {
+      "tier": "basic",
+      "parse_mode": "txt"
+    },
+    "docvortex_layout": {
+      "version": 1,
+      "pages": [
+        {
+          "page_idx": 0,
+          "width_pt": 595.2999877929688,
+          "height_pt": 841.9000244140625
+        },
+        {
+          "page_idx": 1,
+          "width_pt": 595.2999877929688,
+          "height_pt": 841.9000244140625
+        },
+        {
+          "page_idx": 2,
+          "width_pt": 595.2999877929688,
+          "height_pt": 841.9000244140625
+        },
+        {
+          "page_idx": 3,
+          "width_pt": 595.2999877929688,
+          "height_pt": 841.9000244140625
+        },
+        {
+          "page_idx": 4,
+          "width_pt": 595.2999877929688,
+          "height_pt": 841.9000244140625
+        },
+        {
+          "page_idx": 5,
+          "width_pt": 595.2999877929688,
+          "height_pt": 841.9000244140625
+        },
+        {
+          "page_idx": 6,
+          "width_pt": 595.2999877929688,
+          "height_pt": 841.9000244140625
+        },
+        {
+          "page_idx": 7,
+          "width_pt": 595.2999877929688,
+          "height_pt": 841.9000244140625
+        },
+        {
+          "page_idx": 8,
+          "width_pt": 595.2999877929688,
+          "height_pt": 841.9000244140625
+        },
+        {
+          "page_idx": 9,
+          "width_pt": 595.2999877929688,
+          "height_pt": 841.9000244140625
+        }
+      ]
+    }
+  },
+  "pages": [
+    {
+      "page_idx": 0,
+      "blocks": [
+        {
+          "type": "doc_title",
+          "index": 0,
+          "bbox": [
+            0.154,
+            0.065,
+            0.476,
+            0.109
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "TIỂU BAN AN NINH MẠNG TỈNH NGHỆ AN"
+            }
+          ],
+          "level": 1
+        },
+        {
+          "type": "header",
+          "index": 1,
+          "bbox": [
+            0.536,
+            0.065,
+            0.891,
+            0.089
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "ĐẢNG CỘNG SẢN VIỆT NAM"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.192,
+            0.131,
+            0.427,
+            0.153
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Số: -KH/TBANM"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.522,
+            0.133,
+            0.906,
+            0.156
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Nghệ An, ngày tháng 6 năm 2026"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 4,
+          "bbox": [
+            0.222,
+            0.175,
+            0.826,
+            0.241
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "KẾ HOẠCH Kiểm tra, đánh giá công tác bảo đảm an ninh, an toàn hệ thống thông tin trên địa bàn tỉnh Nghệ An năm 2026"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.129,
+            0.282,
+            0.911,
+            0.492
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Thực hiện Kế hoạch số 04-KH/BCĐTW ngày 05/01/2026 của Ban Chỉ đạo Trung ương về phát triển khoa học, công nghệ, đổi mới sáng tạo và chuyển đổi số về bảo đảm an ninh mạng, bảo mật thông tin và an ninh dữ liệu trong hệ thống chính trị và Chương trình hành động số 24-CTr/TU ngày 22/4/2026 của Ban Thường vụ Tỉnh ủy Nghệ An về thực hiện Chỉ thị số 57-CT/TW ngày 31/12/2025 của Ban Bí thư về tăng cường bảo đảm an ninh mạng, bảo mật thông tin, an ninh dữ liệu trong hệ thống chính trị, Tiểu ban An ninh mạng tỉnh Nghệ An ban hành Kế hoạch kiểm tra, đánh giá công tác bảo đảm an ninh, an toàn đối với hệ thống thông tin trên địa bàn tỉnh Nghệ An năm 2026 như sau:"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 6,
+          "bbox": [
+            0.202,
+            0.492,
+            0.493,
+            0.515
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "I- MỤC ĐÍCH, YÊU CẦU"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "paragraph_title",
+          "index": 7,
+          "bbox": [
+            0.203,
+            0.52,
+            0.338,
+            0.54
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1. Mục đích"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.137,
+            0.545,
+            0.91,
+            0.683
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Nhằm thực hiện hiệu quả công tác bảo đảm an toàn thông tin mạng của các cơ quan Đảng, Nhà nước trên địa bàn tỉnh, nâng cao khả năng thích ứng một cách chủ động, linh hoạt và giảm thiểu các nguy cơ gây mất an ninh, an toàn thông tin mạng; triển khai toàn diện, đồng bộ các biện pháp, giải pháp để phòng ngừa và kịp thời ứng phó, khắc phục khi có sự cố về an toàn thông tin mạng."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.137,
+            0.686,
+            0.91,
+            0.848
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Nâng cao vai trò, nhận thức của người đứng đầu các Đảng ủy trực thuộc Tỉnh ủy, lãnh đạo các sở, ban, ngành, UBND các xã, phường đối với công tác bảo đảm an toàn thông tin trong các hoạt động ứng dụng công nghệ thông tin. Chú trọng việc thường xuyên quán triệt, nâng cao nhận thức đối với các cán bộ, công chức, viên chức, người lao động tại đơn vị tuân thủ đúng các quy định trong quá trình khai thác, vận hành hệ thống thông tin, giảm thiểu nguy cơ, thiệt hại do mất an toàn hệ thống mạng."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.138,
+            0.85,
+            0.911,
+            0.921
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Kiểm tra, đánh giá thực trạng công tác bảo đảm an toàn an ninh mạng đối với: Hạ tầng hệ thống mạng và các máy vi tính có kết nối vào hệ thống mạng diện rộng của Trung tâm Dữ liệu tỉnh (đặc biệt là các máy vi tính có"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 1,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.515,
+            0.028,
+            0.531,
+            0.044
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.138,
+            0.067,
+            0.909,
+            0.183
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "tài khoản truy cập, khai thác vào hệ thống cơ sở dữ liệu quốc gia về dân cư); Việc nghiên cứu, đề xuất và xác định cấp độ đối với các hệ thống thông tin quan trọng thuộc cơ quan Đảng, Nhà nước chủ quản, quản lý, vận hành theo quy định và công tác quản lý tài liệu, dữ liệu điện tử nội bộ chứa thông tin nhạy cảm, quan trọng trong hệ thống mạng."
+            }
+          ],
+          "continues_prev": true
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.137,
+            0.185,
+            0.911,
+            0.348
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Kiểm tra, đánh giá an ninh, an toàn đối với các hệ thống thông tin thuộc quản lý của cơ quan Đảng, Nhà nước trên địa bàn tỉnh Nghệ An sau khi thực hiện mô hình chính quyền địa phương 02 cấp, đặc biệt là các hệ thống thông tin cấp độ 3 làm cơ sở để xây dựng phương án đảm bảo an toàn hệ thống thông tin theo cấp độ của tỉnh phù hợp các quy định tại Nghị định số 85/2016/NĐ-CP ngày 01/7/2016 của Chính phủ về bảo đảm an toàn hệ thống thông tin theo cấp độ trong những năm tiếp theo."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 3,
+          "bbox": [
+            0.201,
+            0.349,
+            0.324,
+            0.371
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2. Yêu cầu"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.138,
+            0.375,
+            0.909,
+            0.445
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Kiểm tra, đánh giá việc đảm bảo tính tổng thể, chi tiết, đánh giá đúng thực trạng an toàn thông tin tại các đơn vị được kiểm tra, đánh giá; từ đó có kiến nghị, hướng dẫn khắc phục các điểm yếu, lỗ hổng bảo mật hệ thống."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.138,
+            0.447,
+            0.909,
+            0.516
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Quá trình kiểm tra, đánh giá không làm ảnh hưởng, gián đoạn các hoạt động của hệ thống thông tin của đơn vị được kiểm tra; đảm bảo tính bí mật thông tin kiểm tra, thực hiện đúng quy trình kiểm tra."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.138,
+            0.519,
+            0.909,
+            0.588
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Đảm bảo lựa chọn, thuê chuyên gia, cán bộ kỹ thuật thực hiện kiểm tra, đánh giá, hướng dẫn đáp ứng các yêu cầu chuyên môn, năng lực, kinh nghiệm về bảo mật, an ninh an toàn hệ thống mạng."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 7,
+          "bbox": [
+            0.2,
+            0.59,
+            0.909,
+            0.613
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "II - ĐỐITƯỢNG,NỘI DUNG, QUY TRÌNH, THỜI GIAN KIỂM TRA"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "paragraph_title",
+          "index": 8,
+          "bbox": [
+            0.2,
+            0.615,
+            0.343,
+            0.638
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1. Đối tượng"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "paragraph_title",
+          "index": 9,
+          "bbox": [
+            0.199,
+            0.641,
+            0.452,
+            0.664
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1.1. Đối tượng kiểm tra"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.137,
+            0.667,
+            0.908,
+            0.712
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Kiểm tra việc tuân thủ quy định pháp luật về bảo đảm an toàn hệ thống thông tin theo cấp độ đối với các đơn vị:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.203,
+            0.715,
+            0.782,
+            0.738
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Cấp tỉnh: Sở Xây dựng, sở Y tế, Trường Chính trị tỉnh."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.136,
+            0.741,
+            0.909,
+            0.809
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Cấp phường, xã: Phường Vinh Hưng, Vinh Lộc, Tân Mai, Thái Hòa, xã Quỳnh Văn, Quỳnh Anh, Hùng Châu, Đức Châu, Quỳ Hợp, Thần Lĩnh, Kim Liên, Vạn An, Đô Lương."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 13,
+          "bbox": [
+            0.198,
+            0.813,
+            0.716,
+            0.835
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1.2. Đối tượng rà quét, đánh giá an ninh an toàn"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.137,
+            0.838,
+            0.909,
+            0.907
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Cấp tỉnh: Rà quét, đánh giá an ninh, an toàn đối với 100% hệ thống thống tin cấp độ 3 do các sở chủ trì được giao chủ trì thuê dịch vụ; hệ thống thông tin của các đơn vị được kiểm tra."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 15,
+          "bbox": [
+            0.197,
+            0.909,
+            0.889,
+            0.933
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Cấp phường, xã: Hệ thống thông tin của các đơn vị được kiểm tra."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 2,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.515,
+            0.029,
+            0.531,
+            0.044
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 1,
+          "bbox": [
+            0.198,
+            0.067,
+            0.536,
+            0.089
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2. Nội dung kiểm tra, đánh giá"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "paragraph_title",
+          "index": 2,
+          "bbox": [
+            0.197,
+            0.093,
+            0.816,
+            0.115
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2.1. Đối với đơn vị chủ quản; vận hành hệ thống thông tin"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.136,
+            0.118,
+            0.909,
+            0.21
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Kiểm tra, đánh giá việc tuân thủ quy định pháp luật về bảo đảm an toàn hệ thống thông tin theo cấp độ và triển khai phương án bảo đảm an ninh mạng, an toàn thông tin theo phương án trong Hồ sơ đề xuất cấp độ (nếu có) đối với các hệ thống thông tin thuộc phạm vi quản lý."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.136,
+            0.212,
+            0.908,
+            0.26
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Kiểm tra, đánh giá hệ thống quy chế, quy định; việc bố trí nguồn nhân lực; tổ chức bộ máy chuyên biệt cho công tác đảm bảo an toàn, an ninh mạng."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.136,
+            0.262,
+            0.909,
+            0.33
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Việc lưu trữ nhật ký kết nối, chia sẻ, khai thác thông tin dân cư, khai thác dữ liệu; quản lý tài khoản đăng nhập dùng để khai thác, tra cứu thông tin công dân;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.136,
+            0.332,
+            0.909,
+            0.426
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Đánh giá lại toàn bộ hệ thống kết nối thông qua việc kiểm tra nội dung liên quan đến văn bản quy định, quy chế vận hành, sử dụng hệ thống; sơ đồ thiết kế, thông tin giải pháp bảo mật, cách thức thu thập, lưu trữ, sao lưu nhật ký hoạt động, cấu hình giải pháp bảo mật."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 7,
+          "bbox": [
+            0.198,
+            0.428,
+            0.527,
+            0.45
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2.2. Đối với hệ thống thông tin"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.136,
+            0.454,
+            0.909,
+            0.546
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "* Kiểm tra, đánh giá việc triển khai, đáp ứng các yêu cầu bảo đảm an toàn hệ thống thông tin theo cấp độ được phê duyệt theo hướng dẫn bảo đảm an ninh, an toàn thông tin và hệ thống thông tin, thiết bị đầu cuối phục vụ triển khai hệ thống dịch vụ công trực tuyến, bao gồm:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.136,
+            0.549,
+            0.909,
+            0.618
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Kiểm tra, đánh giá việc thiết lập cấu hình bảo mật trên thiết bị hệ thống, máy chủ, ứng dụng và cơ sở dữ liệu đáp ứng các yêu cầu an toàn theo phương án được phê duyệt trong Hồ sơ đề xuất cấp độ;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.137,
+            0.62,
+            0.908,
+            0.667
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Kiểm tra, đánh giá phát hiện mã độc, lỗ hổng, điểm yếu, thử nghiệm xâm nhập hệ thống đối với thiết bị hệ thống, máy chủ, ứng dụng"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.197,
+            0.669,
+            0.862,
+            0.691
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Kiểm tra, đánh giá an toàn mã nguồn đối với phần mềm nội bộ;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.198,
+            0.694,
+            0.855,
+            0.717
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Kiểm tra, đánh giá an toàn, an ninh đối với thiết bị, phần cứng."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.136,
+            0.72,
+            0.909,
+            0.811
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "* Tiến hành hướng dẫn, kiểm tra, đánh giá các yêu cầu kỹ thuật theo Quy chuẩn kỹ thuật quốc gia về an ninh mạng cho hệ thống thông tin lưu trữ tài liệu điện tử trong các cơ quan Đảng, Nhà nước theo Thông tư số 47/2026/TT-BCA, cụ thể:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.198,
+            0.817,
+            0.534,
+            0.838
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Quản lý nhật ký an ninh mạng:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 15,
+          "bbox": [
+            0.197,
+            0.84,
+            0.759,
+            0.863
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "+ Kiểm tra thời gian lưu trữ nhật ký tối thiểu 12 tháng;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 16,
+          "bbox": [
+            0.136,
+            0.866,
+            0.909,
+            0.912
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "+ Kiểm tra áp dụng công nghệ ghi một lần, đọc nhiều lần hoặc lưu trữ bất biến đối với nhật ký; mã hóa nhật ký ở trạng thái lưu trữ và truyền tải."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 3,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.514,
+            0.028,
+            0.532,
+            0.044
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "4"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.136,
+            0.065,
+            0.908,
+            0.113
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "+ Kiểm tra việc kết nối, tập trung nhật ký về hệ thống giám sát; đảm bảo đường truyền mã hóa."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.198,
+            0.115,
+            0.507,
+            0.138
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Sao lưu và phục hồi dữ liệu:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.135,
+            0.141,
+            0.91,
+            0.211
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "+ Kiểm tra việc tuân thủ yêu cầu: 03 bản sao, 02 phương tiện lưu trữ khác nhau, ít nhất 01 bản sao ghi trên vật mạng tin không thể ghi đè, sử dụng kỹ thuật cách ly vật lý."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.136,
+            0.213,
+            0.908,
+            0.26
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "+ Kiểm tra quản lý vòng đời bản lưu, lưu danh mục toàn bộ bản sao, rà quét mã độc đình kỳ 01 lần/06 tháng."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.137,
+            0.262,
+            0.909,
+            0.308
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "+ Kiểm tra việc xóa, hủy dữ liệu an toàn theo SIST SP 800-88, có sử dụng MFA khi thực hiện xóa bản sao lưu."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 6,
+          "bbox": [
+            0.137,
+            0.31,
+            0.909,
+            0.378
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2.3. Kiểm tra việc thực hiện Kế hoạch số 33/KH-UBND ngày 16/01/2026 của UBND tỉnh về việc triển khai thi hành Luật Bảo vệ dữ liệu cá nhân"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.135,
+            0.381,
+            0.91,
+            0.567
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Việc quán triệt, triển khai Kế hoạch số 33/KH-UBND ngày 16/01/2026 của UBND tỉnh Nghệ An về việc triển khai thi hành Luật Bảo vệ dữ liệu cá nhân và các văn bản liên quan. Việc ban hành kế hoạch, văn bản chỉ đạo, phân công trách nhiệm; bố trí đầu mối hoặc bộ phận phụ trách bảo vệ dữ liệu cá nhân. Việc ban hành, rà soát, sửa đổi, bổ sung quy chế, quy trình, quy định nội bộ liên quan đến dữ liệu cá nhân. Việc thực hiện các biện pháp bảo vệ dữ liệu cá nhân trong quản lý, vận hành hệ thống thông tin, cơ sở dữ liệu, ứng dụng, dịch vụ số."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 8,
+          "bbox": [
+            0.136,
+            0.569,
+            0.909,
+            0.616
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2.4. Kiểm tra việc chấp hành các quy định về an toàn, bảo mật dữ liệu, bảo vệ bí mật nhà nước trên môi trường mạng"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.135,
+            0.617,
+            0.909,
+            0.688
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Việc triển khai, phổ biến quán triệt văn bản; việc thực hiện chế độ thông tin, báo cáo liên quan công tác bảo vệ BMNN trên không gian mạng tại cơ quan, đơn vị, địa phương."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.135,
+            0.69,
+            0.909,
+            0.783
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Việc thực hiện các quy định bảo vệ BMNN, gồm: xác định BMNN và độ mật của BMNN; vận chuyển, giao nhận, sao chụp, lưu trữ, bảo quản, cung cấp, tiêu hủy, điều chỉnh độ mật và giải mật tài liệu, vật chứa BMNN trên môi trường mạng."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.136,
+            0.785,
+            0.909,
+            0.855
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Quản lý sử dụng chữ ký số, sản phẩm mật mã, kiểm soát truy cập, lưu trữ an toàn. Quy trình thực hiện gửi, nhận quản lý văn bản mật trong môi trường mạng."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.135,
+            0.856,
+            0.91,
+            0.926
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Việc lưu trữ, soạn thảo tài liệu chứa BMNN trên máy có lịch sử kết nối internet, máy tính và các thiết bị lưu trữ ngoại vi có lưu trữ, soạn thảo, truyền đưa, tài liệu BMNN;"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 4,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.516,
+            0.029,
+            0.531,
+            0.044
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "5"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.136,
+            0.067,
+            0.907,
+            0.113
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Công tác kiểm tra, khắc phục, xử lý các vụ việc, xử lý cán bộ vi phạm liên quan đến lộ, mất BMNN tại cơ quan, đơn vị, địa phương (nếu có)."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.137,
+            0.115,
+            0.908,
+            0.16
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2.5. Kiểm tra, đánh giá an toàn thông tin, an ninh mạng đối với các hệ thống thông tin cấp độ 3",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.135,
+            0.163,
+            0.91,
+            0.277
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Công an tỉnh hợp đồng với các đơn vị có năng lực, chuyên môn về an toàn thông tin thuê dịch vụ rà quét lỗ hổng bảo mật, kiểm thử đối với các hệ thống thông tin cấp độ 3 trên địa bàn tỉnh, đặc biệt là hệ thống thông tin quan trọng, trọng yếu, làm cơ sở để đánh giá an ninh, an toàn, đề xuất các giải pháp bảo đảm an ninh mạng, kịp thời khắc phục các tồn tại, hạn chế."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 4,
+          "bbox": [
+            0.201,
+            0.279,
+            0.441,
+            0.3
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3. Quy trình kiểm tra"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.138,
+            0.305,
+            0.908,
+            0.372
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Đơn vị được kiểm tra chủ động thực hiện rà soát, xây dựng báo cáo theo nội dung tại đề cương báo cáo chi tiết trong Kế hoạch (đề cương báo cáo chi tiết theo Phụ lục gửi kèm)."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.138,
+            0.373,
+            0.909,
+            0.442
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Trên cơ sở hồ sơ đề xuất cấp độ đối với hệ thống thông tin, tiến hành kiểm tra thực trạng hệ thống thông tin đối chiếu với bản thuyết minh trong hồ sơ đề xuất cấp độ đã được cơ quan có thẩm quyền phê duyệt."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.137,
+            0.445,
+            0.91,
+            0.604
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Đoàn kiểm tra tổ chức kiểm tra thực tế, đánh giá việc tuân thủ quy định pháp luật về bảo đảm an toàn hệ thống thông tin theo cấp độ và triển khai phương án bảo đảm an ninh mạng, an toàn thông tin theo phương án trong Hồ sơ đề xuất cấp độ đối với các hệ thống thông tin thuộc phạm vi quản lý; việc triển khai, đáp ứng các yêu cầu bảo đảm an toàn hệ thống thông tin theo cấp độ được phê duyệt; việc thực hiện các quy định bảo vệ BMNN tại đơn vị."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.138,
+            0.606,
+            0.909,
+            0.697
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Hợp đồng với đơn vị có năng lực bảo đảm an toàn, an ninh mạng sử dụng chuyên gia, dịch vụ triển khai rà quét, kịp thời phát hiện các lỗ hổng bảo mật, kiến nghị khắc phục và trang bị các giải pháp an toàn đối với hệ thống thông tin, đảm bảo hoạt động ổn định."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.138,
+            0.699,
+            0.91,
+            0.813
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Đoàn kiểm tra và đơn vị được kiểm tra tiến hành lập biên bản kiểm tra và các biểu mẫu thống kê, đánh giá thực trạng công tác tuân thủ quy định về bảo đảm an toàn an ninh mạng đối với các hệ thống thông tin quan trọng trên địa bàn tỉnh, cùng thống nhất các nội dung trong biên bản để Đoàn kiểm tra tổng hợp kết quả, báo cáo đồng chí Trưởng Tiểu ban An ninh mạng tỉnh."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.137,
+            0.814,
+            0.911,
+            0.929
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Đoàn kiểm tra thông báo kết quả kiểm tra, kiến nghị những vấn đề cần khắc phục, hướng dẫn các biện pháp phát huy hiệu quả hoạt động đảm bảo an toàn thông tin mạng, phòng chống tấn công mạng, gián điệp mạng đối với các hệ thống thông tin quan trọng được phê duyệt cấp độ tại cơ quan, đơn vị."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 5,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.515,
+            0.029,
+            0.531,
+            0.045
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "6"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 1,
+          "bbox": [
+            0.201,
+            0.066,
+            0.44,
+            0.089
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3. Thời gian kiểm tra"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.138,
+            0.092,
+            0.908,
+            0.139
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Dự kiến từ Quý III năm 2026; sau khi kết thúc kiểm tra, Đoàn kiểm tra tập hợp báo cáo kết quả về Tiểu ban an ninh mạng tỉnh."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.138,
+            0.142,
+            0.909,
+            0.186
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Giao Văn phòng Tiểu ban An ninh mạng tỉnh thông báo lịch kiểm tra đến các đơn vị, địa phương."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 4,
+          "bbox": [
+            0.201,
+            0.189,
+            0.642,
+            0.211
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "III- THÀNH PHẦN ĐOÀN KIỂM TRA"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.138,
+            0.215,
+            0.907,
+            0.261
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1.",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " Đồng chí Phó Giám đốc Công an tỉnh, Cơ quan Thường trực Tiểu ban An ninh mạng tỉnh, Trưởng đoàn."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.195,
+            0.265,
+            0.907,
+            0.286
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2.",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " Lãnh đạo Văn phòng Tiểu ban An ninh mạng tỉnh, Phó Trưởng đoàn."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.195,
+            0.29,
+            0.903,
+            0.312
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3.",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " Cán bộ Cơ quan Thường trực Tiểu ban An ninh mạng tỉnh: 05 cán bộ."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.137,
+            0.315,
+            0.908,
+            0.361
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Giao Văn phòng Tiểu ban An ninh mạng tỉnh tham mưu Quyết định thành lập Đoàn kiểm tra theo quy định."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 9,
+          "bbox": [
+            0.201,
+            0.363,
+            0.372,
+            0.384
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "IV- KINH PHÍ"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.138,
+            0.389,
+            0.908,
+            0.435
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Giao Sở Tài chính tham mưu UBND tỉnh bố trí nguồn kinh phí phục vụ công tác kiểm tra theo đúng quy định của pháp luật."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 11,
+          "bbox": [
+            0.201,
+            0.437,
+            0.515,
+            0.46
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "V- TỔ CHỨC THỰC HIỆN"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "paragraph_title",
+          "index": 12,
+          "bbox": [
+            0.202,
+            0.463,
+            0.905,
+            0.486
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1. Công an tỉnh - Cơ quan Thường trực Tiểu ban An ninh mạng tỉnh"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.137,
+            0.488,
+            0.909,
+            0.581
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Chủ trì tổ chức triển khai thực hiện Kế hoạch, chuẩn bị các điều kiện cần thiết để phục vụ công tác kiểm tra; tham mưu Quyết định thành lập Đoàn kiểm tra và thông báo lịch kiểm tra đến các cơ quan, đơn vị, địa phương được kiểm tra để chuẩn bị các nội dung làm việc, báo cáo theo Kế hoạch."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.137,
+            0.584,
+            0.91,
+            0.653
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Tham mưu thuê dịch vụ công nghệ thông tin tổ chức kiểm tra, đánh giá an ninh, an toàn đối với các hệ thống thông tin thuộc quản lý của cơ quan Đảng, Nhà nước trên địa bàn tỉnh, đặc biệt là các hệ thống thông tin cấp độ 3."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 15,
+          "bbox": [
+            0.137,
+            0.656,
+            0.908,
+            0.701
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Thực hiện kiểm tra, đánh giá các nội dung tại Phần II của Phụ lục kèm theo Kế hoạch này."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 16,
+          "bbox": [
+            0.137,
+            0.704,
+            0.909,
+            0.773
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Tổng hợp, đánh giá, thông báo kết quả kiểm tra; báo cáo, tham muru, kiến nghị các nội dung có liên quan thuộc thẩm quyền của Tỉnh ủy, UBND tỉnh theo quy định."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 17,
+          "bbox": [
+            0.138,
+            0.776,
+            0.909,
+            0.845
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2. Sở Tài chính:",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " Phối hợp Công an tỉnh lập dự toán, tham mưu UBND tỉnh bố trí nguồn kinh phí phục vụ công tác kiểm tra, đánh gia an ninh, an toàn đối với hệ thống thông tin theo quy định."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 18,
+          "bbox": [
+            0.201,
+            0.849,
+            0.589,
+            0.87
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3. Các cơ quan, đơn vị, địa phương"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 19,
+          "bbox": [
+            0.138,
+            0.874,
+            0.91,
+            0.92
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Các Sở, ngành, cơ quan, đơn vị địa phương chủ động xây dựng báo cáo tự kiểm tra việc tuân thủ quy định pháp luật về bảo đảm an toàn hệ thống"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 6,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.516,
+            0.028,
+            0.531,
+            0.044
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "7"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.138,
+            0.067,
+            0.909,
+            0.137
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "thông tin theo cấp độ và bảo vệ bí mật nhà nước trên không gian mạng (theo mẫu báo cáo chi tiết tại Phụ lục gửi kèm) gửi về Công an tỉnh - Cơ quan Thường trực Tiểu ban An ninh mạng tỉnh "
+            },
+            {
+              "type": "text",
+              "content": "trước ngày 25/6/2026",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " để tổng hợp."
+            }
+          ],
+          "continues_prev": true
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.138,
+            0.14,
+            0.909,
+            0.277
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Các cơ quan, đơn vị, địa phương được kiểm tra, đánh giá chủ động bố trí, phân công người có thẩm quyền/ trách nhiệm tham gia làm việc với Đoàn kiểm tra; cung cấp thông tin liên hệ cán bộ phụ trách lĩnh vực công nghệ thông tin, an toàn thông tin mạng và chuyên viên quản trị, vận hành hệ thống thông tin gửi kèm báo cáo tự kiểm tra về Công an tỉnh phục vụ Đoàn kiểm tra."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.138,
+            0.281,
+            0.909,
+            0.373
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Các đơn vị chủ quản, đơn vị được giao chủ trì thuê dịch vụ của các hệ thống thông tin cấp độ 3 có trách nhiệm thông báo cho đơn vị vận hành hệ thống thông tin chủ động phối hợp với Đoàn kiểm tra tiến hành rà quét, đánh giá an ninh, an toàn đối với hệ thống thống tin khi có yêu cầu."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.137,
+            0.376,
+            0.91,
+            0.56
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Căn cứ Kế hoạch này, đề nghị Thủ trưởng các sở, ban, ngành, đơn vị, địa phương có liên quan triển khai thực hiện nghiêm túc; quá trình thực hiện có khó khăn, vướng mắc các đơn vị, địa phương kịp thời trao đổi về Cơ quan Thường trực Tiểu ban An ninh mạng tỉnh (qua đồng chí Đại úy Lê Tiến Nhật - Cán bộ Phòng An ninh mạng và phòng, chống tội phạm sử dụng công nghệ cao, Công an tỉnh, số điện thoại: 0916.852.588) để được hướng dẫn; trường hợp vượt quá thẩm quyền, Cơ quan Thường trực Tiểu ban báo cáo Trưởng Tiểu ban An ninh mạng tỉnh xem xét, quyết định./."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.144,
+            0.567,
+            0.24,
+            0.584
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Nơi nhận:",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.144,
+            0.584,
+            0.382,
+            0.602
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Đ/c Trưởng Tiểu ban"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.144,
+            0.594,
+            0.483,
+            0.618
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": ",P. Trưởng TB Thường trực; (để báo cáo)"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.59,
+            0.565,
+            0.878,
+            0.607
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "KT. TRƯỞNG TIỂU BAN PHÓ TRƯỞNG TIỂU BAN",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.144,
+            0.617,
+            0.35,
+            0.634
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- CA tỉnh, Sở Tài chính;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.144,
+            0.634,
+            0.352,
+            0.65
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Các đơn vị, địa phương;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.144,
+            0.65,
+            0.353,
+            0.667
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Lưu: VT, CAT (PA05)."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.577,
+            0.701,
+            0.892,
+            0.741
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Thiếu tướng Đinh Việt Dũng GIÁM ĐỐC CÔNG AN TỈNH",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 7,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.516,
+            0.028,
+            0.531,
+            0.044
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "8"
+            }
+          ]
+        },
+        {
+          "type": "doc_title",
+          "index": 1,
+          "bbox": [
+            0.159,
+            0.068,
+            0.887,
+            0.174
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "PHỤ LỤC ĐỀ CƯƠNG BÁO CÁO TỰ KIỂM TRA, ĐÁNH GIÁ CÔNG TÁC BẢO ĐẢM AN TOÀN HỆ THỐNG THÔNG TIN THEO CẤP ĐỘ (Kèm theo Kế hoạch số -KH/TBANM ngày /6/2026 của Tiểu ban An ninh mạng tỉnh Nghệ An)"
+            }
+          ],
+          "level": 1
+        },
+        {
+          "type": "paragraph_title",
+          "index": 2,
+          "bbox": [
+            0.186,
+            0.195,
+            0.836,
+            0.219
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "I. THÔNG TIN CHUNG CỦA ĐƠN VỊ ĐƯỢC KIỂM TRA"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.186,
+            0.223,
+            0.784,
+            0.245
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1. Đơn vị được kiểm tra chuẩn bị Báo cáo các nội dung",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.136,
+            0.249,
+            0.907,
+            0.294
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Tình hình ứng dụng công nghệ thông tin của cơ quan, đơn vị, địa phương;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.136,
+            0.297,
+            0.908,
+            0.342
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Tình hình chung công tác đảm bảo an toàn thông tin mạng và bảo vệ bí mật nhà nước trên không gian mạng;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.137,
+            0.345,
+            0.908,
+            0.39
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Tình hình bố trí nhân lực chuyên trách/bán chuyên trách về công nghệ thông tin, an toàn thông tin;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.185,
+            0.393,
+            0.906,
+            0.416
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Ngân sách đã bố trí chi cho công tác bảo đảm an toàn thông tin mạng."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 8,
+          "bbox": [
+            0.185,
+            0.419,
+            0.871,
+            0.44
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2. Tài liệu, văn bản của đơn vị cần cung cấp cho Đoàn kiểm tra"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.137,
+            0.444,
+            0.909,
+            0.513
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Bộ quy trình vận hành hệ thống thông tin, sao lưu dữ liệu, xử lý sự cố; giám sát nhật ký hoạt động; quy định về phạm vi, quyền hạn, trách nhiệm của người sử dụng, vận hành, quản trị hệ thống."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.137,
+            0.515,
+            0.909,
+            0.584
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Bộ tài liệu hướng dẫn sử dụng các phần mềm nghiệp vụ; văn bản danh sách các tài khoản được phép truy cập vào hệ thống; có phân quyền quản trị, chức năng được phép khai thác cụ thể đối với từng tài khoản người dùng."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.136,
+            0.585,
+            0.909,
+            0.7
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Tài liệu thể hiện sơ đồ tổng thể hệ thống, số lượng đường truyền internet riêng biệt, phân vùng mạng theo chức năng riêng (có địa chỉ IP cụ thể từng vùng độc lập), danh sách số lượng máy vi tính được kết nổi vào hệ thống mạng nội bộ, internet chuyên dùng; máy chủ, các thiết bị mạng chuyên dụng khác (nếu có)."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 12,
+          "bbox": [
+            0.186,
+            0.702,
+            0.631,
+            0.725
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "II. NỘI DUNG KIỂM TRA, ĐÁNH GIÁ"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.137,
+            0.729,
+            0.909,
+            0.842
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1.",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " Việc thực hiện Nghị định số 85/2016/NĐ-CP ngày 01/7/2016 của Chính phủ về bảo đảm an toàn hệ thống thông tin theo cấp độ và Thông tư số 03/2017/TT- BTTTT ngày 24/4/2017 của Bộ trưởng Bộ Thông tin và Truyền thông quy định chi tiết và hướng dẫn một số điều đối với Nghị định số 85."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.184,
+            0.847,
+            0.764,
+            0.868
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2.",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " Công tác lãnh đạo, chỉ đạo về an toàn thông tin mạng;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 15,
+          "bbox": [
+            0.137,
+            0.871,
+            0.907,
+            0.918
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3.",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " Công tác lập hồ sơ đề xuất phê duyệt cấp độ toàn thông tin đối với các hệ thống thông tin đang chủ quản/ quản lý, vận hành;"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 8,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.515,
+            0.028,
+            0.531,
+            0.044
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "9"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.137,
+            0.067,
+            0.908,
+            0.113
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "4.",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " Việc xây dựng và triển khai các phương án đảm bảo an toàn hệ thống thông tin;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.137,
+            0.115,
+            0.908,
+            0.185
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "5.",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " Việc thực hiện, ban hành quy chế, quy định về đảm bảo an toàn thông tin trong nội bộ cơ quan, đơn vị, địa phương; tuyên truyền, triển khai các nội dung theo quy chế;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.136,
+            0.186,
+            0.909,
+            0.279
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "6.",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " Công tác tổ chức thực thi và kiểm tra đôn đốc thực hiện các quy định của pháp luật về bảo đảm an toàn, an ninh mạng; chủ động tự rà soát, thực hiện kiểm tra đánh giá tổng thể về an toàn thông tin theo quy định tại Nghị định số 85/2016/NĐ-CP ngày 01/7/2016 của Chính phủ;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.137,
+            0.281,
+            0.909,
+            0.35
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "7.",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " Việc thực hiện Chỉ thị số 14/CT-TTg ngày 07/6/2019 của Thủ tướng Chính phủ về việc tăng cường công tác bảo đảm an toàn, an ninh mạng nhằm cải thiện chỉ số xếp hạng của Việt Nam."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.136,
+            0.352,
+            0.909,
+            0.444
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "8.",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " Công tác tổ chức tuyên truyền, tập huấn nâng cao nhận thức, trách nhiệm về an toàn thông tin mạng, các kỹ năng phòng chống, xử lý các mối nguy hại của virus, mã độc; các phương thức thực hiện tấn công mạng, gián điệp mạng."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.138,
+            0.446,
+            0.909,
+            0.515
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "9.",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " Việc quán triệt, triển khai Kế hoạch số 33/KH-UBND ngày 16/01/2026 của UBND tỉnh Nghệ An về việc triển khai thi hành Luật Bảo vệ dữ liệu cá nhân và các văn bản liên quan."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.137,
+            0.518,
+            0.907,
+            0.563
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "10.",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " Tình hình sử dụng và quản lý khóa bí mật (USB token) của chữ ký số, dịch vụ chứng thực chữ ký số chuyên dùng của Chính phủ;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.187,
+            0.566,
+            0.855,
+            0.589
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "11",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": ". Công tác bố trí nhân lực đảm bảo cho an toàn thông tin mạng."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.184,
+            0.592,
+            0.907,
+            0.64
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "12.",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " Kiểm tra toàn diện thực trạng, công tác bảo đảm an toàn an ninh mạng. - Chất lượng hoạt động của hệ thống mạng LAN, WAN."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.184,
+            0.641,
+            0.907,
+            0.665
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Tình hình hoạt động của trang thiết bị được đầu tư, hiện có trong hệ thống."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.184,
+            0.667,
+            0.907,
+            0.69
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Chất lượng băng thông dịch vụ mạng và đường truyền số liệu chuyên dùng."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.137,
+            0.693,
+            0.907,
+            0.739
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Việc thực hiện triển khai các giải pháp, trang thiết bị bảo mật và các phần mềm phòng chống mã độc/antivirus đối với hệ thống."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.136,
+            0.741,
+            0.909,
+            0.833
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Kiểm tra việc vận hành, quản trị hệ thống mạng nội bộ, mạng internet; quản lý, giám sát các tài khoản người dùng được cấp phát để truy cập, khai thác vào hệ thống thông tin dùng chung của tỉnh (E-Office, Giải quyết TTHC trực tuyến)."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.137,
+            0.835,
+            0.909,
+            0.904
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Kiểm tra thực tế công tác bảo đảm an toàn thông tin và bảo vệ các tài liệu, dữ liệu điện tử chứa thông tin nội bộ/ nhạy cảm/ bí mật nhà nước trên hệ thống mạng; tiến hành hướng dẫn khắc phục/ xử lý vi phạm (nếu phát hiện)."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 15,
+          "bbox": [
+            0.184,
+            0.906,
+            0.909,
+            0.93
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Kiểm tra công tác đào tạo, bồi dưỡng, tập huấn cán bộ, công chức,"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 9,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.511,
+            0.028,
+            0.538,
+            0.044
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "10"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.137,
+            0.066,
+            0.908,
+            0.113
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "viên chức về công tác bảo đảm an toàn thông tin và bảo vệ bí mật nhà nước trên không gian mạng."
+            }
+          ],
+          "continues_prev": true
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.137,
+            0.115,
+            0.91,
+            0.207
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Kiểm tra công tác quản lý, vận hành, thực hiện biện pháp kỹ thuật nhằm đáp ứng đầy đủ yêu cầu cơ bản về bảo đảm an toàn hệ thống thông tin theo đúng cấp độ (quy định tại Thông tư số 12/2022/TT-BTTTT ngày 12/8/2022, tiêu chuẩn TCVN 11930:2017)."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.137,
+            0.208,
+            0.908,
+            0.257
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Kiểm tra thực tế công tác lưu trữ, bàn giao, xử lý thiết bị, dữ liệu điện tử trong quá trình sắp xếp, tổ chức bộ máy sau khi sáp nhập."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.136,
+            0.256,
+            0.91,
+            0.397
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "* Đề nghị các đơn vị có những sự thay đổi/ bổ sung/ tích hợp hệ thống thông tin đang chủ quản/ quản lý/ vận hành sau khi giải thể/ sáp nhập khẩn trương xây dựng hoàn thiện báo cáo thực trạng theo Đề cương chi tiết gửi kèm Công văn số 1184/UBND-NC ngày 30/7/2025 của UBND tỉnh về việc tăng cường thực hiện các biện pháp bảo đảm an toàn thông tin mạng trong quá trình triển khai mô hình chính quyền địa phương 02 cấp."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.185,
+            0.396,
+            0.552,
+            0.42
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "III. KHÓ KHĂN, VƯỚNG MẮC",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.185,
+            0.422,
+            0.5,
+            0.445
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "IV. KIẾN NGHỊ",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": ", "
+            },
+            {
+              "type": "text",
+              "content": "ĐỀ XUẤT",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "is_full_document": true,
+  "schema": "docvortex.middle",
+  "schema_version": "2.0"
+}

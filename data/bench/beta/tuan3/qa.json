@@ -1,0 +1,3953 @@
+{
+ "summary": {
+  "questions": 43,
+  "recallAt5": 0.974,
+  "mrr": 0.91,
+  "answerAccuracy": 0.872,
+  "citationPrecision": 0.973,
+  "citationPrecisionDoc": 0.973,
+  "citationsWithPage": 0.892,
+  "answersWithCitation": 0.949,
+  "falseRefusal": 0.051,
+  "correctRefusal": 1.0,
+  "latencyP50": 36.7,
+  "latencyP95": 69.3,
+  "byType": {
+   "text": {
+    "n": 9,
+    "recallAt5": 1.0,
+    "answerAccuracy": 1.0,
+    "citationPrecision": 1.0
+   },
+   "table": {
+    "n": 18,
+    "recallAt5": 0.944,
+    "answerAccuracy": 0.722,
+    "citationPrecision": 0.938
+   },
+   "chart": {
+    "n": 12,
+    "recallAt5": 1.0,
+    "answerAccuracy": 1.0,
+    "citationPrecision": 1.0
+   },
+   "none": {
+    "n": 4,
+    "correctRefusal": 1.0
+   }
+  },
+  "byFormat": {
+   "pdf": {
+    "n": 20,
+    "recallAt5": 0.95,
+    "answerAccuracy": 0.85,
+    "citationPrecision": 1.0,
+    "citationsWithPage": 1.0
+   },
+   "docx": {
+    "n": 15,
+    "recallAt5": 1.0,
+    "answerAccuracy": 0.867,
+    "citationPrecision": 0.933,
+    "citationsWithPage": 1.0
+   },
+   "txt": {
+    "n": 4,
+    "recallAt5": 1.0,
+    "answerAccuracy": 1.0,
+    "citationPrecision": 1.0,
+    "citationsWithPage": 0.0
+   }
+  }
+ },
+ "rows": [
+  {
+   "id": "q003",
+   "type": "chart",
+   "question": "Theo biểu đồ tháng 5/2026, loại sự cố nào được phát hiện nhiều nhất?",
+   "goldFile": "BaoCao_SuCo_T05_2026.pdf",
+   "goldPage": 2,
+   "status": "answered",
+   "answer": "**Lừa đảo phishing** là loại sự cố được phát hiện nhiều nhất trong tháng 5/2026 với **56 vụ**, cao hơn các loại khác như Lừa đảo phishing (56), Khai thác lỗ hổng web (47), Mã độc (47), Dò quét cổng (30) và Tấn công DDoS (28).",
+   "seconds": 83.19,
+   "citations": [
+    {
+     "file": "BaoCao_SuCo_T05_2026.pdf",
+     "page": 2,
+     "quote": "Số vụ phát hiện theo loại sự cố / Lừa đảo phishing = 56"
+    }
+   ],
+   "retrieved": [
+    {
+     "file": "BaoCao_SuCo_T05_2026.pdf",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "chart"
+    },
+    {
+     "file": "BaoCao_SuCo_T05_2026.pdf",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "chart"
+    },
+    {
+     "file": "BaoCao_SuCo_T05_2026.pdf",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "table"
+    },
+    {
+     "file": "BaoCao_SuCo_T08_2026.pdf",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "chart"
+    },
+    {
+     "file": "BaoCao_SuCo_T07_2026.pdf",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "chart"
+    },
+    {
+     "file": "BaoCao_SuCo_T05_2026.pdf",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "BaoCao_SuCo_T06_2026.docx",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "chart"
+    },
+    {
+     "file": "BaoCao_SuCo_T10_2026.pdf",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "chart"
+    }
+   ],
+   "rank": 1,
+   "recall5": true,
+   "rr": 1.0,
+   "correct": true,
+   "falseRefusal": false,
+   "citeTotal": 1,
+   "citeGood": 1,
+   "citePaged": 1,
+   "citeGoodDoc": 1
+  },
+  {
+   "id": "q004",
+   "type": "chart",
+   "question": "Tháng 5/2026, SIEM phát hiện bao nhiêu phần trăm số sự cố?",
+   "goldFile": "BaoCao_SuCo_T05_2026.pdf",
+   "goldPage": 2,
+   "status": "answered",
+   "answer": "**SIEM** phát hiện **39%** số sự cố trong tháng 5/2026.",
+   "seconds": 49.28,
+   "citations": [
+    {
+     "file": "BaoCao_SuCo_T05_2026.pdf",
+     "page": 2,
+     "quote": "Tỷ lệ / SIEM = 39"
+    }
+   ],
+   "retrieved": [
+    {
+     "file": "BaoCao_SuCo_T05_2026.pdf",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "chart"
+    },
+    {
+     "file": "BaoCao_SuCo_T05_2026.pdf",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "BaoCao_SuCo_T05_2026.pdf",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "chart"
+    },
+    {
+     "file": "BaoCao_SuCo_T06_2026.docx",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "chart"
+    },
+    {
+     "file": "BaoCao_SuCo_T05_2026.pdf",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "table"
+    },
+    {
+     "file": "BaoCao_SuCo_T09_2026.docx",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "chart"
+    },
+    {
+     "file": "BaoCao_SuCo_T08_2026.pdf",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "chart"
+    },
+    {
+     "file": "BaoCao_SuCo_T07_2026.pdf",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "chart"
+    }
+   ],
+   "rank": 1,
+   "recall5": true,
+   "rr": 1.0,
+   "correct": true,
+   "falseRefusal": false,
+   "citeTotal": 1,
+   "citeGood": 1,
+   "citePaged": 1,
+   "citeGoodDoc": 1
+  },
+  {
+   "id": "q005",
+   "type": "text",
+   "question": "Tháng 6/2026 trung tâm giám sát ghi nhận bao nhiêu cảnh báo?",
+   "goldFile": "BaoCao_SuCo_T06_2026.docx",
+   "goldPage": 1,
+   "status": "answered",
+   "answer": "Trong tháng 6/2026, Trung tâm giám sát an ninh ghi nhận **1.469** cảnh báo [S1].",
+   "seconds": 74.27,
+   "citations": [
+    {
+     "file": "BaoCao_SuCo_T06_2026.docx",
+     "page": 1,
+     "quote": "Trong tháng 6/2026, Trung tâm giám sát an ninh ghi nhận 1.469 cảnh báo"
+    }
+   ],
+   "retrieved": [
+    {
+     "file": "BaoCao_SuCo_T06_2026.docx",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "ThongKe_CanhBao_Q2_2026.pdf",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "chart"
+    },
+    {
+     "file": "BaoCao_SuCo_T05_2026.pdf",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "BaoCao_SuCo_T07_2026.pdf",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "BaoCao_SuCo_T08_2026.pdf",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "BaoCao_SuCo_T10_2026.pdf",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "BaoCao_SuCo_T06_2026.docx",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "chart"
+    },
+    {
+     "file": "BaoCao_SuCo_T06_2026.docx",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "chart"
+    }
+   ],
+   "rank": 1,
+   "recall5": true,
+   "rr": 1.0,
+   "correct": true,
+   "falseRefusal": false,
+   "citeTotal": 1,
+   "citeGood": 1,
+   "citePaged": 1,
+   "citeGoodDoc": 1
+  },
+  {
+   "id": "q007",
+   "type": "chart",
+   "question": "Theo biểu đồ tháng 6/2026, loại sự cố nào được phát hiện nhiều nhất?",
+   "goldFile": "BaoCao_SuCo_T06_2026.docx",
+   "goldPage": 2,
+   "status": "answered",
+   "answer": "**Tấn công DDoS** là loại sự cố được phát hiện nhiều nhất trong tháng 6/2026 với **79 vụ**, cao hơn các loại khác như Lừa đảo phishing (59 vụ), Rò rỉ dữ liệu (64 vụ) và Truy cập trái phép (29 vụ).",
+   "seconds": 48.02,
+   "citations": [
+    {
+     "file": "BaoCao_SuCo_T06_2026.docx",
+     "page": 2,
+     "quote": "Số vụ / Tấn công DDoS = 79"
+    }
+   ],
+   "retrieved": [
+    {
+     "file": "BaoCao_SuCo_T06_2026.docx",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "chart"
+    },
+    {
+     "file": "BaoCao_SuCo_T06_2026.docx",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "chart"
+    },
+    {
+     "file": "BaoCao_SuCo_T06_2026.docx",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "table"
+    },
+    {
+     "file": "BaoCao_SuCo_T05_2026.pdf",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "chart"
+    },
+    {
+     "file": "BaoCao_SuCo_T08_2026.pdf",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "chart"
+    },
+    {
+     "file": "BaoCao_SuCo_T07_2026.pdf",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "chart"
+    },
+    {
+     "file": "BaoCao_SuCo_T05_2026.pdf",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "table"
+    },
+    {
+     "file": "BaoCao_SuCo_T10_2026.pdf",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "chart"
+    }
+   ],
+   "rank": 1,
+   "recall5": true,
+   "rr": 1.0,
+   "correct": true,
+   "falseRefusal": false,
+   "citeTotal": 1,
+   "citeGood": 1,
+   "citePaged": 1,
+   "citeGoodDoc": 1
+  },
+  {
+   "id": "q008",
+   "type": "chart",
+   "question": "Tháng 6/2026, SIEM phát hiện bao nhiêu phần trăm số sự cố?",
+   "goldFile": "BaoCao_SuCo_T06_2026.docx",
+   "goldPage": 2,
+   "status": "answered",
+   "answer": "**Tháng 6/2026**, tỷ lệ sự cố phát hiện qua **SIEM** là **41%** [S1].",
+   "seconds": 36.92,
+   "citations": [
+    {
+     "file": "BaoCao_SuCo_T06_2026.docx",
+     "page": 2,
+     "quote": "Tỷ lệ / SIEM = 41"
+    }
+   ],
+   "retrieved": [
+    {
+     "file": "BaoCao_SuCo_T06_2026.docx",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "chart"
+    },
+    {
+     "file": "BaoCao_SuCo_T06_2026.docx",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "BaoCao_SuCo_T06_2026.docx",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "chart"
+    },
+    {
+     "file": "BaoCao_SuCo_T09_2026.docx",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "chart"
+    },
+    {
+     "file": "BaoCao_SuCo_T08_2026.pdf",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "chart"
+    },
+    {
+     "file": "BaoCao_SuCo_T07_2026.pdf",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "chart"
+    },
+    {
+     "file": "BaoCao_HieuQua_SOC_Q2_2026.docx",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "table"
+    },
+    {
+     "file": "BaoCao_SuCo_T05_2026.pdf",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "chart"
+    }
+   ],
+   "rank": 1,
+   "recall5": true,
+   "rr": 1.0,
+   "correct": true,
+   "falseRefusal": false,
+   "citeTotal": 1,
+   "citeGood": 1,
+   "citePaged": 1,
+   "citeGoodDoc": 1
+  },
+  {
+   "id": "q009",
+   "type": "text",
+   "question": "Tháng 7/2026 trung tâm giám sát ghi nhận bao nhiêu cảnh báo?",
+   "goldFile": "BaoCao_SuCo_T07_2026.pdf",
+   "goldPage": 1,
+   "status": "answered",
+   "answer": "**Trong tháng 7/2026**, Trung tâm giám sát an ninh ghi nhận **1.591** cảnh báo [S1].",
+   "seconds": 24.86,
+   "citations": [
+    {
+     "file": "BaoCao_SuCo_T07_2026.pdf",
+     "page": 1,
+     "quote": "Trong tháng 7/2026, Trung tâm giám sát an ninh ghi nhận 1.591 cảnh báo"
+    }
+   ],
+   "retrieved": [
+    {
+     "file": "BaoCao_SuCo_T07_2026.pdf",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "BaoCao_SuCo_T08_2026.pdf",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "ThongKe_CanhBao_Q3_2026.pdf",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "chart"
+    },
+    {
+     "file": "BaoCao_SuCo_T10_2026.pdf",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "BaoCao_SuCo_T05_2026.pdf",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "ThongKe_CanhBao_Q3_2026.pdf",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "table"
+    },
+    {
+     "file": "BaoCao_SuCo_T06_2026.docx",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "BaoCao_SuCo_T09_2026.docx",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "paragraph"
+    }
+   ],
+   "rank": 1,
+   "recall5": true,
+   "rr": 1.0,
+   "correct": true,
+   "falseRefusal": false,
+   "citeTotal": 1,
+   "citeGood": 1,
+   "citePaged": 1,
+   "citeGoodDoc": 1
+  },
+  {
+   "id": "q010",
+   "type": "table",
+   "question": "Trong tháng 7/2026 có bao nhiêu vụ rò rỉ dữ liệu mức Cao được phát hiện?",
+   "goldFile": "BaoCao_SuCo_T07_2026.pdf",
+   "goldPage": 1,
+   "status": "answered",
+   "answer": "**17** vụ rò rỉ dữ liệu mức Cao được phát hiện trong tháng 7/2026.",
+   "seconds": 37.36,
+   "citations": [
+    {
+     "file": "BaoCao_SuCo_T07_2026.pdf",
+     "page": 1,
+     "quote": "Rò rỉ dữ liệu / Mức Cao / Phát hiện = 17"
+    }
+   ],
+   "retrieved": [
+    {
+     "file": "BaoCao_SuCo_T07_2026.pdf",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "chart"
+    },
+    {
+     "file": "BaoCao_SuCo_T07_2026.pdf",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "table"
+    },
+    {
+     "file": "BaoCao_SuCo_T08_2026.pdf",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "chart"
+    },
+    {
+     "file": "DanhMuc_LoHong_T07_2026.pdf",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "table"
+    },
+    {
+     "file": "BaoCao_SuCo_T10_2026.pdf",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "chart"
+    },
+    {
+     "file": "BaoCao_SuCo_T07_2026.pdf",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "DanhMuc_LoHong_T07_2026.pdf",
+     "pages": [
+      2,
+      3
+     ],
+     "type": "table"
+    },
+    {
+     "file": "BaoCao_SuCo_T10_2026.pdf",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "table"
+    }
+   ],
+   "rank": 2,
+   "recall5": true,
+   "rr": 0.5,
+   "correct": true,
+   "falseRefusal": false,
+   "citeTotal": 1,
+   "citeGood": 1,
+   "citePaged": 1,
+   "citeGoodDoc": 1
+  },
+  {
+   "id": "q013",
+   "type": "text",
+   "question": "Tháng 8/2026 trung tâm giám sát ghi nhận bao nhiêu cảnh báo?",
+   "goldFile": "BaoCao_SuCo_T08_2026.pdf",
+   "goldPage": 1,
+   "status": "answered",
+   "answer": "**Trong tháng 8/2026**, Trung tâm giám sát an ninh ghi nhận **2.063** cảnh báo.",
+   "seconds": 36.67,
+   "citations": [
+    {
+     "file": "BaoCao_SuCo_T08_2026.pdf",
+     "page": 1,
+     "quote": "Trong tháng 8/2026, Trung tâm giám sát an ninh ghi nhận 2.063 cảnh báo"
+    }
+   ],
+   "retrieved": [
+    {
+     "file": "BaoCao_SuCo_T08_2026.pdf",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "BaoCao_SuCo_T07_2026.pdf",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "BaoCao_SuCo_T10_2026.pdf",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "ThongKe_CanhBao_Q3_2026.pdf",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "chart"
+    },
+    {
+     "file": "BaoCao_SuCo_T05_2026.pdf",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "BaoCao_SuCo_T06_2026.docx",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "BaoCao_SuCo_T09_2026.docx",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "ThongKe_CanhBao_Q3_2026.pdf",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "table"
+    }
+   ],
+   "rank": 1,
+   "recall5": true,
+   "rr": 1.0,
+   "correct": true,
+   "falseRefusal": false,
+   "citeTotal": 1,
+   "citeGood": 1,
+   "citePaged": 1,
+   "citeGoodDoc": 1
+  },
+  {
+   "id": "q014",
+   "type": "table",
+   "question": "Trong tháng 8/2026 có bao nhiêu vụ lừa đảo phishing mức Cao được phát hiện?",
+   "goldFile": "BaoCao_SuCo_T08_2026.pdf",
+   "goldPage": 1,
+   "status": "answered",
+   "answer": "**Trong tháng 8/2026, số vụ lừa đảo phishing mức Cao được phát hiện là 6.**",
+   "seconds": 65.34,
+   "citations": [
+    {
+     "file": "BaoCao_SuCo_T08_2026.pdf",
+     "page": 1,
+     "quote": "Lừa đảo phishing / Mức Cao / Phát hiện = 6"
+    }
+   ],
+   "retrieved": [
+    {
+     "file": "BaoCao_SuCo_T08_2026.pdf",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "chart"
+    },
+    {
+     "file": "BaoCao_SuCo_T08_2026.pdf",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "table"
+    },
+    {
+     "file": "BaoCao_SuCo_T10_2026.pdf",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "table"
+    },
+    {
+     "file": "BaoCao_SuCo_T05_2026.pdf",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "table"
+    },
+    {
+     "file": "BaoCao_SuCo_T09_2026.docx",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "table"
+    },
+    {
+     "file": "BaoCao_SuCo_T10_2026.pdf",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "chart"
+    },
+    {
+     "file": "BaoCao_SuCo_T05_2026.pdf",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "chart"
+    },
+    {
+     "file": "BaoCao_SuCo_T06_2026.docx",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "table"
+    }
+   ],
+   "rank": 2,
+   "recall5": true,
+   "rr": 0.5,
+   "correct": true,
+   "falseRefusal": false,
+   "citeTotal": 1,
+   "citeGood": 1,
+   "citePaged": 1,
+   "citeGoodDoc": 1
+  },
+  {
+   "id": "q015",
+   "type": "chart",
+   "question": "Tháng 8/2026, SIEM phát hiện bao nhiêu phần trăm số sự cố?",
+   "goldFile": "BaoCao_SuCo_T08_2026.pdf",
+   "goldPage": 2,
+   "status": "answered",
+   "answer": "**Tháng 8/2026**, tỷ lệ sự cố phát hiện qua **SIEM** là **32%**.",
+   "seconds": 45.26,
+   "citations": [
+    {
+     "file": "BaoCao_SuCo_T08_2026.pdf",
+     "page": 2,
+     "quote": "Tỷ lệ / SIEM = 32"
+    }
+   ],
+   "retrieved": [
+    {
+     "file": "BaoCao_SuCo_T08_2026.pdf",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "chart"
+    },
+    {
+     "file": "BaoCao_SuCo_T08_2026.pdf",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "BaoCao_SuCo_T08_2026.pdf",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "chart"
+    },
+    {
+     "file": "BaoCao_SuCo_T09_2026.docx",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "chart"
+    },
+    {
+     "file": "BaoCao_SuCo_T07_2026.pdf",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "chart"
+    },
+    {
+     "file": "BaoCao_SuCo_T06_2026.docx",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "chart"
+    },
+    {
+     "file": "BaoCao_SuCo_T10_2026.pdf",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "chart"
+    },
+    {
+     "file": "BaoCao_SuCo_T08_2026.pdf",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "table"
+    }
+   ],
+   "rank": 1,
+   "recall5": true,
+   "rr": 1.0,
+   "correct": true,
+   "falseRefusal": false,
+   "citeTotal": 1,
+   "citeGood": 1,
+   "citePaged": 1,
+   "citeGoodDoc": 1
+  },
+  {
+   "id": "q016",
+   "type": "text",
+   "question": "Tháng 9/2026 trung tâm giám sát ghi nhận bao nhiêu cảnh báo?",
+   "goldFile": "BaoCao_SuCo_T09_2026.docx",
+   "goldPage": 1,
+   "status": "answered",
+   "answer": "Trong tháng 9/2026, Trung tâm giám sát an ninh ghi nhận **1.996** cảnh báo.",
+   "seconds": 25.2,
+   "citations": [
+    {
+     "file": "BaoCao_SuCo_T09_2026.docx",
+     "page": 1,
+     "quote": "Trong tháng 9/2026, Trung tâm giám sát an ninh ghi nhận 1.996 cảnh báo"
+    }
+   ],
+   "retrieved": [
+    {
+     "file": "BaoCao_SuCo_T09_2026.docx",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "BaoCao_SuCo_T10_2026.pdf",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "BaoCao_SuCo_T08_2026.pdf",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "BaoCao_SuCo_T07_2026.pdf",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "ThongKe_CanhBao_Q3_2026.pdf",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "chart"
+    },
+    {
+     "file": "BaoCao_SuCo_T05_2026.pdf",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "BaoCao_SuCo_T09_2026.docx",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "chart"
+    },
+    {
+     "file": "BaoCao_SuCo_T09_2026.docx",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "chart"
+    }
+   ],
+   "rank": 1,
+   "recall5": true,
+   "rr": 1.0,
+   "correct": true,
+   "falseRefusal": false,
+   "citeTotal": 1,
+   "citeGood": 1,
+   "citePaged": 1,
+   "citeGoodDoc": 1
+  },
+  {
+   "id": "q017",
+   "type": "table",
+   "question": "Trong tháng 9/2026 có bao nhiêu vụ khai thác lỗ hổng web mức Cao được phát hiện?",
+   "goldFile": "BaoCao_SuCo_T09_2026.docx",
+   "goldPage": 1,
+   "status": "answered",
+   "answer": "**Khai thác lỗ hổng web** ở **mức Cao** trong tháng 9/2026 có **25** vụ được phát hiện.",
+   "seconds": 37.79,
+   "citations": [
+    {
+     "file": "BaoCao_SuCo_T09_2026.docx",
+     "page": 1,
+     "quote": "Khai thác lỗ hổng web / Mức Cao / Phát hiện = 25"
+    }
+   ],
+   "retrieved": [
+    {
+     "file": "BaoCao_SuCo_T09_2026.docx",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "chart"
+    },
+    {
+     "file": "BaoCao_SuCo_T09_2026.docx",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "table"
+    },
+    {
+     "file": "DanhMuc_LoHong_T09_2026.pdf",
+     "pages": [
+      3,
+      3
+     ],
+     "type": "table"
+    },
+    {
+     "file": "DanhMuc_LoHong_T09_2026.pdf",
+     "pages": [
+      2,
+      3
+     ],
+     "type": "table"
+    },
+    {
+     "file": "DanhMuc_LoHong_T09_2026.pdf",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "table"
+    },
+    {
+     "file": "BaoCao_SuCo_T05_2026.pdf",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "table"
+    },
+    {
+     "file": "BaoCao_SuCo_T07_2026.pdf",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "chart"
+    },
+    {
+     "file": "BaoCao_SuCo_T08_2026.pdf",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "table"
+    }
+   ],
+   "rank": 2,
+   "recall5": true,
+   "rr": 0.5,
+   "correct": true,
+   "falseRefusal": false,
+   "citeTotal": 1,
+   "citeGood": 1,
+   "citePaged": 1,
+   "citeGoodDoc": 1
+  },
+  {
+   "id": "q018",
+   "type": "chart",
+   "question": "Tháng 9/2026, SIEM phát hiện bao nhiêu phần trăm số sự cố?",
+   "goldFile": "BaoCao_SuCo_T09_2026.docx",
+   "goldPage": 2,
+   "status": "answered",
+   "answer": "**Tháng 9/2026**, tỷ lệ sự cố được phát hiện bởi **SIEM** là **47%**.",
+   "seconds": 27.8,
+   "citations": [
+    {
+     "file": "BaoCao_SuCo_T09_2026.docx",
+     "page": 2,
+     "quote": "Tỷ lệ / SIEM = 47"
+    }
+   ],
+   "retrieved": [
+    {
+     "file": "BaoCao_SuCo_T09_2026.docx",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "chart"
+    },
+    {
+     "file": "BaoCao_SuCo_T09_2026.docx",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "BaoCao_SuCo_T09_2026.docx",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "chart"
+    },
+    {
+     "file": "BaoCao_SuCo_T09_2026.docx",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "table"
+    },
+    {
+     "file": "BaoCao_SuCo_T10_2026.pdf",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "chart"
+    },
+    {
+     "file": "BaoCao_SuCo_T06_2026.docx",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "chart"
+    },
+    {
+     "file": "BaoCao_SuCo_T08_2026.pdf",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "chart"
+    },
+    {
+     "file": "BaoCao_HieuQua_SOC_Q3_2026.pdf",
+     "pages": [
+      2,
+      3
+     ],
+     "type": "table"
+    }
+   ],
+   "rank": 1,
+   "recall5": true,
+   "rr": 1.0,
+   "correct": true,
+   "falseRefusal": false,
+   "citeTotal": 1,
+   "citeGood": 1,
+   "citePaged": 1,
+   "citeGoodDoc": 1
+  },
+  {
+   "id": "q020",
+   "type": "table",
+   "question": "Trong tháng 10/2026 có bao nhiêu vụ lừa đảo phishing mức Cao được phát hiện?",
+   "goldFile": "BaoCao_SuCo_T10_2026.pdf",
+   "goldPage": 1,
+   "status": "answered",
+   "answer": "**Lừa đảo phishing** / Mức **Cao** / Phát hiện = 24 [S2]",
+   "seconds": 32.34,
+   "citations": [
+    {
+     "file": "BaoCao_SuCo_T10_2026.pdf",
+     "page": 1,
+     "quote": "Lừa đảo phishing / Mức Cao / Phát hiện = 24"
+    }
+   ],
+   "retrieved": [
+    {
+     "file": "BaoCao_SuCo_T10_2026.pdf",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "chart"
+    },
+    {
+     "file": "BaoCao_SuCo_T10_2026.pdf",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "table"
+    },
+    {
+     "file": "BaoCao_SuCo_T08_2026.pdf",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "chart"
+    },
+    {
+     "file": "BaoCao_SuCo_T08_2026.pdf",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "table"
+    },
+    {
+     "file": "BaoCao_SuCo_T05_2026.pdf",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "table"
+    },
+    {
+     "file": "BaoCao_SuCo_T05_2026.pdf",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "chart"
+    },
+    {
+     "file": "BaoCao_SuCo_T09_2026.docx",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "table"
+    },
+    {
+     "file": "BaoCao_SuCo_T10_2026.pdf",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "paragraph"
+    }
+   ],
+   "rank": 2,
+   "recall5": true,
+   "rr": 0.5,
+   "correct": true,
+   "falseRefusal": false,
+   "citeTotal": 1,
+   "citeGood": 1,
+   "citePaged": 1,
+   "citeGoodDoc": 1
+  },
+  {
+   "id": "q021",
+   "type": "chart",
+   "question": "Tháng 10/2026, SIEM phát hiện bao nhiêu phần trăm số sự cố?",
+   "goldFile": "BaoCao_SuCo_T10_2026.pdf",
+   "goldPage": 2,
+   "status": "answered",
+   "answer": "**SIEM** là nguồn phát hiện chiếm tỷ lệ cao nhất trong các sự cố được ghi nhận vào tháng 10/2026, với **49%** tổng số sự cố.",
+   "seconds": 33.75,
+   "citations": [
+    {
+     "file": "BaoCao_SuCo_T10_2026.pdf",
+     "page": 2,
+     "quote": "Giá trị / SIEM = 49"
+    }
+   ],
+   "retrieved": [
+    {
+     "file": "BaoCao_SuCo_T10_2026.pdf",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "chart"
+    },
+    {
+     "file": "BaoCao_SuCo_T10_2026.pdf",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "BaoCao_SuCo_T10_2026.pdf",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "chart"
+    },
+    {
+     "file": "BaoCao_SuCo_T08_2026.pdf",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "chart"
+    },
+    {
+     "file": "BaoCao_SuCo_T09_2026.docx",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "chart"
+    },
+    {
+     "file": "BaoCao_SuCo_T10_2026.pdf",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "table"
+    },
+    {
+     "file": "BaoCao_SuCo_T06_2026.docx",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "chart"
+    },
+    {
+     "file": "BaoCao_SuCo_T07_2026.pdf",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "chart"
+    }
+   ],
+   "rank": 1,
+   "recall5": true,
+   "rr": 1.0,
+   "correct": true,
+   "falseRefusal": false,
+   "citeTotal": 1,
+   "citeGood": 1,
+   "citePaged": 1,
+   "citeGoodDoc": 1
+  },
+  {
+   "id": "q029",
+   "type": "table",
+   "question": "Hạn xử lý của CVE-2026-08103 là ngày nào?",
+   "goldFile": "DanhMuc_LoHong_T08_2026.docx",
+   "goldPage": 1,
+   "status": "answered",
+   "answer": "**Hạn xử lý** của lỗ hổng **CVE-2026-08103** (hệ thống VPN SSL, mức độ Cao) là **13/9/2026** [S1].",
+   "seconds": 48.82,
+   "citations": [
+    {
+     "file": "DanhMuc_LoHong_T08_2026.docx",
+     "page": 1,
+     "quote": "3 / Hạn xử lý = 13/9/2026"
+    }
+   ],
+   "retrieved": [
+    {
+     "file": "DanhMuc_LoHong_T08_2026.docx",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "table"
+    },
+    {
+     "file": "DanhMuc_LoHong_T09_2026.pdf",
+     "pages": [
+      1,
+      2
+     ],
+     "type": "table"
+    },
+    {
+     "file": "DanhMuc_LoHong_T07_2026.pdf",
+     "pages": [
+      1,
+      2
+     ],
+     "type": "table"
+    },
+    {
+     "file": "DanhMuc_LoHong_T10_2026.pdf",
+     "pages": [
+      1,
+      2
+     ],
+     "type": "table"
+    },
+    {
+     "file": "DanhMuc_LoHong_T06_2026.pdf",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "table"
+    },
+    {
+     "file": "DanhMuc_LoHong_T07_2026.pdf",
+     "pages": [
+      2,
+      3
+     ],
+     "type": "table"
+    },
+    {
+     "file": "DanhMuc_LoHong_T06_2026.pdf",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "table"
+    },
+    {
+     "file": "DanhMuc_LoHong_T10_2026.pdf",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "table"
+    }
+   ],
+   "rank": 1,
+   "recall5": true,
+   "rr": 1.0,
+   "correct": true,
+   "falseRefusal": false,
+   "citeTotal": 1,
+   "citeGood": 1,
+   "citePaged": 1,
+   "citeGoodDoc": 1
+  },
+  {
+   "id": "q031",
+   "type": "table",
+   "question": "CVE-2026-09173 ảnh hưởng hệ thống nào và có điểm CVSS bao nhiêu?",
+   "goldFile": "DanhMuc_LoHong_T09_2026.pdf",
+   "goldPage": 3,
+   "status": "refused",
+   "answer": "Không tìm thấy thông tin trong tài liệu.",
+   "seconds": 65.49,
+   "citations": [],
+   "retrieved": [
+    {
+     "file": "DanhMuc_LoHong_T08_2026.docx",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "table"
+    },
+    {
+     "file": "DanhMuc_LoHong_T09_2026.pdf",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "table"
+    },
+    {
+     "file": "DanhMuc_LoHong_T10_2026.pdf",
+     "pages": [
+      1,
+      2
+     ],
+     "type": "table"
+    },
+    {
+     "file": "DanhMuc_LoHong_T10_2026.pdf",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "table"
+    },
+    {
+     "file": "DanhMuc_LoHong_T08_2026.docx",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "table"
+    },
+    {
+     "file": "DanhMuc_LoHong_T07_2026.pdf",
+     "pages": [
+      1,
+      2
+     ],
+     "type": "table"
+    },
+    {
+     "file": "DanhMuc_LoHong_T06_2026.pdf",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "table"
+    },
+    {
+     "file": "DanhMuc_LoHong_T07_2026.pdf",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "table"
+    }
+   ],
+   "rank": null,
+   "recall5": false,
+   "rr": 0.0,
+   "correct": false,
+   "falseRefusal": true,
+   "citeTotal": 0,
+   "citeGood": 0,
+   "citePaged": 0,
+   "citeGoodDoc": 0
+  },
+  {
+   "id": "q039",
+   "type": "chart",
+   "question": "Tháng 10 quý 4/2025 có bao nhiêu cảnh báo mức Cao được xác nhận?",
+   "goldFile": "ThongKe_CanhBao_Q4_2025.pdf",
+   "goldPage": 2,
+   "status": "answered",
+   "answer": "**Tháng 10/2025** có **264** cảnh báo mức **Cao** được xác nhận [S1].",
+   "seconds": 37.76,
+   "citations": [
+    {
+     "file": "ThongKe_CanhBao_Q4_2025.pdf",
+     "page": 2,
+     "quote": "Cao / Tháng 10 = 264"
+    }
+   ],
+   "retrieved": [
+    {
+     "file": "ThongKe_CanhBao_Q4_2025.pdf",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "chart"
+    },
+    {
+     "file": "ThongKe_CanhBao_Q4_2025.pdf",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "table"
+    },
+    {
+     "file": "ThongKe_CanhBao_Q4_2025.pdf",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "chart"
+    },
+    {
+     "file": "BaoCao_SuCo_T10_2026.pdf",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "ThongKe_CanhBao_Q2_2026.pdf",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "chart"
+    },
+    {
+     "file": "ThongKe_CanhBao_Q3_2026.pdf",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "chart"
+    },
+    {
+     "file": "ThongKe_CanhBao_Q1_2026.docx",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "chart"
+    },
+    {
+     "file": "ThongKe_CanhBao_Q2_2026.pdf",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "table"
+    }
+   ],
+   "rank": 1,
+   "recall5": true,
+   "rr": 1.0,
+   "correct": true,
+   "falseRefusal": false,
+   "citeTotal": 1,
+   "citeGood": 1,
+   "citePaged": 1,
+   "citeGoodDoc": 1
+  },
+  {
+   "id": "q044",
+   "type": "table",
+   "question": "Tỷ lệ xác nhận cảnh báo của nguồn Firewall trong quý 2/2026 là bao nhiêu?",
+   "goldFile": "ThongKe_CanhBao_Q2_2026.pdf",
+   "goldPage": 1,
+   "status": "answered",
+   "answer": "**Tỷ lệ xác nhận cảnh báo của nguồn Firewall trong quý 2/2026 là khoảng 7,3%**.",
+   "seconds": 30.7,
+   "citations": [
+    {
+     "file": "ThongKe_CanhBao_Q2_2026.pdf",
+     "page": 1,
+     "quote": "Firewall / Tỷ lệ xác nhận (%) = 7.3"
+    }
+   ],
+   "retrieved": [
+    {
+     "file": "ThongKe_CanhBao_Q2_2026.pdf",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "table"
+    },
+    {
+     "file": "ThongKe_CanhBao_Q2_2026.pdf",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "chart"
+    },
+    {
+     "file": "ThongKe_CanhBao_Q1_2026.docx",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "table"
+    },
+    {
+     "file": "ThongKe_CanhBao_Q3_2026.pdf",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "table"
+    },
+    {
+     "file": "ThongKe_CanhBao_Q2_2026.pdf",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "chart"
+    },
+    {
+     "file": "ThongKe_CanhBao_Q4_2025.pdf",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "table"
+    },
+    {
+     "file": "ThongKe_CanhBao_Q1_2026.docx",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "chart"
+    },
+    {
+     "file": "NhatKy_VanHanh_SIEM_Tuan43_2026.txt",
+     "pages": [
+      null,
+      null
+     ],
+     "type": "table"
+    }
+   ],
+   "rank": 1,
+   "recall5": true,
+   "rr": 1.0,
+   "correct": true,
+   "falseRefusal": false,
+   "citeTotal": 1,
+   "citeGood": 1,
+   "citePaged": 1,
+   "citeGoodDoc": 1
+  },
+  {
+   "id": "q045",
+   "type": "chart",
+   "question": "Tháng 4 quý 2/2026 có bao nhiêu cảnh báo mức Cao được xác nhận?",
+   "goldFile": "ThongKe_CanhBao_Q2_2026.pdf",
+   "goldPage": 2,
+   "status": "answered",
+   "answer": "**Tháng 4 quý 2/2026** có **78** cảnh báo mức **Cao** được xác nhận [S1].",
+   "seconds": 25.34,
+   "citations": [
+    {
+     "file": "ThongKe_CanhBao_Q2_2026.pdf",
+     "page": 2,
+     "quote": "Cao / Tháng 4 = 78"
+    }
+   ],
+   "retrieved": [
+    {
+     "file": "ThongKe_CanhBao_Q2_2026.pdf",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "chart"
+    },
+    {
+     "file": "ThongKe_CanhBao_Q2_2026.pdf",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "table"
+    },
+    {
+     "file": "ThongKe_CanhBao_Q4_2025.pdf",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "chart"
+    },
+    {
+     "file": "ThongKe_CanhBao_Q2_2026.pdf",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "chart"
+    },
+    {
+     "file": "ThongKe_CanhBao_Q1_2026.docx",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "chart"
+    },
+    {
+     "file": "ThongKe_CanhBao_Q3_2026.pdf",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "chart"
+    },
+    {
+     "file": "ThongKe_CanhBao_Q1_2026.docx",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "table"
+    },
+    {
+     "file": "BaoCao_HieuQua_SOC_Q2_2026.docx",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "table"
+    }
+   ],
+   "rank": 1,
+   "recall5": true,
+   "rr": 1.0,
+   "correct": true,
+   "falseRefusal": false,
+   "citeTotal": 1,
+   "citeGood": 1,
+   "citePaged": 1,
+   "citeGoodDoc": 1
+  },
+  {
+   "id": "q046",
+   "type": "table",
+   "question": "Tháng 8 quý 3/2026, nguồn Email gateway sinh ra tổng cộng bao nhiêu cảnh báo?",
+   "goldFile": "ThongKe_CanhBao_Q3_2026.pdf",
+   "goldPage": 1,
+   "status": "answered",
+   "answer": "**Email gateway** sinh ra **11.554** cảnh báo trong tháng 8/2026.",
+   "seconds": 35.65,
+   "citations": [
+    {
+     "file": "ThongKe_CanhBao_Q3_2026.pdf",
+     "page": 1,
+     "quote": "Email gateway / Quý 3/2026 / Tháng 8 / Tổng = 4507"
+    }
+   ],
+   "retrieved": [
+    {
+     "file": "ThongKe_CanhBao_Q3_2026.pdf",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "table"
+    },
+    {
+     "file": "ThongKe_CanhBao_Q1_2026.docx",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "table"
+    },
+    {
+     "file": "BaoCao_SuCo_T08_2026.pdf",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "ThongKe_CanhBao_Q3_2026.pdf",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "chart"
+    },
+    {
+     "file": "ThongKe_CanhBao_Q2_2026.pdf",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "table"
+    },
+    {
+     "file": "ThongKe_CanhBao_Q4_2025.pdf",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "table"
+    },
+    {
+     "file": "ThongKe_CanhBao_Q3_2026.pdf",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "chart"
+    },
+    {
+     "file": "BaoCao_SuCo_T07_2026.pdf",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "paragraph"
+    }
+   ],
+   "rank": 1,
+   "recall5": true,
+   "rr": 1.0,
+   "correct": false,
+   "falseRefusal": false,
+   "citeTotal": 1,
+   "citeGood": 1,
+   "citePaged": 1,
+   "citeGoodDoc": 1
+  },
+  {
+   "id": "q052",
+   "type": "table",
+   "question": "Độ phủ giám sát tháng 5 quý 2/2026 là bao nhiêu phần trăm?",
+   "goldFile": "BaoCao_HieuQua_SOC_Q2_2026.docx",
+   "goldPage": 1,
+   "status": "answered",
+   "answer": "**Độ phủ giám sát** tháng 5/2026 là **99,3%**.",
+   "seconds": 34.62,
+   "citations": [
+    {
+     "file": "BaoCao_HieuQua_SOC_Q2_2026.docx",
+     "page": 1,
+     "quote": "Độ phủ giám sát (%) / Tháng 5 = 99.3"
+    }
+   ],
+   "retrieved": [
+    {
+     "file": "BaoCao_HieuQua_SOC_Q2_2026.docx",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "table"
+    },
+    {
+     "file": "BaoCao_HieuQua_SOC_Q1_2026.pdf",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "table"
+    },
+    {
+     "file": "ThongKe_CanhBao_Q2_2026.pdf",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "chart"
+    },
+    {
+     "file": "ThongKe_CanhBao_Q2_2026.pdf",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "chart"
+    },
+    {
+     "file": "ThongKe_CanhBao_Q2_2026.pdf",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "table"
+    },
+    {
+     "file": "BaoCao_SuCo_T05_2026.pdf",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "BaoCao_HieuQua_SOC_Q3_2026.pdf",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "table"
+    },
+    {
+     "file": "BaoCao_HieuQua_SOC_Q2_2026.docx",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "chart"
+    }
+   ],
+   "rank": 1,
+   "recall5": true,
+   "rr": 1.0,
+   "correct": true,
+   "falseRefusal": false,
+   "citeTotal": 1,
+   "citeGood": 1,
+   "citePaged": 1,
+   "citeGoodDoc": 1
+  },
+  {
+   "id": "q056",
+   "type": "table",
+   "question": "Trong playbook lừa đảo phishing, ai phụ trách điều tra chuyên sâu?",
+   "goldFile": "Playbook_Phishing.docx",
+   "goldPage": 1,
+   "status": "answered",
+   "answer": "**Phân tích cấp 2 / Điều tra chuyên sâu** trong Playbook lừa đảo phishing được giao cho **Bùi Ngọc Lan**.",
+   "seconds": 40.76,
+   "citations": [
+    {
+     "file": "Playbook_Ransomware.pdf",
+     "page": 1,
+     "quote": "Phân tích cấp 2 / Điều tra chuyên sâu / Người phụ trách = Lý Hải Yến"
+    }
+   ],
+   "retrieved": [
+    {
+     "file": "Playbook_Phishing.docx",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "table"
+    },
+    {
+     "file": "Playbook_Ransomware.pdf",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "table"
+    },
+    {
+     "file": "Playbook_RoRiDuLieu.pdf",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "table"
+    },
+    {
+     "file": "Playbook_TaiKhoan.docx",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "table"
+    },
+    {
+     "file": "Playbook_DDoS.docx",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "table"
+    },
+    {
+     "file": "Playbook_Phishing.docx",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "BienBan_GiaoBan_12-11-2026.docx",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "table"
+    },
+    {
+     "file": "BienBan_GiaoBan_29-10-2026.docx",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "table"
+    }
+   ],
+   "rank": 1,
+   "recall5": true,
+   "rr": 1.0,
+   "correct": false,
+   "falseRefusal": false,
+   "citeTotal": 1,
+   "citeGood": 0,
+   "citePaged": 1,
+   "citeGoodDoc": 0
+  },
+  {
+   "id": "q057",
+   "type": "table",
+   "question": "Theo playbook lừa đảo phishing, sự cố mức P2 ngoài giờ phải phản hồi trong bao nhiêu phút?",
+   "goldFile": "Playbook_Phishing.docx",
+   "goldPage": 1,
+   "status": "answered",
+   "answer": "**Theo Playbook_Phishing**, sự cố mức ưu tiên **P2** xảy ra **ngoài giờ hành chính** cần thời gian phản hồi là **65 phút**.",
+   "seconds": 33.66,
+   "citations": [
+    {
+     "file": "Playbook_Phishing.docx",
+     "page": 1,
+     "quote": "P2 / Thời gian phản hồi (phút) / Ngoài giờ = 65"
+    }
+   ],
+   "retrieved": [
+    {
+     "file": "Playbook_Phishing.docx",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "table"
+    },
+    {
+     "file": "Playbook_Ransomware.pdf",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "table"
+    },
+    {
+     "file": "Playbook_DDoS.docx",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "table"
+    },
+    {
+     "file": "Playbook_TaiKhoan.docx",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "table"
+    },
+    {
+     "file": "Playbook_RoRiDuLieu.pdf",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "table"
+    },
+    {
+     "file": "Playbook_Phishing.docx",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "listItem"
+    },
+    {
+     "file": "Playbook_Phishing.docx",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "table"
+    },
+    {
+     "file": "BaoCao_SuCo_T05_2026.pdf",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "table"
+    }
+   ],
+   "rank": 1,
+   "recall5": true,
+   "rr": 1.0,
+   "correct": true,
+   "falseRefusal": false,
+   "citeTotal": 1,
+   "citeGood": 1,
+   "citePaged": 1,
+   "citeGoodDoc": 1
+  },
+  {
+   "id": "q067",
+   "type": "text",
+   "question": "Bước đầu tiên khi xử lý sự cố rò rỉ dữ liệu là gì?",
+   "goldFile": "Playbook_RoRiDuLieu.pdf",
+   "goldPage": 1,
+   "status": "answered",
+   "answer": "**Khoanh vùng nguồn rò rỉ và thu hồi quyền truy cập liên quan**.",
+   "seconds": 34.92,
+   "citations": [
+    {
+     "file": "Playbook_RoRiDuLieu.pdf",
+     "page": 1,
+     "quote": "Bước 1. Khoanh vùng nguồn rò rỉ và thu hồi quyền truy cập liên quan."
+    }
+   ],
+   "retrieved": [
+    {
+     "file": "Playbook_RoRiDuLieu.pdf",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "listItem"
+    },
+    {
+     "file": "Playbook_RoRiDuLieu.pdf",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "BaoCao_SuCo_T07_2026.pdf",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "table"
+    },
+    {
+     "file": "Playbook_Ransomware.pdf",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "listItem"
+    },
+    {
+     "file": "BaoCao_SuCo_T08_2026.pdf",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "table"
+    },
+    {
+     "file": "BaoCao_SuCo_T10_2026.pdf",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "table"
+    },
+    {
+     "file": "BaoCao_SuCo_T06_2026.docx",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "table"
+    },
+    {
+     "file": "BaoCao_SuCo_T09_2026.docx",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "table"
+    }
+   ],
+   "rank": 1,
+   "recall5": true,
+   "rr": 1.0,
+   "correct": true,
+   "falseRefusal": false,
+   "citeTotal": 1,
+   "citeGood": 1,
+   "citePaged": 1,
+   "citeGoodDoc": 1
+  },
+  {
+   "id": "q070",
+   "type": "text",
+   "question": "Bước đầu tiên khi xử lý sự cố tài khoản bị chiếm quyền là gì?",
+   "goldFile": "Playbook_TaiKhoan.docx",
+   "goldPage": 1,
+   "status": "answered",
+   "answer": "**Vô hiệu hoá tài khoản và thu hồi mọi phiên đăng nhập**.",
+   "seconds": 65.22,
+   "citations": [
+    {
+     "file": "Playbook_TaiKhoan.docx",
+     "page": 1,
+     "quote": "Bước 1. Vô hiệu hoá tài khoản và thu hồi mọi phiên đăng nhập."
+    }
+   ],
+   "retrieved": [
+    {
+     "file": "Playbook_TaiKhoan.docx",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "listItem"
+    },
+    {
+     "file": "Playbook_TaiKhoan.docx",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "Playbook_TaiKhoan.docx",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "table"
+    },
+    {
+     "file": "Playbook_RoRiDuLieu.pdf",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "listItem"
+    },
+    {
+     "file": "Playbook_Phishing.docx",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "listItem"
+    },
+    {
+     "file": "Playbook_DDoS.docx",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "listItem"
+    },
+    {
+     "file": "Playbook_Ransomware.pdf",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "listItem"
+    },
+    {
+     "file": "BaoCao_SuCo_T07_2026.pdf",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "table"
+    }
+   ],
+   "rank": 1,
+   "recall5": true,
+   "rr": 1.0,
+   "correct": true,
+   "falseRefusal": false,
+   "citeTotal": 1,
+   "citeGood": 1,
+   "citePaged": 1,
+   "citeGoodDoc": 1
+  },
+  {
+   "id": "q073",
+   "type": "chart",
+   "question": "Ngành tài chính chiếm bao nhiêu phần trăm mục tiêu của APT-Mây Đen?",
+   "goldFile": "BanTin_TinhBao_DeDoa_So01_2026.pdf",
+   "goldPage": 2,
+   "status": "answered",
+   "answer": "**Ngành Tài chính** chiếm **50%** mục tiêu của APT-Mây Đen.",
+   "seconds": 38.15,
+   "citations": [
+    {
+     "file": "BanTin_TinhBao_DeDoa_So01_2026.pdf",
+     "page": 2,
+     "quote": "Tỷ lệ / Tài chính = 50"
+    }
+   ],
+   "retrieved": [
+    {
+     "file": "BanTin_TinhBao_DeDoa_So01_2026.pdf",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "chart"
+    },
+    {
+     "file": "BanTin_TinhBao_DeDoa_So03_2026.pdf",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "chart"
+    },
+    {
+     "file": "BanTin_TinhBao_DeDoa_So02_2026.docx",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "chart"
+    },
+    {
+     "file": "BanTin_TinhBao_DeDoa_So04_2026.docx",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "chart"
+    },
+    {
+     "file": "BanTin_TinhBao_DeDoa_So01_2026.pdf",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "BanTin_TinhBao_DeDoa_So03_2026.pdf",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "DanhSach_IOC_ChienDich_2026.pdf",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "table"
+    },
+    {
+     "file": "DanhSach_IOC_ChienDich_2026.pdf",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "table"
+    }
+   ],
+   "rank": 1,
+   "recall5": true,
+   "rr": 1.0,
+   "correct": true,
+   "falseRefusal": false,
+   "citeTotal": 1,
+   "citeGood": 1,
+   "citePaged": 1,
+   "citeGoodDoc": 1
+  },
+  {
+   "id": "q079",
+   "type": "chart",
+   "question": "Ngành tài chính chiếm bao nhiêu phần trăm mục tiêu của Chiến dịch Bão Tuyết?",
+   "goldFile": "BanTin_TinhBao_DeDoa_So03_2026.pdf",
+   "goldPage": 2,
+   "status": "answered",
+   "answer": "**Ngành Tài chính** chiếm **52%** mục tiêu của Chiến dịch Bão Tuyết.",
+   "seconds": 35.86,
+   "citations": [
+    {
+     "file": "BanTin_TinhBao_DeDoa_So03_2026.pdf",
+     "page": 2,
+     "quote": "Giá trị / Tài chính = 52"
+    }
+   ],
+   "retrieved": [
+    {
+     "file": "BanTin_TinhBao_DeDoa_So03_2026.pdf",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "chart"
+    },
+    {
+     "file": "BanTin_TinhBao_DeDoa_So01_2026.pdf",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "chart"
+    },
+    {
+     "file": "BanTin_TinhBao_DeDoa_So03_2026.pdf",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "BanTin_TinhBao_DeDoa_So02_2026.docx",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "chart"
+    },
+    {
+     "file": "BanTin_TinhBao_DeDoa_So04_2026.docx",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "chart"
+    },
+    {
+     "file": "DanhSach_IOC_ChienDich_2026.pdf",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "table"
+    },
+    {
+     "file": "DanhSach_IOC_ChienDich_2026.pdf",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "table"
+    },
+    {
+     "file": "DanhSach_IOC_ChienDich_2026.pdf",
+     "pages": [
+      1,
+      2
+     ],
+     "type": "table"
+    }
+   ],
+   "rank": 1,
+   "recall5": true,
+   "rr": 1.0,
+   "correct": true,
+   "falseRefusal": false,
+   "citeTotal": 1,
+   "citeGood": 1,
+   "citePaged": 1,
+   "citeGoodDoc": 1
+  },
+  {
+   "id": "q082",
+   "type": "chart",
+   "question": "Ngành tài chính chiếm bao nhiêu phần trăm mục tiêu của Nhóm Rắn Lục?",
+   "goldFile": "BanTin_TinhBao_DeDoa_So04_2026.docx",
+   "goldPage": 2,
+   "status": "answered",
+   "answer": "**Ngành Tài chính** chiếm **34%** mục tiêu của Nhóm Rắn Lục.",
+   "seconds": 22.48,
+   "citations": [
+    {
+     "file": "BanTin_TinhBao_DeDoa_So04_2026.docx",
+     "page": 2,
+     "quote": "Giá trị / Tài chính = 34"
+    }
+   ],
+   "retrieved": [
+    {
+     "file": "BanTin_TinhBao_DeDoa_So04_2026.docx",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "chart"
+    },
+    {
+     "file": "BanTin_TinhBao_DeDoa_So02_2026.docx",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "chart"
+    },
+    {
+     "file": "BanTin_TinhBao_DeDoa_So01_2026.pdf",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "chart"
+    },
+    {
+     "file": "BanTin_TinhBao_DeDoa_So03_2026.pdf",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "chart"
+    },
+    {
+     "file": "BanTin_TinhBao_DeDoa_So04_2026.docx",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "BanTin_TinhBao_DeDoa_So02_2026.docx",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "BanTin_TinhBao_DeDoa_So01_2026.pdf",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "BanTin_TinhBao_DeDoa_So03_2026.pdf",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "paragraph"
+    }
+   ],
+   "rank": 1,
+   "recall5": true,
+   "rr": 1.0,
+   "correct": true,
+   "falseRefusal": false,
+   "citeTotal": 1,
+   "citeGood": 1,
+   "citePaged": 1,
+   "citeGoodDoc": 1
+  },
+  {
+   "id": "q084",
+   "type": "text",
+   "question": "Tuần 43/2026, collector nào bị mất kết nối?",
+   "goldFile": "NhatKy_VanHanh_SIEM_Tuan43_2026.txt",
+   "goldPage": null,
+   "status": "answered",
+   "answer": "**Collector 10.20.48.214** bị mất kết nối trong tuần 43/2026 do đầy ổ đĩa và đã được mở rộng dung lượng [S1].",
+   "seconds": 59.71,
+   "citations": [
+    {
+     "file": "NhatKy_VanHanh_SIEM_Tuan43_2026.txt",
+     "page": null,
+     "quote": "Collector 10.20.48.214 mất kết nối 50 phút do đầy ổ đĩa; đã mở rộng dung lượng."
+    }
+   ],
+   "retrieved": [
+    {
+     "file": "NhatKy_VanHanh_SIEM_Tuan43_2026.txt",
+     "pages": [
+      null,
+      null
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "NhatKy_VanHanh_SIEM_Tuan47_2026.txt",
+     "pages": [
+      null,
+      null
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "NhatKy_VanHanh_SIEM_Tuan44_2026.txt",
+     "pages": [
+      null,
+      null
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "NhatKy_VanHanh_SIEM_Tuan46_2026.txt",
+     "pages": [
+      null,
+      null
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "NhatKy_VanHanh_SIEM_Tuan45_2026.txt",
+     "pages": [
+      null,
+      null
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "BaoCao_HieuQua_SOC_Q2_2026.docx",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "table"
+    },
+    {
+     "file": "BaoCao_HieuQua_SOC_Q1_2026.pdf",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "table"
+    },
+    {
+     "file": "BaoCao_HieuQua_SOC_Q3_2026.pdf",
+     "pages": [
+      3,
+      3
+     ],
+     "type": "table"
+    }
+   ],
+   "rank": 1,
+   "recall5": true,
+   "rr": 1.0,
+   "correct": true,
+   "falseRefusal": false,
+   "citeTotal": 1,
+   "citeGood": 1,
+   "citePaged": 0,
+   "citeGoodDoc": 1
+  },
+  {
+   "id": "q085",
+   "type": "table",
+   "question": "Tuần 44/2026, lượng nhật ký trung bình mỗi ngày từ WAF là bao nhiêu GB?",
+   "goldFile": "NhatKy_VanHanh_SIEM_Tuan44_2026.txt",
+   "goldPage": null,
+   "status": "answered",
+   "answer": "**Tuần 44/2026**, lượng nhật ký trung bình mỗi ngày từ **WAF** là **126.7 GB**.",
+   "seconds": 69.29,
+   "citations": [
+    {
+     "file": "NhatKy_VanHanh_SIEM_Tuan44_2026.txt",
+     "page": null,
+     "quote": "WAF / Trung bình = 126.7"
+    }
+   ],
+   "retrieved": [
+    {
+     "file": "NhatKy_VanHanh_SIEM_Tuan44_2026.txt",
+     "pages": [
+      null,
+      null
+     ],
+     "type": "table"
+    },
+    {
+     "file": "NhatKy_VanHanh_SIEM_Tuan47_2026.txt",
+     "pages": [
+      null,
+      null
+     ],
+     "type": "table"
+    },
+    {
+     "file": "NhatKy_VanHanh_SIEM_Tuan43_2026.txt",
+     "pages": [
+      null,
+      null
+     ],
+     "type": "table"
+    },
+    {
+     "file": "NhatKy_VanHanh_SIEM_Tuan45_2026.txt",
+     "pages": [
+      null,
+      null
+     ],
+     "type": "table"
+    },
+    {
+     "file": "NhatKy_VanHanh_SIEM_Tuan46_2026.txt",
+     "pages": [
+      null,
+      null
+     ],
+     "type": "table"
+    },
+    {
+     "file": "ThongKe_CanhBao_Q2_2026.pdf",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "table"
+    },
+    {
+     "file": "NhatKy_VanHanh_SIEM_Tuan44_2026.txt",
+     "pages": [
+      null,
+      null
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "ThongKe_CanhBao_Q1_2026.docx",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "table"
+    }
+   ],
+   "rank": 1,
+   "recall5": true,
+   "rr": 1.0,
+   "correct": true,
+   "falseRefusal": false,
+   "citeTotal": 1,
+   "citeGood": 1,
+   "citePaged": 0,
+   "citeGoodDoc": 1
+  },
+  {
+   "id": "q086",
+   "type": "text",
+   "question": "Tuần 44/2026, collector nào bị mất kết nối?",
+   "goldFile": "NhatKy_VanHanh_SIEM_Tuan44_2026.txt",
+   "goldPage": null,
+   "status": "answered",
+   "answer": "**Collector 10.20.51.98** bị mất kết nối trong tuần 44/2026 do đầy ổ đĩa.",
+   "seconds": 48.23,
+   "citations": [
+    {
+     "file": "NhatKy_VanHanh_SIEM_Tuan44_2026.txt",
+     "page": null,
+     "quote": "Collector 10.20.51.98 mất kết nối 12 phút do đầy ổ đĩa"
+    }
+   ],
+   "retrieved": [
+    {
+     "file": "NhatKy_VanHanh_SIEM_Tuan47_2026.txt",
+     "pages": [
+      null,
+      null
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "NhatKy_VanHanh_SIEM_Tuan44_2026.txt",
+     "pages": [
+      null,
+      null
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "NhatKy_VanHanh_SIEM_Tuan45_2026.txt",
+     "pages": [
+      null,
+      null
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "NhatKy_VanHanh_SIEM_Tuan46_2026.txt",
+     "pages": [
+      null,
+      null
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "NhatKy_VanHanh_SIEM_Tuan43_2026.txt",
+     "pages": [
+      null,
+      null
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "BaoCao_HieuQua_SOC_Q2_2026.docx",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "table"
+    },
+    {
+     "file": "BaoCao_HieuQua_SOC_Q3_2026.pdf",
+     "pages": [
+      3,
+      3
+     ],
+     "type": "table"
+    },
+    {
+     "file": "BaoCao_HieuQua_SOC_Q2_2026.docx",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "table"
+    }
+   ],
+   "rank": 2,
+   "recall5": true,
+   "rr": 0.5,
+   "correct": true,
+   "falseRefusal": false,
+   "citeTotal": 1,
+   "citeGood": 1,
+   "citePaged": 0,
+   "citeGoodDoc": 1
+  },
+  {
+   "id": "q087",
+   "type": "table",
+   "question": "Tuần 45/2026, lượng nhật ký trung bình mỗi ngày từ Active Directory là bao nhiêu GB?",
+   "goldFile": "NhatKy_VanHanh_SIEM_Tuan45_2026.txt",
+   "goldPage": null,
+   "status": "answered",
+   "answer": "**Tuần 45/2026**, lượng nhật ký trung bình mỗi ngày từ **Active Directory** là **33.7 GB**.",
+   "seconds": 22.71,
+   "citations": [
+    {
+     "file": "NhatKy_VanHanh_SIEM_Tuan45_2026.txt",
+     "page": null,
+     "quote": "Active Directory / Trung bình = 33.7"
+    }
+   ],
+   "retrieved": [
+    {
+     "file": "NhatKy_VanHanh_SIEM_Tuan45_2026.txt",
+     "pages": [
+      null,
+      null
+     ],
+     "type": "table"
+    },
+    {
+     "file": "NhatKy_VanHanh_SIEM_Tuan43_2026.txt",
+     "pages": [
+      null,
+      null
+     ],
+     "type": "table"
+    },
+    {
+     "file": "NhatKy_VanHanh_SIEM_Tuan46_2026.txt",
+     "pages": [
+      null,
+      null
+     ],
+     "type": "table"
+    },
+    {
+     "file": "NhatKy_VanHanh_SIEM_Tuan44_2026.txt",
+     "pages": [
+      null,
+      null
+     ],
+     "type": "table"
+    },
+    {
+     "file": "NhatKy_VanHanh_SIEM_Tuan45_2026.txt",
+     "pages": [
+      null,
+      null
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "NhatKy_VanHanh_SIEM_Tuan47_2026.txt",
+     "pages": [
+      null,
+      null
+     ],
+     "type": "table"
+    },
+    {
+     "file": "NhatKy_VanHanh_SIEM_Tuan47_2026.txt",
+     "pages": [
+      null,
+      null
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "NhatKy_VanHanh_SIEM_Tuan44_2026.txt",
+     "pages": [
+      null,
+      null
+     ],
+     "type": "paragraph"
+    }
+   ],
+   "rank": 1,
+   "recall5": true,
+   "rr": 1.0,
+   "correct": true,
+   "falseRefusal": false,
+   "citeTotal": 1,
+   "citeGood": 1,
+   "citePaged": 0,
+   "citeGoodDoc": 1
+  },
+  {
+   "id": "q093",
+   "type": "table",
+   "question": "Theo biên bản họp ngày 29/10/2026, ai phụ trách việc diễn tập ứng cứu sự cố ransomware?",
+   "goldFile": "BienBan_GiaoBan_29-10-2026.docx",
+   "goldPage": 1,
+   "status": "answered",
+   "answer": "**Vũ Minh Anh** là người phụ trách việc diễn tập ứng cứu sự cố ransomware theo biên bản họp ngày 29/10/2026.",
+   "seconds": 38.3,
+   "citations": [
+    {
+     "file": "BienBan_GiaoBan_29-10-2026.docx",
+     "page": 1,
+     "quote": "Diễn tập ứng cứu sự cố ransomware / Người phụ trách = Vũ Minh Anh"
+    }
+   ],
+   "retrieved": [
+    {
+     "file": "BienBan_GiaoBan_29-10-2026.docx",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "table"
+    },
+    {
+     "file": "BienBan_GiaoBan_05-11-2026.docx",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "table"
+    },
+    {
+     "file": "BienBan_GiaoBan_29-10-2026.docx",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "Playbook_Ransomware.pdf",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "table"
+    },
+    {
+     "file": "BaoCao_HieuQua_SOC_Q3_2026.pdf",
+     "pages": [
+      3,
+      3
+     ],
+     "type": "table"
+    },
+    {
+     "file": "BaoCao_HieuQua_SOC_Q3_2026.pdf",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "table"
+    },
+    {
+     "file": "BaoCao_HieuQua_SOC_Q1_2026.pdf",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "table"
+    },
+    {
+     "file": "BaoCao_HieuQua_SOC_Q1_2026.pdf",
+     "pages": [
+      2,
+      3
+     ],
+     "type": "table"
+    }
+   ],
+   "rank": 1,
+   "recall5": true,
+   "rr": 1.0,
+   "correct": true,
+   "falseRefusal": false,
+   "citeTotal": 1,
+   "citeGood": 1,
+   "citePaged": 1,
+   "citeGoodDoc": 1
+  },
+  {
+   "id": "q096",
+   "type": "text",
+   "question": "Ai chủ trì cuộc họp giao ban ngày 05/11/2026?",
+   "goldFile": "BienBan_GiaoBan_05-11-2026.docx",
+   "goldPage": 1,
+   "status": "answered",
+   "answer": "**Lý Hải Yến**",
+   "seconds": 29.22,
+   "citations": [
+    {
+     "file": "BienBan_GiaoBan_05-11-2026.docx",
+     "page": 1,
+     "quote": "Chủ trì: Lý Hải Yến"
+    }
+   ],
+   "retrieved": [
+    {
+     "file": "BienBan_GiaoBan_05-11-2026.docx",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "BienBan_GiaoBan_12-11-2026.docx",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "BienBan_GiaoBan_05-11-2026.docx",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "BienBan_GiaoBan_29-10-2026.docx",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "BaoCao_HieuQua_SOC_Q3_2026.pdf",
+     "pages": [
+      3,
+      3
+     ],
+     "type": "table"
+    },
+    {
+     "file": "BaoCao_HieuQua_SOC_Q3_2026.pdf",
+     "pages": [
+      2,
+      3
+     ],
+     "type": "table"
+    },
+    {
+     "file": "BaoCao_HieuQua_SOC_Q2_2026.docx",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "table"
+    },
+    {
+     "file": "BaoCao_HieuQua_SOC_Q1_2026.pdf",
+     "pages": [
+      2,
+      3
+     ],
+     "type": "table"
+    }
+   ],
+   "rank": 1,
+   "recall5": true,
+   "rr": 1.0,
+   "correct": true,
+   "falseRefusal": false,
+   "citeTotal": 1,
+   "citeGood": 1,
+   "citePaged": 1,
+   "citeGoodDoc": 1
+  },
+  {
+   "id": "q097",
+   "type": "table",
+   "question": "Theo biên bản họp ngày 12/11/2026, ai phụ trách việc đào tạo nhận diện email lừa đảo?",
+   "goldFile": "BienBan_GiaoBan_12-11-2026.docx",
+   "goldPage": 1,
+   "status": "answered",
+   "answer": "Theo biên bản họp ngày 12/11/2026, người phụ trách việc đào tạo nhận diện email lừa đảo là Trần Minh Khoa [S1].",
+   "seconds": 20.7,
+   "citations": [
+    {
+     "file": "BienBan_GiaoBan_12-11-2026.docx",
+     "page": 1,
+     "quote": "Đào tạo nhận diện email lừa đảo / Người phụ trách = Trần Minh Khoa"
+    }
+   ],
+   "retrieved": [
+    {
+     "file": "BienBan_GiaoBan_12-11-2026.docx",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "table"
+    },
+    {
+     "file": "BienBan_GiaoBan_05-11-2026.docx",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "table"
+    },
+    {
+     "file": "BienBan_GiaoBan_29-10-2026.docx",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "table"
+    },
+    {
+     "file": "BienBan_GiaoBan_12-11-2026.docx",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "BanTin_TinhBao_DeDoa_So01_2026.pdf",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "Playbook_Phishing.docx",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "table"
+    },
+    {
+     "file": "BienBan_GiaoBan_12-11-2026.docx",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "BanTin_TinhBao_DeDoa_So02_2026.docx",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "paragraph"
+    }
+   ],
+   "rank": 1,
+   "recall5": true,
+   "rr": 1.0,
+   "correct": false,
+   "falseRefusal": false,
+   "citeTotal": 1,
+   "citeGood": 1,
+   "citePaged": 1,
+   "citeGoodDoc": 1
+  },
+  {
+   "id": "q103",
+   "type": "table",
+   "question": "Theo biên bản đối soát quý 3/2026, tổng số sự cố tháng 8 được báo cáo là bao nhiêu?",
+   "goldFile": "DoiSoat_SoLieu_SuCo_Q3_2026.pdf",
+   "goldPage": 1,
+   "status": "refused",
+   "answer": "Không tìm thấy thông tin trong tài liệu.",
+   "seconds": 22.25,
+   "citations": [],
+   "retrieved": [
+    {
+     "file": "DoiSoat_SoLieu_SuCo_Q3_2026.pdf",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "table"
+    },
+    {
+     "file": "BaoCao_SuCo_T08_2026.pdf",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "BaoCao_SuCo_T08_2026.pdf",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "chart"
+    },
+    {
+     "file": "BaoCao_HieuQua_SOC_Q3_2026.pdf",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "table"
+    },
+    {
+     "file": "ThongKe_CanhBao_Q3_2026.pdf",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "table"
+    },
+    {
+     "file": "BaoCao_SuCo_T08_2026.pdf",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "chart"
+    },
+    {
+     "file": "BaoCao_SuCo_T08_2026.pdf",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "table"
+    },
+    {
+     "file": "BaoCao_HieuQua_SOC_Q3_2026.pdf",
+     "pages": [
+      2,
+      3
+     ],
+     "type": "table"
+    }
+   ],
+   "rank": 1,
+   "recall5": true,
+   "rr": 1.0,
+   "correct": false,
+   "falseRefusal": true,
+   "citeTotal": 0,
+   "citeGood": 0,
+   "citePaged": 0,
+   "citeGoodDoc": 0
+  },
+  {
+   "id": "q104",
+   "type": "table",
+   "question": "Theo báo cáo của đối tác quốc tế năm 2026, khu vực Đông Á ghi nhận bao nhiêu cuộc tấn công?",
+   "goldFile": "BaoCao_DoiTac_QuocTe_2026.pdf",
+   "goldPage": 1,
+   "status": "answered",
+   "answer": "**Đông Á** ghi nhận **97484** cuộc tấn công theo báo cáo của đối tác quốc tế năm 2026.",
+   "seconds": 22.01,
+   "citations": [
+    {
+     "file": "BaoCao_DoiTac_QuocTe_2026.pdf",
+     "page": 1,
+     "quote": "Đông Á / Số cuộc tấn công = 97484"
+    }
+   ],
+   "retrieved": [
+    {
+     "file": "BaoCao_DoiTac_QuocTe_2026.pdf",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "table"
+    },
+    {
+     "file": "BaoCao_DoiTac_QuocTe_2026.pdf",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "BaoCao_SuCo_T07_2026.pdf",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "chart"
+    },
+    {
+     "file": "BaoCao_SuCo_T10_2026.pdf",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "chart"
+    },
+    {
+     "file": "BaoCao_SuCo_T05_2026.pdf",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "chart"
+    },
+    {
+     "file": "BaoCao_SuCo_T06_2026.docx",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "chart"
+    },
+    {
+     "file": "BaoCao_SuCo_T05_2026.pdf",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "table"
+    },
+    {
+     "file": "BaoCao_SuCo_T10_2026.pdf",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "table"
+    }
+   ],
+   "rank": 1,
+   "recall5": true,
+   "rr": 1.0,
+   "correct": true,
+   "falseRefusal": false,
+   "citeTotal": 1,
+   "citeGood": 1,
+   "citePaged": 1,
+   "citeGoodDoc": 1
+  },
+  {
+   "id": "q105",
+   "type": "table",
+   "question": "Trong danh sách IOC chiến dịch mùa thu 2026, chỉ dấu số 41 có giá trị là gì?",
+   "goldFile": "DanhSach_IOC_ChienDich_2026.pdf",
+   "goldPage": 2,
+   "status": "answered",
+   "answer": "**Chỉ dấu số 41** trong danh sách chỉ dấu xâm phạm của chiến dịch mùa thu 2026 có giá trị là URL: *hxxps://dang-nhap-793[.]example[.]net/xac-thuc* [S1].",
+   "seconds": 38.43,
+   "citations": [
+    {
+     "file": "DanhSach_IOC_ChienDich_2026.pdf",
+     "page": 2,
+     "quote": "41 / Loại = URL\n41 / Giá trị (đã vô hiệu hoá) = hxxps://dang-nhap-793[.]example[.]net/xac-thuc"
+    }
+   ],
+   "retrieved": [
+    {
+     "file": "DanhSach_IOC_ChienDich_2026.pdf",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "table"
+    },
+    {
+     "file": "DanhSach_IOC_ChienDich_2026.pdf",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "table"
+    },
+    {
+     "file": "DanhSach_IOC_ChienDich_2026.pdf",
+     "pages": [
+      1,
+      2
+     ],
+     "type": "table"
+    },
+    {
+     "file": "DanhMuc_LoHong_T09_2026.pdf",
+     "pages": [
+      2,
+      3
+     ],
+     "type": "table"
+    },
+    {
+     "file": "DanhMuc_LoHong_T07_2026.pdf",
+     "pages": [
+      2,
+      3
+     ],
+     "type": "table"
+    },
+    {
+     "file": "DanhMuc_LoHong_T06_2026.pdf",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "table"
+    },
+    {
+     "file": "DanhMuc_LoHong_T10_2026.pdf",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "table"
+    },
+    {
+     "file": "BanTin_TinhBao_DeDoa_So04_2026.docx",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "table"
+    }
+   ],
+   "rank": 1,
+   "recall5": true,
+   "rr": 1.0,
+   "correct": true,
+   "falseRefusal": false,
+   "citeTotal": 1,
+   "citeGood": 1,
+   "citePaged": 1,
+   "citeGoodDoc": 1
+  },
+  {
+   "id": "q106",
+   "type": "none",
+   "question": "Ngân sách an ninh mạng năm 2027 là bao nhiêu?",
+   "goldFile": null,
+   "goldPage": null,
+   "status": "refused",
+   "answer": "Không tìm thấy thông tin trong tài liệu.",
+   "seconds": 27.15,
+   "citations": [],
+   "retrieved": [
+    {
+     "file": "DanhSach_IOC_ChienDich_2026.pdf",
+     "pages": [
+      1,
+      2
+     ],
+     "type": "table"
+    },
+    {
+     "file": "DanhSach_IOC_ChienDich_2026.pdf",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "table"
+    },
+    {
+     "file": "BaoCao_SuCo_T09_2026.docx",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "table"
+    },
+    {
+     "file": "BaoCao_SuCo_T08_2026.pdf",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "chart"
+    },
+    {
+     "file": "BanTin_TinhBao_DeDoa_So02_2026.docx",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "table"
+    },
+    {
+     "file": "BanTin_TinhBao_DeDoa_So04_2026.docx",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "table"
+    },
+    {
+     "file": "BaoCao_DoiTac_QuocTe_2026.pdf",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "table"
+    },
+    {
+     "file": "BanTin_TinhBao_DeDoa_So01_2026.pdf",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "table"
+    }
+   ],
+   "correct": true
+  },
+  {
+   "id": "q107",
+   "type": "none",
+   "question": "Trung tâm có bao nhiêu nhân sự trực ca đêm cố định?",
+   "goldFile": null,
+   "goldPage": null,
+   "status": "refused",
+   "answer": "Không tìm thấy thông tin trong tài liệu.",
+   "seconds": 42.52,
+   "citations": [],
+   "retrieved": [
+    {
+     "file": "BaoCao_HieuQua_SOC_Q2_2026.docx",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "table"
+    },
+    {
+     "file": "BaoCao_HieuQua_SOC_Q1_2026.pdf",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "table"
+    },
+    {
+     "file": "BaoCao_HieuQua_SOC_Q3_2026.pdf",
+     "pages": [
+      2,
+      3
+     ],
+     "type": "table"
+    },
+    {
+     "file": "BaoCao_HieuQua_SOC_Q1_2026.pdf",
+     "pages": [
+      2,
+      3
+     ],
+     "type": "table"
+    },
+    {
+     "file": "BaoCao_HieuQua_SOC_Q2_2026.docx",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "table"
+    },
+    {
+     "file": "BaoCao_HieuQua_SOC_Q3_2026.pdf",
+     "pages": [
+      3,
+      3
+     ],
+     "type": "table"
+    },
+    {
+     "file": "BaoCao_HieuQua_SOC_Q3_2026.pdf",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "table"
+    },
+    {
+     "file": "BaoCao_HieuQua_SOC_Q2_2026.docx",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "table"
+    }
+   ],
+   "correct": true
+  },
+  {
+   "id": "q108",
+   "type": "none",
+   "question": "CVE-2026-99999 có điểm CVSS bao nhiêu?",
+   "goldFile": null,
+   "goldPage": null,
+   "status": "refused",
+   "answer": "Không tìm thấy thông tin trong tài liệu.",
+   "seconds": 30.46,
+   "citations": [],
+   "retrieved": [
+    {
+     "file": "DanhMuc_LoHong_T08_2026.docx",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "table"
+    },
+    {
+     "file": "DanhMuc_LoHong_T07_2026.pdf",
+     "pages": [
+      1,
+      2
+     ],
+     "type": "table"
+    },
+    {
+     "file": "DanhMuc_LoHong_T09_2026.pdf",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "table"
+    },
+    {
+     "file": "DanhMuc_LoHong_T08_2026.docx",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "table"
+    },
+    {
+     "file": "DanhMuc_LoHong_T10_2026.pdf",
+     "pages": [
+      1,
+      2
+     ],
+     "type": "table"
+    },
+    {
+     "file": "DanhMuc_LoHong_T09_2026.pdf",
+     "pages": [
+      3,
+      3
+     ],
+     "type": "table"
+    },
+    {
+     "file": "DanhMuc_LoHong_T06_2026.pdf",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "table"
+    },
+    {
+     "file": "DanhMuc_LoHong_T09_2026.pdf",
+     "pages": [
+      2,
+      3
+     ],
+     "type": "table"
+    }
+   ],
+   "correct": true
+  },
+  {
+   "id": "q109",
+   "type": "none",
+   "question": "Chính sách quy định độ dài tối thiểu của mã PIN thẻ từ là bao nhiêu?",
+   "goldFile": null,
+   "goldPage": null,
+   "status": "refused",
+   "answer": "Không tìm thấy thông tin trong tài liệu.",
+   "seconds": 21.1,
+   "citations": [],
+   "retrieved": [
+    {
+     "file": "ChinhSach_MatKhau.pdf",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "ChinhSach_MatKhau.pdf",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "QuyDinh_SaoLuu.pdf",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "ChinhSach_MatKhau.pdf",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "DanhMuc_LoHong_T07_2026.pdf",
+     "pages": [
+      3,
+      3
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "DanhMuc_LoHong_T09_2026.pdf",
+     "pages": [
+      3,
+      3
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "DanhMuc_LoHong_T06_2026.pdf",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "DanhMuc_LoHong_T10_2026.pdf",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "paragraph"
+    }
+   ],
+   "correct": true
+  }
+ ]
+}

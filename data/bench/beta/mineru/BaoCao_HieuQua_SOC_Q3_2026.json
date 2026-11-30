@@ -1,0 +1,332 @@
+{
+  "metadata": {
+    "file_suffix": "pdf",
+    "producer": {
+      "name": "mineru",
+      "version": "4.2.3"
+    },
+    "document": {
+      "authors": [
+        "python-docx"
+      ],
+      "languages": [
+        "en-US"
+      ],
+      "created_at": "2026-11-18T19:17:10+07:00",
+      "modified_at": "2026-11-18T19:17:10+07:00",
+      "creator_application": "Writer",
+      "producer_application": "LibreOffice 26.8.2.2 (AARCH64)",
+      "page_count": 3,
+      "page_count_kind": "physical"
+    }
+  },
+  "extensions": {
+    "mineru": {
+      "tier": "basic",
+      "parse_mode": "txt"
+    },
+    "docvortex_layout": {
+      "version": 1,
+      "pages": [
+        {
+          "page_idx": 0,
+          "width_pt": 612.0,
+          "height_pt": 792.0
+        },
+        {
+          "page_idx": 1,
+          "width_pt": 612.0,
+          "height_pt": 792.0
+        },
+        {
+          "page_idx": 2,
+          "width_pt": 612.0,
+          "height_pt": 792.0
+        }
+      ]
+    }
+  },
+  "pages": [
+    {
+      "page_idx": 0,
+      "blocks": [
+        {
+          "type": "doc_title",
+          "index": 0,
+          "bbox": [
+            0.098,
+            0.064,
+            0.825,
+            0.141
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "BÁO CÁO HIỆU QUẢ VẬN HÀNH SOC QUÝ 3/2026"
+            }
+          ],
+          "level": 1
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.096,
+            0.175,
+            0.889,
+            0.216
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Dữ liệu mẫu phục vụ thử nghiệm hệ thống deep.io. Mọi số liệu, tên người, mã CVE và địa chỉ trong tài liệu là giả lập."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 2,
+          "bbox": [
+            0.098,
+            0.244,
+            0.278,
+            0.265
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1. Chỉ số vận hành"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "table",
+          "index": 4,
+          "bbox": [
+            0.142,
+            0.302,
+            0.858,
+            0.416
+          ],
+          "content": [
+            {
+              "type": "table_caption",
+              "index": 3,
+              "bbox": [
+                0.098,
+                0.271,
+                0.488,
+                0.291
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Bảng 1. Chỉ số vận hành theo tháng, quý 3/2026."
+                }
+              ]
+            },
+            {
+              "type": "table_body",
+              "index": 4,
+              "bbox": [
+                0.142,
+                0.302,
+                0.858,
+                0.416
+              ],
+              "content": "<table><tbody><tr><td>Chỉ số</td><td>Mục tiêu</td><td>Tháng 7</td><td>Tháng 8</td><td>Tháng 9</td><td>Đánh giá</td></tr><tr><td>MTTD (phút)</td><td>15</td><td>26</td><td>8</td><td>25</td><td>Chưa đạt</td></tr><tr><td>MTTR (phút)</td><td>60</td><td>110</td><td>83</td><td>89</td><td>Chưa đạt</td></tr><tr><td>Tỷ lệ sự cố xử lý đúng hạn(%)</td><td>95</td><td>97,2</td><td>91,9</td><td>96,8</td><td>Đạt</td></tr><tr><td>Số ca vi phạm SLA</td><td>5</td><td>6</td><td>6</td><td>8</td><td>Chưa đạt</td></tr><tr><td>Độ phủ giám sát (%)</td><td>98</td><td>96,6</td><td>93,6</td><td>94,2</td><td>Chưa đạt</td></tr></tbody></table>"
+            },
+            {
+              "type": "table_caption",
+              "index": 5,
+              "bbox": [
+                0.099,
+                0.416,
+                0.368,
+                0.435
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "MTTR tháng cuối quý là 89 phút."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "chart",
+          "index": 6,
+          "bbox": [
+            0.101,
+            0.448,
+            0.794,
+            0.752
+          ],
+          "content": [
+            {
+              "type": "chart_body",
+              "index": 6,
+              "bbox": [
+                0.101,
+                0.448,
+                0.794,
+                0.752
+              ],
+              "content": ""
+            },
+            {
+              "type": "chart_caption",
+              "index": 7,
+              "bbox": [
+                0.097,
+                0.767,
+                0.498,
+                0.788
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Hình 1. MTTD và MTTR theo tháng, quý 3/2026."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 1,
+      "blocks": [
+        {
+          "type": "paragraph_title",
+          "index": 0,
+          "bbox": [
+            0.098,
+            0.07,
+            0.298,
+            0.09
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2. Phân công trực ca"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "chart",
+          "index": 1,
+          "bbox": [
+            0.101,
+            0.095,
+            0.795,
+            0.4
+          ],
+          "content": [
+            {
+              "type": "chart_body",
+              "index": 1,
+              "bbox": [
+                0.101,
+                0.095,
+                0.795,
+                0.4
+              ],
+              "content": ""
+            },
+            {
+              "type": "chart_caption",
+              "index": 2,
+              "bbox": [
+                0.098,
+                0.415,
+                0.474,
+                0.435
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Hình 2. Số phiếu xử lý theo nhóm, quý 3/2026."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 4,
+          "bbox": [
+            0.141,
+            0.479,
+            0.858,
+            0.927
+          ],
+          "content": [
+            {
+              "type": "table_caption",
+              "index": 3,
+              "bbox": [
+                0.098,
+                0.447,
+                0.458,
+                0.467
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Bảng 2. Nhật ký trực ca tháng 9, quý 3/2026."
+                }
+              ]
+            },
+            {
+              "type": "table_body",
+              "index": 4,
+              "bbox": [
+                0.141,
+                0.479,
+                0.858,
+                0.927
+              ],
+              "content": "<table><tbody><tr><td>Ngày</td><td>Ca</td><td>Trưởng ca</td><td>Số cảnh báo</td><td>Số sự cố</td><td>Ghi chú</td></tr><tr><td>01/09/2026</td><td>Ngày</td><td>Bùi Ngọc Lan</td><td>1.700</td><td>5</td><td>Diễn tập</td></tr><tr><td>01/09/2026</td><td>Đêm</td><td>Bùi Ngọc Lan</td><td>2.208</td><td>9</td><td></td></tr><tr><td>02/09/2026</td><td>Ngày</td><td>Phan Đức Trí</td><td>1.921</td><td>3</td><td>Mất kết nối EDR</td></tr><tr><td>02/09/2026</td><td>Đêm</td><td>Lê Thu Hà</td><td>402</td><td>2</td><td></td></tr><tr><td>03/09/2026</td><td>Ngày</td><td>Vũ Minh Anh</td><td>1.992</td><td>9</td><td>Diễn tập</td></tr><tr><td>03/09/2026</td><td>Đêm</td><td>Hoàng Gia Huy</td><td>1.162</td><td>4</td><td>Mất kết nối EDR</td></tr><tr><td>04/09/2026</td><td>Ngày</td><td>Ngô Thảo My</td><td>1.758</td><td>6</td><td>Bảo trì SIEM</td></tr><tr><td>04/09/2026</td><td>Đêm</td><td>Ngô Thảo My</td><td>333</td><td>3</td><td>Bảo trì SIEM</td></tr><tr><td>05/09/2026</td><td>Ngày</td><td>Phạm Quốc Bảo</td><td>1.321</td><td>8</td><td>Mất kết nối EDR</td></tr><tr><td>05/09/2026</td><td>Đêm</td><td>Phan Đức Trí</td><td>1.795</td><td>8</td><td></td></tr><tr><td>06/09/2026</td><td>Ngày</td><td>Bùi Ngọc Lan</td><td>752</td><td>6</td><td>Diễn tập</td></tr><tr><td>06/09/2026</td><td>Đêm</td><td>Lê Thu Hà</td><td>507</td><td>8</td><td>Diễn tập</td></tr><tr><td>07/09/2026</td><td>Ngày</td><td>Đỗ Thanh Tâm</td><td>518</td><td>2</td><td>Mất kết nối EDR</td></tr><tr><td>07/09/2026</td><td>Đêm</td><td>Phạm Quốc Bảo</td><td>2.158</td><td>0</td><td>Mất kết nối EDR</td></tr><tr><td>08/09/2026</td><td>Ngày</td><td>Trần Minh Khoa</td><td>485</td><td>5</td><td>Mất kết nối EDR</td></tr><tr><td>08/09/2026</td><td>Đêm</td><td>Hoàng Gia Huy</td><td>429</td><td>8</td><td>Bảo trì SIEM</td></tr><tr><td>09/09/2026</td><td>Ngày</td><td>Đặng Quang Vinh</td><td>485</td><td>3</td><td>Bảo trì SIEM</td></tr><tr><td>09/09/2026</td><td>Đêm</td><td>Vũ Minh Anh</td><td>1.237</td><td>7</td><td></td></tr><tr><td>10/09/2026</td><td>Ngày</td><td>Lý Hải Yến</td><td>2.439</td><td>4</td><td>Diễn tập</td></tr><tr><td>10/09/2026</td><td>Đêm</td><td>Phan Đức Trí</td><td>1.484</td><td>6</td><td>Mất kết nối EDR</td></tr><tr><td>11/09/2026</td><td>Ngày</td><td>Ngô Thảo My</td><td>2.158</td><td>8</td><td></td></tr><tr><td>11/09/2026</td><td>Đêm</td><td>Nguyễn Hoàng Long</td><td>593</td><td>7</td><td></td></tr><tr><td>12/09/2026</td><td>Ngày</td><td>Lê Thu Hà</td><td>1.221</td><td>0</td><td>Bảo trì SIEM</td></tr><tr><td>12/09/2026</td><td>Đêm</td><td>Lê Thu Hà</td><td>1.608</td><td>5</td><td>Mất kết nối EDR</td></tr><tr><td>13/09/2026</td><td>Ngày</td><td>Trần Minh Khoa</td><td>2.267</td><td>1</td><td></td></tr><tr><td>13/09/2026</td><td>Đêm</td><td>Đỗ Thanh Tâm</td><td>542</td><td>8</td><td>Diễn tập</td></tr></tbody></table>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 2,
+      "blocks": [
+        {
+          "type": "table",
+          "index": 0,
+          "bbox": [
+            0.141,
+            0.07,
+            0.858,
+            0.363
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 0,
+              "bbox": [
+                0.141,
+                0.07,
+                0.858,
+                0.363
+              ],
+              "content": "<table><tbody><tr><td>14/09/2026</td><td>Ngày</td><td>Phạm Quốc Bảo</td><td>1.604</td><td>6</td><td>Bảo trì SIEM</td></tr><tr><td>14/09/2026</td><td>Đêm</td><td>Lê Thu Hà</td><td>1.011</td><td>0</td><td></td></tr><tr><td>15/09/2026</td><td>Ngày</td><td>Nguyễn Hoàng Long</td><td>654</td><td>2</td><td>Bảo trì SIEM</td></tr><tr><td>15/09/2026</td><td>Đêm</td><td>Phan Đức Trí</td><td>1.970</td><td>4</td><td>Mất kết nối EDR</td></tr><tr><td>16/09/2026</td><td>Ngày</td><td>Ngô Thảo My</td><td>1.889</td><td>2</td><td>Mất kết nối EDR</td></tr><tr><td>16/09/2026</td><td>Đêm</td><td>Hoàng Gia Huy</td><td>2.235</td><td>2</td><td></td></tr><tr><td>17/09/2026</td><td>Ngày</td><td>Phạm Quốc Bảo</td><td>2.279</td><td>1</td><td>Diễn tập</td></tr><tr><td>17/09/2026</td><td>Đêm</td><td>Bùi Ngọc Lan</td><td>999</td><td>8</td><td></td></tr><tr><td>18/09/2026</td><td>Ngày</td><td>Bùi Ngọc Lan</td><td>1.436</td><td>2</td><td>Diễn tập</td></tr><tr><td>18/09/2026</td><td>Đêm</td><td>Trần Minh Khoa</td><td>2.245</td><td>0</td><td>Diễn tập</td></tr><tr><td>19/09/2026</td><td>Ngày</td><td>Ngô Thảo My</td><td>2.130</td><td>2</td><td>Mất kết nối EDR</td></tr><tr><td>19/09/2026</td><td>Đêm</td><td>Phan Đức Trí</td><td>306</td><td>0</td><td>Diễn tập</td></tr><tr><td>20/09/2026</td><td>Ngày</td><td>Trần Minh Khoa</td><td>2.048</td><td>6</td><td></td></tr><tr><td>20/09/2026</td><td>Đêm</td><td>Lý Hải Yến</td><td>1.591</td><td>1</td><td></td></tr><tr><td>21/09/2026</td><td>Ngày</td><td>Đặng Quang Vinh</td><td>1.841</td><td>9</td><td>Diễn tập</td></tr><tr><td>21/09/2026</td><td>Đêm</td><td>Lý Hải Yến</td><td>1.665</td><td>5</td><td>Mất kết nối EDR</td></tr><tr><td>22/09/2026</td><td>Ngày</td><td>Phạm Quốc Bảo</td><td>663</td><td>2</td><td></td></tr><tr><td>22/09/2026</td><td>Đêm</td><td>Đỗ Thanh Tâm</td><td>423</td><td>3</td><td>Bảo trì SIEM</td></tr></tbody></table>"
+            }
+          ],
+          "continues_prev": true
+        }
+      ]
+    }
+  ],
+  "is_full_document": true,
+  "schema": "docvortex.middle",
+  "schema_version": "2.0"
+}

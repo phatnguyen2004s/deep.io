@@ -1,0 +1,1873 @@
+{
+  "metadata": {
+    "file_suffix": "pdf",
+    "producer": {
+      "name": "mineru",
+      "version": "4.2.3"
+    },
+    "document": {
+      "languages": [
+        "en-US"
+      ],
+      "created_at": "2022-07-01T10:55:02+07:00",
+      "modified_at": "2022-07-01T10:55:02+07:00",
+      "creator_application": "Microsoft® Word 2019",
+      "producer_application": "Microsoft® Word 2019",
+      "page_count": 11,
+      "page_count_kind": "physical"
+    }
+  },
+  "extensions": {
+    "mineru": {
+      "tier": "basic",
+      "parse_mode": "txt"
+    },
+    "docvortex_layout": {
+      "version": 1,
+      "pages": [
+        {
+          "page_idx": 0,
+          "width_pt": 612.0,
+          "height_pt": 792.0
+        },
+        {
+          "page_idx": 1,
+          "width_pt": 612.0,
+          "height_pt": 792.0
+        },
+        {
+          "page_idx": 2,
+          "width_pt": 612.0,
+          "height_pt": 792.0
+        },
+        {
+          "page_idx": 3,
+          "width_pt": 612.0,
+          "height_pt": 792.0
+        },
+        {
+          "page_idx": 4,
+          "width_pt": 612.0,
+          "height_pt": 792.0
+        },
+        {
+          "page_idx": 5,
+          "width_pt": 612.0,
+          "height_pt": 792.0
+        },
+        {
+          "page_idx": 6,
+          "width_pt": 612.0,
+          "height_pt": 792.0
+        },
+        {
+          "page_idx": 7,
+          "width_pt": 612.0,
+          "height_pt": 792.0
+        },
+        {
+          "page_idx": 8,
+          "width_pt": 612.0,
+          "height_pt": 792.0
+        },
+        {
+          "page_idx": 9,
+          "width_pt": 612.0,
+          "height_pt": 792.0
+        },
+        {
+          "page_idx": 10,
+          "width_pt": 612.0,
+          "height_pt": 792.0
+        }
+      ]
+    }
+  },
+  "pages": [
+    {
+      "page_idx": 0,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.152,
+            0.096,
+            0.337,
+            0.148
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG"
+            }
+          ]
+        },
+        {
+          "type": "header",
+          "index": 1,
+          "bbox": [
+            0.399,
+            0.096,
+            0.815,
+            0.136
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.161,
+            0.156,
+            0.33,
+            0.177
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Số: 742/QĐ-BTTTT"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.532,
+            0.158,
+            0.827,
+            0.178
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Hà Nội, ngày 22 tháng 04 năm 2022"
+            }
+          ]
+        },
+        {
+          "type": "doc_title",
+          "index": 4,
+          "bbox": [
+            0.432,
+            0.217,
+            0.567,
+            0.238
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "QUYẾT ĐỊNH"
+            }
+          ],
+          "level": 1
+        },
+        {
+          "type": "doc_title",
+          "index": 5,
+          "bbox": [
+            0.182,
+            0.25,
+            0.817,
+            0.309
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "BAN HÀNH YÊU CẦU AN TOÀN CƠ BẢN ĐỐI VỚI PHẦN MỀM NỘI BỘ BỘ TRƯỞNG BỘ THÔNG TIN VÀ TRUYỀN THÔNG"
+            }
+          ],
+          "level": 1
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.113,
+            0.324,
+            0.64,
+            0.343
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Căn cứ Luật An toàn thông tin mạng ngày 19 tháng 11 năm 2015;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.112,
+            0.358,
+            0.872,
+            0.396
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Căn cứ Nghị định số 85/2016/NĐ-CP ngày 01 tháng 7 năm 2016 của Chính phủ về bảo đảm an toàn hệ thống thông tin theo cấp độ;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.112,
+            0.411,
+            0.877,
+            0.449
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Căn cứ Nghị định số 17/2017/NĐ-CP ngày 17 tháng 02 năm 2017 của Chính phủ quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Thông tin và Truyền thông;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.112,
+            0.463,
+            0.874,
+            0.519
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Căn cứ Thông tư số 03/2017/TT-BTTTT ngày 24 tháng 4 năm 2017 của Bộ Thông tin và Truyền thông quy định chi tiết và hướng dẫn một số điều của Nghị định 85/2016/NĐ-CP ngày 01 tháng 7 năm 2016 về bảo đảm an toàn hệ thống thông tin theo cấp độ;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.112,
+            0.533,
+            0.874,
+            0.59
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Căn cứ Thông tư số 24/2020/TT-BTTTT ngày 09 tháng 9 năm 2020 của Bộ Thông tin và Truyền thông quy định về công tác triển khai, giám sát công tác triển khai và nghiệm thu dự án đầu tư ứng dụng công nghệ thông tin sử dụng nguồn vốn ngân sách nhà nước."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.114,
+            0.604,
+            0.533,
+            0.624
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Theo đề nghị của Cục trưởng Cục An toàn thông tin."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 12,
+          "bbox": [
+            0.429,
+            0.638,
+            0.569,
+            0.658
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "QUYẾT ĐỊNH:"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.112,
+            0.673,
+            0.859,
+            0.694
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Điều 1.",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " Ban hành kèm theo Quyết định này Yêu cầu an toàn cơ bản đối với Phần mềm nội bộ."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.112,
+            0.708,
+            0.866,
+            0.747
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Điều 2.",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " Khuyến nghị cơ quan, tổ chức nghiên cứu, phát triển, lựa chọn, sử dụng Phần mềm nội bộ đáp ứng các yêu cầu an toàn cơ bản theo Điều 1 Quyết định này."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 15,
+          "bbox": [
+            0.112,
+            0.76,
+            0.857,
+            0.816
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Điều 3.",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " Cục An toàn thông tin chủ trì, phối hợp với các cơ quan, tổ chức liên quan hướng dẫn việc áp dụng các yêu cầu trong Yêu cầu an toàn cơ bản đối với Phần mềm nội bộ tại Điều 1 Quyết định này."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 16,
+          "bbox": [
+            0.112,
+            0.831,
+            0.582,
+            0.852
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Điều 4.",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " Quyết định này có hiệu lực thi hành kể từ ngày ký."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 17,
+          "bbox": [
+            0.111,
+            0.866,
+            0.871,
+            0.904
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Điều 5.",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " Chánh Văn phòng, Cục trưởng Cục An toàn thông tin, Thủ trưởng các đơn vị thuộc Bộ, các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Quyết định này./."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 1,
+      "blocks": [
+        {
+          "type": "text",
+          "index": 0,
+          "bbox": [
+            0.114,
+            0.152,
+            0.205,
+            0.169
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Nơi nhận:",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "doc_title",
+          "index": 1,
+          "bbox": [
+            0.569,
+            0.132,
+            0.734,
+            0.169
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "KT. BỘ TRƯỞNG THỨ TRƯỞNG"
+            }
+          ],
+          "level": 1
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.114,
+            0.167,
+            0.194,
+            0.181
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Như Điều 5;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.113,
+            0.18,
+            0.23,
+            0.194
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Bộ trưởng (để b/c);"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.114,
+            0.192,
+            0.216,
+            0.205
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Các Thứ trưởng;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.113,
+            0.203,
+            0.29,
+            0.216
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Cổng thông tin điện tử của Bộ;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.113,
+            0.215,
+            0.227,
+            0.228
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Lưu: VT, CATTT."
+            }
+          ]
+        },
+        {
+          "type": "doc_title",
+          "index": 7,
+          "bbox": [
+            0.569,
+            0.236,
+            0.734,
+            0.259
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Nguyễn Huy Dũng"
+            }
+          ],
+          "level": 1
+        },
+        {
+          "type": "doc_title",
+          "index": 8,
+          "bbox": [
+            0.226,
+            0.295,
+            0.772,
+            0.317
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "YÊU CẦU AN TOÀN CƠ BẢN ĐỐI VỚI PHẦN MỀM NỘI BỘ"
+            }
+          ],
+          "level": 1
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.119,
+            0.332,
+            0.877,
+            0.371
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "(Kèm theo Quyết định số 742/QĐ-BTTTT ngày 22 tháng 04 năm 2022 của Bộ trưởng Bộ Thông tin và Truyền thông)"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 10,
+          "bbox": [
+            0.113,
+            0.384,
+            0.329,
+            0.405
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "I. THÔNG TIN CHUNG"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "paragraph_title",
+          "index": 11,
+          "bbox": [
+            0.115,
+            0.421,
+            0.284,
+            0.441
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1. Phạm vi áp dụng"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.112,
+            0.454,
+            0.868,
+            0.528
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Nội dung tại Quyết định này đưa ra các yêu cầu an toàn thông tin cơ bản đối với Phần mềm nội bộ nhằm đáp ứng các yêu cầu an toàn liên quan đến ứng dụng và dữ liệu theo Thông tư 03/2017/TT-BTTTT ngày 24 tháng 4 năm 2017 của Bộ Thông tin và Truyền thông và Tiêu chuẩn TCVN 11930:2017."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 13,
+          "bbox": [
+            0.114,
+            0.543,
+            0.299,
+            0.564
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2. Đối tượng áp dụng"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.112,
+            0.576,
+            0.855,
+            0.617
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Cơ quan, tổ chức liên quan đến việc phát triển, kiểm thử Phần mềm nội bộ trong dự án đầu tư ứng dụng công nghệ thông tin sử dụng nguồn vốn ngân sách nhà nước."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 15,
+          "bbox": [
+            0.113,
+            0.631,
+            0.341,
+            0.651
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3. Khái niệm và thuật ngữ"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 16,
+          "bbox": [
+            0.112,
+            0.665,
+            0.881,
+            0.686
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Trong tài liệu này các khái niệm được tham chiếu trong Tiêu chuẩn quốc gia TCVN 11930:2017."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 17,
+          "bbox": [
+            0.112,
+            0.7,
+            0.876,
+            0.757
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Khái niệm Phần mềm nội bộ được hiểu như sau: Phần mềm nội bộ là phần mềm được xây dựng, phát triển, nâng cấp, mở rộng theo các yêu cầu riêng của tổ chức hoặc người sử dụng nhằm đáp ứng yêu cầu đặc thù của tổ chức hoặc người sử dụng đó."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 18,
+          "bbox": [
+            0.113,
+            0.769,
+            0.411,
+            0.79
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "II. YÊU CẦU AN TOÀN CƠ BẢN"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "paragraph_title",
+          "index": 19,
+          "bbox": [
+            0.114,
+            0.805,
+            0.294,
+            0.825
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1. Yêu cầu về tài liệu"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 20,
+          "bbox": [
+            0.113,
+            0.84,
+            0.555,
+            0.861
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Phần mềm nội bộ có tài liệu bao gồm các nội dung sau:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 21,
+          "bbox": [
+            0.112,
+            0.875,
+            0.478,
+            0.897
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "a) Hướng dẫn triển khai và thiết lập cấu hình;"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 2,
+      "blocks": [
+        {
+          "type": "text",
+          "index": 0,
+          "bbox": [
+            0.112,
+            0.09,
+            0.392,
+            0.111
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "b) Hướng dẫn sử dụng và quản trị;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.113,
+            0.124,
+            0.27,
+            0.145
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "c) Tài liệu thiết kế;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.112,
+            0.16,
+            0.622,
+            0.181
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "d) Mã nguồn sản phẩm (theo yêu cầu của bên đề nghị đánh giá)."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 3,
+          "bbox": [
+            0.113,
+            0.195,
+            0.529,
+            0.216
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2. Yêu cầu về quản lý điểm yếu an toàn thông tin"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.112,
+            0.23,
+            0.877,
+            0.304
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Trước khi thực hiện nghiệm thu và bàn giao, Phần mềm nội bộ không tồn tại lỗ hổng, điểm yếu được đánh giá và xác nhận bởi tổ chức chuyên môn được cơ quan có thẩm quyền cấp phép hoặc tổ chức sự nghiệp nhà nước có chức năng, nhiệm vụ phù hợp do chủ quản hệ thống thông tin chỉ định thực hiện theo quy định của pháp luật."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 5,
+          "bbox": [
+            0.112,
+            0.318,
+            0.404,
+            0.338
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3. Yêu cầu về chức năng Xác thực"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.112,
+            0.352,
+            0.598,
+            0.373
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3.1. Chức năng Xác thực đối với Phần mềm nội bộ bao gồm:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.112,
+            0.388,
+            0.669,
+            0.409
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "a) Xác thực người sử dụng khi truy cập, quản trị, cấu hình Phần mềm;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.112,
+            0.424,
+            0.881,
+            0.461
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "b) Có chức năng cho phép lưu trữ có mã hóa thông tin xác thực hệ thống sử dụng thuật toán hash từ SHA-256, SHA-512, SHA-3 và các thuật toán tương đương;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.112,
+            0.475,
+            0.675,
+            0.496
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "c) Có chức năng cho phép thiết lập chính sách mật khẩu của tài khoản;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.112,
+            0.511,
+            0.873,
+            0.549
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "d) Có chức năng cho phép hạn chế số lần đăng nhập sai trong khoảng thời gian nhất định với tài khoản nhất định;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.112,
+            0.564,
+            0.824,
+            0.585
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "đ) Có chức năng cho phép mã hóa thông tin xác thực trước khi gửi qua môi trường mạng;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.112,
+            0.599,
+            0.825,
+            0.62
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "e) Có chức năng cho phép sử dụng cơ chế xác thực đa nhân tố để xác thực người sử dụng."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.112,
+            0.634,
+            0.864,
+            0.672
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3.2. Yêu cầu cụ thể đối với từng chức năng xác thực ở trên, khi Phần mềm được triển khai trên hệ thống thông tin theo từng cấp độ được tham chiếu chi tiết tại Mục 1, Phụ lục kèm theo."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 14,
+          "bbox": [
+            0.113,
+            0.686,
+            0.488,
+            0.706
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "4. Yêu cầu về chức năng Kiểm soát truy cập"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 15,
+          "bbox": [
+            0.112,
+            0.721,
+            0.675,
+            0.742
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "4.1. Chức năng Kiểm soát truy cập đối với Phần mềm nội bộ bao gồm:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 16,
+          "bbox": [
+            0.112,
+            0.757,
+            0.655,
+            0.777
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "a) Có chức năng cho phép thiết lập giới hạn thời gian chờ (timeout);"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 17,
+          "bbox": [
+            0.112,
+            0.792,
+            0.882,
+            0.828
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "b) Có chức năng cho phép giới hạn địa chỉ mạng quản trị được phép truy cập, quản trị Phần mềm từ xa;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 18,
+          "bbox": [
+            0.112,
+            0.845,
+            0.881,
+            0.9
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "c) Có chức năng cho phép phân quyền và cấp quyền tối thiểu về truy cập, quản trị, sử dụng tài nguyên khác nhau của Phần mềm với người sử dụng/nhóm người sử dụng có chức năng, yêu cầu nghiệp vụ khác nhau;"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 3,
+      "blocks": [
+        {
+          "type": "text",
+          "index": 0,
+          "bbox": [
+            0.112,
+            0.09,
+            0.876,
+            0.129
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "d) Có chức năng cho phép thiết lập quyền tối thiểu (quyền truy cập, quản trị) cho tài khoản quản trị ứng dụng theo quyền hạn;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.112,
+            0.143,
+            0.873,
+            0.181
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "đ) Có chức năng cho phép thay đổi, tách biệt cổng quản trị ứng dụng với cổng cung cấp dịch vụ ứng dụng;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.112,
+            0.196,
+            0.88,
+            0.231
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "e) Có chức năng cho phép khóa tạm thời quản trị ứng dụng trong khoảng thời gian ngoài giờ làm việc."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.112,
+            0.247,
+            0.872,
+            0.301
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "4.2. Yêu cầu cụ thể đối với từng chức năng Kiểm soát truy cập ở trên, khi Phần mềm được triển khai trên hệ thống thông tin theo từng cấp độ được tham chiếu chi tiết tại Mục 2, Phụ lục kèm theo."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 4,
+          "bbox": [
+            0.112,
+            0.317,
+            0.473,
+            0.338
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "5. Yêu cầu về chức năng Nhật ký hệ thống"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.113,
+            0.352,
+            0.662,
+            0.373
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "5.1. Chức năng Nhật ký hệ thống đối với Phần mềm nội bộ bao gồm:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.112,
+            0.388,
+            0.666,
+            0.409
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "a) Có chức năng cho phép ghi nhật ký hệ thống gồm những thông tin:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.113,
+            0.423,
+            0.324,
+            0.442
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "i. Thời điểm sinh nhật ký;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.114,
+            0.459,
+            0.299,
+            0.477
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "ii. Phân nhóm nhật ký;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.114,
+            0.494,
+            0.291,
+            0.512
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "iii. Mô tả thao tác/lỗi;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.113,
+            0.529,
+            0.439,
+            0.548
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "iv. Đối tượng thực hiện thao tác/sinh lỗi;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.114,
+            0.565,
+            0.295,
+            0.583
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "v. Mức độ quan trọng."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.112,
+            0.6,
+            0.86,
+            0.62
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "b) Có chức năng cho phép quản lý và lưu trữ nhật ký hệ thống trên hệ thống quản lý tập trung;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.112,
+            0.634,
+            0.869,
+            0.671
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "c) Có chức năng cho phép phân quyền truy cập, quản lý dữ liệu nhật ký hệ thống đối với các tài khoản có chức năng quản trị hệ thống khác nhau."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.112,
+            0.686,
+            0.858,
+            0.74
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "5.2. Yêu cầu cụ thể đối với từng chức năng Nhật ký hệ thống ở trên khi Phần mềm được triển khai trên hệ thống thông tin theo từng cấp độ được tham chiếu chi tiết tại Mục 3, Phụ lục kèm theo."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 15,
+          "bbox": [
+            0.113,
+            0.756,
+            0.502,
+            0.776
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "6. Yêu cầu về An toàn ứng dụng và mã nguồn"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 16,
+          "bbox": [
+            0.112,
+            0.791,
+            0.778,
+            0.811
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "6.1. Yêu cầu về An toàn ứng dụng và mã nguồn đối với Phần mềm nội bộ bao gồm:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 17,
+          "bbox": [
+            0.112,
+            0.827,
+            0.849,
+            0.847
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "a) Có chức năng cho phép kiểm tra tính hợp lệ của thông tin, dữ liệu đầu vào trước khi xử lý;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 18,
+          "bbox": [
+            0.112,
+            0.862,
+            0.83,
+            0.899
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "b) Có chức năng cho phép bảo vệ ứng dụng chống lại những dạng tấn công phổ biến: SQL Injection, OS command injection, RFI, LFI, Xpath injection, XSS, CSRF;"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 4,
+      "blocks": [
+        {
+          "type": "text",
+          "index": 0,
+          "bbox": [
+            0.113,
+            0.09,
+            0.651,
+            0.111
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "c) Có chức năng cho phép kiểm soát lỗi, thông báo lỗi từ ứng dụng;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.112,
+            0.126,
+            0.856,
+            0.164
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "d) Có chức năng cho phép bảo đảm không lưu trữ thông tin xác thực, thông tin bí mật trên mã nguồn ứng dụng."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.112,
+            0.177,
+            0.879,
+            0.232
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "6.2. Yêu cầu cụ thể đối với từng chức năng An toàn ứng dụng và mã nguồn ở trên khi Phần mềm được triển khai trên hệ thống thông tin theo từng cấp độ được tham chiếu chi tiết tại Mục 4, Phụ lục kèm theo."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 3,
+          "bbox": [
+            0.113,
+            0.248,
+            0.544,
+            0.268
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "7. Yêu cầu về chức năng Bảo mật thông tin liên lạc"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.114,
+            0.282,
+            0.729,
+            0.304
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "7.1. Chức năng Bảo mật thông tin liên lạc đối với Phần mềm nội bộ bao gồm:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.112,
+            0.319,
+            0.873,
+            0.356
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "a) Có chức năng cho phép mã hóa thông tin, dữ liệu (không phải là thông tin, dữ liệu công khai) trước khi truyền đưa, trao đổi qua môi trường mạng;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.112,
+            0.37,
+            0.869,
+            0.409
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "b) Có chức năng cho phép sử dụng chữ ký số được cung cấp bởi cơ quan có thẩm quyền để bảo vệ dữ liệu và chống chối bỏ (đối với các ứng dụng yêu cầu sử dụng chữ ký số)."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.112,
+            0.423,
+            0.879,
+            0.478
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "7.2. Yêu cầu cụ thể đối với từng chức năng Bảo mật thông tin liên lạc ở trên khi Phần mềm được triển khai trên hệ thống thông tin theo từng cấp độ được tham chiếu chi tiết tại Mục 5, Phụ lục kèm theo."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 8,
+          "bbox": [
+            0.113,
+            0.493,
+            0.477,
+            0.513
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "8. Yêu cầu về chức năng Sao lưu dự phòng"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.112,
+            0.527,
+            0.665,
+            0.548
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "8.1. Chức năng Sao lưu dự phòng đối với Phần mềm nội bộ bao gồm:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.113,
+            0.564,
+            0.538,
+            0.584
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "a) Có chức năng cho phép tự động sao lưu dự phòng;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.112,
+            0.599,
+            0.818,
+            0.619
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "b) Có chức năng cho phép gán nhãn loại dữ liệu được lưu trữ theo quy tắc được thiết lập;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.112,
+            0.634,
+            0.843,
+            0.671
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "c) Có chức năng cho phép thiết lập cấu hình để gửi dữ liệu dự phòng về hệ thống lưu trữ tập trung."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.112,
+            0.685,
+            0.857,
+            0.74
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "8.2. Yêu cầu cụ thể đối với từng chức năng Sao lưu dự phòng ở trên khi Phần mềm được triển khai trên hệ thống thông tin theo từng cấp độ được tham chiếu chi tiết tại Mục 6, Phụ lục kèm theo."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 16,
+          "bbox": [
+            0.115,
+            0.86,
+            0.883,
+            0.891
+          ],
+          "content": [
+            {
+              "type": "table_caption",
+              "index": 14,
+              "bbox": [
+                0.452,
+                0.791,
+                0.546,
+                0.81
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "PHỤ LỤC"
+                }
+              ]
+            },
+            {
+              "type": "table_caption",
+              "index": 15,
+              "bbox": [
+                0.254,
+                0.825,
+                0.745,
+                0.845
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "YÊU CẦU AN TOÀN CƠ BẢN CHO PHẦN MỀM NỘI BỘ"
+                }
+              ]
+            },
+            {
+              "type": "table_body",
+              "index": 16,
+              "bbox": [
+                0.115,
+                0.86,
+                0.883,
+                0.891
+              ],
+              "content": "<table><tbody><tr><td>TT</td><td>Yêu cầu kỹ thuật</td><td>Mô tả yêu cầu</td><td>Cấp độ của hệ thống thông tin</td></tr></tbody></table>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 5,
+      "blocks": [
+        {
+          "type": "table",
+          "index": 0,
+          "bbox": [
+            0.114,
+            0.09,
+            0.885,
+            0.886
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 0,
+              "bbox": [
+                0.114,
+                0.09,
+                0.885,
+                0.886
+              ],
+              "content": "<table><tbody><tr><td></td><td></td><td></td><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td></tr><tr><td>1.</td><td colspan=\"7\">Xác thực</td></tr><tr><td rowspan=\"3\">1.1</td><td rowspan=\"3\">Có chức năng xác thực người sử dụng khi truy cập, quản trị, cấu hình Phần mềm.</td><td>a) Có giao diện quản lý tài khoản người sử dụng.</td><td>x</td><td>x</td><td>x</td><td>x</td><td>x</td></tr><tr><td>b) Yêu cầu xác thực người sử dụng khi truy cập quản trị, cấu hình Phần mềm.</td><td>x</td><td>x</td><td>x</td><td>x</td><td>x</td></tr><tr><td>c) Yêu cầu xác thực người sử dụng khi truy truy cập sử dụng Phần mềm.</td><td>x</td><td>x</td><td>x</td><td>x</td><td>x</td></tr><tr><td>1.2</td><td>Có chức năng cho phép lưu trữ có mã hóa thông tin xác thực hệ thống.</td><td>Thông tin xác thực được lưu trữ có mã hóa trên Phần mềm sử dụng thuật toán hash từ SHA-256, SHA-512, SHA-3 và các thuật toán tương đương</td><td>x</td><td>x</td><td>x</td><td>x</td><td>x</td></tr><tr><td rowspan=\"6\">1.3</td><td rowspan=\"6\">Có chức năng cho phép thiết lập chính sách mật khẩu người sử dụng.</td><td>a) Có chức năng yêu cầu người dùng đặt mật khẩu mới khi đăng nhập lần đầu sử dụng mật khẩu mặc định.</td><td>x</td><td>x</td><td>x</td><td>x</td><td>x</td></tr><tr><td>b) Có chức năng cho phép thiết lập quy tắc đặt mật khẩu về số ký tự, loại ký tự.</td><td>x</td><td>x</td><td>x</td><td>x</td><td>x</td></tr><tr><td>c) Có chức năng cho phép thiết lập thời gian yêu cầu thay đổi mật khẩu.</td><td></td><td>x</td><td>x</td><td>x</td><td>x</td></tr><tr><td>d) Có chức năng cho phép thiết lập thời gian mật khẩu hợp lệ.</td><td></td><td>x</td><td>x</td><td>x</td><td>x</td></tr><tr><td>đ) Khóa tài khoản và yêu cầu nhập mật khẩu mới khi mật khẩu của tài khoản đó hết hạn thời gian hợp lệ.</td><td></td><td>x</td><td>x</td><td>x</td><td>x</td></tr><tr><td>e) Mở khóa tài khoản khi thay đổi mật khẩu thành công đối với trường hợp mật khẩu hết hạn thời gian hợp lệ.</td><td></td><td>x</td><td>x</td><td>x</td><td>x</td></tr><tr><td>1.4</td><td>Có chức năng cho phép hạn chế số lần đăng nhập sai trong khoảng thời gian nhất</td><td>a) Có giao diện cho phép thiết lập chính sách về giới hạn số lần đăng nhập sai trong khoảng thời gian nhất định.</td><td></td><td>x</td><td>x</td><td>x</td><td>x</td></tr></tbody></table>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 6,
+      "blocks": [
+        {
+          "type": "table",
+          "index": 0,
+          "bbox": [
+            0.113,
+            0.088,
+            0.886,
+            0.902
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 0,
+              "bbox": [
+                0.113,
+                0.088,
+                0.886,
+                0.902
+              ],
+              "content": "<table><tbody><tr><td rowspan=\"3\"></td><td rowspan=\"3\">định với tài khoản nhất định.</td><td>b) Có chức năng cảnh báo tới người sử dụng khi vi phạm chính sách.</td><td></td><td>x</td><td>x</td><td>x</td><td>x</td></tr><tr><td>c) Có chức năng tự động ngăn cản việc đăng nhập tự động khi vi phạm chính sách trên.</td><td></td><td>x</td><td>x</td><td>x</td><td>x</td></tr><tr><td>đ) Có chức năng tự động vô hiệu hóa tài khoản nếu vi phạm chính sách trên.</td><td></td><td></td><td>x</td><td>x</td><td>x</td></tr><tr><td>1.5</td><td>Có chức năng cho phép mã hóa thông tin xác thực trước khi gửi qua môi trường mạng.</td><td>Chức năng bảo đảm mật khẩu được mã hóa trước khi gửi qua môi trường mạng.</td><td></td><td></td><td>x</td><td>x</td><td>x</td></tr><tr><td rowspan=\"2\">1.6</td><td rowspan=\"2\">Có chức năng cho phép sử dụng cơ chế xác thực đa nhân tố để xác thực người sử dụng.</td><td>a) Có giao diện cho phép quản trị viên quản lý chính sách về xác thực đa nhân tố.</td><td></td><td></td><td></td><td>x</td><td>x</td></tr><tr><td>b) Tích hợp các bước xác thực đa nhân tố khi chính sách đối với trường hợp này được kích hoạt.</td><td></td><td></td><td></td><td>x</td><td>x</td></tr><tr><td>2.</td><td colspan=\"7\">Kiểm soát truy cập</td></tr><tr><td rowspan=\"2\">2.1</td><td rowspan=\"2\">Có chức năng cho phép thiết lập giới hạn thời gian chờ (timeout).</td><td>a) Có chức năng cho phép thiết lập giới hạn thời gian chờ (timeout) để đóng phiên kết nối khi Phần mềm không nhận được yêu cầu từ người dùng.</td><td>x</td><td>x</td><td>x</td><td>x</td><td>x</td></tr><tr><td>b) Hiển thị thông báo, đóng phiên kết nối đã hết hạn thời gian timeout và yêu cầu đăng nhập lại.</td><td></td><td>x</td><td>x</td><td>x</td><td>x</td></tr><tr><td rowspan=\"2\">2.2</td><td rowspan=\"2\">Có chức năng cho phép giới hạn địa chỉ mạng quản trị được phép truy cập, quản trị Phần mềm từ xa.</td><td>a) Có giao diện cho phép quản trị viên quản lý chính sách về giới hạn địa chỉ mạng quản trị được phép truy cập, quản trị Phần mềm từ xa.</td><td></td><td>x</td><td>x</td><td>x</td><td>x</td></tr><tr><td>b) Có chức năng thực thi chính sách về giới hạn địa chỉ mạng quản trị được phép truy cập, quản trị Phần mềm từ xa ở trên.</td><td></td><td>x</td><td>x</td><td>x</td><td>x</td></tr></tbody></table>"
+            }
+          ],
+          "continues_prev": true
+        }
+      ]
+    },
+    {
+      "page_idx": 7,
+      "blocks": [
+        {
+          "type": "table",
+          "index": 0,
+          "bbox": [
+            0.114,
+            0.088,
+            0.886,
+            0.903
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 0,
+              "bbox": [
+                0.114,
+                0.088,
+                0.886,
+                0.903
+              ],
+              "content": "<table><tbody><tr><td rowspan=\"3\">2.3</td><td rowspan=\"3\">Có chức năng cho phép phân quyền và cấp quyền tối thiểu truy cập, quản trị, sử dụng tài nguyên khác nhau của Phần mềm với người sử dụng/ nhóm người sử dụng có chức năng, yêu cầu nghiệp vụ khác nhau.</td><td>a) Có giao diện cho phép quản trị viên quản lý chính sách về phân quyền tài khoản theo từng nhóm tài khoản.</td><td></td><td></td><td>x</td><td>x</td><td>x</td></tr><tr><td>b) Phân loại nhóm tài khoản theo ít nhất 03 nhóm: i. Tài khoản người sử dụng thông thường; ii. Tài khoản quản trị mức sử dụng; iii. Tài khoản quản trị mức phát triển, vận hành.</td><td></td><td></td><td>x</td><td>x</td><td>x</td></tr><tr><td>c) Có chức năng thực thi chính sách phân quyền và cấp quyền tối thiểu truy cập, quản trị, sử dụng tài nguyên khác nhau ở trên.</td><td></td><td></td><td>x</td><td>x</td><td>x</td></tr><tr><td rowspan=\"2\">2.4</td><td rowspan=\"2\">Có chức năng cho phép thiết lập quyền tối thiểu (quyền truy cập, quản trị) cho tài khoản quản trị ứng dụng theo quyền hạn.</td><td>a) Có giao diện cho phép quản trị viên thiết lập quyền cho các tài khoản.</td><td></td><td></td><td>x</td><td>x</td><td>x</td></tr><tr><td>b) Có chức năng thực thi chính sách phân quyền cho các tài khoản ở trên.</td><td></td><td></td><td>x</td><td>x</td><td>x</td></tr><tr><td rowspan=\"2\">2.5</td><td rowspan=\"2\">Có chức năng cho phép thay đổi, tách biệt cổng quản trị ứng dụng với cổng cung cấp dịch vụ ứng dụng.</td><td>c) Có giao diện cho phép quản trị viên quản lý chính sách về cổng quản trị ứng dụng và cổng cung cấp dịch vụ ứng dụng.</td><td></td><td></td><td></td><td></td><td>x</td></tr><tr><td>b) Có chức năng thực thi chính sách tách biệt cổng quản trị ứng dụng với cổng cung cấp dịch vụ ứng dụng ở trên.</td><td></td><td></td><td></td><td></td><td>x</td></tr><tr><td rowspan=\"2\">2.6</td><td rowspan=\"2\">Có chức năng cho phép khóa tạm thời quản trị ứng dụng trong khoảng thời gian ngoài giờ làm việc.</td><td>a) Có giao diện cho phép quản trị viên quản lý chính sách về khoảng thời gian được phép thực hiện thao tác quản trị.</td><td></td><td></td><td></td><td></td><td>x</td></tr><tr><td>b) Có chức năng thực thi chính sách về khoảng thời gian được phép thực hiện thao tác quản trị</td><td></td><td></td><td></td><td></td><td>x</td></tr></tbody></table>"
+            }
+          ],
+          "continues_prev": true
+        }
+      ]
+    },
+    {
+      "page_idx": 8,
+      "blocks": [
+        {
+          "type": "table",
+          "index": 0,
+          "bbox": [
+            0.113,
+            0.088,
+            0.885,
+            0.889
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 0,
+              "bbox": [
+                0.113,
+                0.088,
+                0.885,
+                0.889
+              ],
+              "content": "<table><tbody><tr><td>3.</td><td colspan=\"7\">Nhật ký hệ thống</td></tr><tr><td rowspan=\"2\">3.1</td><td rowspan=\"2\">Có chức năng cho phép ghi nhật ký hệ thống gồm những thông tin.</td><td>a) Phần mềm cung cấp chức năng ghi nhật ký hệ thống.</td><td>x</td><td>x</td><td>x</td><td>x</td><td>x</td></tr><tr><td>b) Nhật ký hệ thống được phân loại theo ít nhất 05 nhóm: i. Nhật ký truy cập Phần mềm; ii. Nhật ký đăng nhập khi quản trị Phần mềm; iii. Nhật ký các lỗi phát sinh trong quá trình hoạt động; iv. Nhật ký quản lý tài khoản; v. Nhật ký thay đổi cấu hình Phần mềm</td><td></td><td></td><td>x</td><td>x</td><td>x</td></tr><tr><td rowspan=\"3\">3.2</td><td rowspan=\"3\">Có chức năng cho phép quản lý và lưu trữ nhật ký hệ thống trên hệ thống quản lý tập trung.</td><td>a) Có giao diện cho phép quản trị viên quản lý chính sách về nhật ký hệ thống.</td><td></td><td></td><td>x</td><td>x</td><td>x</td></tr><tr><td>b) Cho phép quản trị viên cấu hình khoảng thời gian lưu trữ nhật ký qua giao diện trên.</td><td></td><td></td><td>x</td><td>x</td><td>x</td></tr><tr><td>c) Lưu trữ nhật ký với ít nhất 05 thông tin: i. Thời điểm sinh nhật ký; ii. Phân nhóm nhật ký; iii. Mô tả thao tác/lỗi; iv. Đối tượng thực hiện thao tác/sinh lỗi; v. Mức độ quan trọng.</td><td></td><td></td><td>x</td><td>x</td><td>x</td></tr><tr><td>3.3</td><td>Có chức năng cho phép phân quyền truy cập, quản lý dữ liệu nhật ký hệ thống đối</td><td>a) Có giao diện cho phép quản trị viên quản lý chính sách về phân quyền tài khoản theo từng nhóm tài khoản quản trị.</td><td></td><td></td><td></td><td></td><td>x</td></tr></tbody></table>"
+            }
+          ],
+          "continues_prev": true
+        }
+      ]
+    },
+    {
+      "page_idx": 9,
+      "blocks": [
+        {
+          "type": "table",
+          "index": 0,
+          "bbox": [
+            0.113,
+            0.088,
+            0.886,
+            0.886
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 0,
+              "bbox": [
+                0.113,
+                0.088,
+                0.886,
+                0.886
+              ],
+              "content": "<table><tbody><tr><td></td><td>với các tài khoản có chức năng quản trị hệ thống khác nhau.</td><td>b) Có chức năng thực thi chính sách phân quyền ở trên.</td><td></td><td></td><td></td><td></td><td>x</td></tr><tr><td>4.</td><td colspan=\"7\">An toàn ứng dụng và mã nguồn</td></tr><tr><td>4.1</td><td>Có chức năng cho phép kiểm tra tính hợp lệ của thông tin, dữ liệu đầu vào trước khi xử lý.</td><td>Có chức năng thực thi việc kiểm tra tính hợp lệ của thông tin, dữ liệu đầu vào trước khi xử lý</td><td>x</td><td>x</td><td>x</td><td>x</td><td>x</td></tr><tr><td>4.2</td><td>Có chức năng cho phép bảo vệ ứng dụng chống lại những dạng tấn công phổ biến: SQL Injection, OS command injection, RFI, LFI, Xpath injection, XSS, CSRF</td><td>Phần mềm được kiểm tra, đánh giá, kiểm thử xâm nhập theo tiêu chuẩn OWASP và không tồn tại điểm yếu cho phép kẻ tấn công khai thác thông qua các dạng tấn công: SQL Injection, OS command injection, RFI, LFI, Xpath Injection, XSS, CSRF.</td><td></td><td></td><td>x</td><td>x</td><td>x</td></tr><tr><td rowspan=\"2\">4.3</td><td rowspan=\"2\">Có chức năng cho phép kiểm soát lỗi, thông báo lỗi từ ứng dụng.</td><td>a) Có chức năng kiểm soát lỗi, chỉ hiển thị các thông báo lỗi được kiểm soát đến người dùng và không hiển thị các lỗi bên trong hệ thống.</td><td></td><td></td><td>x</td><td>x</td><td>x</td></tr><tr><td>b) Có chức năng hiển thị thông báo lỗi đến người sử dụng.</td><td></td><td></td><td>x</td><td>x</td><td>x</td></tr><tr><td>4.4</td><td>Có chức năng cho phép bảo đảm không lưu trữ thông tin xác thực, thông tin bí mật trên mã nguồn ứng dụng.</td><td>a) Thông tin xác thực, bí mật không được đưa trực tiếp vào mã nguồn ứng dụng mà phải được thiết lập thông qua giao diện cấu hình hệ thống.</td><td></td><td>x</td><td>x</td><td>x</td><td>x</td></tr><tr><td>5.</td><td colspan=\"7\">Bảo mật thông tin liên lạc</td></tr><tr><td>5.1</td><td>Có chức năng cho phép mã hóa thông tin, dữ liệu trước khi truyền đưa, trao đổi qua môi trường mạng (đối với các ứng dụng yêu cầu sử dụng chữ ký số).</td><td>Có chức năng cho phép mã hóa dữ liệu trước khi truyền đưa, trao đổi qua môi trường mạng sử dụng chữ ký số.</td><td></td><td></td><td>x</td><td>x</td><td>x</td></tr><tr><td>6.</td><td colspan=\"7\">Sao lưu dự phòng</td></tr></tbody></table>"
+            }
+          ],
+          "continues_prev": true
+        }
+      ]
+    },
+    {
+      "page_idx": 10,
+      "blocks": [
+        {
+          "type": "table",
+          "index": 0,
+          "bbox": [
+            0.114,
+            0.087,
+            0.886,
+            0.736
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 0,
+              "bbox": [
+                0.114,
+                0.087,
+                0.886,
+                0.736
+              ],
+              "content": "<table><tbody><tr><td rowspan=\"2\">6.1</td><td rowspan=\"2\">Có chức năng cho phép tự động sao lưu dự phòng.</td><td>a) Có giao diện cho phép quản trị viên thiết lập chính sách về sao lưu dự phòng cơ sở dữ liệu và cấu hình hệ thống.</td><td></td><td></td><td>x</td><td>x</td><td>x</td></tr><tr><td>b) Có chức năng cho phép thực hiện việc sao lưu dự phòng theo chính sách ở trên.</td><td></td><td></td><td>x</td><td>x</td><td>x</td></tr><tr><td rowspan=\"2\">6.2</td><td rowspan=\"2\">Có chức năng cho phép phép gán nhãn loại dữ liệu được lưu trữ theo quy tắc được thiết lập.</td><td>a) Có giao diện cho phép quản trị viên quản lý chính sách về phân loại dữ liệu được lưu trữ theo từng nhóm dữ liệu.</td><td></td><td></td><td></td><td>x</td><td>x</td></tr><tr><td>b) Có chức năng cho phép lưu trữ dữ liệu theo tên định dạng đối với từng loại dữ liệu tại mục trên.</td><td></td><td></td><td></td><td>x</td><td>x</td></tr><tr><td rowspan=\"4\">6.3</td><td rowspan=\"4\">Có chức năng cho phép thiết lập cấu hình để gửi dữ liệu dự phòng về hệ thống lưu trữ tập trung.</td><td>a) Có giao diện cho phép quản trị viên thiết lập cấu hình để gửi dữ liệu dự phòng về hệ thống lưu trữ tập trung.</td><td></td><td></td><td></td><td></td><td>x</td></tr><tr><td>b) Có chức năng cho phép thực hiện sao lưu dự phòng thủ công cơ sở dữ liệu và cấu hình hệ thống lên hệ thống lưu trữ tập trung.</td><td></td><td></td><td></td><td></td><td>x</td></tr><tr><td>c) Có chức năng cho phép thực hiện sao lưu dự phòng tự động cơ sở dữ liệu và cấu hình hệ thống lên hệ thống lưu trữ tập trung.</td><td></td><td></td><td></td><td></td><td>x</td></tr><tr><td>d) Có chức năng cho phép khôi phục dữ liệu, cấu hình hệ thống từ dữ liệu được lưu trữ trên hệ thống lưu trữ tập trung.</td><td></td><td></td><td></td><td></td><td>x</td></tr></tbody></table>"
+            }
+          ],
+          "continues_prev": true
+        }
+      ]
+    }
+  ],
+  "is_full_document": true,
+  "schema": "docvortex.middle",
+  "schema_version": "2.0"
+}

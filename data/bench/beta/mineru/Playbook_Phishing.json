@@ -1,0 +1,308 @@
+{
+  "metadata": {
+    "file_suffix": "pdf",
+    "producer": {
+      "name": "mineru",
+      "version": "4.2.3"
+    },
+    "document": {
+      "authors": [
+        "python-docx"
+      ],
+      "languages": [
+        "en-US"
+      ],
+      "created_at": "2026-11-18T19:24:22+07:00",
+      "modified_at": "2026-11-18T19:24:22+07:00",
+      "creator_application": "Writer",
+      "producer_application": "LibreOffice 26.8.2.2 (AARCH64)",
+      "page_count": 1,
+      "page_count_kind": "physical"
+    }
+  },
+  "extensions": {
+    "mineru": {
+      "tier": "basic",
+      "parse_mode": "txt"
+    },
+    "docvortex_layout": {
+      "version": 1,
+      "pages": [
+        {
+          "page_idx": 0,
+          "width_pt": 612.0,
+          "height_pt": 792.0
+        }
+      ]
+    }
+  },
+  "pages": [
+    {
+      "page_idx": 0,
+      "blocks": [
+        {
+          "type": "doc_title",
+          "index": 0,
+          "bbox": [
+            0.099,
+            0.066,
+            0.843,
+            0.102
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "PLAYBOOK ỨNG CỨU: LỪA ĐẢO PHISHING"
+            }
+          ],
+          "level": 1
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.096,
+            0.136,
+            0.889,
+            0.176
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Dữ liệu mẫu phục vụ thử nghiệm hệ thống deep.io. Mọi số liệu, tên người, mã CVE và địa chỉ trong tài liệu là giả lập."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 2,
+          "bbox": [
+            0.098,
+            0.205,
+            0.216,
+            0.225
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1. Mục đích"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.096,
+            0.231,
+            0.888,
+            0.27
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Playbook hướng dẫn các bước ứng cứu khi phát hiện sự cố lừa đảo phishing trên hệ thống do Trung tâm vận hành."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 4,
+          "bbox": [
+            0.098,
+            0.3,
+            0.27,
+            0.319
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2. Các bước xử lý"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.096,
+            0.327,
+            0.755,
+            0.345
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Bước 1. Cô lập hộp thư nhận email lừa đảo và thu hồi email trên toàn hệ thống."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.096,
+            0.349,
+            0.56,
+            0.367
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Bước 2. Chặn tên miền và địa chỉ gửi trên cổng email."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.096,
+            0.371,
+            0.556,
+            0.389
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Bước 3. Đặt lại mật khẩu tài khoản đã nhập thông tin."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.096,
+            0.392,
+            0.604,
+            0.412
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Bước 4. Rà soát nhật ký đăng nhập bất thường trong 72 giờ."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 9,
+          "bbox": [
+            0.098,
+            0.442,
+            0.192,
+            0.462
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3. Vai trò"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.098,
+            0.47,
+            0.382,
+            0.489
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Bảng 1. Vai trò và người phụ trách."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 11,
+          "bbox": [
+            0.141,
+            0.5,
+            0.857,
+            0.599
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 11,
+              "bbox": [
+                0.141,
+                0.5,
+                0.857,
+                0.599
+              ],
+              "content": "<table><tbody><tr><td>Nhóm</td><td>Vai trò</td><td>Người phụ trách</td><td>Liên hệ</td></tr><tr><td rowspan=\"2\">Phân tích cấp 1</td><td>Tiếp nhận và phân loại</td><td>Phạm Quốc Bảo</td><td>máy lẻ 2164</td></tr><tr><td>Thu thập chứng cứ ban đầu</td><td>Nguyễn Hoàng Long</td><td>máy lẻ 2175</td></tr><tr><td rowspan=\"2\">Phân tích cấp 2</td><td>Điều tra chuyên sâu</td><td>Đỗ Thanh Tâm</td><td>máy lẻ 2242</td></tr><tr><td>Loại bỏ và khôi phục</td><td>Hoàng Gia Huy</td><td>máy lẻ 2276</td></tr><tr><td>Quản lý sự cố</td><td>Điều phối và báo cáo lãnh đạo</td><td>Lý Hải Yến</td><td>máy lẻ 2347</td></tr></tbody></table>"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 12,
+          "bbox": [
+            0.098,
+            0.627,
+            0.361,
+            0.646
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "4. Mức ưu tiên và thời hạn"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.098,
+            0.653,
+            0.564,
+            0.673
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Bảng 2. Thời hạn phản hồi và khắc phục theo mức ưu tiên."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 14,
+          "bbox": [
+            0.151,
+            0.685,
+            0.848,
+            0.782
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 14,
+              "bbox": [
+                0.151,
+                0.685,
+                0.848,
+                0.782
+              ],
+              "content": "<table><tbody><tr><td rowspan=\"2\">Mức ưu tiên</td><td colspan=\"2\">Thời gian phản hồi (phút)</td><td rowspan=\"2\">Thời gian khắc phục (giờ)</td></tr><tr><td>Giờ hành chính</td><td>Ngoài giờ</td></tr><tr><td>P1</td><td>20</td><td>35</td><td>4</td></tr><tr><td>P2</td><td>35</td><td>65</td><td>8</td></tr><tr><td>P3</td><td>125</td><td>245</td><td>24</td></tr><tr><td>P4</td><td>485</td><td>965</td><td>72</td></tr></tbody></table>"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "is_full_document": true,
+  "schema": "docvortex.middle",
+  "schema_version": "2.0"
+}

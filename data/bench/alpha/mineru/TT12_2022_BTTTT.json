@@ -1,0 +1,6203 @@
+{
+  "metadata": {
+    "file_suffix": "pdf",
+    "producer": {
+      "name": "mineru",
+      "version": "4.2.3"
+    },
+    "document": {
+      "authors": [
+        "Tho Tran"
+      ],
+      "languages": [
+        "en-US"
+      ],
+      "created_at": "2022-09-06T08:27:59+07:00",
+      "modified_at": "2022-09-06T08:27:59+07:00",
+      "creator_application": "Microsoft® Word 2019",
+      "producer_application": "Microsoft® Word 2019",
+      "page_count": 29,
+      "page_count_kind": "physical"
+    }
+  },
+  "extensions": {
+    "mineru": {
+      "tier": "basic",
+      "parse_mode": "txt"
+    },
+    "docvortex_layout": {
+      "version": 1,
+      "pages": [
+        {
+          "page_idx": 0,
+          "width_pt": 612.0,
+          "height_pt": 792.0
+        },
+        {
+          "page_idx": 1,
+          "width_pt": 612.0,
+          "height_pt": 792.0
+        },
+        {
+          "page_idx": 2,
+          "width_pt": 612.0,
+          "height_pt": 792.0
+        },
+        {
+          "page_idx": 3,
+          "width_pt": 612.0,
+          "height_pt": 792.0
+        },
+        {
+          "page_idx": 4,
+          "width_pt": 612.0,
+          "height_pt": 792.0
+        },
+        {
+          "page_idx": 5,
+          "width_pt": 612.0,
+          "height_pt": 792.0
+        },
+        {
+          "page_idx": 6,
+          "width_pt": 612.0,
+          "height_pt": 792.0
+        },
+        {
+          "page_idx": 7,
+          "width_pt": 612.0,
+          "height_pt": 792.0
+        },
+        {
+          "page_idx": 8,
+          "width_pt": 612.0,
+          "height_pt": 792.0
+        },
+        {
+          "page_idx": 9,
+          "width_pt": 612.0,
+          "height_pt": 792.0
+        },
+        {
+          "page_idx": 10,
+          "width_pt": 612.0,
+          "height_pt": 792.0
+        },
+        {
+          "page_idx": 11,
+          "width_pt": 612.0,
+          "height_pt": 792.0
+        },
+        {
+          "page_idx": 12,
+          "width_pt": 612.0,
+          "height_pt": 792.0
+        },
+        {
+          "page_idx": 13,
+          "width_pt": 612.0,
+          "height_pt": 792.0
+        },
+        {
+          "page_idx": 14,
+          "width_pt": 612.0,
+          "height_pt": 792.0
+        },
+        {
+          "page_idx": 15,
+          "width_pt": 612.0,
+          "height_pt": 792.0
+        },
+        {
+          "page_idx": 16,
+          "width_pt": 612.0,
+          "height_pt": 792.0
+        },
+        {
+          "page_idx": 17,
+          "width_pt": 612.0,
+          "height_pt": 792.0
+        },
+        {
+          "page_idx": 18,
+          "width_pt": 612.0,
+          "height_pt": 792.0
+        },
+        {
+          "page_idx": 19,
+          "width_pt": 612.0,
+          "height_pt": 792.0
+        },
+        {
+          "page_idx": 20,
+          "width_pt": 612.0,
+          "height_pt": 792.0
+        },
+        {
+          "page_idx": 21,
+          "width_pt": 612.0,
+          "height_pt": 792.0
+        },
+        {
+          "page_idx": 22,
+          "width_pt": 612.0,
+          "height_pt": 792.0
+        },
+        {
+          "page_idx": 23,
+          "width_pt": 612.0,
+          "height_pt": 792.0
+        },
+        {
+          "page_idx": 24,
+          "width_pt": 612.0,
+          "height_pt": 792.0
+        },
+        {
+          "page_idx": 25,
+          "width_pt": 612.0,
+          "height_pt": 792.0
+        },
+        {
+          "page_idx": 26,
+          "width_pt": 612.0,
+          "height_pt": 792.0
+        },
+        {
+          "page_idx": 27,
+          "width_pt": 612.0,
+          "height_pt": 792.0
+        },
+        {
+          "page_idx": 28,
+          "width_pt": 612.0,
+          "height_pt": 792.0
+        }
+      ]
+    }
+  },
+  "pages": [
+    {
+      "page_idx": 0,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.152,
+            0.096,
+            0.338,
+            0.148
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG"
+            }
+          ]
+        },
+        {
+          "type": "header",
+          "index": 1,
+          "bbox": [
+            0.146,
+            0.157,
+            0.345,
+            0.176
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Số: 12/2022/TT-BTTTT"
+            }
+          ]
+        },
+        {
+          "type": "header",
+          "index": 2,
+          "bbox": [
+            0.399,
+            0.095,
+            0.815,
+            0.136
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.542,
+            0.158,
+            0.827,
+            0.178
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Hà Nội, ngày 12 tháng 8 năm 2022"
+            }
+          ]
+        },
+        {
+          "type": "doc_title",
+          "index": 4,
+          "bbox": [
+            0.443,
+            0.216,
+            0.558,
+            0.237
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "THÔNG TƯ"
+            }
+          ],
+          "level": 1
+        },
+        {
+          "type": "doc_title",
+          "index": 5,
+          "bbox": [
+            0.113,
+            0.25,
+            0.885,
+            0.307
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "QUY ĐỊNH CHI TIẾT VÀ HƯỚNG DẪN MỘT SỐ ĐIỀU CỦA NGHỊ ĐỊNH SỐ 85/2016/NĐ- CP NGÀY 01/7/2016 CỦA CHÍNH PHỦ VỀ BẢO ĐẢM AN TOÀN HỆ THỐNG THÔNG TIN THEO CẤP ĐỘ"
+            }
+          ],
+          "level": 1
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.113,
+            0.324,
+            0.639,
+            0.344
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Căn cứ Luật An toàn thông tin mạng ngày 19 tháng 11 năm 2015;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.112,
+            0.358,
+            0.871,
+            0.396
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Căn cứ Nghị định số 85/2016/NĐ-CP ngày 01 tháng 7 năm 2016 của Chính phủ về bảo đảm an toàn hệ thống thông tin theo cấp độ;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.112,
+            0.41,
+            0.867,
+            0.449
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Căn cứ Nghị định số 48/2022/NĐ-CP ngày 26 tháng 7 năm 2022 của Chính phủ quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Thông tin và Truyền thông;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.114,
+            0.463,
+            0.536,
+            0.484
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Theo đề nghị của Cục trưởng Cục An toàn thông tin;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.112,
+            0.498,
+            0.876,
+            0.554
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Bộ trưởng Bộ Thông tin và Truyền thông ban hành Thông tư quy định chi tiết và hướng dẫn một số điều của Nghị định số 85/2016/NĐ-CP ngày 01 tháng 7 năm 2016 về bảo đảm an toàn hệ thống thông tin theo cấp độ."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 11,
+          "bbox": [
+            0.114,
+            0.569,
+            0.202,
+            0.589
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Chương I"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "paragraph_title",
+          "index": 12,
+          "bbox": [
+            0.407,
+            0.603,
+            0.592,
+            0.623
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "QUY ĐỊNH CHUNG"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "paragraph_title",
+          "index": 13,
+          "bbox": [
+            0.112,
+            0.638,
+            0.346,
+            0.658
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Điều 1. Phạm vi điều chỉnh"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.111,
+            0.673,
+            0.878,
+            0.745
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Thông tư này quy định chi tiết và hướng dẫn bảo đảm an toàn hệ thống thông tin theo cấp độ, bao gồm: xác định hệ thống thông tin và thuyết minh cấp độ an toàn hệ thống thông tin; yêu cầu bảo đảm an toàn hệ thống thông tin theo cấp độ; kiểm tra, đánh giá an toàn thông tin; chế độ báo cáo."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 15,
+          "bbox": [
+            0.113,
+            0.76,
+            0.342,
+            0.782
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Điều 2. Đối tượng áp dụng"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 16,
+          "bbox": [
+            0.112,
+            0.795,
+            0.863,
+            0.852
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Đối tượng áp dụng Thông tư này được thực hiện theo quy định tại Điều 2 Nghị định số 85/2016/NĐ-CP ngày 01 tháng 7 năm 2016 của Chính phủ về bảo đảm an toàn hệ thống thông tin theo cấp độ (sau đây gọi tắt là Nghị định 85/2016/NĐ-CP)."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 17,
+          "bbox": [
+            0.113,
+            0.865,
+            0.329,
+            0.885
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Điều 3. Giải thích từ ngữ"
+            }
+          ],
+          "level": 2
+        }
+      ]
+    },
+    {
+      "page_idx": 1,
+      "blocks": [
+        {
+          "type": "text",
+          "index": 0,
+          "bbox": [
+            0.113,
+            0.09,
+            0.6,
+            0.111
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Trong Thông tư này, các từ ngữ dưới đây được hiểu như sau:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.112,
+            0.125,
+            0.851,
+            0.165
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1. Dự phòng nóng là khả năng thay thế chức năng của thiết bị khi xảy ra sự cố mà không làm gián đoạn hoạt động của hệ thống."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.111,
+            0.178,
+            0.881,
+            0.269
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2. Thiết bị mạng chính hoặc quan trọng là các thiết bị trong hệ thống khi bị ngừng hoạt động mà không có kế hoạch trước sẽ làm gián đoạn hoạt động của toàn bộ hệ thống thông tin. Thành phần thiết bị mạng chính được xác định theo cấp độ của hệ thống thông tin, bao gồm tối thiểu: thiết bị chuyển mạch trung tâm hoặc tương đương, thiết bị tường lửa trung tâm, tường lửa ứng dụng web, hệ thống lưu trữ tập trung, tường lửa cơ sở dữ liệu."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 3,
+          "bbox": [
+            0.112,
+            0.282,
+            0.426,
+            0.303
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Điều 4. Chủ quản hệ thống thông tin"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.112,
+            0.318,
+            0.879,
+            0.357
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1. Đối với các Bộ, cơ quan ngang bộ, cơ quan thuộc Chính phủ, Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương, chủ quản hệ thống thông tin là một trong các trường hợp sau:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.112,
+            0.371,
+            0.526,
+            0.391
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "a) Bộ, cơ quan ngang bộ, cơ quan thuộc Chính phủ;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.112,
+            0.405,
+            0.618,
+            0.426
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "b) Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.112,
+            0.44,
+            0.881,
+            0.532
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "c) Cấp có thẩm quyền quyết định đầu tư dự án xây dựng, thiết lập, nâng cấp, mở rộng hệ thống thông tin. Bộ, cơ quan ngang bộ, cơ quan thuộc Chính phủ, Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương quyết định chủ quản hệ thống thông tin theo quy định của khoản này, bảo đảm cơ quan, tổ chức được giao chủ quản hệ thống thông tin có đủ năng lực để thực thi đầy đủ các quy định tại Điều 20 Nghị định 85/2016/NĐ-CP."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.112,
+            0.545,
+            0.845,
+            0.619
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2. Đối với doanh nghiệp và tổ chức khác (không phải Bộ, cơ quan ngang bộ, cơ quan thuộc Chính phủ, Ủy ban nhân dân các tỉnh, thành phố trực thuộc Trung ương), chủ quản hệ thống thông tin là cấp có thẩm quyền quyết định đầu tư xây dựng, thiết lập, nâng cấp, mở rộng hệ thống thông tin."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.112,
+            0.632,
+            0.876,
+            0.689
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3. Trong trường hợp cần thiết, chủ quản hệ thống thông tin ủy quyền cho một tổ chức trực thuộc có đủ năng lực để thay mặt thực hiện trách nhiệm của chủ quản hệ thống thông tin quy định tại khoản 2 Điều 20 Nghị định 85/2016/NĐ-CP."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.112,
+            0.702,
+            0.879,
+            0.742
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Việc ủy quyền trách nhiệm chủ quản hệ thống thông tin phải được thực hiện bằng văn bản, trong đó nêu rõ phạm vi của hệ thống, trách nhiệm của tổ chức được ủy quyền và thời hạn ủy quyền."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 11,
+          "bbox": [
+            0.114,
+            0.755,
+            0.481,
+            0.776
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Điều 5. Đơn vị vận hành hệ thống thông tin"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.112,
+            0.79,
+            0.88,
+            0.829
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1. Đơn vị vận hành hệ thống thông tin là cơ quan, tổ chức được chủ quản hệ thống thông tin giao nhiệm vụ vận hành hệ thống thông tin."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.112,
+            0.842,
+            0.885,
+            0.882
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2. Trong trường hợp hệ thống thông tin gồm nhiều hệ thống thành phần hoặc phân tán, có nhiều hơn một đơn vị vận hành hệ thống thông tin, chủ quản hệ thống thông tin có trách nhiệm chỉ định"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 2,
+      "blocks": [
+        {
+          "type": "text",
+          "index": 0,
+          "bbox": [
+            0.112,
+            0.09,
+            0.874,
+            0.129
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "một đơn vị chủ trì thực hiện quyền và nghĩa vụ của đơn vị vận hành hệ thống thông tin theo quy định của pháp luật."
+            }
+          ],
+          "continues_prev": true
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.112,
+            0.143,
+            0.873,
+            0.181
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3. Trong trường hợp thuê dịch vụ công nghệ thông tin, đơn vị vận hành hệ thống thông tin được xác định như sau:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.112,
+            0.195,
+            0.87,
+            0.234
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "a) Trường hợp chưa xác định được đơn vị cung cấp dịch vụ theo quy định của pháp luật, đơn vị chủ trì thuê dịch vụ đóng vai trò là đơn vị vận hành;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.112,
+            0.248,
+            0.873,
+            0.286
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "b) Trường hợp đã xác định được đơn vị cung cấp dịch vụ theo quy định của pháp luật thì đơn vị vận hành là đơn vị cung cấp dịch vụ;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.112,
+            0.3,
+            0.882,
+            0.355
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "c) Trường hợp hết thời hạn cung cấp dịch vụ, nếu hệ thống thông tin được thiết lập qua hình thức thuê dịch vụ vẫn tiếp tục duy trì hoạt động, đơn vị vận hành được xác định là đơn vị chủ trì thuê dịch vụ."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 5,
+          "bbox": [
+            0.112,
+            0.369,
+            0.872,
+            0.426
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Điều 6. Thẩm định Hồ sơ đề xuất cấp độ trong trường hợp đơn vị chuyên trách về an toàn thông tin đồng thời được chủ quản hệ thống thông tin giao quản lý, vận hành hệ thống thông tin"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.112,
+            0.44,
+            0.877,
+            0.497
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Trường hợp đơn vị chuyên trách về an toàn thông tin, đồng thời được chủ quản hệ thống thông tin giao quản lý, vận hành hệ thống thông tin, việc tổ chức thẩm định Hồ sơ đề xuất cấp độ được thực hiện theo một trong các phương án sau đây:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.112,
+            0.51,
+            0.857,
+            0.549
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1. Đơn vị chuyên trách về an toàn thông tin trình chủ quản hệ thống thông tin giao một đơn vị trực thuộc có đủ năng lực chủ trì, tổ chức thẩm định."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.112,
+            0.562,
+            0.884,
+            0.601
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2. Đơn vị chuyên trách về an toàn thông tin trình chủ quản hệ thống thông tin thành lập Hội đồng thẩm định độc lập thực hiện nhiệm vụ thẩm định Hồ sơ đề xuất cấp độ."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 9,
+          "bbox": [
+            0.114,
+            0.616,
+            0.209,
+            0.635
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Chương II"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "paragraph_title",
+          "index": 10,
+          "bbox": [
+            0.136,
+            0.648,
+            0.861,
+            0.687
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "XÁC ĐỊNH HỆ THỐNG THÔNG TIN VÀ THUYẾT MINH CẤP ĐỘ AN TOÀN HỆ THỐNG THÔNG TIN"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "paragraph_title",
+          "index": 11,
+          "bbox": [
+            0.114,
+            0.702,
+            0.418,
+            0.724
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Điều 7. Xác định hệ thống thông tin"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.112,
+            0.737,
+            0.874,
+            0.776
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1. Việc xác định hệ thống thông tin để xác định cấp độ căn cứ trên nguyên tắc được quy định tại khoản 1 Điều 5 Nghị định 85/2016/NĐ-CP."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.112,
+            0.79,
+            0.867,
+            0.828
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2. Hệ thống thông tin phục vụ hoạt động nội bộ là hệ thống chỉ phục vụ hoạt động quản trị, vận hành nội bộ của cơ quan, tổ chức."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.112,
+            0.842,
+            0.856,
+            0.882
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3. Hệ thống thông tin phục vụ người dân, doanh nghiệp là hệ thống trực tiếp hoặc hỗ trợ cung cấp dịch vụ trực tuyến, bao gồm dịch vụ công trực tuyến và dịch vụ trực tuyến khác trong các"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 3,
+      "blocks": [
+        {
+          "type": "text",
+          "index": 0,
+          "bbox": [
+            0.112,
+            0.09,
+            0.878,
+            0.128
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "lĩnh vực viễn thông, công nghệ thông tin, thương mại, tài chính, ngân hàng, y tế, giáo dục và các lĩnh vực chuyên ngành khác."
+            }
+          ],
+          "continues_prev": true
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.112,
+            0.142,
+            0.87,
+            0.216
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "4. Hệ thống cơ sở hạ tầng thông tin là tập hợp trang thiết bị, đường truyền dẫn kết nối phục vụ chung hoạt động của nhiều cơ quan, tổ chức như mạng diện rộng, cơ sở dữ liệu, trung tâm dữ liệu, điện toán đám mây; xác thực điện tử, chứng thực điện tử, chữ ký số; kết nối liên thông các hệ thống thông tin."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.112,
+            0.23,
+            0.883,
+            0.286
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "5. Hệ thống thông tin Điều khiển công nghiệp là hệ thống có chức năng giám sát, thu thập dữ liệu, quản lý và kiểm soát các hạng mục quan trọng phục vụ điều khiển, vận hành hoạt động bình thường của các công trình xây dựng."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.112,
+            0.3,
+            0.861,
+            0.356
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "6. Hệ thống thông tin khác là hệ thống thông tin không thuộc các loại hình được nêu tại các khoản 2, 3, 4, 5 Điều này, được sử dụng để trực tiếp phục vụ hoặc hỗ trợ hoạt động nghiệp vụ, sản xuất, kinh doanh cụ thể của cơ quan, tổ chức theo lĩnh vực chuyên ngành."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.112,
+            0.37,
+            0.874,
+            0.443
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "7. Định kỳ hàng quý (ngày đầu tiên của quý), Cục An toàn thông tin - Bộ Thông tin và Truyền thông có trách nhiệm cập nhật, bổ sung danh mục các hệ thống thông tin theo quy định tại các khoản 2, 3, 4, 5, 6 Điều này và công bố trên Cổng thông tin điện tử của Bộ Thông tin và Truyền thông."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 5,
+          "bbox": [
+            0.112,
+            0.457,
+            0.579,
+            0.478
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Điều 8. Thuyết minh cấp độ an toàn hệ thống thông tin"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.111,
+            0.492,
+            0.886,
+            0.636
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1. Đối với hệ thống thông tin được đầu tư xây dựng mới hoặc mở rộng, nâng cấp, tùy thuộc vào hình thức đầu tư, phương án kỹ thuật trong Báo cáo kinh tế - kỹ thuật (trường hợp dự án đầu tư áp dụng phương án thiết kế 01 bước), trong Thiết kế cơ sở thuộc Báo cáo nghiên cứu khả thi (trường hợp dự án đầu tư áp dụng phương án thiết kế 02 bước), trong Kế hoạch thuê dịch vụ công nghệ thông tin (trong trường hợp thuê dịch vụ công nghệ thông tin) hoặc trong Đề cương và dự toán chi tiết (trong trường hợp đầu tư ứng dụng công nghệ thông tin không phải lập dự án) phải đáp ứng các yêu cầu của phương án bảo đảm an toàn thông tin theo cấp độ được đề xuất, được thuyết minh trong Hồ sơ đề xuất cấp độ."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.112,
+            0.649,
+            0.681,
+            0.67
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2. Thuyết minh Hồ sơ đề xuất cấp độ, bao gồm các thành phần sau đây:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.112,
+            0.684,
+            0.501,
+            0.705
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "a) Thuyết minh tổng quan về hệ thống thông tin;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.112,
+            0.719,
+            0.428,
+            0.74
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "b) Thuyết minh về việc đề xuất cấp độ;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.112,
+            0.755,
+            0.544,
+            0.775
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "c) Thuyết minh phương án bảo đảm an toàn thông tin."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.112,
+            0.789,
+            0.683,
+            0.811
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3. Thuyết minh tổng quan về hệ thống thông tin, bao gồm các nội dung:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.112,
+            0.825,
+            0.872,
+            0.88
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "a) Thông tin về chủ quản hệ thống thông tin, gồm: tên chủ quản hệ thống thông tin; quy định chức năng, nhiệm vụ và quyền hạn; người đại diện, chức vụ; địa chỉ; thông tin liên hệ (bao gồm số điện thoại, thư điện tử);"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 4,
+      "blocks": [
+        {
+          "type": "text",
+          "index": 0,
+          "bbox": [
+            0.112,
+            0.09,
+            0.854,
+            0.146
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "b) Thông tin về đơn vị vận hành hệ thống thông tin, gồm: tên đơn vị vận hành; quy định chức năng, nhiệm vụ và quyền hạn; người đại diện, chức vụ; địa chỉ; thông tin liên hệ (bao gồm số điện thoại, thư điện tử);"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.112,
+            0.16,
+            0.882,
+            0.199
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "c) Mô tả phạm vi, quy mô của hệ thống thông tin, trong đó cần làm rõ phạm vi của hệ thống, quy mô của hệ thống và đối tượng phục vụ của hệ thống;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.111,
+            0.212,
+            0.886,
+            0.34
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "d) Mô tả hiện trạng kiến trúc hệ thống (đối với hệ thống đang vận hành) hoặc mô tả kiến trúc hệ thống (đối với hệ thống được xây dựng mới hoặc nâng cấp, mở rộng), trong đó mô tả cụ thể mô hình lô-gic, mô hình vật lý của hệ thống, danh mục thiết bị và thiết bị mạng chính trong hệ thống (bao gồm tên thiết bị/chủng loại, vị trí triển khai, mục đích sử dụng), danh mục ứng dụng/dịch vụ cung cấp bởi hệ thống (bao gồm tên dịch vụ, máy chủ triển khai/vị trí triển khai/hệ điều hành máy chủ, mục đích sử dụng dịch vụ), quy hoạch các vùng mạng và địa chỉ IP trong hệ thống (bao gồm vùng mạng, địa chỉ IP nội bộ (IP Private), địa chỉ IP công khai (IP Public))."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.112,
+            0.351,
+            0.609,
+            0.374
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "4. Thuyết minh về việc đề xuất cấp độ, bao gồm các nội dung:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.112,
+            0.387,
+            0.865,
+            0.426
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "a) Danh mục các hệ thống thông tin và cấp độ tương ứng, bao gồm: tên hệ thống thông tin, cấp độ đề xuất, căn cứ đề xuất đối với từng hệ thống thông tin;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.112,
+            0.439,
+            0.885,
+            0.479
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "b) Thuyết minh chi tiết đối với các hệ thống thông tin, trong đó cần làm rõ loại thông tin được xử lý, loại hệ thống thông tin, căn cứ đề xuất cấp độ đối với từng hệ thống thông tin."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.112,
+            0.491,
+            0.882,
+            0.548
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "5. Thuyết minh về việc đề xuất cấp độ đối với hệ thống thông tin được đề xuất cấp độ 4 hoặc cấp độ 5, ngoài các nội dung được quy định tại khoản 3 Điều này, cần làm rõ thêm các nội dung sau đây:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.112,
+            0.562,
+            0.846,
+            0.602
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "a) Xác định các hệ thống thông tin khác có liên quan hoặc có kết nối đến hoặc có ảnh hưởng quan trọng tới hoạt động bình thường của hệ thống thông tin được đề xuất cấp độ;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.112,
+            0.614,
+            0.871,
+            0.653
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "b) Thuyết minh về các nguy cơ tấn công mạng và mức độ ảnh hưởng đối với hệ thống thông tin được đề xuất cấp độ;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.112,
+            0.667,
+            0.881,
+            0.724
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "c) Đánh giá phạm vi và mức độ ảnh hưởng tới lợi ích công cộng, trật tự an toàn xã hội hoặc quốc phòng, an ninh quốc gia khi bị tấn công mạng gây mất an toàn thông tin hoặc gián đoạn hoạt động của hệ thống thông tin được đề xuất cấp độ;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.112,
+            0.737,
+            0.871,
+            0.793
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "d) Thuyết minh yêu cầu cần phải vận hành 24/7 và không chấp nhận ngừng vận hành mà không có kế hoạch trước đối với các hệ thống thông tin theo quy định tại khoản 2 và khoản 3 Điều 10 của Nghị định 85/2016/NĐ-CP."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.112,
+            0.807,
+            0.728,
+            0.829
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "6. Thuyết minh phương án bảo đảm an toàn thông tin, bao gồm các nội dung:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.112,
+            0.841,
+            0.822,
+            0.864
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "a) Thuyết minh phương án đáp ứng các yêu cầu về quản lý tương ứng với cấp độ đề xuất;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.112,
+            0.876,
+            0.828,
+            0.899
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "b) Thuyết minh phương án đáp ứng các yêu cầu về kỹ thuật tương ứng với cấp độ đề xuất."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 5,
+      "blocks": [
+        {
+          "type": "paragraph_title",
+          "index": 0,
+          "bbox": [
+            0.114,
+            0.091,
+            0.218,
+            0.11
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Chương III"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "paragraph_title",
+          "index": 1,
+          "bbox": [
+            0.169,
+            0.123,
+            0.829,
+            0.145
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "YÊU CẦU BẢO ĐẢM AN TOÀN HỆ THỐNG THÔNG TIN THEO CẤP ĐỘ"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "paragraph_title",
+          "index": 2,
+          "bbox": [
+            0.114,
+            0.16,
+            0.31,
+            0.18
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Điều 9. Yêu cầu chung"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.112,
+            0.195,
+            0.868,
+            0.251
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1. Việc bảo đảm an toàn hệ thống thông tin theo cấp độ thực hiện theo yêu cầu cơ bản quy định tại Thông tư này và Tiêu chuẩn quốc gia TCVN 11930:2017 về Công nghệ thông tin - các kỹ thuật an toàn - yêu cầu cơ bản về an toàn hệ thống thông tin theo cấp độ."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.112,
+            0.265,
+            0.872,
+            0.321
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2. Yêu cầu cơ bản đối với từng cấp độ quy định tại Thông tư này là các yêu cầu tối thiểu để bảo đảm an toàn hệ thống thông tin, bao gồm yêu cầu cơ bản về quản lý, yêu cầu cơ bản về kỹ thuật và không bao gồm các yêu cầu bảo đảm an toàn vật lý."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.112,
+            0.334,
+            0.433,
+            0.355
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3. Yêu cầu cơ bản về quản lý, bao gồm:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.112,
+            0.371,
+            0.442,
+            0.39
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "a) Thiết lập chính sách an toàn thông tin;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.112,
+            0.405,
+            0.422,
+            0.425
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "b) Tổ chức bảo đảm an toàn thông tin;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.113,
+            0.441,
+            0.344,
+            0.46
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "c) Bảo đảm nguồn nhân lực;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.112,
+            0.475,
+            0.43,
+            0.496
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "d) Quản lý thiết kế, xây dựng hệ thống;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.112,
+            0.511,
+            0.36,
+            0.531
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "đ) Quản lý vận hành hệ thống;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.112,
+            0.547,
+            0.484,
+            0.566
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "e) Phương án Quản lý rủi ro an toàn thông tin;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.112,
+            0.581,
+            0.745,
+            0.602
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "g) Phương án Kết thúc vận hành, khai thác, thanh lý, hủy bỏ hệ thống thông tin."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.112,
+            0.615,
+            0.438,
+            0.637
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "4. Yêu cầu cơ bản về kỹ thuật, bao gồm:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.113,
+            0.653,
+            0.328,
+            0.671
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "a) Bảo đảm an toàn mạng;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 15,
+          "bbox": [
+            0.112,
+            0.688,
+            0.352,
+            0.706
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "b) Bảo đảm an toàn máy chủ;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 16,
+          "bbox": [
+            0.112,
+            0.723,
+            0.358,
+            0.741
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "c) Bảo đảm an toàn ứng dụng;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 17,
+          "bbox": [
+            0.113,
+            0.758,
+            0.338,
+            0.776
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "d) Bảo đảm an toàn dữ liệu."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 18,
+          "bbox": [
+            0.112,
+            0.792,
+            0.879,
+            0.845
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "5. Việc xây dựng phương án bảo đảm an toàn thông tin đáp ứng yêu cầu cơ bản theo từng cấp độ thực hiện theo nguyên tắc quy định tại khoản 2 Điều 4 Nghị định 85/2016/NĐ-CP, cụ thể như sau:"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 6,
+      "blocks": [
+        {
+          "type": "text",
+          "index": 0,
+          "bbox": [
+            0.112,
+            0.09,
+            0.884,
+            0.147
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "a) Đối với hệ thống thông tin cấp độ 1, 2, 3: Phương án bảo đảm an toàn thông tin phải xem xét khả năng dùng chung giữa các hệ thống thông tin đối với các giải pháp bảo vệ, chia sẻ tài nguyên để tối ưu hiệu năng, tránh đầu tư thừa, trùng lặp, lãng phí;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.112,
+            0.159,
+            0.885,
+            0.217
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "b) Đối với hệ thống thông tin cấp độ 4, 5: Phương án bảo đảm an toàn thông tin cần được thiết kế bảo đảm tính sẵn sàng, phân tách và hạn chế ảnh hưởng đến toàn bộ hệ thống khi một thành phần trong hệ thống hoặc có liên quan tới hệ thống bị mất an toàn thông tin."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.112,
+            0.23,
+            0.876,
+            0.286
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "6. Hệ thống thông tin khi được đầu tư xây dựng mới hoặc mở rộng, nâng cấp phải triển khai đầy đủ phương án bảo đảm an toàn thông tin đã được phê duyệt tại Hồ sơ đề xuất cấp độ và đáp ứng các yêu cầu an toàn tại Điều 9 và Điều 10 Thông tư này trước khi đưa vào vận hành, khai thác."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.112,
+            0.3,
+            0.861,
+            0.357
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "7. Quy chế bảo đảm an toàn hệ thống thông tin cho hệ thống phải được xây dựng, đáp ứng các yêu cầu an toàn về quản lý theo cấp độ an toàn hệ thống thông tin tương ứng và được cấp có thẩm quyền phê duyệt, ban hành trước khi Hồ sơ đề xuất cấp độ được phê duyệt."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.112,
+            0.37,
+            0.878,
+            0.409
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "8. Yêu cầu bảo đảm an toàn thông tin đối với phần mềm nội bộ khi xây dựng mới hoặc mở rộng, nâng cấp:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.112,
+            0.422,
+            0.876,
+            0.461
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "a) Phần mềm nội bộ được xây dựng mới hoặc mở rộng, nâng cấp phải tuân thủ Khung phát triển phần mềm an toàn;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.112,
+            0.474,
+            0.602,
+            0.496
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "b) Đáp ứng yêu cầu an toàn cơ bản đối với Phần mềm nội bộ."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.112,
+            0.51,
+            0.885,
+            0.566
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "9. Trường hợp hệ thống thông tin cấp độ 3 được triển khai dưới hình thức thuê dịch vụ công nghệ thông tin tại Trung tâm dữ liệu hoặc Điện toán đám mây, thiết kế hệ thống phải đáp ứng các yêu cầu sau:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.112,
+            0.58,
+            0.875,
+            0.62
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "a) Phải được thiết kế tách riêng, độc lập với các hệ thống khác về lô-gic và có biện pháp quản lý truy cập giữa các hệ thống;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.112,
+            0.633,
+            0.875,
+            0.672
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "b) Các vùng mạng trong hệ thống phải được thiết kế tách riêng, độc lập với nhau về lô-gic và có biện pháp quản lý truy cập giữa các vùng mạng;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.112,
+            0.685,
+            0.574,
+            0.706
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "c) Có phân vùng lưu trữ được phân tách độc lập về lô-gic."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.112,
+            0.72,
+            0.861,
+            0.777
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "10. Trường hợp hệ thống thông tin cấp độ 4 hoặc cấp độ 5 được triển khai dưới hình thức thuê dịch vụ công nghệ thông tin tại Trung tâm dữ liệu hoặc Điện toán đám mây, thiết kế hệ thống phải đáp ứng các yêu cầu sau:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.112,
+            0.79,
+            0.874,
+            0.83
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "a) Phải được thiết kế tách riêng, độc lập với các hệ thống khác về vật lý và có biện pháp quản lý truy cập giữa các hệ thống;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.112,
+            0.842,
+            0.875,
+            0.882
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "b) Các vùng mạng trong hệ thống phải được thiết kế tách riêng, độc lập với nhau về lô-gic và có biện pháp quản lý truy cập giữa các vùng mạng;"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 7,
+      "blocks": [
+        {
+          "type": "text",
+          "index": 0,
+          "bbox": [
+            0.112,
+            0.09,
+            0.575,
+            0.111
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "c) Có phân vùng lưu trữ được phân tách độc lập về vật lý;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.112,
+            0.125,
+            0.632,
+            0.146
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "d) Các thiết bị mạng chính phải được phân tách độc lập về vật lý."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 2,
+          "bbox": [
+            0.113,
+            0.16,
+            0.678,
+            0.181
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Điều 10. Phương án bảo đảm an toàn thông tin đối với từng cấp độ"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.113,
+            0.195,
+            0.884,
+            0.234
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1. Phương án bảo đảm an toàn hệ thống thông tin cấp độ 1 phải đáp ứng yêu cầu quy định chi tiết tại Phụ lục I ban hành kèm theo Thông tư này."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.112,
+            0.247,
+            0.884,
+            0.286
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2. Phương án bảo đảm an toàn hệ thống thông tin cấp độ 2 phải đáp ứng yêu cầu quy định chi tiết tại Phụ lục II ban hành kèm theo Thông tư này."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.112,
+            0.3,
+            0.884,
+            0.339
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3. Phương án bảo đảm an toàn hệ thống thông tin cấp độ 3 phải đáp ứng yêu cầu quy định chi tiết tại Phụ lục III ban hành kèm theo Thông tư này."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.112,
+            0.352,
+            0.884,
+            0.391
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "4. Phương án bảo đảm an toàn hệ thống thông tin cấp độ 4 phải đáp ứng yêu cầu quy định chi tiết tại Phụ lục IV ban hành kèm theo Thông tư này."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.112,
+            0.405,
+            0.884,
+            0.444
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "5. Phương án bảo đảm an toàn hệ thống thông tin cấp độ 5 phải đáp ứng yêu cầu quy định chi tiết tại Phụ lục V ban hành kèm theo Thông tư này."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 8,
+          "bbox": [
+            0.114,
+            0.459,
+            0.216,
+            0.478
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Chương IV"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "paragraph_title",
+          "index": 9,
+          "bbox": [
+            0.284,
+            0.492,
+            0.715,
+            0.513
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "KIỂM TRA, ĐÁNH GIÁ AN TOÀN THÔNG TIN"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "paragraph_title",
+          "index": 10,
+          "bbox": [
+            0.112,
+            0.528,
+            0.601,
+            0.55
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Điều 11. Quy định chung về hoạt động kiểm tra, đánh giá"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.114,
+            0.564,
+            0.366,
+            0.584
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1. Nội dung kiểm tra, đánh giá:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.112,
+            0.599,
+            0.882,
+            0.637
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "a) Kiểm tra, đánh giá việc tuân thủ quy định của pháp luật về bảo đảm an toàn hệ thống thông tin theo cấp độ;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.112,
+            0.651,
+            0.875,
+            0.689
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "b) Kiểm tra, đánh giá hiệu quả của các biện pháp bảo đảm an toàn thông tin theo phương án bảo đảm an toàn thông tin được phê duyệt;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.112,
+            0.703,
+            0.881,
+            0.741
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "c) Kiểm tra, đánh giá phát hiện mã độc, lỗ hổng, điểm yếu, thử nghiệm xâm nhập hệ thống thông tin."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 15,
+          "bbox": [
+            0.112,
+            0.755,
+            0.359,
+            0.776
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2. Tần suất kiểm tra, đánh giá:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 16,
+          "bbox": [
+            0.112,
+            0.791,
+            0.874,
+            0.828
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "a) Kiểm tra, đánh giá định kỳ theo quy định tại điểm c khoản 2 Điều 20 Nghị định 85/2016/NĐ- CP;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 17,
+          "bbox": [
+            0.112,
+            0.843,
+            0.649,
+            0.865
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "b) Kiểm tra, đánh giá đột xuất theo yêu cầu của cấp có thẩm quyền."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 8,
+      "blocks": [
+        {
+          "type": "text",
+          "index": 0,
+          "bbox": [
+            0.112,
+            0.09,
+            0.861,
+            0.129
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3. Hình thức kiểm tra, đánh giá phát hiện mã độc, lỗ hổng, điểm yếu, thử nghiệm xâm nhập hệ thống thông tin, gồm 03 hình thức sau:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.112,
+            0.143,
+            0.458,
+            0.164
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "a) Kiểm tra, đánh giá hộp đen (Black box);"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.112,
+            0.178,
+            0.459,
+            0.199
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "b) Kiểm tra, đánh giá hộp xám (Gray box);"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.112,
+            0.213,
+            0.47,
+            0.234
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "c) Kiểm tra, đánh giá hộp trắng (White box)."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 4,
+          "bbox": [
+            0.113,
+            0.247,
+            0.601,
+            0.269
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Điều 12. Nội dung kiểm tra, đánh giá về an toàn thông tin"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.112,
+            0.283,
+            0.882,
+            0.321
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1. Nội dung kiểm tra, đánh giá việc tuân thủ quy định của pháp luật về bảo đảm an toàn hệ thống thông tin theo cấp độ, bao gồm:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.111,
+            0.335,
+            0.881,
+            0.532
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "a) Kiểm tra, đánh giá tuân thủ đối với Chủ quản hệ thống thông tin theo quy định tại Điều 20 Nghị định 85/2016/NĐ-CP, bao gồm: việc thực hiện thành lập/chỉ định đơn vị chuyên trách/bộ phận chuyên trách về an toàn thông tin của chủ quản hệ thống thông tin theo quy định tại khoản 1 Điều 20 Nghị định 85/2016/NĐ-CP; việc thực hiện lập Hồ sơ đề xuất cấp độ, tổ chức thẩm định, phê duyệt Hồ sơ đề xuất cấp độ theo quy định đối với các hệ thống thông tin thuộc phạm vi quản lý; việc triển khai phương án bảo đảm an toàn thông tin theo phương án trong Hồ sơ đề xuất cấp độ được phê duyệt đối với các hệ thống thông tin thuộc phạm vi quản lý; việc tổ chức thực hiện kiểm tra, đánh giá an toàn thông tin và quản lý rủi ro an toàn thông tin trong phạm vi cơ quan, tổ chức mình theo quy định tại điểm c khoản 2 Điều 20 Nghị định 85/2016/NĐ-CP; việc tổ chức thực hiện đào tạo ngắn hạn, tuyên truyền, phổ biến, nâng cao nhận thức và diễn tập về an toàn thông tin theo quy định tại điểm d Khoản 2 Điều 20 Nghị định 85/2016/NĐ-CP;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.111,
+            0.545,
+            0.883,
+            0.636
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "b) Kiểm tra, đánh giá tuân thủ đối với Đơn vị chuyên trách về an toàn thông tin của chủ quản hệ thống thông tin theo quy định tại Điều 21 Nghị định 85/2016/NĐ-CP, bao gồm các nội dung: công tác tham mưu, tổ chức thực thi, đôn đốc, kiểm tra, giám sát công tác bảo đảm an toàn thông tin; công tác thẩm định, phê duyệt hoặc cho ý kiến về mặt chuyên môn đối với Hồ sơ đề xuất cấp độ theo thẩm quyền quy định;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.112,
+            0.65,
+            0.841,
+            0.687
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "c) Kiểm tra, đánh giá tuân thủ đối với Đơn vị vận hành theo quy định tại Điều 22 Nghị định 85/2016/NĐ-CP;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.112,
+            0.702,
+            0.879,
+            0.741
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "d) Kiểm tra, đánh giá việc tổ chức thực thi các biện pháp bảo đảm an toàn thông tin theo phương án bảo đảm an toàn thông tin được phê duyệt."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.112,
+            0.755,
+            0.826,
+            0.794
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2. Nội dung kiểm tra, đánh giá hiệu quả của các biện pháp bảo đảm an toàn thông tin theo phương án bảo đảm an toàn thông tin được phê duyệt, bao gồm:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.112,
+            0.807,
+            0.869,
+            0.846
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "a) Kiểm tra tính đầy đủ và phù hợp của Quy chế bảo đảm an toàn thông tin theo phương án bảo đảm an toàn thông tin về quản lý được phê duyệt;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.112,
+            0.861,
+            0.879,
+            0.899
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "b) Đánh giá việc tuân thủ các quy định, quy trình trong Quy chế bảo đảm an toàn thông tin trong quá trình vận hành, khai thác, kết thúc hoặc hủy bỏ hệ thống thông tin;"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 9,
+      "blocks": [
+        {
+          "type": "text",
+          "index": 0,
+          "bbox": [
+            0.112,
+            0.09,
+            0.854,
+            0.111
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "c) Đánh giá việc thiết kế hệ thống theo phương án bảo đảm an toàn thông tin được phê duyệt;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.112,
+            0.125,
+            0.883,
+            0.164
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "d) Đánh giá việc thiết lập, cấu hình hệ thống theo phương án bảo đảm an toàn thông tin được phê duyệt;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.112,
+            0.177,
+            0.876,
+            0.233
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "đ) Kiểm tra việc cấu hình, tăng cường bảo mật cho thiết bị hệ thống, hệ điều hành, ứng dụng, cơ sở dữ liệu và các thành phần khác liên quan trong hệ thống theo hướng dẫn của Bộ Thông tin và Truyền thông."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.112,
+            0.248,
+            0.856,
+            0.286
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3. Nội dung kiểm tra, đánh giá phát hiện mã độc, lỗ hổng, điểm yếu, thử nghiệm xâm nhập hệ thống thông tin, bao gồm:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.112,
+            0.3,
+            0.868,
+            0.356
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "a) Dò quét, phát hiện mã độc, lỗ hổng, điểm yếu của hệ thống, thử nghiệm tấn công xâm nhập đối với các thiết bị hệ thống, hệ điều hành, ứng dụng, cơ sở dữ liệu và các thành phần khác liên quan trong hệ thống;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.112,
+            0.37,
+            0.566,
+            0.391
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "b) Đánh giá an toàn mã nguồn đối với phần mềm nội bộ;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.112,
+            0.405,
+            0.855,
+            0.443
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "c) Đưa ra phương án và kế hoạch xử lý lỗ hổng, điểm yếu và phương án cấu hình, tăng cường bảo mật đối với các nội dung kiểm tra được đánh giá là chưa đạt."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 7,
+          "bbox": [
+            0.114,
+            0.459,
+            0.208,
+            0.478
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Chương V"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "paragraph_title",
+          "index": 8,
+          "bbox": [
+            0.409,
+            0.491,
+            0.589,
+            0.512
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "CHẾ ĐỘ BÁO CÁO"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "paragraph_title",
+          "index": 9,
+          "bbox": [
+            0.114,
+            0.527,
+            0.481,
+            0.548
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Điều 13. Quy định chung về chế độ báo cáo"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.114,
+            0.564,
+            0.391,
+            0.583
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1. Phương thức gửi, nhận báo cáo:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.112,
+            0.599,
+            0.518,
+            0.619
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "a) Gửi qua hệ thống quản lý văn bản và điều hành;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.112,
+            0.633,
+            0.784,
+            0.654
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "b) Gửi qua hệ thống phần mềm báo cáo do Bộ Thông tin và Truyền thông triển khai;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.112,
+            0.669,
+            0.374,
+            0.688
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "c) Gửi qua hệ thống thư điện tử;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.113,
+            0.705,
+            0.545,
+            0.724
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "d) Các phương thức khác theo quy định của pháp luật."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 15,
+          "bbox": [
+            0.113,
+            0.738,
+            0.356,
+            0.758
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2. Tần suất thực hiện báo cáo:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 16,
+          "bbox": [
+            0.113,
+            0.775,
+            0.292,
+            0.794
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "a) Định kỳ hàng năm;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 17,
+          "bbox": [
+            0.113,
+            0.808,
+            0.535,
+            0.829
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "b) Đột xuất theo đề nghị của cơ quan có thẩm quyền."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 18,
+          "bbox": [
+            0.113,
+            0.845,
+            0.529,
+            0.864
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3. Thời gian chốt số liệu báo cáo định kỳ hàng năm:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 19,
+          "bbox": [
+            0.113,
+            0.88,
+            0.793,
+            0.9
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Tính từ ngày 15 tháng 12 năm trước kỳ báo cáo đến ngày 14 tháng 12 của kỳ báo cáo."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 10,
+      "blocks": [
+        {
+          "type": "text",
+          "index": 0,
+          "bbox": [
+            0.112,
+            0.09,
+            0.585,
+            0.111
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "4. Thời hạn gửi báo cáo đối với báo cáo định kỳ hàng năm:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.112,
+            0.125,
+            0.868,
+            0.165
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "a) Đơn vị chuyên trách về an toàn thông tin, đơn vị vận hành hệ thống thông tin gửi báo cáo tới chủ quản hệ thống thông tin trước ngày 20 tháng 12 hàng năm;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.112,
+            0.177,
+            0.87,
+            0.216
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "b) Chủ quản hệ thống thông tin gửi báo cáo Bộ Thông tin và Truyền thông trước ngày 25 tháng 12 hàng năm."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 3,
+          "bbox": [
+            0.114,
+            0.23,
+            0.34,
+            0.251
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Điều 14. Nội dung báo cáo"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.112,
+            0.265,
+            0.884,
+            0.355
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1. Thông tin chung về chủ quản hệ thống thông tin, đơn vị chuyên trách về an toàn thông tin, đơn vị vận hành đối với từng hệ thống thông tin thuộc phạm vi quản lý, gồm: tên chủ quản hệ thống thông tin, đơn vị chuyên trách an toàn thông tin, đơn vị vận hành; quy định chức năng, nhiệm vụ và quyền hạn; người đại diện, chức vụ; địa chỉ; thông tin liên hệ (bao gồm số điện thoại, thư điện tử)."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.112,
+            0.37,
+            0.875,
+            0.408
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2. Danh sách các hệ thống thông tin thuộc phạm vi quản lý, gồm: tên hệ thống, đơn vị vận hành, cấp độ đề xuất."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.112,
+            0.422,
+            0.784,
+            0.444
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3. Danh sách hệ thống thông tin được phê duyệt Hồ sơ đề xuất cấp độ theo quy định."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.112,
+            0.457,
+            0.862,
+            0.514
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "4. Danh sách hệ thống thông tin đã triển khai đầy đủ, mới triển khai một phần hoặc chưa triển khai các biện pháp bảo vệ đáp ứng các yêu cầu an toàn theo phương án bảo đảm an toàn thông tin theo cấp độ đã được phê duyệt."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.113,
+            0.528,
+            0.791,
+            0.549
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "5. Danh sách hệ thống thông tin có Quy chế bảo đảm an toàn thông tin theo quy định."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.112,
+            0.563,
+            0.876,
+            0.602
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "6. Danh sách hệ thống thông tin tuân thủ các quy định, quy trình trong Quy chế bảo đảm an toàn thông tin trong quá trình vận hành, khai thác, kết thúc hoặc hủy bỏ hệ thống thông tin."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.113,
+            0.615,
+            0.679,
+            0.637
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "7. Danh sách hệ thống thông tin được kiểm tra, đánh giá theo quy định."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.112,
+            0.65,
+            0.872,
+            0.69
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "8. Đánh giá về việc triển khai các biện pháp bảo đảm an toàn thông tin theo phương án bảo đảm an toàn thông tin được phê duyệt trong Hồ sơ đề xuất cấp độ theo từng tiêu chí, yêu cầu."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.112,
+            0.703,
+            0.871,
+            0.76
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "9. Thông tin Quyết định phê duyệt Hồ sơ đề xuất cấp độ, phương án bảo đảm an toàn thông tin được phê duyệt trong Hồ sơ đề xuất cấp độ theo từng tiêu chí, yêu cầu (đã đáp ứng đầy đủ/chưa đáp ứng đầy đủ; kế hoạch hoặc lộ trình hoàn thiện tiêu chí, yêu cầu chưa đáp ứng)."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.115,
+            0.773,
+            0.704,
+            0.794
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "10. Thông tin Quyết định ban hành và Quy chế bảo đảm an toàn thông tin."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.114,
+            0.808,
+            0.625,
+            0.83
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "11. Các thông tin khác theo yêu cầu của cơ quan có thẩm quyền."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 15,
+          "bbox": [
+            0.114,
+            0.844,
+            0.217,
+            0.864
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Chương VI",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "footer",
+          "index": 16,
+          "bbox": [
+            0.391,
+            0.877,
+            0.608,
+            0.899
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "TỔ CHỨC THỰC HIỆN"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 11,
+      "blocks": [
+        {
+          "type": "paragraph_title",
+          "index": 0,
+          "bbox": [
+            0.112,
+            0.089,
+            0.872,
+            0.129
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Điều 15. Thời điểm phê duyệt Hồ sơ đề xuất cấp độ khi xây dựng mới hoặc mở rộng, nâng cấp hệ thống thông tin"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.111,
+            0.142,
+            0.878,
+            0.2
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Hồ sơ đề xuất cấp độ an toàn thông tin khuyến khích được phê duyệt trước khi cấp có thẩm quyền phê duyệt Báo cáo kinh tế - kỹ thuật hoặc thiết kế cơ sở thuộc Báo cáo nghiên cứu khả thi hoặc Kế hoạch thuê dịch vụ công nghệ thông tin hoặc Đề cương và dự toán chi tiết tương ứng."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 2,
+          "bbox": [
+            0.112,
+            0.211,
+            0.392,
+            0.233
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Điều 16. Điều khoản chuyển tiếp"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.111,
+            0.247,
+            0.875,
+            0.338
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1. Đối với các hệ thống thông tin đang vận hành, khai thác, đã được phê duyệt cấp độ từ trước ngày Thông tư này có hiệu lực: Chủ quản hệ thống thông tin tiến hành rà soát Hồ sơ đề xuất cấp độ và Phương án đảm bảo an toàn thông tin đã được phê duyệt. Việc rà soát, điều chỉnh, phê duyệt lại Hồ sơ đề xuất cấp độ và Phương án bảo đảm an toàn thông tin (nếu cần) phải hoàn thành trước tháng 6 năm 2023."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.111,
+            0.351,
+            0.883,
+            0.496
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2. Đối với các hệ thống thông tin đang vận hành, khai thác nhưng chưa được phê duyệt Hồ sơ đề xuất cấp độ: thực hiện xây dựng, thẩm định, phê duyệt Hồ sơ đề xuất cấp độ và triển khai phương án bảo đảm an toàn thông tin theo phương án được phê duyệt trong Hồ sơ đề xuất cấp độ đáp ứng các yêu cầu theo quy định tại Thông tư số 03/2017/TT-BTTTT ngày 24/4/2017 của Bộ Thông tin và Truyền thông Quy định chi tiết và hướng dẫn một số điều của Nghị định số 85/2016/NĐ-CP ngày 01/7/2016 của Chính phủ về bảo đảm an toàn hệ thống thông tin theo cấp độ và đồng bộ với quy định tại Thông tư này, bảo đảm khi Thông tư này có hiệu lực, không phải thực hiện lại quy trình xây dựng, thẩm định, phê duyệt Hồ sơ đề xuất cấp độ."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 5,
+          "bbox": [
+            0.112,
+            0.51,
+            0.472,
+            0.53
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Điều 17. Hiệu lực và trách nhiệm thi hành"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.111,
+            0.545,
+            0.878,
+            0.619
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1. Thông tư này có hiệu lực từ ngày 01 tháng 10 năm 2022 và thay thế cho Thông tư số 03/2017/TT-BTTTT ngày 24/4/2017 của Bộ Thông tin và Truyền thông Quy định chi tiết và hướng dẫn một số điều của Nghị định số 85/2016/NĐ-CP ngày 01/7/2016 của Chính phủ về bảo đảm an toàn hệ thống thông tin theo cấp độ."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.112,
+            0.632,
+            0.885,
+            0.671
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2. Trong quá trình thực hiện Thông tư này, nếu có vướng mắc, các cơ quan, đơn vị liên hệ với Bộ Thông tin và Truyền thông (Cục An toàn thông tin) để phối hợp giải quyết./."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 8,
+          "bbox": [
+            0.113,
+            0.746,
+            0.205,
+            0.763
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Nơi nhận:"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.602,
+            0.726,
+            0.731,
+            0.747
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "BỘ TRƯỞNG",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.112,
+            0.761,
+            0.408,
+            0.776
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Thủ tướng và các Phó Thủ tướng Chính phủ (để b/c);"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.112,
+            0.775,
+            0.371,
+            0.788
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Văn phòng Trung ương và các Ban của Đảng;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.113,
+            0.786,
+            0.258,
+            0.8
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Văn phòng Tổng Bí thư;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.113,
+            0.798,
+            0.244,
+            0.81
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Văn phòng Quốc hội;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.113,
+            0.81,
+            0.269,
+            0.822
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Văn phòng Chủ tịch nước;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 15,
+          "bbox": [
+            0.112,
+            0.82,
+            0.411,
+            0.835
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Các Bộ, cơ quan ngang Bộ, cơ quan thuộc Chính phủ;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 16,
+          "bbox": [
+            0.113,
+            0.832,
+            0.26,
+            0.845
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Tòa án nhân dân tối cao;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 17,
+          "bbox": [
+            0.576,
+            0.814,
+            0.758,
+            0.836
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Nguyễn Mạnh Hùng",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 18,
+          "bbox": [
+            0.113,
+            0.844,
+            0.298,
+            0.857
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Viện Kiểm sát nhân dân tối cao;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 19,
+          "bbox": [
+            0.114,
+            0.856,
+            0.242,
+            0.869
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Kiểm toán Nhà nước;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 20,
+          "bbox": [
+            0.113,
+            0.866,
+            0.354,
+            0.88
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Các cơ quan Trung ương của các đoàn thể;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 21,
+          "bbox": [
+            0.113,
+            0.879,
+            0.394,
+            0.893
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- UBND các tỉnh, thành phố trực thuộc Trung ương;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 22,
+          "bbox": [
+            0.112,
+            0.89,
+            0.358,
+            0.905
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Cục Kiểm tra văn bản QPPL (Bộ Tư pháp);"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 12,
+      "blocks": [
+        {
+          "type": "text",
+          "index": 0,
+          "bbox": [
+            0.114,
+            0.09,
+            0.406,
+            0.104
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Sở TTTT các tỉnh, thành phố trực thuộc Trung ương;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.114,
+            0.102,
+            0.368,
+            0.115
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Công báo, Cổng thông tin điện tử Chính phủ;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.114,
+            0.114,
+            0.411,
+            0.128
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Bộ TTTT: Bộ trưởng và các Thứ trưởng; các cơ quan,"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.113,
+            0.126,
+            0.339,
+            0.138
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "đơn vị thuộc Bộ; Cổng Thông tin điện tử;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.113,
+            0.137,
+            0.256,
+            0.15
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Lưu: VT, CATTT (230)."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 5,
+          "bbox": [
+            0.446,
+            0.191,
+            0.554,
+            0.211
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "PHỤ LỤC I"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.118,
+            0.224,
+            0.879,
+            0.3
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "YÊU CẦU CƠ BẢN BẢO ĐẢM AN TOÀN HỆ THỐNG THÔNG TIN ĐỐI VỚI HỆ THỐNG THÔNG TIN CẤP ĐỘ 1 (Ban hành kèm theo Thông tư số 12/2022/TT-BTTTT ngày 12 tháng 8 năm 2022 của Bộ trưởng Bộ Thông tin và Truyền thông)"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 7,
+          "bbox": [
+            0.113,
+            0.312,
+            0.322,
+            0.333
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "I. YÊU CẦU QUẢN LÝ"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "table",
+          "index": 8,
+          "bbox": [
+            0.106,
+            0.347,
+            0.893,
+            0.902
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 8,
+              "bbox": [
+                0.106,
+                0.347,
+                0.893,
+                0.902
+              ],
+              "content": "<table><tbody><tr><td>STT</td><td>Yêu cầu</td><td>TCVN 11930:2017</td></tr><tr><td>1.1</td><td>Thiết lập chính sách an toàn thông tin</td><td>Mục 5.1.1</td></tr><tr><td>1.1.1</td><td>Chính sách an toàn thông tin</td><td>Mục 5.1.1.1</td></tr><tr><td>1.1.2</td><td>Xây dựng và công bố</td><td>Mục 5.1.1.2</td></tr><tr><td>1.1.3</td><td>Rà soát, sửa đổi</td><td>Mục 5.1.1.3</td></tr><tr><td>1.2</td><td>Tổ chức bảo đảm an toàn thông tin</td><td>Mục 5.1.2</td></tr><tr><td>1.2.1</td><td>Đơn vị chuyên trách về an toàn thông tin</td><td>Mục 5.1.2.1</td></tr><tr><td>1.2.2</td><td>Phối hợp với cơ quan/tổ chức có thẩm quyền</td><td>Mục 5.1.2.2</td></tr><tr><td>1.3</td><td>Bảo đảm nguồn nhân lực</td><td>Mục 5.1.3</td></tr><tr><td>1.3.1</td><td>Tuyển dụng</td><td>Mục 5.1.3.1</td></tr><tr><td>1.3.2</td><td>Trong quá trình làm việc</td><td>Mục 5.1.3.2</td></tr><tr><td>1.3.3</td><td>Chấm dứt hoặc thay đổi công việc</td><td>Mục 5.1.3.3</td></tr><tr><td>1.4</td><td>Quản lý thiết kế, xây dựng hệ thống</td><td>Mục 5.1.4</td></tr><tr><td>1.4.1</td><td>Thiết kế an toàn hệ thống thông tin</td><td>Mục 5.1.4.1</td></tr><tr><td>1.4.2</td><td>Thử nghiệm và nghiệm thu hệ thống</td><td>Mục 5.1.4.2</td></tr><tr><td>1.5</td><td>Quản lý vận hành hệ thống</td><td>Mục 5.1.5</td></tr><tr><td>1.5.1</td><td>Quản lý an toàn mạng</td><td>Mục 5.1.5.1</td></tr><tr><td>1.5.2</td><td>Quản lý an toàn máy chủ và ứng dụng</td><td>Mục 5.1.5.2</td></tr><tr><td>1.5.3</td><td>Quản lý an toàn dữ liệu</td><td>Mục 5.1.5.3</td></tr><tr><td>1.6</td><td colspan=\"2\">Phương án Quản lý rủi ro an toàn thông tin</td></tr><tr><td>1.7</td><td colspan=\"2\">Phương án Kết thúc vận hành, khai thác, thanh lý, hủy bỏ</td></tr></tbody></table>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 13,
+      "blocks": [
+        {
+          "type": "paragraph_title",
+          "index": 0,
+          "bbox": [
+            0.114,
+            0.089,
+            0.344,
+            0.11
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "II. YÊU CẦU KỸ THUẬT"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.114,
+            0.123,
+            0.378,
+            0.146
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1. Yêu cầu về thiết kế hệ thống",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.112,
+            0.159,
+            0.849,
+            0.182
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "a) Thiết kế các vùng mạng trong hệ thống theo chức năng, các vùng mạng tối thiểu bao gồm:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.113,
+            0.195,
+            0.288,
+            0.216
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "i. Vùng mạng nội bộ;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.113,
+            0.231,
+            0.278,
+            0.251
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "ii. Vùng mạng biên;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.114,
+            0.265,
+            0.243,
+            0.286
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "iii. Vùng DMZ."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.112,
+            0.3,
+            0.521,
+            0.321
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "b) Có phương án thiết kế bảo đảm các yêu cầu sau:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.112,
+            0.336,
+            0.855,
+            0.375
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "i. Có phương án quản lý truy cập, quản trị hệ thống từ xa an toàn sử dụng mạng riêng ảo hoặc phương án tương đương;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.112,
+            0.389,
+            0.865,
+            0.428
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "ii. Có phương án quản lý truy cập giữa các vùng mạng và phòng chống xâm nhập, sử dụng sản phẩm Tường lửa có tích hợp chức năng phòng, chống xâm nhập hoặc phương án tương đương;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.112,
+            0.441,
+            0.838,
+            0.48
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "iii. Có phương án phòng chống mã độc cho máy chủ và máy trạm sử dụng sản phẩm Phòng chống mã độc hoặc phương án tương đương."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.112,
+            0.492,
+            0.466,
+            0.514
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2. Yêu cầu về thiết lập, cấu hình hệ thống",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 11,
+          "bbox": [
+            0.106,
+            0.526,
+            0.893,
+            0.898
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 11,
+              "bbox": [
+                0.106,
+                0.526,
+                0.893,
+                0.898
+              ],
+              "content": "<table><tbody><tr><td>STT</td><td>Yêu cầu</td><td>TCVN 11930:2017</td></tr><tr><td>1.1</td><td>Bảo đảm an toàn mạng</td><td>Mục 5.2.1</td></tr><tr><td>1.1.1</td><td>Kiểm soát truy cập từ bên ngoài mạng</td><td>Mục 5.2.1.2</td></tr><tr><td>1.1.2</td><td>Nhật kí hệ thống</td><td>Mục 5.2.1.3</td></tr><tr><td>1.1.3</td><td>Phòng chống xâm nhập</td><td>Mục 5.2.1.4</td></tr><tr><td>1.1.4</td><td>Bảo vệ thiết bị hệ thống</td><td>Mục 5.2.1.5</td></tr><tr><td>1.2</td><td>Bảo đảm an toàn máy chủ</td><td>Mục 5.2.2</td></tr><tr><td>1.2.1</td><td>Xác thực</td><td>Mục 5.2.2.1</td></tr><tr><td>1.2.2</td><td>Kiểm soát truy cập</td><td>Mục 5.2.2.2</td></tr><tr><td>1.2.3</td><td>Nhật ký hệ thống</td><td>Mục 5.2.2.3</td></tr><tr><td>1.2.4</td><td>Phòng chống xâm nhập</td><td>Mục 5.2.2.4</td></tr><tr><td>1.2.5</td><td>Phòng chống phần mềm độc hại</td><td>Mục 5.2.2.5</td></tr><tr><td>1.3</td><td>Bảo đảm an toàn ứng dụng</td><td>Mục 5.2.3</td></tr><tr><td>1.3.1</td><td>Xác thực</td><td>Mục 5.2.3.1</td></tr></tbody></table>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 14,
+      "blocks": [
+        {
+          "type": "table",
+          "index": 0,
+          "bbox": [
+            0.106,
+            0.088,
+            0.894,
+            0.196
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 0,
+              "bbox": [
+                0.106,
+                0.088,
+                0.894,
+                0.196
+              ],
+              "content": "<table><tbody><tr><td>1.3.2</td><td>Kiểm soát truy cập</td><td>Mục 5.2.3.2</td></tr><tr><td>1.3.3</td><td>Nhật kí hệ thống</td><td>Mục 5.2.3.3</td></tr><tr><td>1.4</td><td>Bảo đảm an toàn dữ liệu</td><td>Mục 5.2.4</td></tr><tr><td>1.4.1</td><td>Sao lưu dự phòng</td><td>Mục 5.2.4.1</td></tr></tbody></table>"
+            },
+            {
+              "type": "table_caption",
+              "index": 1,
+              "bbox": [
+                0.442,
+                0.238,
+                0.557,
+                0.258
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "PHỤ LỤC II"
+                }
+              ]
+            }
+          ],
+          "continues_prev": true
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.118,
+            0.27,
+            0.879,
+            0.309
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "YÊU CẦU CƠ BẢN BẢO ĐẢM AN TOÀN HỆ THỐNG THÔNG TIN ĐỐI VỚI HỆ THỐNG THÔNG TIN CẤP ĐỘ 2"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.121,
+            0.308,
+            0.877,
+            0.346
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "(Ban hành kèm theo Thông tư số 12/2022/TT-BTTTT ngày 12 tháng 8 năm 2022 của Bộ trưởng Bộ Thông tin và Truyền thông)"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 4,
+          "bbox": [
+            0.114,
+            0.358,
+            0.322,
+            0.38
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "I. YÊU CẦU QUẢN LÝ"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "table",
+          "index": 5,
+          "bbox": [
+            0.106,
+            0.394,
+            0.894,
+            0.896
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 5,
+              "bbox": [
+                0.106,
+                0.394,
+                0.894,
+                0.896
+              ],
+              "content": "<table><tbody><tr><td>STT</td><td>Yêu cầu</td><td>TCVN 11930:2017</td></tr><tr><td>1.1</td><td>Thiết lập chính sách an toàn thông tin</td><td>Mục 6.1.1</td></tr><tr><td>1.1.1</td><td>Chính sách an toàn thông tin</td><td>Mục 6.1.1.1</td></tr><tr><td>1.1.2</td><td>Xây dựng và công bố</td><td>Mục 6.1.1.2</td></tr><tr><td>1.1.3</td><td>Rà soát, sửa đổi</td><td>Mục 6.1.1.3</td></tr><tr><td>1.2</td><td>Tổ chức bảo đảm an toàn thông tin</td><td>Mục 6.1.2</td></tr><tr><td>1.2.1</td><td>Đơn vị chuyên trách về an toàn thông tin</td><td>Mục 6.1.2.1</td></tr><tr><td>1.2.2</td><td>Phối hợp với cơ quan/tổ chức có thẩm quyền</td><td>Mục 6.1.2.2</td></tr><tr><td>1.3</td><td>Bảo đảm nguồn nhân lực</td><td>Mục 6.1.3</td></tr><tr><td>1.3.1</td><td>Tuyển dụng</td><td>Mục 6.1.3.1</td></tr><tr><td>1.3.2</td><td>Trong quá trình làm việc</td><td>Mục 6.1.3.2</td></tr><tr><td>1.3.3</td><td>Chấm dứt hoặc thay đổi công việc</td><td>Mục 6.1.3.3</td></tr><tr><td>1.4</td><td>Quản lý thiết kế, xây dựng hệ thống</td><td>Mục 6.1.4</td></tr><tr><td>1.4.1</td><td>Thiết kế an toàn hệ thống thông tin</td><td>Mục 6.1.4.1</td></tr><tr><td>1.4.2</td><td>Phát triển phần mềm thuê khoán</td><td>Mục 6.1.4.2</td></tr><tr><td>1.4.3</td><td>Thử nghiệm và nghiệm thu hệ thống</td><td>Mục 6.1.4.3</td></tr><tr><td>1.5</td><td>Quản lý vận hành hệ thống</td><td>Mục 6.1.5</td></tr><tr><td>1.5.1</td><td>Quản lý an toàn mạng</td><td>Mục 6.1.5.1</td></tr><tr><td>1.5.2</td><td>Quản lý an toàn máy chủ và ứng dụng</td><td>Mục 6.1.5.2</td></tr></tbody></table>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 15,
+      "blocks": [
+        {
+          "type": "table",
+          "index": 0,
+          "bbox": [
+            0.105,
+            0.089,
+            0.893,
+            0.223
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 0,
+              "bbox": [
+                0.105,
+                0.089,
+                0.893,
+                0.223
+              ],
+              "content": "<table><tbody><tr><td>1.5.3</td><td>Quản lý an toàn dữ liệu</td><td>Mục 6.1.5.3</td></tr><tr><td>1.5.4</td><td>Quản lý sự cố an toàn thông tin</td><td>Mục 6.1.5.4</td></tr><tr><td>1.5.5</td><td>Quản lý an toàn người sử dụng đầu cuối</td><td>Mục 6.1.5.5</td></tr><tr><td>1.6</td><td colspan=\"2\">Phương án Quản lý rủi ro an toàn thông tin</td></tr><tr><td>1.7</td><td colspan=\"2\">Phương án Kết thúc vận hành, khai thác, thanh lý, hủy bỏ</td></tr></tbody></table>"
+            }
+          ],
+          "continues_prev": true
+        },
+        {
+          "type": "paragraph_title",
+          "index": 1,
+          "bbox": [
+            0.115,
+            0.228,
+            0.344,
+            0.248
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "II. YÊU CẦU KỸ THUẬT"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.115,
+            0.263,
+            0.377,
+            0.284
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1. Yêu cầu về thiết kế hệ thống",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.113,
+            0.298,
+            0.849,
+            0.32
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "a) Thiết kế các vùng mạng trong hệ thống theo chức năng, các vùng mạng tối thiểu bao gồm:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.114,
+            0.335,
+            0.288,
+            0.355
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "i. Vùng mạng nội bộ;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.114,
+            0.37,
+            0.278,
+            0.389
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "ii. Vùng mạng biên;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.114,
+            0.405,
+            0.244,
+            0.424
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "iii. Vùng DMZ;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.114,
+            0.44,
+            0.321,
+            0.46
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "iv. Vùng máy chủ nội bộ;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.113,
+            0.475,
+            0.738,
+            0.495
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "v. Vùng mạng không dây (nếu có) tách riêng, độc lập với các vùng mạng khác."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.113,
+            0.51,
+            0.521,
+            0.53
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "b) Có phương án thiết kế bảo đảm các yêu cầu sau:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.113,
+            0.546,
+            0.855,
+            0.584
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "i. Có phương án quản lý truy cập, quản trị hệ thống từ xa an toàn sử dụng mạng riêng ảo hoặc phương án tương đương;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.112,
+            0.598,
+            0.865,
+            0.637
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "ii. Có phương án quản lý truy cập giữa các vùng mạng và phòng chống xâm nhập, sử dụng sản phẩm Tường lửa có tích hợp chức năng phòng, chống xâm nhập hoặc phương án tương đương;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.113,
+            0.65,
+            0.838,
+            0.689
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "iii. Có phương án phòng chống mã độc cho máy chủ và máy trạm sử dụng sản phẩm Phòng chống mã độc hoặc phương án tương đương;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.113,
+            0.703,
+            0.873,
+            0.757
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "iv. Có phương án phòng chống tấn công mạng cho ứng dụng web; sử dụng sản phẩm Tường lửa ứng dụng web đối với hệ thống thông tin theo quy định tại khoản 2 Điều 8 Nghị định 85/2016/NĐ-CP;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.112,
+            0.773,
+            0.861,
+            0.809
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "v. Có phương án bảo đảm an toàn thông tin cho hệ thống thư điện tử đối với hệ thống thư điện tử;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 15,
+          "bbox": [
+            0.112,
+            0.825,
+            0.884,
+            0.863
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "vi. Có phương án dự phòng cho các thiết bị mạng chính, bao gồm thiết bị chuyển mạch trung tâm hoặc tương đương, thiết bị tường lửa trung tâm."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 16,
+          "bbox": [
+            0.113,
+            0.876,
+            0.466,
+            0.897
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2. Yêu cầu về thiết lập, cấu hình hệ thống",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 16,
+      "blocks": [
+        {
+          "type": "table",
+          "index": 0,
+          "bbox": [
+            0.105,
+            0.09,
+            0.894,
+            0.67
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 0,
+              "bbox": [
+                0.105,
+                0.09,
+                0.894,
+                0.67
+              ],
+              "content": "<table><tbody><tr><td>STT</td><td>Yêu cầu</td><td>TCVN 11930:2017</td></tr><tr><td>1.1</td><td>Bảo đảm an toàn mạng</td><td>Mục 6.2.1</td></tr><tr><td>1.1.1</td><td>Kiểm soát truy cập từ bên ngoài mạng</td><td>Mục 6.2.1.2</td></tr><tr><td>1.1.2</td><td>Kiểm soát truy cập từ bên trong mạng</td><td>Mục 6.2.1.3</td></tr><tr><td>1.1.3</td><td>Nhật kí hệ thống</td><td>Mục 6.2.1.4</td></tr><tr><td>1.1.4</td><td>Phòng chống xâm nhập</td><td>Mục 6.2.1.5</td></tr><tr><td>1.1.5</td><td>Bảo vệ thiết bị hệ thống</td><td>Mục 6.2.1.6</td></tr><tr><td>1.2</td><td>Bảo đảm an toàn máy chủ</td><td>Mục 6.2.2</td></tr><tr><td>1.2.1</td><td>Xác thực</td><td>Mục 6.2.2.1</td></tr><tr><td>1.2.2</td><td>Kiểm soát truy cập</td><td>Mục 6.2.2.2</td></tr><tr><td>1.2.3</td><td>Nhật ký hệ thống</td><td>Mục 6.2.2.3</td></tr><tr><td>1.2.4</td><td>Phòng chống xâm nhập</td><td>Mục 6.2.2.4</td></tr><tr><td>1.2.5</td><td>Phòng chống phần mềm độc hại</td><td>Mục 6.2.2.5</td></tr><tr><td>1.2.6</td><td>Xử lý máy chủ khi chuyển giao</td><td>Mục 6.2.2.6</td></tr><tr><td>1.3</td><td>Bảo đảm an toàn ứng dụng</td><td>Mục 6.2.3</td></tr><tr><td>1.3.1</td><td>Xác thực</td><td>Mục 6.2.3.1</td></tr><tr><td>1.3.2</td><td>Kiểm soát truy cập</td><td>Mục 6.2.3.2</td></tr><tr><td>1.3.3</td><td>Nhật kí hệ thống</td><td>Mục 6.2.3.3</td></tr><tr><td>1.3.4</td><td>An toàn ứng dụng và mã nguồn</td><td>Mục 6.2.3.4</td></tr><tr><td>1.4</td><td>Bảo đảm an toàn dữ liệu</td><td>Mục 6.2.4</td></tr><tr><td>1.4.1</td><td>Bảo mật dữ liệu</td><td>Mục 6.2.4.1</td></tr><tr><td>1.4.2</td><td>Sao lưu dự phòng</td><td>Mục 6.2.4.2</td></tr></tbody></table>"
+            },
+            {
+              "type": "table_caption",
+              "index": 1,
+              "bbox": [
+                0.438,
+                0.712,
+                0.561,
+                0.732
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "PHỤ LỤC III"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.118,
+            0.745,
+            0.879,
+            0.783
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "YÊU CẦU CƠ BẢN BẢO ĐẢM AN TOÀN HỆ THỐNG THÔNG TIN ĐỐI VỚI HỆ THỐNG THÔNG TIN CẤP ĐỘ 3"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.124,
+            0.782,
+            0.875,
+            0.82
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "(Ban hành kèm theo Thông tư số /2022/TT-BTTTT ngày tháng năm 2022 của Bộ trưởng Bộ Thông tin và Truyền thông)"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 4,
+          "bbox": [
+            0.114,
+            0.832,
+            0.322,
+            0.854
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "I. YÊU CẦU QUẢN LÝ"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "table",
+          "index": 5,
+          "bbox": [
+            0.106,
+            0.868,
+            0.892,
+            0.898
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 5,
+              "bbox": [
+                0.106,
+                0.868,
+                0.892,
+                0.898
+              ],
+              "content": "<table><tbody><tr><td>STT</td><td>Yêu cầu</td><td>TCVN 11930:2017</td></tr></tbody></table>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 17,
+      "blocks": [
+        {
+          "type": "table",
+          "index": 0,
+          "bbox": [
+            0.105,
+            0.089,
+            0.894,
+            0.8
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 0,
+              "bbox": [
+                0.105,
+                0.089,
+                0.894,
+                0.8
+              ],
+              "content": "<table><tbody><tr><td>1.1</td><td>Thiết lập chính sách an toàn thông tin</td><td>Mục 7.1.1</td></tr><tr><td>1.1.1</td><td>Chính sách an toàn thông tin</td><td>Mục 7.1.1.1</td></tr><tr><td>1.1.2</td><td>Xây dựng và công bố</td><td>Mục 7.1.1.2</td></tr><tr><td>1.1.3</td><td>Rà soát, sửa đổi</td><td>Mục 7.1.1.3</td></tr><tr><td>1.2</td><td>Tổ chức bảo đảm an toàn thông tin</td><td>Mục 7.1.2</td></tr><tr><td>1.2.1</td><td>Đơn vị chuyên trách về an toàn thông tin</td><td>Mục 7.1.2.1</td></tr><tr><td>1.2.2</td><td>Phối hợp với cơ quan/tổ chức có thẩm quyền</td><td>Mục 7.1.2.2</td></tr><tr><td>1.3</td><td>Bảo đảm nguồn nhân lực</td><td>Mục 7.1.3</td></tr><tr><td>1.3.1</td><td>Tuyển dụng</td><td>Mục 7.1.3.1</td></tr><tr><td>1.3.2</td><td>Trong quá trình làm việc</td><td>Mục 7.1.3.2</td></tr><tr><td>1.3.3</td><td>Chấm dứt hoặc thay đổi công việc</td><td>Mục 7.1.3.3</td></tr><tr><td>1.4</td><td>Quản lý thiết kế, xây dựng hệ thống</td><td>Mục 7.1.4</td></tr><tr><td>1.4.1</td><td>Thiết kế an toàn hệ thống thông tin</td><td>Mục 7.1.4.1</td></tr><tr><td>1.4.2</td><td>Phát triển phần mềm thuê khoán</td><td>Mục 7.1.4.2</td></tr><tr><td>1.4.3</td><td>Thử nghiệm và nghiệm thu hệ thống</td><td>Mục 7.1.4.3</td></tr><tr><td>1.5</td><td>Quản lý vận hành hệ thống</td><td>Mục 7.1.5</td></tr><tr><td>1.5.1</td><td>Quản lý an toàn mạng</td><td>Mục 7.1.5.1</td></tr><tr><td>1.5.2</td><td>Quản lý an toàn máy chủ và ứng dụng</td><td>Mục 7.1.5.2</td></tr><tr><td>1.5.3</td><td>Quản lý an toàn dữ liệu</td><td>Mục 7.1.5.3</td></tr><tr><td>1.5.4</td><td>Quản lý an toàn thiết bị đầu cuối</td><td>Mục 7.1.5.4</td></tr><tr><td>1.5.5</td><td>Quản lý phòng chống phần mềm độc hại</td><td>Mục 7.1.5.5</td></tr><tr><td>1.5.6</td><td>Quản lý giám sát an toàn hệ thống thông tin</td><td>Mục 7.1.5.6</td></tr><tr><td>1.5.7</td><td>Quản lý điểm yếu an toàn thông tin</td><td>Mục 7.1.5.7</td></tr><tr><td>1.5.8</td><td>Quản lý sự cố an toàn thông tin</td><td>Mục 7.1.5.8</td></tr><tr><td>1.5.9</td><td>Quản lý an toàn người sử dụng đầu cuối</td><td>Mục 7.1.5.9</td></tr><tr><td>1.6</td><td colspan=\"2\">Phương án Quản lý rủi ro an toàn thông tin</td></tr><tr><td>1.7</td><td colspan=\"2\">Phương án Kết thúc vận hành, khai thác, thanh lý, hủy bỏ</td></tr></tbody></table>"
+            }
+          ],
+          "continues_prev": true
+        },
+        {
+          "type": "paragraph_title",
+          "index": 1,
+          "bbox": [
+            0.114,
+            0.806,
+            0.345,
+            0.826
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "II. YÊU CẦU KỸ THUẬT"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "paragraph_title",
+          "index": 2,
+          "bbox": [
+            0.113,
+            0.84,
+            0.378,
+            0.863
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1. Yêu cầu về thiết kế hệ thống"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.112,
+            0.875,
+            0.85,
+            0.899
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "a) Thiết kế các vùng mạng trong hệ thống theo chức năng, các vùng mạng tối thiểu bao gồm:"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 18,
+      "blocks": [
+        {
+          "type": "text",
+          "index": 0,
+          "bbox": [
+            0.113,
+            0.09,
+            0.289,
+            0.112
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "i. Vùng mạng nội bộ;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.114,
+            0.125,
+            0.279,
+            0.147
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "ii. Vùng mạng biên;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.114,
+            0.16,
+            0.245,
+            0.181
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "iii. Vùng DMZ;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.113,
+            0.195,
+            0.322,
+            0.216
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "iv. Vùng máy chủ nội bộ;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.113,
+            0.23,
+            0.741,
+            0.252
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "v. Vùng mạng không dây (nếu có) tách riêng, độc lập với các vùng mạng khác;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.114,
+            0.266,
+            0.422,
+            0.286
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "vi. Vùng mạng máy chủ cơ sở dữ liệu;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.114,
+            0.301,
+            0.265,
+            0.321
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "vii. Vùng quản trị."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.113,
+            0.335,
+            0.521,
+            0.357
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "b) Có phương án thiết kế bảo đảm các yêu cầu sau:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.112,
+            0.371,
+            0.879,
+            0.444
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "i. Có phương án quản lý truy cập, quản trị hệ thống từ xa an toàn sử dụng mạng riêng ảo hoặc phương án tương đương; sử dụng sản phẩm Mạng riêng ảo đối với hệ thống thông tin có xử lý thông tin bí mật nhà nước hoặc hệ thống thông tin quy định tại điểm c khoản 2 Điều 9 Nghị định 85/2016/NĐ-CP;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.112,
+            0.459,
+            0.859,
+            0.515
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "ii. Có phương án quản lý truy cập giữa các vùng mạng và phòng chống xâm nhập sử dụng sản phẩm Tường lửa có tích hợp chức năng phòng, chống xâm nhập hoặc sản phẩm Phòng, chống xâm nhập lớp mạng;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.112,
+            0.527,
+            0.861,
+            0.585
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "iii. Có phương án cân bằng tải, dự phòng nóng cho các thiết bị mạng chính, tối thiểu bao gồm thiết bị chuyển mạch trung tâm hoặc tương đương, thiết bị tường lửa trung tâm, tường lửa ứng dụng web, hệ thống lưu trữ tập trung, tường lửa cơ sở dữ liệu (nếu có);"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.112,
+            0.599,
+            0.875,
+            0.654
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "iv. Có phương án bảo đảm an toàn cho máy chủ cơ sở dữ liệu; sử dụng sản phẩm Tường lửa cơ sở dữ liệu đối với hệ thống cơ sở dữ liệu tập trung, đáp ứng tiêu chí quy định tại khoản 3 Điều 9 Nghị định 85/2016/NĐ-CP;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.112,
+            0.668,
+            0.873,
+            0.708
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "v. Có phương án chặn lọc phần mềm độc hại trên môi trường mạng sử dụng Tường lửa tích hợp chức năng phòng, chống mã độc trên môi trường mạng hoặc phương án tương đương;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.112,
+            0.72,
+            0.878,
+            0.811
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "vi. Có phương án phòng chống tấn công từ chối dịch vụ; sử dụng dịch vụ của doanh nghiệp hoặc sản phẩm Phòng, chống tấn công từ chối dịch vụ đối với các hệ thống Trung tâm dữ liệu, điện toán đám mây, hệ thống Định danh, xác thực điện tử, chứng thực điện tử, chữ ký số và hệ thống Kết nối tích hợp, chia sẻ dữ liệu, đáp ứng tiêu chí quy định tại khoản 3 Điều 9 Nghị định 85/2016/NĐ-CP;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.112,
+            0.825,
+            0.88,
+            0.88
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "vii. Có phương án phòng chống tấn công mạng cho ứng dụng web; sử dụng sản phẩm Tường lửa ứng dụng web đối với các hệ thống thông tin được quy định tại khoản 2, Điều 9 Nghị định 85/2016/NĐ-CP;"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 19,
+      "blocks": [
+        {
+          "type": "text",
+          "index": 0,
+          "bbox": [
+            0.112,
+            0.09,
+            0.862,
+            0.147
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "viii. Có phương án bảo đảm an toàn thông tin cho hệ thống thư điện tử; sử dụng sản phẩm Bảo đảm an toàn thông tin cho hệ thống thư điện tử đối với hệ thống Thư điện tử, đáp ứng tiêu chí quy định tại khoản 2 Điều 9 Nghị định 85/2016/NĐ-CP;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.112,
+            0.16,
+            0.864,
+            0.217
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "ix. Có phương án quản lý truy cập lớp mạng; sử dụng sản phẩm Quản lý truy cập lớp mạng đối với hệ thống Mạng nội bộ, Trung tâm giám sát điều hành an toàn thông tin mạng, đáp ứng tiêu chí quy định tại khoản 3 Điều 9 Nghị định 85/2016/NĐ-CP;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.112,
+            0.23,
+            0.552,
+            0.251
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "x. Có phương án giám sát hệ thống thông tin tập trung;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.112,
+            0.265,
+            0.852,
+            0.304
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "xi. Có phương án giám sát an toàn hệ thống thông tin tập trung sử dụng sản phẩm Quản lý và phân tích sự kiện an toàn thông tin hoặc sản phẩm tương đương;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.112,
+            0.318,
+            0.869,
+            0.357
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "xii. Có phương án quản lý sao lưu dự phòng tập trung sử dụng hệ thống lưu trữ tập trung và sản phẩm quản lý lưu trữ tập trung;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.112,
+            0.37,
+            0.872,
+            0.427
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "xiii. Có phương án quản lý phần mềm phòng chống mã độc trên máy chủ/máy tính người dùng, sử dụng sản phẩm Phòng, chống mã độc và/hoặc sản phẩm Phát hiện và phản ứng sự cố an toàn thông tin trên thiết bị đầu cuối, có chức năng quản lý tập trung;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.112,
+            0.44,
+            0.886,
+            0.496
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "xiv. Có phương án phòng, chống thất thoát dữ liệu; sử dụng sản phẩm Phòng, chống thất thoát dữ liệu đối với hệ thống thông tin có xử lý thông tin bí mật nhà nước hoặc hệ thống thông tin quy định tại điểm c khoản 2 Điều 9 Nghị định 85/2016/NĐ-CP;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.112,
+            0.51,
+            0.719,
+            0.531
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "xv. Có phương án dự phòng kết nối mạng Internet cho các máy chủ dịch vụ;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.112,
+            0.545,
+            0.643,
+            0.566
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "xvi. Có phương án bảo đảm an toàn cho mạng không dây (nếu có)."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.113,
+            0.58,
+            0.466,
+            0.601
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2. Yêu cầu về thiết lập, cấu hình hệ thống",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 10,
+          "bbox": [
+            0.106,
+            0.614,
+            0.894,
+            0.905
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 10,
+              "bbox": [
+                0.106,
+                0.614,
+                0.894,
+                0.905
+              ],
+              "content": "<table><tbody><tr><td>STT</td><td>Yêu cầu</td><td>TCVN 11930:2017</td></tr><tr><td>1.1</td><td>Bảo đảm an toàn mạng</td><td>Mục 7.2.1</td></tr><tr><td>1.1.1</td><td>Kiểm soát truy cập từ bên ngoài mạng</td><td>Mục 7.2.1.2</td></tr><tr><td>1.1.2</td><td>Kiểm soát truy cập từ bên trong mạng</td><td>Mục 7.2.1.3</td></tr><tr><td>1.1.3</td><td>Nhật kí hệ thống</td><td>Mục 7.2.1.4</td></tr><tr><td>1.1.4</td><td>Phòng chống xâm nhập</td><td>Mục 7.2.1.5</td></tr><tr><td>1.1.5</td><td>Phòng chống phần mềm độc hại trên môi trường mạng</td><td>Mục 7.2.1.6</td></tr><tr><td>1.1.6</td><td>Bảo vệ thiết bị hệ thống</td><td>Mục 7.2.1.7</td></tr><tr><td>1.2</td><td>Bảo đảm an toàn máy chủ</td><td>Mục 7.2.2</td></tr><tr><td>1.2.1</td><td>Xác thực</td><td>Mục 7.2.2.1</td></tr><tr><td>1.2.2</td><td>Kiểm soát truy cập</td><td>Mục 7.2.2.2</td></tr></tbody></table>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 20,
+      "blocks": [
+        {
+          "type": "table",
+          "index": 0,
+          "bbox": [
+            0.105,
+            0.088,
+            0.894,
+            0.485
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 0,
+              "bbox": [
+                0.105,
+                0.088,
+                0.894,
+                0.485
+              ],
+              "content": "<table><tbody><tr><td>1.2.3</td><td>Nhật ký hệ thống</td><td>Mục 7.2.2.3</td></tr><tr><td>1.2.4</td><td>Phòng chống xâm nhập</td><td>Mục 7.2.2.4</td></tr><tr><td>1.2.5</td><td>Phòng chống phần mềm độc hại</td><td>Mục 7.2.2.5</td></tr><tr><td>1.2.6</td><td>Xử lý máy chủ khi chuyển giao</td><td>Mục 7.2.2.6</td></tr><tr><td>1.3</td><td>Bảo đảm an toàn ứng dụng</td><td>Mục 7.2.3</td></tr><tr><td>1.3.1</td><td>Xác thực</td><td>Mục 7.2.3.1</td></tr><tr><td>1.3.2</td><td>Kiểm soát truy cập</td><td>Mục 7.2.3.2</td></tr><tr><td>1.3.3</td><td>Nhật kí hệ thống</td><td>Mục 7.2.3.3</td></tr><tr><td>1.3.4</td><td>Bảo mật thông tin liên lạc</td><td>Mục 7.2.3.4</td></tr><tr><td>1.3.5</td><td>Chống chối bỏ</td><td>Mục 7.2.3.5</td></tr><tr><td>1.3.6</td><td>An toàn ứng dụng và mã nguồn</td><td>Mục 7.2.3.6</td></tr><tr><td>1.4</td><td>Bảo đảm an toàn dữ liệu</td><td>Mục 7.2.4</td></tr><tr><td>1.4.1</td><td>Nguyên vẹn dữ liệu</td><td>Mục 7.2.4.1</td></tr><tr><td>1.4.2</td><td>Bảo mật dữ liệu</td><td>Mục 7.2.4.2</td></tr><tr><td>1.4.3</td><td>Sao lưu dự phòng</td><td>Mục 7.2.4.3</td></tr></tbody></table>"
+            },
+            {
+              "type": "table_caption",
+              "index": 1,
+              "bbox": [
+                0.438,
+                0.526,
+                0.561,
+                0.547
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "PHỤ LỤC IV"
+                }
+              ]
+            }
+          ],
+          "continues_prev": true
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.115,
+            0.559,
+            0.883,
+            0.636
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "YÊU CẦU CƠ BẢN BẢO ĐẢM AN TOÀN HỆ THỐNG THÔNG TIN ĐỐI VỚI HỆ THỐNG THÔNG TIN CẤP ĐỘ 4 (Ban hành kèm theo Thông tư số /2022/TT-BTTTT ngày tháng năm 2022 của Bộ trưởng Bộ Thông tin và Truyền thông)"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 3,
+          "bbox": [
+            0.114,
+            0.646,
+            0.322,
+            0.669
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "I. YÊU CẦU QUẢN LÝ"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "table",
+          "index": 4,
+          "bbox": [
+            0.106,
+            0.683,
+            0.893,
+            0.896
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 4,
+              "bbox": [
+                0.106,
+                0.683,
+                0.893,
+                0.896
+              ],
+              "content": "<table><tbody><tr><td>STT</td><td>Yêu cầu</td><td>TCVN 11930:2017</td></tr><tr><td>1.1</td><td>Thiết lập chính sách an toàn thông tin</td><td>Mục 8.1.1</td></tr><tr><td>1.1.1</td><td>Chính sách an toàn thông tin</td><td>Mục 8.1.1.1</td></tr><tr><td>1.1.2</td><td>Xây dựng và công bố</td><td>Mục 8.1.1.2</td></tr><tr><td>1.1.3</td><td>Rà soát, sửa đổi</td><td>Mục 8.1.1.3</td></tr><tr><td>1.2</td><td>Tổ chức bảo đảm an toàn thông tin</td><td>Mục 8.1.2</td></tr><tr><td>1.2.1</td><td>Đơn vị chuyên trách về an toàn thông tin</td><td>Mục 8.1.2.1</td></tr><tr><td>1.2.2</td><td>Phối hợp với cơ quan/tổ chức có thẩm quyền</td><td>Mục 8.1.2.2</td></tr></tbody></table>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 21,
+      "blocks": [
+        {
+          "type": "table",
+          "index": 0,
+          "bbox": [
+            0.105,
+            0.089,
+            0.894,
+            0.616
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 0,
+              "bbox": [
+                0.105,
+                0.089,
+                0.894,
+                0.616
+              ],
+              "content": "<table><tbody><tr><td>1.3</td><td>Bảo đảm nguồn nhân lực</td><td>Mục 8.1.3</td></tr><tr><td>1.3.1</td><td>Tuyển dụng</td><td>Mục 8.1.3.1</td></tr><tr><td>1.3.2</td><td>Trong quá trình làm việc</td><td>Mục 8.1.3.2</td></tr><tr><td>1.3.3</td><td>Chấm dứt hoặc thay đổi công việc</td><td>Mục 8.1.3.3</td></tr><tr><td>1.4</td><td>Quản lý thiết kế, xây dựng hệ thống</td><td>Mục 8.1.4</td></tr><tr><td>1.4.1</td><td>Thiết kế an toàn hệ thống thông tin</td><td>Mục 8.1.4.1</td></tr><tr><td>1.4.2</td><td>Phát triển phần mềm thuê khoán</td><td>Mục 8.1.4.2</td></tr><tr><td>1.4.3</td><td>Thử nghiệm và nghiệm thu hệ thống</td><td>Mục 8.1.4.3</td></tr><tr><td>1.5</td><td>Quản lý vận hành hệ thống</td><td>Mục 8.1.5</td></tr><tr><td>1.5.1</td><td>Quản lý an toàn mạng</td><td>Mục 8.1.5.1</td></tr><tr><td>1.5.2</td><td>Quản lý an toàn máy chủ và ứng dụng</td><td>Mục 8.1.5.2</td></tr><tr><td>1.5.3</td><td>Quản lý an toàn dữ liệu</td><td>Mục 8.1.5.3</td></tr><tr><td>1.5.4</td><td>Quản lý an toàn thiết bị đầu cuối</td><td>Mục 8.1.5.4</td></tr><tr><td>1.5.5</td><td>Quản lý phòng chống phần mềm độc hại</td><td>Mục 8.1.5.5</td></tr><tr><td>1.5.6</td><td>Quản lý giám sát an toàn hệ thống thông tin</td><td>Mục 8.1.5.6</td></tr><tr><td>1.5.7</td><td>Quản lý điểm yếu an toàn thông tin</td><td>Mục 8.1.5.7</td></tr><tr><td>1.5.8</td><td>Quản lý sự cố an toàn thông tin</td><td>Mục 8.1.5.8</td></tr><tr><td>1.5.9</td><td>Quản lý an toàn người sử dụng đầu cuối</td><td>Mục 8.1.5.9</td></tr><tr><td>1.6</td><td colspan=\"2\">Phương án Quản lý rủi ro an toàn thông tin</td></tr><tr><td>1.7</td><td colspan=\"2\">Phương án Kết thúc vận hành, khai thác, thanh lý, hủy bỏ</td></tr></tbody></table>"
+            }
+          ],
+          "continues_prev": true
+        },
+        {
+          "type": "paragraph_title",
+          "index": 1,
+          "bbox": [
+            0.114,
+            0.622,
+            0.344,
+            0.642
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "II. YÊU CẦU KỸ THUẬT"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "paragraph_title",
+          "index": 2,
+          "bbox": [
+            0.114,
+            0.657,
+            0.378,
+            0.678
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1. Yêu cầu về thiết kế hệ thống"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.113,
+            0.693,
+            0.849,
+            0.714
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "a) Thiết kế các vùng mạng trong hệ thống theo chức năng, các vùng mạng tối thiểu bao gồm:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.114,
+            0.729,
+            0.289,
+            0.749
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "i. Vùng mạng nội bộ;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.114,
+            0.764,
+            0.278,
+            0.784
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "ii. Vùng mạng biên;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.114,
+            0.799,
+            0.245,
+            0.819
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "iii. Vùng DMZ;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.114,
+            0.835,
+            0.321,
+            0.854
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "iv. Vùng máy chủ nội bộ;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.112,
+            0.869,
+            0.74,
+            0.89
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "v. Vùng mạng không dây (nếu có) tách riêng, độc lập với các vùng mạng khác;"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 22,
+      "blocks": [
+        {
+          "type": "text",
+          "index": 0,
+          "bbox": [
+            0.112,
+            0.09,
+            0.422,
+            0.111
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "vi. Vùng mạng máy chủ cơ sở dữ liệu;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.113,
+            0.125,
+            0.266,
+            0.146
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "vii. Vùng quản trị;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.112,
+            0.159,
+            0.403,
+            0.181
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "viii. Vùng quản trị thiết bị hệ thống."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.112,
+            0.195,
+            0.521,
+            0.216
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "b) Có phương án thiết kế bảo đảm các yêu cầu sau:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.112,
+            0.231,
+            0.859,
+            0.287
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "i. Có phương án quản lý truy cập, quản trị hệ thống từ xa an toàn sử dụng mạng riêng ảo hoặc phương án tương đương; sử dụng sản phẩm Mạng riêng ảo đối với hệ thống thông tin có xử lý thông tin bí mật nhà nước;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.112,
+            0.301,
+            0.859,
+            0.357
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "ii. Có phương án quản lý truy cập giữa các vùng mạng và phòng chống xâm nhập sử dụng sản phẩm Tường lửa có tích hợp chức năng phòng, chống xâm nhập hoặc sản phẩm Phòng, chống xâm nhập lớp mạng;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.112,
+            0.37,
+            0.862,
+            0.427
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "iii. Có phương án cân bằng tải, dự phòng nóng cho các thiết bị mạng chính, tối thiểu bao gồm thiết bị chuyển mạch trung tâm hoặc tương đương, thiết bị tường lửa trung tâm, tường lửa ứng dụng web, hệ thống lưu trữ tập trung, tường lửa cơ sở dữ liệu (nếu có);"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.112,
+            0.441,
+            0.882,
+            0.496
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "iv. Có phương án bảo đảm an toàn cho máy chủ cơ sở dữ liệu; sử dụng sản phẩm Tường lửa cơ sở dữ liệu đối với hệ thống Cơ sở dữ liệu dùng chung đáp ứng tiêu chí quy định tại khoản 3 Điều 10 Nghị định 85/2016/NĐ-CP;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.112,
+            0.51,
+            0.857,
+            0.566
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "v. Có phương án chặn lọc phần mềm độc hại trên môi trường mạng sử dụng Sản phẩm Tường lửa tích hợp chức năng phòng, chống mã độc trên môi trường mạng hoặc phương án tương đương;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.112,
+            0.581,
+            0.885,
+            0.672
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "vi. Có phương án phòng chống tấn công từ chối dịch vụ; sử dụng dịch vụ của doanh nghiệp hoặc sản phẩm Phòng, chống tấn công từ chối dịch vụ đối với các hệ thống thông tin được quy định tại khoản 2 Điều 10 Nghị định 85/2016/NĐ-CP hoặc Hệ thống Trung tâm dữ liệu, điện toán đám mây, Định danh, xác thực điện tử, chứng thực điện tử, chữ ký số, Kết nối tích hợp, chia sẻ dữ liệu đáp ứng tiêu chí quy định tại khoản 3 Điều 10 Nghị định 85/2016/NĐ-CP;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.111,
+            0.685,
+            0.883,
+            0.776
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "vii. Có phương án phòng chống tấn công mạng cho ứng dụng web; sử dụng sản phẩm Tường lửa ứng dụng web đối với các hệ thống thông tin được quy định tại khoản 2 Điều 10 Nghị định 85/2016/NĐ-CP hoặc Hệ thống Trung tâm dữ liệu, điện toán đám mây, Định danh, xác thực điện tử, chứng thực điện tử, chữ ký số, Kết nối tích hợp, chia sẻ dữ liệu đáp ứng tiêu chí quy định tại khoản 3 Điều 10 Nghị định 85/2016/NĐ-CP;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.112,
+            0.79,
+            0.864,
+            0.829
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "viii. Có phương án bảo đảm an toàn thông tin cho hệ thống thư điện tử; sử dụng sản phẩm Bảo đảm an toàn thông tin cho hệ thống thư điện tử;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.112,
+            0.842,
+            0.866,
+            0.899
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "ix. Có phương án quản lý truy cập lớp mạng; sử dụng sản phẩm Quản lý truy cập lớp mạng đối với hệ thống Mạng nội bộ, Trung tâm giám sát điều hành an toàn thông tin mạng, đáp ứng tiêu chí quy định tại khoản 3 Điều 10 Nghị định 85/2016/NĐ-CP;"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 23,
+      "blocks": [
+        {
+          "type": "text",
+          "index": 0,
+          "bbox": [
+            0.112,
+            0.09,
+            0.842,
+            0.129
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "x. Có phương án giám sát hệ thống thông tin tập trung sử dụng sản phẩm Giám sát hệ thống thông tin tập trung;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.112,
+            0.143,
+            0.851,
+            0.182
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "xi. Có phương án giám sát an toàn hệ thống thông tin tập trung sử dụng sản phẩm Quản lý và phân tích sự kiện an toàn thông tin hoặc sản phẩm tương đương;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.112,
+            0.195,
+            0.87,
+            0.234
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "xii. Có phương án quản lý sao lưu dự phòng tập trung sử dụng hệ thống lưu trữ tập trung và sản phẩm quản lý lưu trữ tập trung;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.112,
+            0.248,
+            0.872,
+            0.304
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "xiii. Có phương án quản lý phần mềm phòng chống mã độc trên máy chủ/máy tính người dùng, sử dụng sản phẩm Phòng, chống mã độc và/hoặc sản phẩm Phát hiện và phản ứng sự cố an toàn thông tin trên thiết bị đầu cuối, có chức năng quản lý tập trung;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.112,
+            0.317,
+            0.886,
+            0.374
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "xiv. Có phương án phòng, chống thất thoát dữ liệu; sử dụng sản phẩm Phòng, chống thất thoát dữ liệu đối với hệ thống thông tin có xử lý thông tin bí mật nhà nước hoặc hệ thống Cơ sở dữ liệu dùng chung đáp ứng tiêu chí quy định tại khoản 3 Điều 10 Nghị định 85/2016/NĐ-CP;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.112,
+            0.388,
+            0.719,
+            0.409
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "xv. Có phương án dự phòng kết nối mạng Internet cho các máy chủ dịch vụ;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.113,
+            0.423,
+            0.644,
+            0.444
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "xvi. Có phương án bảo đảm an toàn cho mạng không dây (nếu có);"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.112,
+            0.457,
+            0.883,
+            0.479
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "xvii. Có phương án quản lý tài khoản đặc quyền, sử dụng sản phẩm Quản lý tài khoản đặc quyền."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.113,
+            0.491,
+            0.466,
+            0.514
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2. Yêu cầu về thiết lập, cấu hình hệ thống",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 9,
+          "bbox": [
+            0.106,
+            0.527,
+            0.894,
+            0.897
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 9,
+              "bbox": [
+                0.106,
+                0.527,
+                0.894,
+                0.897
+              ],
+              "content": "<table><tbody><tr><td>STT</td><td>Yêu cầu</td><td>TCVN 11930:2017</td></tr><tr><td>1.1</td><td>Bảo đảm an toàn mạng</td><td>Mục 8.2.1</td></tr><tr><td>1.1.1</td><td>Kiểm soát truy cập từ bên ngoài mạng</td><td>Mục 8.2.1.2</td></tr><tr><td>1.1.2</td><td>Kiểm soát truy cập từ bên trong mạng</td><td>Mục 8.2.1.3</td></tr><tr><td>1.1.3</td><td>Nhật kí hệ thống</td><td>Mục 8.2.1.4</td></tr><tr><td>1.1.4</td><td>Phòng chống xâm nhập</td><td>Mục 8.2.1.5</td></tr><tr><td>1.1.5</td><td>Phòng chống phần mềm độc hại trên môi trường mạng</td><td>Mục 8.2.1.6</td></tr><tr><td>1.1.6</td><td>Bảo vệ thiết bị hệ thống</td><td>Mục 8.2.1.7</td></tr><tr><td>1.2</td><td>Bảo đảm an toàn máy chủ</td><td>Mục 8.2.2</td></tr><tr><td>1.2.1</td><td>Xác thực</td><td>Mục 8.2.2.1</td></tr><tr><td>1.2.2</td><td>Kiểm soát truy cập</td><td>Mục 8.2.2.2</td></tr><tr><td>1.2.3</td><td>Nhật ký hệ thống</td><td>Mục 8.2.2.3</td></tr><tr><td>1.2.4</td><td>Phòng chống xâm nhập</td><td>Mục 8.2.2.4</td></tr><tr><td>1.2.5</td><td>Phòng chống phần mềm độc hại</td><td>Mục 8.2.2.5</td></tr></tbody></table>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 24,
+      "blocks": [
+        {
+          "type": "table",
+          "index": 0,
+          "bbox": [
+            0.106,
+            0.089,
+            0.894,
+            0.406
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 0,
+              "bbox": [
+                0.106,
+                0.089,
+                0.894,
+                0.406
+              ],
+              "content": "<table><tbody><tr><td>1.2.6</td><td>Xử lý máy chủ khi chuyển giao</td><td>Mục 8.2.2.6</td></tr><tr><td>1.3</td><td>Bảo đảm an toàn ứng dụng</td><td>Mục 8.2.3</td></tr><tr><td>1.3.1</td><td>Xác thực</td><td>Mục 8.2.3.1</td></tr><tr><td>1.3.2</td><td>Kiểm soát truy cập</td><td>Mục 8.2.3.2</td></tr><tr><td>1.3.3</td><td>Nhật kí hệ thống</td><td>Mục 8.2.3.3</td></tr><tr><td>1.3.4</td><td>Bảo mật thông tin liên lạc</td><td>Mục 8.2.3.4</td></tr><tr><td>1.3.5</td><td>Chống chối bỏ</td><td>Mục 8.2.3.5</td></tr><tr><td>1.3.6</td><td>An toàn ứng dụng và mã nguồn</td><td>Mục 8.2.3.6</td></tr><tr><td>1.4</td><td>Bảo đảm an toàn dữ liệu</td><td>Mục 8.2.4</td></tr><tr><td>1.4.1</td><td>Nguyên vẹn dữ liệu</td><td>Mục 8.2.4.1</td></tr><tr><td>1.4.2</td><td>Bảo mật dữ liệu</td><td>Mục 8.2.4.2</td></tr><tr><td>1.4.3</td><td>Sao lưu dự phòng</td><td>Mục 8.2.4.3</td></tr></tbody></table>"
+            },
+            {
+              "type": "table_caption",
+              "index": 1,
+              "bbox": [
+                0.443,
+                0.448,
+                0.557,
+                0.468
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "PHỤ LỤC V"
+                }
+              ]
+            }
+          ],
+          "continues_prev": true
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.118,
+            0.48,
+            0.879,
+            0.519
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "YÊU CẦU CƠ BẢN BẢO ĐẢM AN TOÀN HỆ THỐNG THÔNG TIN ĐỐI VỚI HỆ THỐNG THÔNG TIN CẤP ĐỘ 5"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.122,
+            0.518,
+            0.878,
+            0.557
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "(Ban hành kèm theo Thông tư số 12/2022/TT-BTTTT ngày 12 tháng 8 năm 2022 của Bộ trưởng Bộ Thông tin và Truyền thông)"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 4,
+          "bbox": [
+            0.113,
+            0.568,
+            0.322,
+            0.59
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "I. YÊU CẦU QUẢN LÝ"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "table",
+          "index": 5,
+          "bbox": [
+            0.106,
+            0.604,
+            0.893,
+            0.895
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 5,
+              "bbox": [
+                0.106,
+                0.604,
+                0.893,
+                0.895
+              ],
+              "content": "<table><tbody><tr><td>STT</td><td>Yêu cầu</td><td>TCVN 11930:2017</td></tr><tr><td>1.1</td><td>Thiết lập chính sách an toàn thông tin</td><td>Mục 9.1.1</td></tr><tr><td>1.1.1</td><td>Chính sách an toàn thông tin</td><td>Mục 9.1.1.1</td></tr><tr><td>1.1.2</td><td>Xây dựng và công bố</td><td>Mục 9.1.1.2</td></tr><tr><td>1.1.3</td><td>Rà soát, sửa đổi</td><td>Mục 9.1.1.3</td></tr><tr><td>1.2</td><td>Tổ chức bảo đảm an toàn thông tin</td><td>Mục 9.1.2</td></tr><tr><td>1.2.1</td><td>Đơn vị chuyên trách về an toàn thông tin</td><td>Mục 9.1.2.1</td></tr><tr><td>1.2.2</td><td>Phối hợp với cơ quan/tổ chức có thẩm quyền</td><td>Mục 9.1.2.2</td></tr><tr><td>1.3</td><td>Bảo đảm nguồn nhân lực</td><td>Mục 9.1.3</td></tr><tr><td>1.3.1</td><td>Tuyển dụng</td><td>Mục 9.1.3.1</td></tr><tr><td>1.3.2</td><td>Trong quá trình làm việc</td><td>Mục 9.1.3.2</td></tr></tbody></table>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 25,
+      "blocks": [
+        {
+          "type": "table",
+          "index": 0,
+          "bbox": [
+            0.105,
+            0.089,
+            0.894,
+            0.537
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 0,
+              "bbox": [
+                0.105,
+                0.089,
+                0.894,
+                0.537
+              ],
+              "content": "<table><tbody><tr><td>1.3.3</td><td>Chấm dứt hoặc thay đổi công việc</td><td>Mục 9.1.3.3</td></tr><tr><td>1.4</td><td>Quản lý thiết kế, xây dựng hệ thống</td><td>Mục 9.1.4</td></tr><tr><td>1.4.1</td><td>Thiết kế an toàn hệ thống thông tin</td><td>Mục 9.1.4.1</td></tr><tr><td>1.4.2</td><td>Phát triển phần mềm thuê khoán</td><td>Mục 9.1.4.2</td></tr><tr><td>1.4.3</td><td>Thử nghiệm và nghiệm thu hệ thống</td><td>Mục 9.1.4.3</td></tr><tr><td>1.5</td><td>Quản lý vận hành hệ thống</td><td>Mục 9.1.5</td></tr><tr><td>1.5.1</td><td>Quản lý an toàn mạng</td><td>Mục 9.1.5.1</td></tr><tr><td>1.5.2</td><td>Quản lý an toàn máy chủ và ứng dụng</td><td>Mục 9.1.5.2</td></tr><tr><td>1.5.3</td><td>Quản lý an toàn dữ liệu</td><td>Mục 9.1.5.3</td></tr><tr><td>1.5.4</td><td>Quản lý an toàn thiết bị đầu cuối</td><td>Mục 9.1.5.4</td></tr><tr><td>1.5.5</td><td>Quản lý phòng chống phần mềm độc hại</td><td>Mục 9.1.5.5</td></tr><tr><td>1.5.6</td><td>Quản lý giám sát an toàn hệ thống thông tin</td><td>Mục 9.1.5.6</td></tr><tr><td>1.5.7</td><td>Quản lý điểm yếu an toàn thông tin</td><td>Mục 9.1.5.7</td></tr><tr><td>1.5.8</td><td>Quản lý sự cố an toàn thông tin</td><td>Mục 9.1.5.8</td></tr><tr><td>1.5.9</td><td>Quản lý an toàn người sử dụng đầu cuối</td><td>Mục 9.1.5.9</td></tr><tr><td>1.6</td><td colspan=\"2\">Phương án Quản lý rủi ro an toàn thông tin</td></tr><tr><td>1.7</td><td colspan=\"2\">Phương án Kết thúc vận hành, khai thác, thanh lý, hủy bỏ</td></tr></tbody></table>"
+            }
+          ],
+          "continues_prev": true
+        },
+        {
+          "type": "paragraph_title",
+          "index": 1,
+          "bbox": [
+            0.114,
+            0.543,
+            0.344,
+            0.563
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "II. YÊU CẦU KỸ THUẬT"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.115,
+            0.578,
+            0.378,
+            0.599
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1. Yêu cầu về thiết kế hệ thống",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.113,
+            0.614,
+            0.849,
+            0.635
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "a) Thiết kế các vùng mạng trong hệ thống theo chức năng, các vùng mạng tối thiểu bao gồm:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.114,
+            0.65,
+            0.289,
+            0.67
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "i. Vùng mạng nội bộ;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.114,
+            0.685,
+            0.278,
+            0.705
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "ii. Vùng mạng biên;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.114,
+            0.72,
+            0.245,
+            0.739
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "iii. Vùng DMZ;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.114,
+            0.755,
+            0.321,
+            0.775
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "iv. Vùng máy chủ nội bộ;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.113,
+            0.791,
+            0.74,
+            0.811
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "v. Vùng mạng không dây (nếu có) tách riêng, độc lập với các vùng mạng khác;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.114,
+            0.826,
+            0.422,
+            0.845
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "vi. Vùng mạng máy chủ cơ sở dữ liệu;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.114,
+            0.861,
+            0.266,
+            0.88
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "vii. Vùng quản trị;"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 26,
+      "blocks": [
+        {
+          "type": "text",
+          "index": 0,
+          "bbox": [
+            0.112,
+            0.089,
+            0.404,
+            0.112
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "viii. Vùng quản trị thiết bị hệ thống."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.112,
+            0.124,
+            0.522,
+            0.146
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "b) Có phương án thiết kế bảo đảm các yêu cầu sau:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.112,
+            0.16,
+            0.872,
+            0.199
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "i. Có phương án quản lý truy cập, quản trị hệ thống từ xa an toàn sử dụng sản phẩm Mạng riêng ảo;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.112,
+            0.213,
+            0.863,
+            0.252
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "ii. Có phương án quản lý truy cập giữa các vùng mạng và phòng chống xâm nhập, sử dụng sản phẩm Phòng, chống xâm nhập lớp mạng;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.112,
+            0.265,
+            0.665,
+            0.287
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "iii. Có phương án cân bằng tải, dự phòng nóng cho các thiết bị mạng;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.112,
+            0.301,
+            0.879,
+            0.355
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "iv. Có phương án bảo đảm an toàn cho máy chủ cơ sở dữ liệu; sử dụng sản phẩm Tường lửa cơ sở dữ liệu đối với hệ thống thông tin được quy định tại khoản 2 Điều 11 Nghị định 85/2016/NĐ- CP;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.113,
+            0.37,
+            0.883,
+            0.41
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "v. Có phương án chặn lọc phần mềm độc hại trên môi trường mạng sử dụng sản phẩm Tường lửa tích hợp chức năng phòng, chống mã độc trên môi trường mạng hoặc phương án tương đương;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.112,
+            0.423,
+            0.885,
+            0.479
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "vi. Có phương án phòng chống tấn công từ chối dịch vụ; sử dụng dịch vụ của doanh nghiệp hoặc sản phẩm Phòng, chống tấn công từ chối dịch vụ đối với các hệ thống thông tin được quy định tại khoản 2, khoản 3 Điều 11 Nghị định 85/2016/NĐ-CP;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.112,
+            0.493,
+            0.88,
+            0.548
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "vii. Có phương án phòng chống tấn công mạng cho ứng dụng web; sử dụng sản phẩm Tường lửa ứng dụng web đối với hệ thống thông tin theo quy định tại khoản 2 Điều 11 Nghị định 85/2016/NĐ-CP;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.112,
+            0.563,
+            0.862,
+            0.602
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "viii. Có phương án bảo đảm an toàn thông tin cho hệ thống thư điện tử, sử dụng sản phẩm Bảo đảm an toàn thông tin cho hệ thống thư điện tử;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.112,
+            0.616,
+            0.841,
+            0.638
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "ix. Có phương án quản lý truy cập lớp mạng, sử dụng sản phẩm Quản lý truy cập lớp mạng;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.112,
+            0.65,
+            0.843,
+            0.69
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "x. Có phương án giám sát hệ thống thông tin tập trung sử dụng sản phẩm Giám sát hệ thống thông tin tập trung;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.112,
+            0.703,
+            0.852,
+            0.743
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "xi. Có phương án giám sát an toàn hệ thống thông tin tập trung sử dụng sản phẩm Quản lý và phân tích sự kiện an toàn thông tin hoặc sản phẩm tương đương;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.112,
+            0.755,
+            0.87,
+            0.795
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "xii. Có phương án quản lý sao lưu dự phòng tập trung sử dụng hệ thống lưu trữ tập trung và sản phẩm quản lý lưu trữ tập trung;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.112,
+            0.808,
+            0.872,
+            0.865
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "xiii. Có phương án quản lý phần mềm phòng chống mã độc trên máy chủ/máy tính người dùng, sử dụng sản phẩm Phòng, chống mã độc và/hoặc sản phẩm Phát hiện và phản ứng sự cố an toàn thông tin trên thiết bị đầu cuối, có chức năng quản lý tập trung;"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 27,
+      "blocks": [
+        {
+          "type": "text",
+          "index": 0,
+          "bbox": [
+            0.112,
+            0.09,
+            0.885,
+            0.145
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "xiv. Có phương án phòng, chống thất thoát dữ liệu; sử dụng sản phẩm Phòng, chống thất thoát dữ liệu đối với hệ thống thông tin có xử lý thông tin bí mật nhà nước hoặc hệ thống thông tin quy định tại khoản 2 Điều 11 Nghị định 85/2016/NĐ-CP;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.112,
+            0.161,
+            0.719,
+            0.181
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "xv. Có phương án dự phòng kết nối mạng Internet cho các máy chủ dịch vụ;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.112,
+            0.195,
+            0.645,
+            0.216
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "xvi. Có phương án bảo đảm an toàn cho mạng không dây (nếu có);"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.112,
+            0.23,
+            0.884,
+            0.322
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "xvii. Có phương án quản lý tài khoản đặc quyền, sử dụng sản phẩm Quản lý tài khoản đặc quyền; xviii. Có phương án dự phòng hệ thống ở vị trí địa lý khác nhau, cách nhau tối thiểu 30 km; xix. Có phương án dự phòng cho kết nối mạng giữa các hệ thống chính và dự phòng."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 4,
+          "bbox": [
+            0.113,
+            0.335,
+            0.466,
+            0.356
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2. Yêu cầu về thiết lập, cấu hình hệ thống"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "table",
+          "index": 5,
+          "bbox": [
+            0.106,
+            0.37,
+            0.894,
+            0.898
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 5,
+              "bbox": [
+                0.106,
+                0.37,
+                0.894,
+                0.898
+              ],
+              "content": "<table><tbody><tr><td>STT</td><td>Yêu cầu</td><td>TCVN 11930:2017</td></tr><tr><td>1.1</td><td>Bảo đảm an toàn mạng</td><td>Mục 9.2.1</td></tr><tr><td>1.1.1</td><td>Kiểm soát truy cập từ bên ngoài mạng</td><td>Mục 9.2.1.2</td></tr><tr><td>1.1.2</td><td>Kiểm soát truy cập từ bên trong mạng</td><td>Mục 9.2.1.3</td></tr><tr><td>1.1.3</td><td>Nhật kí hệ thống</td><td>Mục 9.2.1.4</td></tr><tr><td>1.1.4</td><td>Phòng chống xâm nhập</td><td>Mục 9.2.1.5</td></tr><tr><td>1.1.5</td><td>Phòng chống phần mềm độc hại trên môi trường mạng</td><td>Mục 9.2.1.6</td></tr><tr><td>1.1.6</td><td>Bảo vệ thiết bị hệ thống</td><td>Mục 9.2.1.7</td></tr><tr><td>1.2</td><td>Bảo đảm an toàn máy chủ</td><td>Mục 9.2.2</td></tr><tr><td>1.2.1</td><td>Xác thực</td><td>Mục 9.2.2.1</td></tr><tr><td>1.2.2</td><td>Kiểm soát truy cập</td><td>Mục 9.2.2.2</td></tr><tr><td>1.2.3</td><td>Nhật ký hệ thống</td><td>Mục 9.2.2.3</td></tr><tr><td>1.2.4</td><td>Phòng chống xâm nhập</td><td>Mục 9.2.2.4</td></tr><tr><td>1.2.5</td><td>Phòng chống phần mềm độc hại</td><td>Mục 9.2.2.5</td></tr><tr><td>1.2.6</td><td>Xử lý máy chủ khi chuyển giao</td><td>Mục 9.2.2.6</td></tr><tr><td>1.3</td><td>Bảo đảm an toàn ứng dụng</td><td>Mục 9.2.3</td></tr><tr><td>1.3.1</td><td>Xác thực</td><td>Mục 9.2.3.1</td></tr><tr><td>1.3.2</td><td>Kiểm soát truy cập</td><td>Mục 9.2.3.2</td></tr><tr><td>1.3.3</td><td>Nhật kí hệ thống</td><td>Mục 9.2.3.3</td></tr><tr><td>1.3.4</td><td>Bảo mật thông tin liên lạc</td><td>Mục 9.2.3.4</td></tr></tbody></table>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 28,
+      "blocks": [
+        {
+          "type": "table",
+          "index": 0,
+          "bbox": [
+            0.105,
+            0.089,
+            0.894,
+            0.249
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 0,
+              "bbox": [
+                0.105,
+                0.089,
+                0.894,
+                0.249
+              ],
+              "content": "<table><tbody><tr><td>1.3.5</td><td>Chống chối bỏ</td><td>Mục 9.2.3.5</td></tr><tr><td>1.3.6</td><td>An toàn ứng dụng và mã nguồn</td><td>Mục 9.2.3.6</td></tr><tr><td>1.4</td><td>Bảo đảm an toàn dữ liệu</td><td>Mục 9.2.4</td></tr><tr><td>1.4.1</td><td>Nguyên vẹn dữ liệu</td><td>Mục 9.2.4.1</td></tr><tr><td>1.4.2</td><td>Bảo mật dữ liệu</td><td>Mục 9.2.4.2</td></tr><tr><td>1.4.3</td><td>Sao lưu dự phòng</td><td>Mục 9.2.4.3</td></tr></tbody></table>"
+            }
+          ],
+          "continues_prev": true
+        }
+      ]
+    }
+  ],
+  "is_full_document": true,
+  "schema": "docvortex.middle",
+  "schema_version": "2.0"
+}

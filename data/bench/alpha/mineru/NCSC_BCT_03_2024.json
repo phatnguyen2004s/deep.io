@@ -1,0 +1,2054 @@
+{
+  "metadata": {
+    "file_suffix": "pdf",
+    "producer": {
+      "name": "mineru",
+      "version": "4.2.3"
+    },
+    "document": {
+      "languages": [
+        "en-US"
+      ],
+      "created_at": "2024-04-18T08:44:50+07:00",
+      "modified_at": "2024-04-19T08:54:21+07:00",
+      "creator_application": "Microsoft® Word 2016",
+      "producer_application": "pdf",
+      "page_count": 17,
+      "page_count_kind": "physical"
+    }
+  },
+  "extensions": {
+    "mineru": {
+      "tier": "basic",
+      "parse_mode": "txt"
+    },
+    "docvortex_layout": {
+      "version": 1,
+      "pages": [
+        {
+          "page_idx": 0,
+          "width_pt": 595.3200073242188,
+          "height_pt": 841.9199829101562
+        },
+        {
+          "page_idx": 1,
+          "width_pt": 595.3200073242188,
+          "height_pt": 841.9199829101562
+        },
+        {
+          "page_idx": 2,
+          "width_pt": 595.3200073242188,
+          "height_pt": 841.9199829101562
+        },
+        {
+          "page_idx": 3,
+          "width_pt": 595.3200073242188,
+          "height_pt": 841.9199829101562
+        },
+        {
+          "page_idx": 4,
+          "width_pt": 595.3200073242188,
+          "height_pt": 841.9199829101562
+        },
+        {
+          "page_idx": 5,
+          "width_pt": 595.3200073242188,
+          "height_pt": 841.9199829101562
+        },
+        {
+          "page_idx": 6,
+          "width_pt": 595.3200073242188,
+          "height_pt": 841.9199829101562
+        },
+        {
+          "page_idx": 7,
+          "width_pt": 595.3200073242188,
+          "height_pt": 841.9199829101562
+        },
+        {
+          "page_idx": 8,
+          "width_pt": 595.3200073242188,
+          "height_pt": 841.9199829101562
+        },
+        {
+          "page_idx": 9,
+          "width_pt": 595.3200073242188,
+          "height_pt": 841.9199829101562
+        },
+        {
+          "page_idx": 10,
+          "width_pt": 595.3200073242188,
+          "height_pt": 841.9199829101562
+        },
+        {
+          "page_idx": 11,
+          "width_pt": 595.3200073242188,
+          "height_pt": 841.9199829101562
+        },
+        {
+          "page_idx": 12,
+          "width_pt": 595.3200073242188,
+          "height_pt": 841.9199829101562
+        },
+        {
+          "page_idx": 13,
+          "width_pt": 595.3200073242188,
+          "height_pt": 841.9199829101562
+        },
+        {
+          "page_idx": 14,
+          "width_pt": 595.3200073242188,
+          "height_pt": 841.9199829101562
+        },
+        {
+          "page_idx": 15,
+          "width_pt": 595.3200073242188,
+          "height_pt": 841.9199829101562
+        },
+        {
+          "page_idx": 16,
+          "width_pt": 595.3200073242188,
+          "height_pt": 841.9199829101562
+        }
+      ]
+    }
+  },
+  "pages": [
+    {
+      "page_idx": 0,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.1,
+            0.064,
+            0.472,
+            0.108
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "BỘ THÔNG TIN VÀ TRUYỀN THÔNG CỤC AN TOÀN THÔNG TIN"
+            }
+          ]
+        },
+        {
+          "type": "header",
+          "index": 1,
+          "bbox": [
+            0.508,
+            0.065,
+            0.94,
+            0.11
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.189,
+            0.136,
+            0.374,
+            0.155
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Số: /BC-CATTT"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.557,
+            0.136,
+            0.895,
+            0.157
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Hà Nội, ngày tháng năm 2024"
+            }
+          ]
+        },
+        {
+          "type": "doc_title",
+          "index": 4,
+          "bbox": [
+            0.237,
+            0.176,
+            0.81,
+            0.224
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "BÁO CÁO AN TOÀN THÔNG TIN MẠNG VIỆT NAM (Tháng 3/2024)"
+            }
+          ],
+          "level": 1
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.137,
+            0.252,
+            0.909,
+            0.319
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Thực hiện chức năng quản lý nhà nước và tổ chức thực thi pháp luật về an toàn thông tin mạng, Cục An toàn thông tin phát hành Báo cáo An toàn thông tin định kỳ hàng tháng."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.136,
+            0.325,
+            0.91,
+            0.437
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Báo cáo cung cấp thông tin về các sự kiện an toàn thông tin mạng, xu hướng tấn công mạng, các lỗ hổng an toàn thông tin mới được công bố … Thông tin này giúp các cơ quan, tổ chức nắm bắt kịp thời các vấn đề an toàn thông tin mạng đang diễn ra từ đó có thể chủ động triển khai kịp thời các biện pháp (con người, quy trình, công nghệ) để bảo đảm an toàn thông tin cho cơ quan, tổ chức mình."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.136,
+            0.442,
+            0.91,
+            0.576
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Trong tháng "
+            },
+            {
+              "type": "text",
+              "content": "3/2024",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": ", Cục An toàn thông tin (Bộ Thông tin và Truyền thông) phát hiện xu hướng tấn công mạng mã hóa tống tiền (ransomware) tăng cao. Đã có một số hệ thống thông tin của cơ quan, tổ chức, doanh nghiệp tại Việt Nam bị sự cố tấn công, gây gián đoạn hoạt động và thiệt hại về vật chất, hình ảnh của các cơ quan, tổ chức, doanh nghiệp, cũng như hoạt động bảo đảm an toàn không gian mạng quốc gia."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.136,
+            0.581,
+            0.91,
+            0.67
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Cục An toàn thông tin đã phát hành Công văn số 476/CATTT-ATHTTT về việc tăng cường bảo đảm an toàn thông tin mạng đối với hệ thống thông tin ngày 30/03/2024, Công văn số 424/CATTT-NCSC về việc rà soát dấu hiệu của các chiến dịch tấn công có chủ đích (APT) ngày 22/3/2024."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.136,
+            0.677,
+            0.911,
+            0.832
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Trong tháng "
+            },
+            {
+              "type": "text",
+              "content": "3/2024",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": ", hệ thống giám sát, cảnh báo sớm rủi ro của Trung tâm NCSC đã ghi nhận hàng trăm tên miền giả mạo các cơ quan, tổ chức tài chính, các ngân hàng nhắm mục tiêu lừa đảo người dân trên không gian mạng. Về nguy cơ, rủi ro mới, NCSC ghi nhận "
+            },
+            {
+              "type": "text",
+              "content": "12 lỗ hổng mới",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " có thể gây ra các nguy cơ "
+            },
+            {
+              "type": "text",
+              "content": "Nghiêm Trọng",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " đến hệ thống thông tin. Trung tâm NCSC cũng đã phân tích và công bố danh sách các chỉ báo tấn công mạng (IoC) liên quan đến các chiến dịch tấn công có thể ảnh hưởng đến Việt Nam đến các đơn vị."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 1,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.515,
+            0.035,
+            0.531,
+            0.052
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 1,
+          "bbox": [
+            0.185,
+            0.067,
+            0.757,
+            0.09
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1. Cảnh báo an toàn thông tin đã phát hành trong tháng"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "paragraph_title",
+          "index": 2,
+          "bbox": [
+            0.245,
+            0.178,
+            0.438,
+            0.212
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Microsoft"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.141,
+            0.309,
+            0.467,
+            0.429
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Văn bản số 424/CATTT-NCSC về việc rà soát dấu hiệu của các chiến dịch tấn công có chủ đích (APT) phát hành ngày 22/03/2024."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.547,
+            0.127,
+            0.87,
+            0.271
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Văn bản số 210/CATTT-NCSC về việc lỗ hổng bảo mật ảnh hưởng cao và nghiêm trọng trong các sản phẩm Microsoft công bố tháng 02/2024 phát hành ngày 22/02/2024."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 5,
+          "bbox": [
+            0.535,
+            0.293,
+            0.89,
+            0.452
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 5,
+              "bbox": [
+                0.535,
+                0.293,
+                0.89,
+                0.452
+              ],
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 6,
+          "bbox": [
+            0.123,
+            0.487,
+            0.48,
+            0.647
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 6,
+              "bbox": [
+                0.123,
+                0.487,
+                0.48,
+                0.647
+              ],
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.556,
+            0.504,
+            0.861,
+            0.625
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Văn bản số 476/CATTT-ATHTTT về việc tăng cường bảo đảm an toàn thông tin mạng đối với hệ thống thông tin phát hành ngày 30/03/2024."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 8,
+          "bbox": [
+            0.184,
+            0.715,
+            0.762,
+            0.737
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2. Phát hiện và ngăn chặn lừa đảo trên không gian mạng"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.135,
+            0.744,
+            0.911,
+            0.877
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Thực hiện công tác kiểm tra, rà soát an toàn thông tin trên không gian mạng, Trung tâm Giám sát an toàn không gian mạng quốc gia (NCSC) đã ghi nhận "
+            },
+            {
+              "type": "text",
+              "content": "124.579 địa chỉ website",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " giả mạo cơ quan, tổ chức. Các đối tượng sử dụng website giả mạo này để lừa đảo, gây thiệt hại cho người dân trên không gian mạng, đồng thời gây thiệt hại nghiêm trọng đến uy tín, thương hiệu của chính cơ quan, tổ chức bị giả mạo."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 2,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.515,
+            0.036,
+            0.531,
+            0.052
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.137,
+            0.067,
+            0.909,
+            0.133
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Mục tiêu hướng đến của các đối tượng lừa đảo là lừa đảo người dân thông qua giả mạo các website của cơ quan chức năng, các tổ chức tài chính – ngân hàng, các sàn thương mại điện tử, các công ty lớn..."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.135,
+            0.14,
+            0.91,
+            0.272
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Trong tháng "
+            },
+            {
+              "type": "text",
+              "content": "3/2024",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": ", hệ thống của NCSC đã phát hiện hơn "
+            },
+            {
+              "type": "text",
+              "content": "100 website",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " giả mạo thương hiệu với mục đích lừa đảo được phát tán trên không gian mạng. Đề nghị các đơn vị, tổ chức, doanh nghiệp cần chủ động rà quét, phát hiện sớm các website lừa đảo giả mạo tổ chức của mình, cảnh báo sớm đến người dùng của mình nhằm ngăn chặn các hoạt động lừa đảo đến người dùng, đảm bảo an toàn thông tin cho người dùng, bảo vệ chính thương hiệu của tổ chức."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 3,
+          "bbox": [
+            0.141,
+            0.277,
+            0.904,
+            0.508
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 3,
+              "bbox": [
+                0.141,
+                0.277,
+                0.904,
+                0.508
+              ],
+              "content": ""
+            },
+            {
+              "type": "image_caption",
+              "index": 4,
+              "bbox": [
+                0.287,
+                0.518,
+                0.761,
+                0.56
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Danh sách các website lừa đảo được cập nhật tại "
+                },
+                {
+                  "type": "hyperlink",
+                  "url": "https://alert.khonggianmang.vn/",
+                  "content": [
+                    {
+                      "type": "text",
+                      "content": "https://alert.khonggianmang.vn/"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "image_caption",
+              "index": 5,
+              "bbox": [
+                0.185,
+                0.569,
+                0.905,
+                0.59
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Ghi chú: Danh sách các website giả mạo đã phát hiện tại Phụ lục I kèm theo."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 6,
+          "bbox": [
+            0.137,
+            0.598,
+            0.907,
+            0.642
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3. Phát hiện và cảnh báo sớm các lỗ hổng của các hệ thống thông tin trên không gian mạng"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.136,
+            0.649,
+            0.91,
+            0.759
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Thực hiện nhiệm vụ thu thập thông tin, tổng hợp, phân tích, theo dõi và dự báo, cảnh báo sớm xu hướng về các hoạt động, diễn biến trên không gian mạng Việt Nam. Trong tháng, Hệ thống giám sát kỹ thuật của NCSC đã ghi nhận có "
+            },
+            {
+              "type": "text",
+              "content": "88.990",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " điểm yếu, lỗ hổng an toàn thông tin tại các máy chủ, máy trạm, hệ thống thông tin của các cơ quan tổ chức nhà nước."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 8,
+          "bbox": [
+            0.137,
+            0.766,
+            0.909,
+            0.81
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Ghi chú: Danh sách TOP 10 điểm yếu, lỗ hổng tồn tại phổ biến trên các máy của cơ quan, tổ chức tại Phụ lục II kèm theo."
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.136,
+            0.817,
+            0.911,
+            0.928
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Trong tháng "
+            },
+            {
+              "type": "text",
+              "content": "3/2024",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": ", hệ thống giám sát, rà quét từ xa của Trung tâm NCSC đã phát hiện hơn "
+            },
+            {
+              "type": "text",
+              "content": "1600",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " lỗ hổng trên "
+            },
+            {
+              "type": "text",
+              "content": "5000",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " hệ thống đang mở công khai trên Internet. Trung tâm NCSC cũng đã ghi nhận "
+            },
+            {
+              "type": "text",
+              "content": "12 lỗ hổng mới",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " được công bố, có mức độ ảnh hưởng "
+            },
+            {
+              "type": "text",
+              "content": "Nghiêm trọng/Cao",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " có thể bị lợi dụng để tấn công, khai thác vào các hệ thống của các cơ quan, tổ chức. Các lỗ hổng này là các lỗ hổng tồn tại trên các"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 3,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.515,
+            0.035,
+            0.531,
+            0.051
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "4"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.136,
+            0.065,
+            0.91,
+            0.199
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "sản phẩm phổ biến của nhiều cơ quan, tổ chức, doanh nghiệp. Đề nghị các đơn vị cần thực hiện kiểm tra toàn diện và rà soát hệ thống của mình giúp xác định hệ thống của mình có sử dụng các sản phẩm bị ảnh hưởng bới các lỗ hổng không, nhanh chóng đưa ra biện pháp khắc phục kịp thời để bảo vệ an toàn thông tin. Đồng thời, liên tục cập nhật thông tin về các lỗ hổng mới, các xu hướng tấn công trên không gian mạng."
+            }
+          ],
+          "continues_prev": true
+        },
+        {
+          "type": "image",
+          "index": 2,
+          "bbox": [
+            0.141,
+            0.205,
+            0.905,
+            0.472
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 2,
+              "bbox": [
+                0.141,
+                0.205,
+                0.905,
+                0.472
+              ],
+              "content": ""
+            },
+            {
+              "type": "image_caption",
+              "index": 3,
+              "bbox": [
+                0.149,
+                0.482,
+                0.899,
+                0.503
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Danh sách các lỗ hổng mới được cập nhật tại "
+                },
+                {
+                  "type": "hyperlink",
+                  "url": "https://alert.khonggianmang.vn/",
+                  "content": [
+                    {
+                      "type": "text",
+                      "content": "https://alert.khonggianmang.vn/"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 5,
+          "bbox": [
+            0.128,
+            0.54,
+            0.93,
+            0.882
+          ],
+          "content": [
+            {
+              "type": "table_caption",
+              "index": 4,
+              "bbox": [
+                0.202,
+                0.51,
+                0.892,
+                0.534
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Thống kê các lỗ hổng đáng chú ý được ghi nhận trong tháng 3/2024:",
+                  "styles": [
+                    "bold"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "table_body",
+              "index": 5,
+              "bbox": [
+                0.128,
+                0.54,
+                0.93,
+                0.882
+              ],
+              "content": "<table><tbody><tr><td>TT</td><td>Mã điểm yếu/lỗ hổng</td><td>Mô tả</td><td>Ghi chú</td></tr><tr><td>1</td><td>CVE-2024-1709</td><td>- Điểm CVSS: 10.0 (Nghiêm trọng) - Mô tả: Lỗ hổng cho phép đối tượng tấn công vượt qua bảo mật xác thực - Ảnh hưởng: ConnectWise ScreenConnect</td><td>https://nvd.nist.gov/vuln/detail/CVE-2024-1709</td></tr><tr><td>2</td><td>CVE-2024-1708</td><td>- Điểm CVSS: 8.4 (Nghiêm trọng) - Mô tả: Lỗ hổng cho phép đối tượng tấn công thực thi mã từ xa, tác động trực tiếp tới dữ liệu và hệ thống. - Ảnh hưởng: ConnectWise ScreenConnect</td><td>https://nvd.nist.gov/vuln/detail/CVE-2024-1708</td></tr></tbody></table>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 4,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.516,
+            0.036,
+            0.531,
+            0.052
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "5"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 1,
+          "bbox": [
+            0.128,
+            0.066,
+            0.931,
+            0.916
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 1,
+              "bbox": [
+                0.128,
+                0.066,
+                0.931,
+                0.916
+              ],
+              "content": "<table><tbody><tr><td>3</td><td>CVE-2024-27198</td><td>- Điểm CVSS: 9.8 (Nghiêm trọng) - Mô tả: Lỗ hổng cho phép đối tượng tấn công vượt qua bảo mật xác thực - Ảnh hưởng: JetBrains TeamCity. - Lỗ hổng hiện đang bị khai thác trong thực tế, và đã có mã khai thác.</td><td>https://nvd.nist.gov/vuln/detail/CVE-2024-27198</td></tr><tr><td>4</td><td>CVE-2024-21338</td><td>- Điểm CVSS: 7.8 (Cao) - Mô tả: Lỗ hổng cho phép đối tượng tấn công leo thang đặc quyền trên hệ thống. - Ảnh hưởng: Microsoft Windows - Lỗ hổng đã có mã khai thác.</td><td>https://nvd.nist.gov/vuln/detail/CVE-2024-21338</td></tr><tr><td>5</td><td>CVE-2024-23225</td><td>- Điểm CVSS: 7.8 (Cao) - Mô tả: Lỗ hổng cho phép đối tượng tấn công gây ảnh hưởng tới bộ nhớ của thiết bị. - Ảnh hưởng: Apple iOS</td><td>https://nvd.nist.gov/vuln/detail/CVE-2024-23225</td></tr><tr><td>6</td><td>CVE-2024-27199</td><td>- Điểm CVSS: 7.3 (Cao) - Mô tả: Lỗ hổng cho phép đối tượng tấn công leo thang đặc quyền. - Ảnh hưởng: JetBrains TeamCity</td><td>https://nvd.nist.gov/vuln/detail/CVE-2024-27199</td></tr><tr><td>7</td><td>CVE-2024-20337</td><td>- Điểm CVSS: 8.2 (Nghiêm trọng) - Mô tả: Lỗ hổng cho phép đối tượng tấn công thực hiện tấn công CRLF Injection - Ảnh hưởng: Cisco Secure Client - Lỗ hổng đã có mã khai thác.</td><td>https://nvd.nist.gov/vuln/detail/CVE-2024-20337</td></tr><tr><td>8</td><td>CVE-2024-23296</td><td>- Điểm CVSS: 7.8 (Cao) - Mô tả: Lỗ hổng cho phép đối tượng tấn công gây ảnh hưởng tới bộ nhớ của thiết bị. - Ảnh hưởng: Apple iOS</td><td>https://nvd.nist.gov/vuln/detail/CVE-2024-23296</td></tr></tbody></table>"
+            }
+          ],
+          "continues_prev": true
+        }
+      ]
+    },
+    {
+      "page_idx": 5,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.516,
+            0.035,
+            0.532,
+            0.052
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "6"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 1,
+          "bbox": [
+            0.128,
+            0.065,
+            0.932,
+            0.66
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 1,
+              "bbox": [
+                0.128,
+                0.065,
+                0.932,
+                0.66
+              ],
+              "content": "<table><tbody><tr><td>9</td><td>CVE-2024-1071</td><td>- Điểm CVSS: 9.8 (Nghiêm trọng) - Mô tả: Lỗ hổng cho phép đối tượng tấn công thực hiện tấn công SQL Injection. - Ảnh hưởng: WordPress - Lỗ hổng đã có mã khai thác.</td><td>https://nvd.nist.gov/vuln/detail/CVE-2024-1071</td></tr><tr><td>10</td><td>CVE-2024-23204</td><td>- Điểm CVSS: 7.5 (Cao) - Mô tả: Lỗ hổng cho phép đối tượng tấn công truy cập và thực hiện các hành vi trái phép với dữ liệu của thiết bị. - Ảnh hưởng: Apple iOS</td><td>https://nvd.nist.gov/vuln/detail/CVE-2024-23204</td></tr><tr><td>11</td><td>CVE-2024-21887</td><td>- Điểm CVSS: 9.1 (Nghiêm trọng) - Mô tả: Lỗ hổng cho phép đối tượng tấn công thực hiện tác vụ chèn mã, thực thi mã từ xa. - Ảnh hưởng: Ivanti Connect Secure, Ivanti Policy Secure</td><td>https://nvd.nist.gov/vuln/detail/CVE-2024-21887</td></tr><tr><td>12</td><td>CVE-2024-21893</td><td>- Điểm CVSS: 8.2 (Nghiêm trọng) - Mô tả: Lỗ hổng cho phép đối tượng tấn công khai thác lỗ hổng SSRF. - Ảnh hưởng: Ivanti Connect Secure, Ivanti Policy Secure</td><td>https://nvd.nist.gov/vuln/detail/CVE-2024-21893</td></tr></tbody></table>"
+            }
+          ],
+          "continues_prev": true
+        },
+        {
+          "type": "paragraph_title",
+          "index": 2,
+          "bbox": [
+            0.186,
+            0.696,
+            0.885,
+            0.717
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "4. Phân tích rủi ro và cảnh báo sớm các nguy cơ tấn công có chủ đích"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.135,
+            0.724,
+            0.911,
+            0.923
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Thực hiện phân tích, theo dõi và dự báo, cảnh báo sớm xu hướng về tấn công mạng, Cục An toàn thông tin (Bộ Thông tin và Truyền thông) phát hiện xu hướng tấn công mã hóa tống tiền (ransomware) tăng cao trong thời gian gần đây. Đã có một số hệ thống thông tin của cơ quan, tổ chức, doanh nghiệp tại Việt Nam bị sự cố tấn công, gây gián đoạn hoạt động và thiệt hại về vật chất, hình ảnh của các cơ quan, tổ chức, doanh nghiệp, cũng như hoạt động bảo đảm an toàn không gian mạng quốc gia. Cục An toàn thông tin đã phát hành Công văn số 476/CATTT-ATHTTT ngày 30/3/2024 về việc tăng cường bảo đảm an toàn thông tin mạng đối với hệ thống thông tin."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 6,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.516,
+            0.036,
+            0.531,
+            0.051
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "7"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.136,
+            0.067,
+            0.91,
+            0.22
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Trung tâm NCSC đã tiến hành thu thập, phân tích và phát hiện nhiều chỉ báo (Indicators of compromise) về tấn công mạng có thể ảnh hưởng đến cơ quan, tổ chức, doanh nghiệp Việt Nam. Các đơn vị cần chủ động rà soát các máy chủ, máy trạm, rà soát toàn bộ các hệ thống giám sát theo các chỉ báo mà Trung tâm NCSC cung cấp trong báo cáo nhằm xử lý sớm các rủi ro trong hệ thống, liên tục cập nhật các chỉ báo về tấn công mạng, đặc biệt là các chỉ báo đã được chia sẻ từ hệ thống của Trung tâm NCSC."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 2,
+          "bbox": [
+            0.141,
+            0.228,
+            0.904,
+            0.437
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 2,
+              "bbox": [
+                0.141,
+                0.228,
+                0.904,
+                0.437
+              ],
+              "content": ""
+            },
+            {
+              "type": "image_caption",
+              "index": 3,
+              "bbox": [
+                0.232,
+                0.448,
+                0.817,
+                0.468
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Thông tin IOC được cung cấp tại "
+                },
+                {
+                  "type": "hyperlink",
+                  "url": "https://alert.khonggianmang.vn/",
+                  "content": [
+                    {
+                      "type": "text",
+                      "content": "https://alert.khonggianmang.vn/"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.138,
+            0.476,
+            0.907,
+            0.519
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Ghi chú:",
+              "styles": [
+                "bold",
+                "underline"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " Danh sách các IOC có thể ảnh hưởng tới cơ quan, tổ chức doanh nghiệp Việt Nam ghi nhận tại Phụ lục III kèm theo."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 5,
+          "bbox": [
+            0.185,
+            0.527,
+            0.834,
+            0.549
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "5. Phát hiện và cảnh báo sớm các nguy cơ botnet trong hệ thống"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.136,
+            0.556,
+            0.909,
+            0.665
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Thực hiện việc phân tích và phát hiện sớm các nguy cơ từ bên trong hệ thống, đặc biệt là các nguy cơ máy chủ, máy trạm trong hệ thống nhiễm mã độc, trở thành botnet. Hệ thống giám sát của NCSC đã thực hiện thu thập chia sẻ thông tin về các mối đe dọa trên không gian mạng với các tổ chức quốc tế, giám sát liên tục các mạng lưới botnet."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.137,
+            0.673,
+            0.909,
+            0.739
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Trong tháng "
+            },
+            {
+              "type": "text",
+              "content": "3/2024",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": ", Trung tâm NCSC phát hiện "
+            },
+            {
+              "type": "text",
+              "content": "09 hệ thống",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " của các đơn vị có kết nối đến hạ tầng botnet. Trung tâm NCSC đã thực hiện chia sẻ các thông tin botnet này đến các đơn vị thông qua hệ thống phát hiện cảnh báo sớm botnet."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 7,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.516,
+            0.036,
+            0.531,
+            0.051
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "8"
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 1,
+          "bbox": [
+            0.141,
+            0.066,
+            0.905,
+            0.285
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 1,
+              "bbox": [
+                0.141,
+                0.066,
+                0.905,
+                0.285
+              ],
+              "content": ""
+            },
+            {
+              "type": "image_caption",
+              "index": 2,
+              "bbox": [
+                0.148,
+                0.295,
+                0.897,
+                0.314
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Thông tin các hệ thống ghi nhận nhiễm botnet trên hệ thống phát hiện cảnh báo sớm."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.136,
+            0.322,
+            0.91,
+            0.476
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Đề nghị các đơn vị, tổ chức, doanh nghiệp nghiên cứu các thông tin về các nguy cơ rủi ro trong báo cáo, thực hiện rà soát hệ thống, xử lý các vấn đề về an toàn thông tin mạng trong hệ thống. Trong quá trình thực hiện, nếu có thông tin cần hỗ trợ đề nghị liên hệ với Trung tâm giám sát an toàn không gian mạng quốc gia, Cục An toàn thông tin, Bộ Thông tin và Truyền thông thông: điện thoại: 024.32091.616 hoặc số điện thoại trực đường dây nóng hỗ trợ giám sát, cảnh báo sớm 0961.405.333, thư điện tử: ais@mic.gov.vn./."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 4,
+          "bbox": [
+            0.165,
+            0.501,
+            0.261,
+            0.518
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Nơi nhận:"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.165,
+            0.519,
+            0.463,
+            0.537
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Thứ trưởng Phạm Đức Long (để b/c);"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.164,
+            0.537,
+            0.528,
+            0.622
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Đơn vị chuyên trách về ATTT/CNTT của Văn phòng Trung ương Đảng, Văn phòng Quốc hội, Văn phòng Chủ tịch nước, Tòa án Nhân dân tối cao, Viện Kiểm sát nhân dân tối cao, Kiểm toán Nhà nước;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.165,
+            0.622,
+            0.547,
+            0.658
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Đơn vị chuyên trách về ATTT/CNTT của các bộ, cơ quan ngang bộ, cơ quan thuộc Chính phủ;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.165,
+            0.658,
+            0.531,
+            0.674
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Sở TT&TT các tỉnh, thành phố trực thuộc TW;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.166,
+            0.675,
+            0.515,
+            0.692
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Các Cục: Viễn thông; Bưu điện Trung ương;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.166,
+            0.692,
+            0.421,
+            0.708
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Các Trung tâm: TTTT, VNNIC;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.166,
+            0.71,
+            0.336,
+            0.726
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Cục trưởng (để b/c);"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.166,
+            0.727,
+            0.34,
+            0.743
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Các Phó Cục trưởng;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.166,
+            0.744,
+            0.441,
+            0.761
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Các phòng: ATHTTT, TT&HTQT;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.166,
+            0.761,
+            0.374,
+            0.778
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Trung tâm VNCERT/CC;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 15,
+          "bbox": [
+            0.165,
+            0.779,
+            0.339,
+            0.795
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Lưu: VT, NCSC.LTQ."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 16,
+          "bbox": [
+            0.64,
+            0.504,
+            0.865,
+            0.549
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "KT. CỤC TRƯỞNG PHÓ CỤC TRƯỞNG"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 17,
+          "bbox": [
+            0.663,
+            0.68,
+            0.842,
+            0.703
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Trần Đăng Khoa",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 8,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.516,
+            0.035,
+            0.531,
+            0.051
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "9"
+            }
+          ]
+        },
+        {
+          "type": "doc_title",
+          "index": 1,
+          "bbox": [
+            0.178,
+            0.068,
+            0.867,
+            0.13
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Phụ lục I DANH SÁCH CÁC WEBSITE GIẢ MẠO, LỪA ĐẢO PHÁT HIỆN TRONG THÁNG"
+            }
+          ],
+          "level": 1
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.197,
+            0.132,
+            0.851,
+            0.177
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "(Kèm theo Báo cáo số /BC-CATTT ngày tháng năm 2024 của Cục An toàn thông tin)"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 3,
+          "bbox": [
+            0.141,
+            0.2,
+            0.911,
+            0.901
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 3,
+              "bbox": [
+                0.141,
+                0.2,
+                0.911,
+                0.901
+              ],
+              "content": "<table><tbody><tr><td>TT</td><td>Website giả mạo</td><td>Ghi chú</td></tr><tr><td>1</td><td>https://abbankquick[.]com</td><td>Ngân hàng TMCP An Bình</td></tr><tr><td>2</td><td>https://apple[.]support-find-my-iphone[.]com/s113h</td><td>Website giả mạo Apple</td></tr><tr><td>3</td><td>https://www[.]taikhoanvps[.]com[.]vn</td><td>Website giả mạo Công ty chứng khoán VPS</td></tr><tr><td>4</td><td>https://motaikhoanchungkhoanvps[.]com</td><td>Website giả mạo Công ty chứng khoán VPS</td></tr><tr><td>5</td><td>https://hdsaison-com[.]cc</td><td>Website giả mạo Công ty Tài chính TNHH HD SAISON</td></tr><tr><td>6</td><td>https://hdsaison-app[.]cc</td><td>Website giả mạo Công ty Tài chính TNHH HD SAISON</td></tr><tr><td>7</td><td>https://hdsaison-app[.]vip</td><td>Website giả mạo Công ty Tài chính TNHH HD SAISON</td></tr><tr><td>8</td><td>https://www[.]hdsaison-app[.]vip</td><td>Website giả mạo Công ty Tài chính TNHH HD SAISON</td></tr><tr><td>9</td><td>https://www[.]hdsaison-com[.]cc</td><td>Website giả mạo Công ty Tài chính TNHH HD SAISON</td></tr><tr><td>10</td><td>https://www[.]hdsaison-hi[.]cc</td><td>Website giả mạo Công ty Tài chính TNHH HD SAISON</td></tr><tr><td>11</td><td>https://www[.]hdsaison-vn[.]cc</td><td>Website giả mạo Công ty Tài chính TNHH HD SAISON</td></tr><tr><td>12</td><td>https://www[.]hdsaison-vip[.]cc</td><td>Website giả mạo Công ty Tài chính TNHH HD SAISON</td></tr><tr><td>13</td><td>https://www[.]hdsaison-vn[.]com</td><td>Website giả mạo Công ty Tài chính TNHH HD SAISON</td></tr></tbody></table>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 9,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.511,
+            0.035,
+            0.538,
+            0.052
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "10"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 1,
+          "bbox": [
+            0.14,
+            0.067,
+            0.911,
+            0.914
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 1,
+              "bbox": [
+                0.14,
+                0.067,
+                0.911,
+                0.914
+              ],
+              "content": "<table><tbody><tr><td>14</td><td>https://www[.]hdsaison[.]cc</td><td>Website giả mạo Công ty Tài chính TNHH HD SAISON</td></tr><tr><td>15</td><td>https://www[.]hdsaison-app[.]cc</td><td>Website giả mạo Công ty Tài chính TNHH HD SAISON</td></tr><tr><td>16</td><td>https://hdsaison-vip[.]cc</td><td>Website giả mạo Công ty Tài chính TNHH HD SAISON</td></tr><tr><td>17</td><td>https://hdsaison-hi[.]cc</td><td>Website giả mạo Công ty Tài chính TNHH HD SAISON</td></tr><tr><td>18</td><td>https://hdsaison-com[.]cc</td><td>Website giả mạo Công ty Tài chính TNHH HD SAISON</td></tr><tr><td>19</td><td>https://hdsaison-vn[.]cc</td><td>Website giả mạo Công ty Tài chính TNHH HD SAISON</td></tr><tr><td>20</td><td>https://hdsaison-app[.]vip</td><td>Website giả mạo Công ty Tài chính TNHH HD SAISON</td></tr><tr><td>21</td><td>https://hdsaison-app[.]cc</td><td>Website giả mạo Công ty Tài chính TNHH HD SAISON</td></tr><tr><td>22</td><td>https://hdsaison[.]cc</td><td>Website giả mạo Công ty Tài chính TNHH HD SAISON</td></tr><tr><td>23</td><td>https://aeshopvn[.]com</td><td>Website giả mạo Công ty TNHH Aeon Việt Nam</td></tr><tr><td>24</td><td>https://dichvucong[.]cvgov[.]com</td><td>Website giả mạo Dịch vụ công Quốc Gia</td></tr><tr><td>25</td><td>https://dichvucong[.]xgovn[.]net</td><td>Website giả mạo Dịch vụ công Quốc Gia</td></tr><tr><td>26</td><td>https://dichvucong[.]dulieuquocgia[.]com</td><td>Website giả mạo Dịch vụ công Quốc Gia</td></tr><tr><td>27</td><td>https://dienmayxanh263[.]com</td><td>Website giả mạo Điện máy xanh</td></tr><tr><td>28</td><td>https://etkf44[.]com</td><td>Website giả mạo Điện máy xanh</td></tr><tr><td>29</td><td>https://etkf44[.]com</td><td>Website giả mạo Điện máy xanh</td></tr><tr><td>30</td><td>https://vuabem[.]com</td><td>Website giả mạo Momo</td></tr></tbody></table>"
+            }
+          ],
+          "continues_prev": true
+        }
+      ]
+    },
+    {
+      "page_idx": 10,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.511,
+            0.036,
+            0.535,
+            0.052
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "11"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 1,
+          "bbox": [
+            0.14,
+            0.067,
+            0.911,
+            0.908
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 1,
+              "bbox": [
+                0.14,
+                0.067,
+                0.911,
+                0.908
+              ],
+              "content": "<table><tbody><tr><td>31</td><td>https://trumbem[.]com</td><td>Website giả mạo Momo</td></tr><tr><td>32</td><td>https://www[.]abb-vnbank[.]cc</td><td>Website giả mạo Ngân hàng TMCP An Bình</td></tr><tr><td>33</td><td>https://baoviet-vn[.]cc</td><td>Website giả mạo Ngân hàng TMCP Bảo VIệt</td></tr><tr><td>34</td><td>https://baoviet-vn[.]cc</td><td>Website giả mạo Ngân hàng TMCP Bảo Việt</td></tr><tr><td>35</td><td>https://khcn-han-muc-tin-dung-ca-nhan[.]com</td><td>Website giả mạo Ngân hàng TMCP Hàng hải Việt Nam</td></tr><tr><td>36</td><td>https://nganhangsaison[.]org/</td><td>Website giả mạo Ngân hàng TMCP Phát triển Thành phố Hồ Chí Minh</td></tr><tr><td>37</td><td>https://mothe[.]tindung-hd[.]com</td><td>Website giả mạo Ngân hàng TMCP Phát triển Thành phố Hồ Chí Minh</td></tr><tr><td>38</td><td>https://cskhmbcanhan[.]com</td><td>Website giả mạo Ngân hàng TMCP Quân đội</td></tr><tr><td>39</td><td>https://cskhmbcanhan[.]com</td><td>Website giả mạo Ngân hàng TMCP Quân đội</td></tr><tr><td>40</td><td>https://cskh-vib[.]ho-tro-tin-dung-ca-nhan[.]com</td><td>Website giả mạo Ngân hàng TMCP Quốc tế Việt Nam</td></tr><tr><td>41</td><td>https://dich-vu-xvip-vib[.]com</td><td>Website giả mạo Ngân hàng TMCP Quốc tế Việt Nam</td></tr><tr><td>42</td><td>https://dich-vu-vip3-vib[.]com</td><td>Website giả mạo Ngân hàng TMCP Quốc tế Việt Nam</td></tr><tr><td>43</td><td>https://dich-vu-the-vdiamond-vib[.]com</td><td>Website giả mạo Ngân hàng TMCP Quốc tế Việt Nam</td></tr><tr><td>44</td><td>https://cskh-vib-canhan[.]com</td><td>Website giả mạo Ngân hàng TMCP Quốc tế Việt Nam</td></tr><tr><td>45</td><td>https://dich-vu-the-cashback-vib[.]com</td><td>Website giả mạo Ngân hàng TMCP Quốc tế Việt Nam</td></tr><tr><td>46</td><td>https://dich-vu-the-kt3-vib[.]com</td><td>Website giả mạo Ngân hàng TMCP Quốc tế Việt Nam</td></tr></tbody></table>"
+            }
+          ],
+          "continues_prev": true
+        }
+      ]
+    },
+    {
+      "page_idx": 11,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.511,
+            0.035,
+            0.537,
+            0.052
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "12"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 1,
+          "bbox": [
+            0.14,
+            0.067,
+            0.912,
+            0.914
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 1,
+              "bbox": [
+                0.14,
+                0.067,
+                0.912,
+                0.914
+              ],
+              "content": "<table><tbody><tr><td>47</td><td>http://vib[.]tructuyen-chamsockhachang-the[.]com</td><td>Website giả mạo Ngân hàng TMCP Quốc tế Việt Nam</td></tr><tr><td>48</td><td>https://bio[.]linkvibthetindung</td><td>Website giả mạo Ngân hàng TMCP Quốc tế Việt Nam</td></tr><tr><td>49</td><td>https://vib[.]chamsocthekhachang-tructuyen[.]com[.]vn</td><td>Website giả mạo Ngân hàng TMCP Quốc tế Việt Nam</td></tr><tr><td>50</td><td>https://nang-cap-hang-vvip-vib[.]com</td><td>Website giả mạo Ngân hàng TMCP Quốc tế Việt Nam</td></tr><tr><td>51</td><td>https://vib[.]chamsocthekhachang-tructuyen[.]com[.]vn</td><td>Website giả mạo Ngân hàng TMCP Quốc tế Việt Nam</td></tr><tr><td>52</td><td>https://nanghanmucthevib[.]com</td><td>Website giả mạo Ngân hàng TMCP Quốc tế Việt Nam</td></tr><tr><td>53</td><td>https://scb[.]chamsockhachhang-truc-tuyen-the[.]online</td><td>Website giả mạo Ngân hàng TMCP Sài Gòn</td></tr><tr><td>54</td><td>https://tpbank[.]chamsocthekhachang-truc-tuyen[.]com/</td><td>Website giả mạo Ngân hàng TMCP Tiên Phong</td></tr><tr><td>55</td><td>https://cskh-ca-nhan-vpbank[.]com</td><td>Website giả mạo Ngân hàng TMCP Việt Nam Thịnh Vượng</td></tr><tr><td>56</td><td>https://dich-vu-update-vpbank[.]com</td><td>Website giả mạo Ngân hàng TMCP Việt Nam Thịnh Vượng</td></tr><tr><td>57</td><td>https://cskh-ca-nhan-vpbank[.]com</td><td>Website giả mạo Ngân hàng TMCP Việt Nam Thịnh Vượng</td></tr><tr><td>58</td><td>https://nang-cap-vip-vpbank[.]com</td><td>Website giả mạo Ngân hàng TMCP Việt Nam Thịnh Vượng</td></tr><tr><td>59</td><td>https://dv-ca-nhan-vpbank[.]com</td><td>Website giả mạo Ngân hàng TMCP Việt Nam Thịnh Vượng</td></tr><tr><td>60</td><td>https://dv-ca-nhan-vpbank[.]com</td><td>Website giả mạo Ngân hàng TMCP Việt Nam Thịnh Vượng</td></tr><tr><td>61</td><td>https://shinhan[.]ho-tro-tin-dung-ca-nhan[.]com</td><td>Website giả mạo Ngân hàng TNHH MTV Shinhan Việt Nam</td></tr><tr><td>62</td><td>https://www[.]amadbfk[.]shop</td><td>Website giả mạo sàn TMĐT Amazon</td></tr><tr><td>63</td><td>https://www[.]amajwzon456[.]top</td><td>Website giả mạo sàn TMĐT Amazon</td></tr></tbody></table>"
+            }
+          ],
+          "continues_prev": true
+        }
+      ]
+    },
+    {
+      "page_idx": 12,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.511,
+            0.035,
+            0.537,
+            0.052
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "13"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 1,
+          "bbox": [
+            0.14,
+            0.067,
+            0.911,
+            0.914
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 1,
+              "bbox": [
+                0.14,
+                0.067,
+                0.911,
+                0.914
+              ],
+              "content": "<table><tbody><tr><td>64</td><td>https://www[.]jneolvsg0lm9hwkb[.]cc</td><td>Website giả mạo sàn TMĐT Amazon</td></tr><tr><td>65</td><td>https://ebayget[.]cc</td><td>Website giả mạo sàn TMĐT Ebay</td></tr><tr><td>66</td><td>https://lzd2024[.]com</td><td>Website giả mạo sàn TMĐT Lazada</td></tr><tr><td>67</td><td>https://sendovn[.]com</td><td>Website giả mạo sàn TMĐT Sendo</td></tr><tr><td>68</td><td>https://vnsendo[.]vip</td><td>Website giả mạo sàn TMĐT Sendo</td></tr><tr><td>69</td><td>https://vn78223p[.]com</td><td>Website giả mạo sàn TMĐT Shopee</td></tr><tr><td>70</td><td>https://vn86414s[.]com</td><td>Website giả mạo sàn TMĐT Shopee</td></tr><tr><td>71</td><td>https://soppe68[.]com</td><td>Website giả mạo sàn TMĐT Shopee</td></tr><tr><td>72</td><td>https://vn88631p[.]com</td><td>Website giả mạo sàn TMĐT Shopee</td></tr><tr><td>73</td><td>https://spmail86[.]com</td><td>Website giả mạo sàn TMĐT Shopee</td></tr><tr><td>74</td><td>https://spmail88[.]com</td><td>Website giả mạo sàn TMĐT Shopee</td></tr><tr><td>75</td><td>https://s33788[.]com/</td><td>Website giả mạo sàn TMĐT Shopee</td></tr><tr><td>76</td><td>https://vn667755s[.]com/login</td><td>Website giả mạo sàn TMĐT Shopee</td></tr><tr><td>77</td><td>https://vn55779p[.]com</td><td>Website giả mạo sàn TMĐT Shopee</td></tr><tr><td>78</td><td>https://www[.]ssvnshop[.]com</td><td>Website giả mạo sàn TMĐT Shopee</td></tr><tr><td>79</td><td>https://sp63899vn[.]com</td><td>Website giả mạo sàn TMĐT Shopee</td></tr><tr><td>80</td><td>https://vn11568p[.]com</td><td>Website giả mạo sàn TMĐT Shopee</td></tr></tbody></table>"
+            }
+          ],
+          "continues_prev": true
+        }
+      ]
+    },
+    {
+      "page_idx": 13,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.511,
+            0.035,
+            0.538,
+            0.052
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "14"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 1,
+          "bbox": [
+            0.14,
+            0.067,
+            0.912,
+            0.914
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 1,
+              "bbox": [
+                0.14,
+                0.067,
+                0.912,
+                0.914
+              ],
+              "content": "<table><tbody><tr><td>81</td><td>https://www[.]shopeesmarket[.]com</td><td>Website giả mạo sàn TMĐT Shopee</td></tr><tr><td>82</td><td>https://tdkd01[.]com</td><td>Website giả mạo sàn TMĐT Tiki</td></tr><tr><td>83</td><td>https://eufk55[.]com</td><td>Website giả mạo sàn TMĐT Tiki</td></tr><tr><td>84</td><td>https://tikimall[.]org</td><td>Website giả mạo sàn TMĐT Tiki</td></tr><tr><td>85</td><td>https://hgff11[.]com</td><td>Website giả mạo sàn TMĐT Tiki</td></tr><tr><td>86</td><td>https://ghnn22[.]com</td><td>Website giả mạo sàn TMĐT Tiki</td></tr><tr><td>86</td><td>https://ghnn11[.]com</td><td>Website giả mạo sàn TMĐT Tiki</td></tr><tr><td>88</td><td>https://ghnn33[.]com</td><td>Website giả mạo sàn TMĐT Tiki</td></tr><tr><td>89</td><td>https://tiki98[.]com</td><td>Website giả mạo sàn TMĐT Tiki</td></tr><tr><td>90</td><td>Http://tdkd03[.]com</td><td>Website giả mạo sàn TMĐT Tiki</td></tr><tr><td>91</td><td>https://tdkd03[.]com</td><td>Website giả mạo sàn TMĐT Tiki</td></tr><tr><td>92</td><td>https://tdkd03[.]com</td><td>Website giả mạo sàn TMĐT Tiki</td></tr><tr><td>93</td><td>Http://tdkd03[.]com</td><td>Website giả mạo sàn TMĐT Tiki</td></tr><tr><td>94</td><td>https://zla963[.]top</td><td>Website giả mạo sàn TMĐT Tiki</td></tr><tr><td>95</td><td>https://dadw22[.]com</td><td>Website giả mạo sàn TMĐT Tiki</td></tr><tr><td>96</td><td>https://dadw11[.]com</td><td>Website giả mạo sàn TMĐT Tiki</td></tr><tr><td>97</td><td>https://tah0a[.]com</td><td>Website giả mạo sàn TMĐT Tiki</td></tr></tbody></table>"
+            }
+          ],
+          "continues_prev": true
+        }
+      ]
+    },
+    {
+      "page_idx": 14,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.511,
+            0.036,
+            0.537,
+            0.052
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "15"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 1,
+          "bbox": [
+            0.141,
+            0.065,
+            0.911,
+            0.21
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 1,
+              "bbox": [
+                0.141,
+                0.065,
+                0.911,
+                0.21
+              ],
+              "content": "<table><tbody><tr><td>98</td><td>https://tikivn[.]in</td><td>Website giả mạo sàn TMĐT Tiki</td></tr><tr><td>99</td><td>https://dadw55[.]com</td><td>Website giả mạo sàn TMĐT Tiki</td></tr><tr><td>100</td><td>https://viettelgroupvn[.]com</td><td>Website giả mạo Viettel</td></tr></tbody></table>"
+            }
+          ],
+          "continues_prev": true
+        }
+      ]
+    },
+    {
+      "page_idx": 15,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.511,
+            0.035,
+            0.539,
+            0.052
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "16"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.47,
+            0.067,
+            0.577,
+            0.087
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Phụ lục II",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "doc_title",
+          "index": 2,
+          "bbox": [
+            0.151,
+            0.086,
+            0.895,
+            0.13
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "MỘT SỐ LỖ HỔNG VẪN CÒN TỒN TẠI PHỔ BIẾN TRÊN CÁC MÁY CỦA CƠ QUAN TỔ CHỨC"
+            }
+          ],
+          "level": 1
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.215,
+            0.133,
+            0.834,
+            0.177
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "(Kèm theo Báo cáo số /BC-CATTT ngày tháng năm 2024 của Cục An toàn thông tin)"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 4,
+          "bbox": [
+            0.141,
+            0.196,
+            0.92,
+            0.762
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 4,
+              "bbox": [
+                0.141,
+                0.196,
+                0.92,
+                0.762
+              ],
+              "content": "<table><tbody><tr><td>TT</td><td>Mã điểm yếu/ lỗ hổng</td><td>SL máy bị ảnh hưởng</td><td>Ghi chú</td></tr><tr><td>1</td><td>CVE-2022-26809</td><td>16949</td><td>https://nvd.nist.gov/vuln/detail/ CVE-2022-26809</td></tr><tr><td>2</td><td>CVE-2024-2176</td><td>8962</td><td>https://nvd.nist.gov/vuln/detail/ CVE-2024-2176</td></tr><tr><td>3</td><td>CVE-2024-2631</td><td>8723</td><td>https://nvd.nist.gov/vuln/detail/ CVE-2024-2631</td></tr><tr><td>4</td><td>CVE-2023-21716</td><td>7861</td><td>https://nvd.nist.gov/vuln/detail/ CVE-2023-21716</td></tr><tr><td>5</td><td>CVE-2024-1939</td><td>7379</td><td>https://nvd.nist.gov/vuln/detail/ CVE-2024-1939</td></tr><tr><td>6</td><td>CVE-2024-2400</td><td>6746</td><td>https://nvd.nist.gov/vuln/detail/ CVE-2024-2400</td></tr><tr><td>7</td><td>CVE-2024-26197</td><td>4914</td><td>https://nvd.nist.gov/vuln/detail/ CVE-2024-26197</td></tr><tr><td>8</td><td>CVE-2024-25858</td><td>4848</td><td>https://nvd.nist.gov/vuln/detail/ CVE-2024-25858</td></tr><tr><td>9</td><td>CVE-2024-1676</td><td>4212</td><td>https://nvd.nist.gov/vuln/detail/ CVE-2024-1676</td></tr><tr><td>10</td><td>CVE-2024-29944</td><td>2370</td><td>https://nvd.nist.gov/vuln/detail/ CVE-2024-29944</td></tr></tbody></table>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 16,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.511,
+            0.035,
+            0.537,
+            0.052
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "17"
+            }
+          ]
+        },
+        {
+          "type": "doc_title",
+          "index": 1,
+          "bbox": [
+            0.204,
+            0.067,
+            0.843,
+            0.13
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Phụ lục III THỐNG KÊ CÁC THÔNG TIN CHỈ BÁO (INDICATORS OF COMPROMISE)"
+            }
+          ],
+          "level": 1
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.223,
+            0.132,
+            0.824,
+            0.171
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "(Kèm theo Báo cáo số /BC-CATTT ngày tháng năm 2024 của Cục An toàn thông tin)"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 3,
+          "bbox": [
+            0.135,
+            0.185,
+            0.912,
+            0.729
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 3,
+              "bbox": [
+                0.135,
+                0.185,
+                0.912,
+                0.729
+              ],
+              "content": "<table><tbody><tr><td>STT</td><td>Indicators of compromise</td><td>STT</td><td>Indicators of compromise</td></tr><tr><td>1</td><td>differentia[.]ru</td><td>14</td><td>update[.]microsoft-setting[.]com</td></tr><tr><td>2</td><td>update[.]centos-yum[.]com</td><td>15</td><td>update[.]windows[.]server-microsoft[.]com</td></tr><tr><td>3</td><td>update.devicebug[.]com</td><td>16</td><td>149[.]28[.]26[.]2</td></tr><tr><td>4</td><td>23[.]106[.]124[.]152</td><td>17</td><td>cdn-dev[.]helpkaspersky[.]top</td></tr><tr><td>5</td><td>115[.]126[.]98[.]204</td><td>18</td><td>data-dev[.]helpkaspersky[.]top</td></tr><tr><td>6</td><td>118[.]99[.]6[.]202</td><td>19</td><td>happy[.]gitweb[.]cloudns[.]n z</td></tr><tr><td>7</td><td>199[.]231[.]211[.]19</td><td>20</td><td>support[.]helpkaspersky[.]to p</td></tr><tr><td>8</td><td>www[.]security-microsoft[.]net</td><td>21</td><td>softupdate[.]xyz</td></tr><tr><td>9</td><td>gtldgtld[.]store</td><td>22</td><td>122.10.90[.]12</td></tr><tr><td>10</td><td>tfirstdaily[.]store</td><td>23</td><td>C3DBEEB5B9339E62FA9300F4E3BBC89D</td></tr><tr><td>11</td><td>ruuovqsbhnqvvnekx[.]org</td><td>24</td><td>07F85171FFA199899EC0B7136F164986</td></tr><tr><td>12</td><td>getfilefox[.]com</td><td>25</td><td>AE9601C8A66D41828795A3F6CCE31B19</td></tr><tr><td>13</td><td>54.180.143[.]194</td><td>26</td><td>437890563718E151BEFB3E44AC6DD5B1</td></tr></tbody></table>"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "is_full_document": true,
+  "schema": "docvortex.middle",
+  "schema_version": "2.0"
+}

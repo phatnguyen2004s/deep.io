@@ -1,0 +1,485 @@
+{
+ "nGold": 62,
+ "nPdfView": 57,
+ "tools": {
+  "docling": {
+   "all": {
+    "n": 57,
+    "teds": 0.8499,
+    "tedsStruct": 0.8499,
+    "adjF1": 0.8847,
+    "contentF1": 0.8882,
+    "shapeOk": 44,
+    "found": 56
+   },
+   "multiPage": {
+    "n": 9,
+    "teds": 0.5979,
+    "tedsStruct": 0.5979,
+    "adjF1": 0.7398,
+    "contentF1": 0.7473,
+    "shapeOk": 0,
+    "found": 9
+   },
+   "singlePage": {
+    "n": 48,
+    "teds": 0.8972,
+    "tedsStruct": 0.8972,
+    "adjF1": 0.9119,
+    "contentF1": 0.9146,
+    "shapeOk": 44,
+    "found": 47
+   },
+   "mergedCells": {
+    "n": 20,
+    "teds": 0.9461,
+    "tedsStruct": 0.9461,
+    "adjF1": 0.9885,
+    "contentF1": 0.995,
+    "shapeOk": 20,
+    "found": 20
+   },
+   "stitchRate": {
+    "ok": 0,
+    "n": 9,
+    "rate": 0.0
+   }
+  },
+  "deepio": {
+   "all": {
+    "n": 57,
+    "teds": 0.9825,
+    "tedsStruct": 0.9825,
+    "adjF1": 0.9825,
+    "contentF1": 0.9825,
+    "shapeOk": 56,
+    "found": 56
+   },
+   "multiPage": {
+    "n": 9,
+    "teds": 1.0,
+    "tedsStruct": 1.0,
+    "adjF1": 1.0,
+    "contentF1": 1.0,
+    "shapeOk": 9,
+    "found": 9
+   },
+   "singlePage": {
+    "n": 48,
+    "teds": 0.9792,
+    "tedsStruct": 0.9792,
+    "adjF1": 0.9792,
+    "contentF1": 0.9792,
+    "shapeOk": 47,
+    "found": 47
+   },
+   "mergedCells": {
+    "n": 20,
+    "teds": 1.0,
+    "tedsStruct": 1.0,
+    "adjF1": 1.0,
+    "contentF1": 1.0,
+    "shapeOk": 20,
+    "found": 20
+   },
+   "stitchRate": {
+    "ok": 9,
+    "n": 9,
+    "rate": 1.0
+   }
+  },
+  "mineru": {
+   "all": {
+    "n": 57,
+    "teds": 0.831,
+    "tedsStruct": 0.8312,
+    "adjF1": 0.8505,
+    "contentF1": 0.8525,
+    "shapeOk": 42,
+    "found": 51
+   },
+   "multiPage": {
+    "n": 9,
+    "teds": 0.5979,
+    "tedsStruct": 0.5979,
+    "adjF1": 0.7398,
+    "contentF1": 0.7473,
+    "shapeOk": 0,
+    "found": 9
+   },
+   "singlePage": {
+    "n": 48,
+    "teds": 0.8747,
+    "tedsStruct": 0.875,
+    "adjF1": 0.8712,
+    "contentF1": 0.8722,
+    "shapeOk": 42,
+    "found": 42
+   },
+   "mergedCells": {
+    "n": 20,
+    "teds": 1.0,
+    "tedsStruct": 1.0,
+    "adjF1": 1.0,
+    "contentF1": 1.0,
+    "shapeOk": 20,
+    "found": 20
+   },
+   "stitchRate": {
+    "ok": 0,
+    "n": 9,
+    "rate": 0.0
+   }
+  }
+ },
+ "native": {
+  "n": 26,
+  "teds": 1.0,
+  "tedsStruct": 1.0,
+  "adjF1": 1.0,
+  "contentF1": 1.0,
+  "shapeOk": 26,
+  "found": 26,
+  "rows": [
+   {
+    "tableId": "BaoCao_SuCo_T06_2026#t1",
+    "format": "docx",
+    "teds": 1.0,
+    "tedsStruct": 1.0,
+    "adjF1": 1.0,
+    "contentF1": 1.0,
+    "shapeOk": true,
+    "found": true
+   },
+   {
+    "tableId": "BaoCao_SuCo_T09_2026#t1",
+    "format": "docx",
+    "teds": 1.0,
+    "tedsStruct": 1.0,
+    "adjF1": 1.0,
+    "contentF1": 1.0,
+    "shapeOk": true,
+    "found": true
+   },
+   {
+    "tableId": "DanhMuc_LoHong_T08_2026#t1",
+    "format": "docx",
+    "teds": 1.0,
+    "tedsStruct": 1.0,
+    "adjF1": 1.0,
+    "contentF1": 1.0,
+    "shapeOk": true,
+    "found": true
+   },
+   {
+    "tableId": "DanhMuc_LoHong_T08_2026#t2",
+    "format": "docx",
+    "teds": 1.0,
+    "tedsStruct": 1.0,
+    "adjF1": 1.0,
+    "contentF1": 1.0,
+    "shapeOk": true,
+    "found": true
+   },
+   {
+    "tableId": "ThongKe_CanhBao_Q1_2026#t1",
+    "format": "docx",
+    "teds": 1.0,
+    "tedsStruct": 1.0,
+    "adjF1": 1.0,
+    "contentF1": 1.0,
+    "shapeOk": true,
+    "found": true
+   },
+   {
+    "tableId": "BaoCao_HieuQua_SOC_Q2_2026#t1",
+    "format": "docx",
+    "teds": 1.0,
+    "tedsStruct": 1.0,
+    "adjF1": 1.0,
+    "contentF1": 1.0,
+    "shapeOk": true,
+    "found": true
+   },
+   {
+    "tableId": "BaoCao_HieuQua_SOC_Q2_2026#t2",
+    "format": "docx",
+    "teds": 1.0,
+    "tedsStruct": 1.0,
+    "adjF1": 1.0,
+    "contentF1": 1.0,
+    "shapeOk": true,
+    "found": true
+   },
+   {
+    "tableId": "Playbook_Phishing#t1",
+    "format": "docx",
+    "teds": 1.0,
+    "tedsStruct": 1.0,
+    "adjF1": 1.0,
+    "contentF1": 1.0,
+    "shapeOk": true,
+    "found": true
+   },
+   {
+    "tableId": "Playbook_Phishing#t2",
+    "format": "docx",
+    "teds": 1.0,
+    "tedsStruct": 1.0,
+    "adjF1": 1.0,
+    "contentF1": 1.0,
+    "shapeOk": true,
+    "found": true
+   },
+   {
+    "tableId": "Playbook_DDoS#t1",
+    "format": "docx",
+    "teds": 1.0,
+    "tedsStruct": 1.0,
+    "adjF1": 1.0,
+    "contentF1": 1.0,
+    "shapeOk": true,
+    "found": true
+   },
+   {
+    "tableId": "Playbook_DDoS#t2",
+    "format": "docx",
+    "teds": 1.0,
+    "tedsStruct": 1.0,
+    "adjF1": 1.0,
+    "contentF1": 1.0,
+    "shapeOk": true,
+    "found": true
+   },
+   {
+    "tableId": "Playbook_TaiKhoan#t1",
+    "format": "docx",
+    "teds": 1.0,
+    "tedsStruct": 1.0,
+    "adjF1": 1.0,
+    "contentF1": 1.0,
+    "shapeOk": true,
+    "found": true
+   },
+   {
+    "tableId": "Playbook_TaiKhoan#t2",
+    "format": "docx",
+    "teds": 1.0,
+    "tedsStruct": 1.0,
+    "adjF1": 1.0,
+    "contentF1": 1.0,
+    "shapeOk": true,
+    "found": true
+   },
+   {
+    "tableId": "BanTin_TinhBao_DeDoa_So02_2026#t1",
+    "format": "docx",
+    "teds": 1.0,
+    "tedsStruct": 1.0,
+    "adjF1": 1.0,
+    "contentF1": 1.0,
+    "shapeOk": true,
+    "found": true
+   },
+   {
+    "tableId": "BanTin_TinhBao_DeDoa_So02_2026#t2",
+    "format": "docx",
+    "teds": 1.0,
+    "tedsStruct": 1.0,
+    "adjF1": 1.0,
+    "contentF1": 1.0,
+    "shapeOk": true,
+    "found": true
+   },
+   {
+    "tableId": "BanTin_TinhBao_DeDoa_So04_2026#t1",
+    "format": "docx",
+    "teds": 1.0,
+    "tedsStruct": 1.0,
+    "adjF1": 1.0,
+    "contentF1": 1.0,
+    "shapeOk": true,
+    "found": true
+   },
+   {
+    "tableId": "BanTin_TinhBao_DeDoa_So04_2026#t2",
+    "format": "docx",
+    "teds": 1.0,
+    "tedsStruct": 1.0,
+    "adjF1": 1.0,
+    "contentF1": 1.0,
+    "shapeOk": true,
+    "found": true
+   },
+   {
+    "tableId": "NhatKy_VanHanh_SIEM_Tuan43_2026.txt#t1",
+    "format": "txt",
+    "teds": 1.0,
+    "tedsStruct": 1.0,
+    "adjF1": 1.0,
+    "contentF1": 1.0,
+    "shapeOk": true,
+    "found": true
+   },
+   {
+    "tableId": "NhatKy_VanHanh_SIEM_Tuan44_2026.txt#t1",
+    "format": "txt",
+    "teds": 1.0,
+    "tedsStruct": 1.0,
+    "adjF1": 1.0,
+    "contentF1": 1.0,
+    "shapeOk": true,
+    "found": true
+   },
+   {
+    "tableId": "NhatKy_VanHanh_SIEM_Tuan45_2026.txt#t1",
+    "format": "txt",
+    "teds": 1.0,
+    "tedsStruct": 1.0,
+    "adjF1": 1.0,
+    "contentF1": 1.0,
+    "shapeOk": true,
+    "found": true
+   },
+   {
+    "tableId": "NhatKy_VanHanh_SIEM_Tuan46_2026.txt#t1",
+    "format": "txt",
+    "teds": 1.0,
+    "tedsStruct": 1.0,
+    "adjF1": 1.0,
+    "contentF1": 1.0,
+    "shapeOk": true,
+    "found": true
+   },
+   {
+    "tableId": "NhatKy_VanHanh_SIEM_Tuan47_2026.txt#t1",
+    "format": "txt",
+    "teds": 1.0,
+    "tedsStruct": 1.0,
+    "adjF1": 1.0,
+    "contentF1": 1.0,
+    "shapeOk": true,
+    "found": true
+   },
+   {
+    "tableId": "BienBan_GiaoBan_29-10-2026#t1",
+    "format": "docx",
+    "teds": 1.0,
+    "tedsStruct": 1.0,
+    "adjF1": 1.0,
+    "contentF1": 1.0,
+    "shapeOk": true,
+    "found": true
+   },
+   {
+    "tableId": "BienBan_GiaoBan_05-11-2026#t1",
+    "format": "docx",
+    "teds": 1.0,
+    "tedsStruct": 1.0,
+    "adjF1": 1.0,
+    "contentF1": 1.0,
+    "shapeOk": true,
+    "found": true
+   },
+   {
+    "tableId": "BienBan_GiaoBan_12-11-2026#t1",
+    "format": "docx",
+    "teds": 1.0,
+    "tedsStruct": 1.0,
+    "adjF1": 1.0,
+    "contentF1": 1.0,
+    "shapeOk": true,
+    "found": true
+   },
+   {
+    "tableId": "DanhGia_NhaCungCap_SOC_2026#t1",
+    "format": "docx",
+    "teds": 1.0,
+    "tedsStruct": 1.0,
+    "adjF1": 1.0,
+    "contentF1": 1.0,
+    "shapeOk": true,
+    "found": true
+   }
+  ]
+ },
+ "nativeByFormat": {
+  "docx": {
+   "n": 21,
+   "teds": 1.0,
+   "tedsStruct": 1.0,
+   "adjF1": 1.0,
+   "contentF1": 1.0,
+   "shapeOk": 21,
+   "found": 21
+  },
+  "txt": {
+   "n": 5,
+   "teds": 1.0,
+   "tedsStruct": 1.0,
+   "adjF1": 1.0,
+   "contentF1": 1.0,
+   "shapeOk": 5,
+   "found": 5
+  }
+ },
+ "seconds": {
+  "docling": 67.5,
+  "deepio": 123.6,
+  "mineru": 0.0
+ },
+ "deepioChecks": {
+  "totalsOk": 16,
+  "totalMismatch": 1,
+  "withTotals": 16,
+  "numberFormatVi": 18,
+  "numberFormatMixed": 0,
+  "unparsedNumber": 2,
+  "rowSequenceGap": 0
+ },
+ "expectFlags": {
+  "n": 2,
+  "ok": 2,
+  "rows": [
+   {
+    "tableId": "DoiSoat_SoLieu_SuCo_Q3_2026#t1",
+    "ok": true,
+    "flags": "totalMismatch:r5c2,totalColMismatch:r2c4,totalColMismatch:r5c4"
+   },
+   {
+    "tableId": "BaoCao_DoiTac_QuocTe_2026#t1",
+    "ok": true,
+    "flags": "numberFormat:en"
+   }
+  ]
+ },
+ "imageTables": {
+  "docling": {
+   "n": 3,
+   "teds": 0.0317,
+   "tedsStruct": 0.0317,
+   "adjF1": 0.0,
+   "contentF1": 0.0,
+   "shapeOk": 0,
+   "found": 2
+  },
+  "deepio": {
+   "n": 3,
+   "teds": 0.6667,
+   "tedsStruct": 0.6667,
+   "adjF1": 0.6667,
+   "contentF1": 0.6667,
+   "shapeOk": 2,
+   "found": 2
+  },
+  "mineru": {
+   "n": 3,
+   "teds": 0.3288,
+   "tedsStruct": 0.3333,
+   "adjF1": 0.2727,
+   "contentF1": 0.2889,
+   "shapeOk": 1,
+   "found": 1
+  }
+ }
+}

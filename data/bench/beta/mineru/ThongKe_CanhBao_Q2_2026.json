@@ -1,0 +1,259 @@
+{
+  "metadata": {
+    "file_suffix": "pdf",
+    "producer": {
+      "name": "mineru",
+      "version": "4.2.3"
+    },
+    "document": {
+      "authors": [
+        "python-docx"
+      ],
+      "languages": [
+        "en-US"
+      ],
+      "created_at": "2026-11-18T19:17:08+07:00",
+      "modified_at": "2026-11-18T19:17:08+07:00",
+      "creator_application": "Writer",
+      "producer_application": "LibreOffice 26.8.2.2 (AARCH64)",
+      "page_count": 2,
+      "page_count_kind": "physical"
+    }
+  },
+  "extensions": {
+    "mineru": {
+      "tier": "basic",
+      "parse_mode": "txt"
+    },
+    "docvortex_layout": {
+      "version": 1,
+      "pages": [
+        {
+          "page_idx": 0,
+          "width_pt": 612.0,
+          "height_pt": 792.0
+        },
+        {
+          "page_idx": 1,
+          "width_pt": 612.0,
+          "height_pt": 792.0
+        }
+      ]
+    }
+  },
+  "pages": [
+    {
+      "page_idx": 0,
+      "blocks": [
+        {
+          "type": "paragraph_title",
+          "index": 0,
+          "bbox": [
+            0.098,
+            0.065,
+            0.811,
+            0.102
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "THỐNG KÊ CẢNH BÁO SIEM QUÝ 2/2026"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.096,
+            0.136,
+            0.89,
+            0.176
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Dữ liệu mẫu phục vụ thử nghiệm hệ thống deep.io. Mọi số liệu, tên người, mã CVE và địa chỉ trong tài liệu là giả lập."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 2,
+          "bbox": [
+            0.098,
+            0.204,
+            0.44,
+            0.225
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1. Khối lượng cảnh báo theo nguồn"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.096,
+            0.231,
+            0.866,
+            0.271
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Bảng dưới đây thống kê số cảnh báo do SIEM sinh ra và số cảnh báo được chuyên viên xác nhận trong quý 2/2026."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 5,
+          "bbox": [
+            0.129,
+            0.315,
+            0.869,
+            0.462
+          ],
+          "content": [
+            {
+              "type": "table_caption",
+              "index": 4,
+              "bbox": [
+                0.097,
+                0.284,
+                0.534,
+                0.304
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Bảng 1. Số cảnh báo theo nguồn và tháng, quý 2/2026."
+                }
+              ]
+            },
+            {
+              "type": "table_body",
+              "index": 5,
+              "bbox": [
+                0.129,
+                0.315,
+                0.869,
+                0.462
+              ],
+              "content": "<table><tbody><tr><td rowspan=\"3\">Nguồn</td><td colspan=\"6\">Quý 2/2026</td><td rowspan=\"3\">Tỷ lệ xác nhận (%)</td></tr><tr><td colspan=\"2\">Tháng 4</td><td colspan=\"2\">Tháng 5</td><td colspan=\"2\">Tháng 6</td></tr><tr><td>Tổng</td><td>Xác nhận</td><td>Tổng</td><td>Xác nhận</td><td>Tổng</td><td>Xác nhận</td></tr><tr><td>Firewall</td><td>7.937</td><td>347</td><td>7.026</td><td>462</td><td>11.062</td><td>1.087</td><td>7,3</td></tr><tr><td>WAF</td><td>15.459</td><td>1.790</td><td>3.350</td><td>230</td><td>8.021</td><td>1.244</td><td>12,2</td></tr><tr><td>EDR</td><td>4.859</td><td>377</td><td>3.990</td><td>228</td><td>7.341</td><td>658</td><td>7,8</td></tr><tr><td>Proxy web</td><td>1.179</td><td>42</td><td>13.503</td><td>1.785</td><td>3.212</td><td>270</td><td>11,7</td></tr><tr><td>Email gateway</td><td>1.863</td><td>81</td><td>8.901</td><td>767</td><td>16.360</td><td>2.330</td><td>11,7</td></tr><tr><td>Tổng</td><td>31.297</td><td>2.637</td><td>36.770</td><td>3.472</td><td>45.996</td><td>5.589</td><td>10,3</td></tr></tbody></table>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 1,
+      "blocks": [
+        {
+          "type": "paragraph_title",
+          "index": 0,
+          "bbox": [
+            0.096,
+            0.069,
+            0.532,
+            0.09
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2. Phân bố theo mức độ và tỷ lệ cảnh báo giả"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "chart",
+          "index": 1,
+          "bbox": [
+            0.125,
+            0.102,
+            0.752,
+            0.386
+          ],
+          "content": [
+            {
+              "type": "chart_body",
+              "index": 1,
+              "bbox": [
+                0.125,
+                0.102,
+                0.752,
+                0.386
+              ],
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "chart",
+          "index": 3,
+          "bbox": [
+            0.126,
+            0.447,
+            0.751,
+            0.733
+          ],
+          "content": [
+            {
+              "type": "chart_caption",
+              "index": 2,
+              "bbox": [
+                0.097,
+                0.408,
+                0.524,
+                0.429
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Hình 1. Cảnh báo xác nhận theo mức độ, quý 2/2026."
+                }
+              ]
+            },
+            {
+              "type": "chart_body",
+              "index": 3,
+              "bbox": [
+                0.126,
+                0.447,
+                0.751,
+                0.733
+              ],
+              "content": ""
+            },
+            {
+              "type": "chart_caption",
+              "index": 4,
+              "bbox": [
+                0.097,
+                0.753,
+                0.504,
+                0.775
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Hình 2. Tỷ lệ cảnh báo giả theo tháng, quý 2/2026."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "is_full_document": true,
+  "schema": "docvortex.middle",
+  "schema_version": "2.0"
+}

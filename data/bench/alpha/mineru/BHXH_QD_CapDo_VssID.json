@@ -1,0 +1,785 @@
+{
+  "metadata": {
+    "file_suffix": "pdf",
+    "producer": {
+      "name": "mineru",
+      "version": "4.2.3"
+    },
+    "document": {
+      "authors": [
+        "Dinh Nhat  Thanh"
+      ],
+      "languages": [
+        "en-US"
+      ],
+      "created_at": "2024-08-21T08:07:00Z",
+      "modified_at": "2024-08-26T15:56:03+07:00",
+      "creator_application": "Microsoft Office Word",
+      "producer_application": "Aspose.Words for .NET 19.5; modified using iTextSharp™ 5.5.13.1 ©2000-2019 iText Group NV (AGPL-version)",
+      "page_count": 3,
+      "page_count_kind": "physical"
+    }
+  },
+  "extensions": {
+    "mineru": {
+      "tier": "basic",
+      "parse_mode": "txt"
+    },
+    "docvortex_layout": {
+      "version": 1,
+      "pages": [
+        {
+          "page_idx": 0,
+          "width_pt": 595.3499755859375,
+          "height_pt": 842.0
+        },
+        {
+          "page_idx": 1,
+          "width_pt": 595.3499755859375,
+          "height_pt": 842.0
+        },
+        {
+          "page_idx": 2,
+          "width_pt": 595.3499755859375,
+          "height_pt": 842.0
+        }
+      ]
+    }
+  },
+  "pages": [
+    {
+      "page_idx": 0,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.117,
+            0.082,
+            0.443,
+            0.105
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "BẢO HIỂM XÃ HỘI VIỆT NAM"
+            }
+          ]
+        },
+        {
+          "type": "doc_title",
+          "index": 1,
+          "bbox": [
+            0.461,
+            0.08,
+            0.931,
+            0.126
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "CỘNG HOÀ XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc"
+            }
+          ],
+          "level": 1
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.174,
+            0.14,
+            0.383,
+            0.161
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Số: /QĐ-BHXH"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.513,
+            0.141,
+            0.878,
+            0.162
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Hà Nội, ngày tháng năm 2024"
+            }
+          ]
+        },
+        {
+          "type": "doc_title",
+          "index": 4,
+          "bbox": [
+            0.259,
+            0.192,
+            0.787,
+            0.244
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "QUYẾT ĐỊNH Về việc phê duyệt cấp độ an toàn hệ thống thông tin"
+            }
+          ],
+          "level": 1
+        },
+        {
+          "type": "paragraph_title",
+          "index": 5,
+          "bbox": [
+            0.246,
+            0.271,
+            0.799,
+            0.293
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "TỔNG GIÁM ĐỐC BẢO HIỂM XÃ HỘI VIỆT NAM"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.185,
+            0.325,
+            0.816,
+            0.346
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Căn cứ "
+            },
+            {
+              "type": "hyperlink",
+              "url": "https://thuvienphapluat.vn/van-ban/Cong-nghe-thong-tin/Luat-an-toan-thong-tin-mang-2015-298365.aspx",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Luật An toàn thông tin mạng"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": " ngày 19 tháng 11 năm 2015;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.134,
+            0.352,
+            0.907,
+            0.392
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Căn cứ Nghị định số 85/2016/NĐ-CP ngày 01 tháng 7 năm 2016 của Chính phủ về bảo đảm an toàn hệ thống thông tin theo cấp độ;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.135,
+            0.397,
+            0.909,
+            0.456
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Căn cứ Nghị định số 89/2020/NĐ-CP ngày 04 tháng 8 năm 2020 của Chính phủ quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bảo hiểm xã hội Việt Nam;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.135,
+            0.461,
+            0.909,
+            0.541
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Căn cứ Thông tư số 12/2022/TT-BTTTT ngày 12 tháng 8 năm 2022 của Bộ trưởng Bộ Thông tin và Truyền thông quy định chi tiết và hướng dẫn một số điều của Nghị định 85/2016/NĐ-CP ngày 01 tháng 7 năm 2016 của Chính phủ về bảo đảm an toàn hệ thống thông tin theo cấp độ;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.137,
+            0.545,
+            0.909,
+            0.623
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Căn cứ Quyết định số 3735/QĐ-BHXH ngày 29 tháng 12 năm 2022 của Tổng Giám đốc Bảo hiểm xã hội Việt Nam ban hành quy chế quản lý, triển khai, vận hành và khai thác hệ thống hạ tầng thông tin trong ngành Bảo hiểm xã hội Việt Nam;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.137,
+            0.628,
+            0.909,
+            0.688
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Căn cứ Quyết định số 1668/QĐ-BHXH ngày 20 tháng 11 năm 2023 của Tổng Giám đốc Bảo hiểm xã hội Việt Nam ban hành quy chế bảo đảm an toàn hệ thống thông tin theo cấp độ ngành Bảo hiểm xã hội Việt Nam;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.186,
+            0.693,
+            0.762,
+            0.715
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Theo đề nghị của Giám đốc Trung tâm Công nghệ thông tin."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 13,
+          "bbox": [
+            0.463,
+            0.744,
+            0.63,
+            0.766
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "QUYẾT ĐỊNH:"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.136,
+            0.796,
+            0.907,
+            0.838
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Điều 1.",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " Phê duyệt cấp độ an toàn hệ thống thông tin “Ứng dụng VssID - Bảo hiểm xã hội số” tại hồ sơ đề xuất cấp độ kèm theo, cụ thể như sau:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 15,
+          "bbox": [
+            0.187,
+            0.844,
+            0.375,
+            0.865
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1. Thông tin chung"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 16,
+          "bbox": [
+            0.184,
+            0.868,
+            0.813,
+            0.891
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "a) Tên hệ thống thông tin: Ứng dụng VssID - Bảo hiểm xã hội số;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 17,
+          "bbox": [
+            0.184,
+            0.895,
+            0.871,
+            0.918
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "b) Đơn vị vận hành hệ thống thông tin: Trung tâm Công nghệ thông tin;"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 1,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.516,
+            0.044,
+            0.531,
+            0.058
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.137,
+            0.084,
+            0.908,
+            0.124
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "c) Địa chỉ: Số 6, phố Cương Kiên, phường Trung Văn, quận Nam Từ Liêm, thành phố Hà Nội."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.184,
+            0.128,
+            0.709,
+            0.151
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2. Cấp độ an toàn hệ thống thông tin đề xuất: Cấp độ 3"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 3,
+          "bbox": [
+            0.185,
+            0.156,
+            0.571,
+            0.177
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3. Phương án bảo đảm an toàn thông tin"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.135,
+            0.182,
+            0.91,
+            0.319
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "a) Phương án bảo đảm an toàn thông tin trong thiết kế hệ thống thông tin “Ứng dụng VssID - Bảo hiểm xã hội số” tương ứng với cấp độ 3 đáp ứng tiêu chuẩn quốc gia TCVN 11930:2017 “công nghệ thông tin - các kỹ thuật an toàn - yêu cầu cơ bản về an toàn hệ thống thông tin theo cấp độ”, Thông tư số 12/2022/TT-BTTTT ngày 12/8/2022 của Bộ Thông tin và Truyền thông quy định chi tiết và hướng dẫn một số điều của Nghị định 85/2016/NĐ-CP ngày 01/7/2016 của Chính phủ về bảo đảm an toàn hệ thống thông tin theo cấp độ;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.135,
+            0.323,
+            0.911,
+            0.46
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "b) Phương án bảo đảm an toàn thông tin trong quá trình vận hành hệ thống thông tin “Ứng dụng VssID - Bảo hiểm xã hội số” tương ứng với cấp độ 3 đáp ứng tiêu chuẩn quốc gia TCVN 11930:2017 “công nghệ thông tin - các kỹ thuật an toàn - yêu cầu cơ bản về an toàn hệ thống thông tin theo cấp độ”, Thông tư số 12/2022/TT-BTTTT ngày 12/8/2022 của Bộ Thông tin và Truyền thông quy định chi tiết và hướng dẫn một số điều của Nghị định 85/2016/NĐ-CP ngày 01/7/2016 của Chính phủ về bảo đảm an toàn hệ thống thông tin theo cấp độ."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 6,
+          "bbox": [
+            0.186,
+            0.463,
+            0.443,
+            0.484
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Điều 2. Tổ chức thực hiện"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "paragraph_title",
+          "index": 7,
+          "bbox": [
+            0.186,
+            0.491,
+            0.68,
+            0.511
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1. Trung tâm Công nghệ thông tin chịu trách nhiệm"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.137,
+            0.516,
+            0.909,
+            0.576
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "a) Thực hiện bảo vệ, bảo đảm an toàn hệ thống thông tin “Ứng dụng VssID - Bảo hiểm xã hội số” theo quy định của pháp luật và hướng dẫn, tiêu chuẩn, quy chuẩn an toàn thông tin;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.136,
+            0.581,
+            0.909,
+            0.641
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "b) Thực hiện triển khai phương án bảo đảm an toàn hệ thống thông tin đã được phê duyệt cấp độ cho hệ thống thông tin “Ứng dụng VssID - Bảo hiểm xã hội số” đầy đủ theo hồ sơ đề xuất cấp độ;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.136,
+            0.646,
+            0.908,
+            0.686
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "c) Định kỳ đánh giá hiệu quả của các biện pháp bảo đảm an toàn thông tin, báo cáo Bảo hiểm xã hội Việt Nam điều chỉnh nếu cần thiết;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.136,
+            0.691,
+            0.91,
+            0.751
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "d) Định kỳ hoặc đột xuất báo cáo công tác thực thi bảo đảm an toàn hệ thống thông tin “Ứng dụng VssID - Bảo hiểm xã hội số” theo yêu cầu của Bảo hiểm xã hội Việt Nam hoặc cơ quan quản lý nhà nước chuyên ngành có thẩm quyền;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.137,
+            0.755,
+            0.908,
+            0.796
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "đ) Phối hợp, thực hiện theo yêu cầu của cơ quan chức năng liên quan của Bộ Thông tin và Truyền thông trong công tác bảo đảm an toàn thông tin."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.137,
+            0.801,
+            0.91,
+            0.88
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2. Các đơn vị trực thuộc Bảo hiểm xã hội Việt Nam, Bảo hiểm xã hội các tỉnh, thành phố trực thuộc Trung ương sử dụng hệ thống thông tin “Ứng dụng VssID - Bảo hiểm xã hội số” tuân thủ quy trình vận hành, quy chế bảo đảm an toàn hệ thống thông tin theo quy định."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 2,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.516,
+            0.044,
+            0.531,
+            0.058
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.136,
+            0.083,
+            0.911,
+            0.183
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Điều 3.",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " Quyết định này có hiệu lực thi hành kể từ ngày ký. Giám đốc Trung tâm Công nghệ thông tin, Chánh Văn phòng Bảo hiểm xã hội Việt Nam, Thủ trưởng các đơn vị trực thuộc Bảo hiểm xã hội Việt Nam, Giám đốc Bảo hiểm xã hội các tỉnh, thành phố trực thuộc Trung ương và các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Quyết định này./."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.146,
+            0.213,
+            0.244,
+            0.23
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Nơi nhận:",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.609,
+            0.21,
+            0.819,
+            0.233
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "TỔNG GIÁM ĐỐC",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.146,
+            0.229,
+            0.261,
+            0.245
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Như Điều 3;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.146,
+            0.244,
+            0.29,
+            0.26
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Tổng Giám đốc;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.146,
+            0.259,
+            0.354,
+            0.276
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Các Phó Tổng Giám đốc;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.615,
+            0.325,
+            0.813,
+            0.351
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Nguyễn Thế Mạnh",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.146,
+            0.274,
+            0.305,
+            0.291
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Ban Chỉ đạo CĐS;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.146,
+            0.29,
+            0.294,
+            0.306
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Lưu: VT, CNTT."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "is_full_document": true,
+  "schema": "docvortex.middle",
+  "schema_version": "2.0"
+}

@@ -1,0 +1,294 @@
+{
+  "metadata": {
+    "file_suffix": "pdf",
+    "producer": {
+      "name": "mineru",
+      "version": "4.2.3"
+    },
+    "document": {
+      "authors": [
+        "python-docx"
+      ],
+      "languages": [
+        "en-US"
+      ],
+      "created_at": "2026-11-18T19:17:04+07:00",
+      "modified_at": "2026-11-18T19:17:04+07:00",
+      "creator_application": "Writer",
+      "producer_application": "LibreOffice 26.8.2.2 (AARCH64)",
+      "page_count": 3,
+      "page_count_kind": "physical"
+    }
+  },
+  "extensions": {
+    "mineru": {
+      "tier": "basic",
+      "parse_mode": "txt"
+    },
+    "docvortex_layout": {
+      "version": 1,
+      "pages": [
+        {
+          "page_idx": 0,
+          "width_pt": 612.0,
+          "height_pt": 792.0
+        },
+        {
+          "page_idx": 1,
+          "width_pt": 612.0,
+          "height_pt": 792.0
+        },
+        {
+          "page_idx": 2,
+          "width_pt": 612.0,
+          "height_pt": 792.0
+        }
+      ]
+    }
+  },
+  "pages": [
+    {
+      "page_idx": 0,
+      "blocks": [
+        {
+          "type": "doc_title",
+          "index": 0,
+          "bbox": [
+            0.099,
+            0.062,
+            0.815,
+            0.141
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "DANH MỤC LỖ HỔNG CẦN XỬ LÝ THÁNG 9/2026"
+            }
+          ],
+          "level": 1
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.096,
+            0.176,
+            0.89,
+            0.216
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Dữ liệu mẫu phục vụ thử nghiệm hệ thống deep.io. Mọi số liệu, tên người, mã CVE và địa chỉ trong tài liệu là giả lập."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.096,
+            0.229,
+            0.892,
+            0.27
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Danh mục tổng hợp lỗ hổng phát hiện qua đợt quét định kỳ tháng 9/2026 trên các hệ thống đang vận hành. Mã CVE là giả lập, không ứng với lỗ hổng thật."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 3,
+          "bbox": [
+            0.098,
+            0.297,
+            0.331,
+            0.318
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1. Tóm tắt theo mức độ"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.098,
+            0.324,
+            0.475,
+            0.344
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Bảng 1. Số lỗ hổng theo mức độ, tháng 9/2026."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 5,
+          "bbox": [
+            0.174,
+            0.355,
+            0.825,
+            0.438
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 5,
+              "bbox": [
+                0.174,
+                0.355,
+                0.825,
+                0.438
+              ],
+              "content": "<table><tbody><tr><td>Mức độ</td><td>Số lỗ hổng</td><td>Đã vá</td><td>Tỷ lệ đã vá (%)</td></tr><tr><td>Nghiêm trọng</td><td>13</td><td>2</td><td>15,4</td></tr><tr><td>Cao</td><td>22</td><td>7</td><td>31,8</td></tr><tr><td>Trung bình</td><td>40</td><td>10</td><td>25,0</td></tr><tr><td>Tổng</td><td>75</td><td>19</td><td>25,3</td></tr></tbody></table>"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 6,
+          "bbox": [
+            0.098,
+            0.465,
+            0.297,
+            0.485
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2. Danh sách chi tiết"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.098,
+            0.492,
+            0.507,
+            0.512
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Bảng 2. Danh sách lỗ hổng phát hiện tháng 9/2026."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 8,
+          "bbox": [
+            0.117,
+            0.523,
+            0.881,
+            0.921
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 8,
+              "bbox": [
+                0.117,
+                0.523,
+                0.881,
+                0.921
+              ],
+              "content": "<table><tbody><tr><td>ST T</td><td>Mã CVE</td><td>Hệ thống</td><td>CVS S</td><td>Mức độ</td><td>Trạng thái</td><td>Hạn xử lý</td></tr><tr><td>1</td><td>CVE-2026-09101</td><td>Hệ thống HR</td><td>9,4</td><td>Nghiêm trọng</td><td>Chờ bản vá</td><td>18/10/2026</td></tr><tr><td>2</td><td>CVE-2026-09102</td><td>Hệ thống kế toán</td><td>5,5</td><td>Trung bình</td><td>Đang xử lý</td><td>27/10/2026</td></tr><tr><td>3</td><td>CVE-2026-09103</td><td>CRM</td><td>8,0</td><td>Cao</td><td>Chờ bản vá</td><td>28/10/2026</td></tr><tr><td>4</td><td>CVE-2026-09104</td><td>Cổng thanh toán</td><td>4,1</td><td>Trung bình</td><td>Chờ bản vá</td><td>13/10/2026</td></tr><tr><td>5</td><td>CVE-2026-09105</td><td>Máy chủ AD</td><td>4,4</td><td>Trung bình</td><td>Chờ bản vá</td><td>26/11/2026</td></tr><tr><td>6</td><td>CVE-2026-09106</td><td>CRM</td><td>9,6</td><td>Nghiêm trọng</td><td>Chờ bản vá</td><td>02/11/2026</td></tr><tr><td>7</td><td>CVE-2026-09107</td><td>Kho dữ liệu</td><td>4,1</td><td>Trung bình</td><td>Đang xử lý</td><td>05/11/2026</td></tr><tr><td>8</td><td>CVE-2026-09108</td><td>Hệ thống kế toán</td><td>5,6</td><td>Trung bình</td><td>Đã vá</td><td>03/11/2026</td></tr><tr><td>9</td><td>CVE-2026-09109</td><td>Máy chủ email</td><td>5,9</td><td>Trung bình</td><td>Đang xử lý</td><td>26/11/2026</td></tr><tr><td>10</td><td>CVE-2026-09110</td><td>Hệ thống kế toán</td><td>7,2</td><td>Cao</td><td>Chấp nhận rủi ro</td><td>22/11/2026</td></tr><tr><td>11</td><td>CVE-2026-09111</td><td>Máy chủ AD</td><td>9,1</td><td>Nghiêm trọng</td><td>Đã vá</td><td>17/11/2026</td></tr><tr><td>12</td><td>CVE-2026-09112</td><td>Hệ thống HR</td><td>5,2</td><td>Trung bình</td><td>Chấp nhận rủi ro</td><td>18/10/2026</td></tr><tr><td>13</td><td>CVE-2026-09113</td><td>Hệ thống HR</td><td>8,0</td><td>Cao</td><td>Đang xử lý</td><td>07/11/2026</td></tr><tr><td>14</td><td>CVE-2026-09114</td><td>Máy chủ email</td><td>6,1</td><td>Trung bình</td><td>Đã vá</td><td>16/10/2026</td></tr><tr><td>15</td><td>CVE-2026-09115</td><td>CRM</td><td>7,7</td><td>Cao</td><td>Đang xử lý</td><td>17/11/2026</td></tr><tr><td>16</td><td>CVE-2026-09116</td><td>Cổng thanh toán</td><td>8,2</td><td>Cao</td><td>Chấp nhận rủi ro</td><td>28/11/2026</td></tr><tr><td>17</td><td>CVE-2026-09117</td><td>Hệ thống kế toán</td><td>9,1</td><td>Nghiêm trọng</td><td>Chấp nhận rủi ro</td><td>25/10/2026</td></tr><tr><td>18</td><td>CVE-2026-09118</td><td>Web nội bộ</td><td>6,5</td><td>Trung bình</td><td>Chờ bản vá</td><td>02/11/2026</td></tr><tr><td>19</td><td>CVE-2026-09119</td><td>VPN SSL</td><td>7,0</td><td>Cao</td><td>Đã vá</td><td>02/11/2026</td></tr></tbody></table>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 1,
+      "blocks": [
+        {
+          "type": "table",
+          "index": 0,
+          "bbox": [
+            0.117,
+            0.071,
+            0.881,
+            0.922
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 0,
+              "bbox": [
+                0.117,
+                0.071,
+                0.881,
+                0.922
+              ],
+              "content": "<table><tbody><tr><td>ST T</td><td>Mã CVE</td><td>Hệ thống</td><td>CVS S</td><td>Mức độ</td><td>Trạng thái</td><td>Hạn xử lý</td></tr><tr><td>20</td><td>CVE-2026-09120</td><td>Cổng API</td><td>8,0</td><td>Cao</td><td>Đã vá</td><td>08/11/2026</td></tr><tr><td>21</td><td>CVE-2026-09121</td><td>Máy chủ email</td><td>7,5</td><td>Cao</td><td>Đã vá</td><td>23/10/2026</td></tr><tr><td>22</td><td>CVE-2026-09122</td><td>Hệ thống HR</td><td>9,8</td><td>Nghiêm trọng</td><td>Đã vá</td><td>17/11/2026</td></tr><tr><td>23</td><td>CVE-2026-09123</td><td>Ứng dụng di động</td><td>6,9</td><td>Trung bình</td><td>Đang xử lý</td><td>21/10/2026</td></tr><tr><td>24</td><td>CVE-2026-09124</td><td>Hệ thống kế toán</td><td>6,5</td><td>Trung bình</td><td>Đã vá</td><td>19/10/2026</td></tr><tr><td>25</td><td>CVE-2026-09125</td><td>CRM</td><td>6,9</td><td>Trung bình</td><td>Chờ bản vá</td><td>12/11/2026</td></tr><tr><td>26</td><td>CVE-2026-09126</td><td>ERP</td><td>7,6</td><td>Cao</td><td>Chấp nhận rủi ro</td><td>02/10/2026</td></tr><tr><td>27</td><td>CVE-2026-09127</td><td>Cổng API</td><td>9,4</td><td>Nghiêm trọng</td><td>Chấp nhận rủi ro</td><td>18/10/2026</td></tr><tr><td>28</td><td>CVE-2026-09128</td><td>Ứng dụng di động</td><td>9,0</td><td>Nghiêm trọng</td><td>Đang xử lý</td><td>09/10/2026</td></tr><tr><td>29</td><td>CVE-2026-09129</td><td>VPN SSL</td><td>4,6</td><td>Trung bình</td><td>Đã vá</td><td>04/11/2026</td></tr><tr><td>30</td><td>CVE-2026-09130</td><td>Hệ thống kế toán</td><td>8,3</td><td>Cao</td><td>Đã vá</td><td>15/11/2026</td></tr><tr><td>31</td><td>CVE-2026-09131</td><td>ERP</td><td>6,0</td><td>Trung bình</td><td>Đang xử lý</td><td>06/10/2026</td></tr><tr><td>32</td><td>CVE-2026-09132</td><td>Cổng API</td><td>8,8</td><td>Cao</td><td>Đang xử lý</td><td>14/11/2026</td></tr><tr><td>33</td><td>CVE-2026-09133</td><td>Hệ thống HR</td><td>4,9</td><td>Trung bình</td><td>Chấp nhận rủi ro</td><td>07/10/2026</td></tr><tr><td>34</td><td>CVE-2026-09134</td><td>Máy chủ AD</td><td>5,2</td><td>Trung bình</td><td>Chờ bản vá</td><td>07/11/2026</td></tr><tr><td>35</td><td>CVE-2026-09135</td><td>Kho dữ liệu</td><td>7,3</td><td>Cao</td><td>Chấp nhận rủi ro</td><td>16/10/2026</td></tr><tr><td>36</td><td>CVE-2026-09136</td><td>Cổng thanh toán</td><td>4,0</td><td>Trung bình</td><td>Chấp nhận rủi ro</td><td>11/10/2026</td></tr><tr><td>37</td><td>CVE-2026-09137</td><td>CRM</td><td>7,4</td><td>Cao</td><td>Chấp nhận rủi ro</td><td>16/10/2026</td></tr><tr><td>38</td><td>CVE-2026-09138</td><td>Hệ thống kế toán</td><td>8,5</td><td>Cao</td><td>Đã vá</td><td>21/11/2026</td></tr><tr><td>39</td><td>CVE-2026-09139</td><td>Hệ thống HR</td><td>4,5</td><td>Trung bình</td><td>Đang xử lý</td><td>10/10/2026</td></tr><tr><td>40</td><td>CVE-2026-09140</td><td>Kho dữ liệu</td><td>4,7</td><td>Trung bình</td><td>Chờ bản vá</td><td>09/11/2026</td></tr><tr><td>41</td><td>CVE-2026-09141</td><td>Web nội bộ</td><td>8,8</td><td>Cao</td><td>Chấp nhận rủi ro</td><td>07/10/2026</td></tr><tr><td>42</td><td>CVE-2026-09142</td><td>Hệ thống HR</td><td>5,0</td><td>Trung bình</td><td>Chấp nhận rủi ro</td><td>09/10/2026</td></tr><tr><td>43</td><td>CVE-2026-09143</td><td>Web nội bộ</td><td>5,6</td><td>Trung bình</td><td>Chấp nhận rủi ro</td><td>12/10/2026</td></tr><tr><td>44</td><td>CVE-2026-09144</td><td>Cổng API</td><td>7,7</td><td>Cao</td><td>Chấp nhận rủi ro</td><td>20/11/2026</td></tr><tr><td>45</td><td>CVE-2026-09145</td><td>Hệ thống HR</td><td>5,8</td><td>Trung bình</td><td>Chờ bản vá</td><td>05/11/2026</td></tr><tr><td>46</td><td>CVE-2026-09146</td><td>Máy chủ AD</td><td>4,6</td><td>Trung bình</td><td>Đang xử lý</td><td>19/10/2026</td></tr><tr><td>47</td><td>CVE-2026-09147</td><td>Máy chủ email</td><td>9,6</td><td>Nghiêm trọng</td><td>Chấp nhận rủi ro</td><td>05/11/2026</td></tr><tr><td>48</td><td>CVE-2026-09148</td><td>Hệ thống kế toán</td><td>7,3</td><td>Cao</td><td>Chấp nhận rủi ro</td><td>04/10/2026</td></tr><tr><td>49</td><td>CVE-2026-09149</td><td>Hệ thống HR</td><td>4,2</td><td>Trung bình</td><td>Chấp nhận rủi ro</td><td>07/11/2026</td></tr><tr><td>50</td><td>CVE-2026-09150</td><td>Cổng API</td><td>9,6</td><td>Nghiêm trọng</td><td>Đang xử lý</td><td>04/10/2026</td></tr><tr><td>51</td><td>CVE-2026-09151</td><td>Hệ thống kế toán</td><td>5,3</td><td>Trung bình</td><td>Đã vá</td><td>01/11/2026</td></tr><tr><td>52</td><td>CVE-2026-09152</td><td>Cổng API</td><td>4,6</td><td>Trung bình</td><td>Chờ bản vá</td><td>01/10/2026</td></tr><tr><td>53</td><td>CVE-2026-09153</td><td>Máy chủ email</td><td>9,5</td><td>Nghiêm trọng</td><td>Đang xử lý</td><td>04/10/2026</td></tr><tr><td>54</td><td>CVE-2026-09154</td><td>Ứng dụng di động</td><td>5,8</td><td>Trung bình</td><td>Đã vá</td><td>28/10/2026</td></tr><tr><td>55</td><td>CVE-2026-09155</td><td>Cổng API</td><td>6,7</td><td>Trung bình</td><td>Chờ bản vá</td><td>22/11/2026</td></tr><tr><td>56</td><td>CVE-2026-09156</td><td>Hệ thống HR</td><td>5,2</td><td>Trung bình</td><td>Chờ bản vá</td><td>25/10/2026</td></tr><tr><td>57</td><td>CVE-2026-09157</td><td>Kho dữ liệu</td><td>5,6</td><td>Trung bình</td><td>Chờ bản vá</td><td>25/10/2026</td></tr><tr><td>58</td><td>CVE-2026-09158</td><td>Hệ thống kế toán</td><td>4,0</td><td>Trung bình</td><td>Đã vá</td><td>28/11/2026</td></tr></tbody></table>"
+            }
+          ],
+          "continues_prev": true
+        }
+      ]
+    },
+    {
+      "page_idx": 2,
+      "blocks": [
+        {
+          "type": "table",
+          "index": 0,
+          "bbox": [
+            0.118,
+            0.07,
+            0.881,
+            0.45
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 0,
+              "bbox": [
+                0.118,
+                0.07,
+                0.881,
+                0.45
+              ],
+              "content": "<table><tbody><tr><td>ST T</td><td>Mã CVE</td><td>Hệ thống</td><td>CVS S</td><td>Mức độ</td><td>Trạng thái</td><td>Hạn xử lý</td></tr><tr><td>59</td><td>CVE-2026-09159</td><td>Máy chủ email</td><td>7,6</td><td>Cao</td><td>Chấp nhận rủi ro</td><td>13/11/2026</td></tr><tr><td>60</td><td>CVE-2026-09160</td><td>ERP</td><td>7,0</td><td>Cao</td><td>Chấp nhận rủi ro</td><td>25/10/2026</td></tr><tr><td>61</td><td>CVE-2026-09161</td><td>Ứng dụng di động</td><td>5,6</td><td>Trung bình</td><td>Chấp nhận rủi ro</td><td>02/10/2026</td></tr><tr><td>62</td><td>CVE-2026-09162</td><td>Web nội bộ</td><td>5,8</td><td>Trung bình</td><td>Đang xử lý</td><td>20/10/2026</td></tr><tr><td>63</td><td>CVE-2026-09163</td><td>Kho dữ liệu</td><td>9,8</td><td>Nghiêm trọng</td><td>Đang xử lý</td><td>17/11/2026</td></tr><tr><td>64</td><td>CVE-2026-09164</td><td>Web nội bộ</td><td>7,6</td><td>Cao</td><td>Đã vá</td><td>18/11/2026</td></tr><tr><td>65</td><td>CVE-2026-09165</td><td>CRM</td><td>6,7</td><td>Trung bình</td><td>Đã vá</td><td>26/10/2026</td></tr><tr><td>66</td><td>CVE-2026-09166</td><td>CRM</td><td>4,8</td><td>Trung bình</td><td>Đang xử lý</td><td>03/11/2026</td></tr><tr><td>67</td><td>CVE-2026-09167</td><td>VPN SSL</td><td>5,0</td><td>Trung bình</td><td>Chờ bản vá</td><td>10/10/2026</td></tr><tr><td>68</td><td>CVE-2026-09168</td><td>Máy chủ email</td><td>9,4</td><td>Nghiêm trọng</td><td>Chờ bản vá</td><td>23/11/2026</td></tr><tr><td>69</td><td>CVE-2026-09169</td><td>VPN SSL</td><td>6,8</td><td>Trung bình</td><td>Chấp nhận rủi ro</td><td>17/10/2026</td></tr><tr><td>70</td><td>CVE-2026-09170</td><td>Máy chủ AD</td><td>4,1</td><td>Trung bình</td><td>Chờ bản vá</td><td>04/10/2026</td></tr><tr><td>71</td><td>CVE-2026-09171</td><td>CRM</td><td>7,4</td><td>Cao</td><td>Đã vá</td><td>05/11/2026</td></tr><tr><td>72</td><td>CVE-2026-09172</td><td>Hệ thống HR</td><td>4,3</td><td>Trung bình</td><td>Đã vá</td><td>11/11/2026</td></tr><tr><td>73</td><td>CVE-2026-09173</td><td>Web nội bộ</td><td>5,4</td><td>Trung bình</td><td>Đã vá</td><td>16/11/2026</td></tr><tr><td>74</td><td>CVE-2026-09174</td><td>Máy chủ email</td><td>9,6</td><td>Nghiêm trọng</td><td>Đang xử lý</td><td>10/11/2026</td></tr><tr><td>75</td><td>CVE-2026-09175</td><td>Ứng dụng di động</td><td>7,9</td><td>Cao</td><td>Chấp nhận rủi ro</td><td>03/11/2026</td></tr></tbody></table>"
+            },
+            {
+              "type": "table_footnote",
+              "index": 1,
+              "bbox": [
+                0.099,
+                0.45,
+                0.757,
+                0.469
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Ghi chú: lỗ hổng mức Nghiêm trọng phải được vá trong 7 ngày kể từ khi phát hiện."
+                }
+              ]
+            }
+          ],
+          "continues_prev": true
+        }
+      ]
+    }
+  ],
+  "is_full_document": true,
+  "schema": "docvortex.middle",
+  "schema_version": "2.0"
+}

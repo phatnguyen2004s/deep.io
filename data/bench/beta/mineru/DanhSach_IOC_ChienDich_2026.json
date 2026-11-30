@@ -1,0 +1,186 @@
+{
+  "metadata": {
+    "file_suffix": "pdf",
+    "producer": {
+      "name": "mineru",
+      "version": "4.2.3"
+    },
+    "document": {
+      "authors": [
+        "python-docx"
+      ],
+      "languages": [
+        "en-US"
+      ],
+      "created_at": "2026-11-18T20:33:06+07:00",
+      "modified_at": "2026-11-18T20:33:06+07:00",
+      "creator_application": "Writer",
+      "producer_application": "LibreOffice 26.8.2.2 (AARCH64)",
+      "page_count": 2,
+      "page_count_kind": "physical"
+    }
+  },
+  "extensions": {
+    "mineru": {
+      "tier": "basic",
+      "parse_mode": "txt"
+    },
+    "docvortex_layout": {
+      "version": 1,
+      "pages": [
+        {
+          "page_idx": 0,
+          "width_pt": 612.0,
+          "height_pt": 792.0
+        },
+        {
+          "page_idx": 1,
+          "width_pt": 612.0,
+          "height_pt": 792.0
+        }
+      ]
+    }
+  },
+  "pages": [
+    {
+      "page_idx": 0,
+      "blocks": [
+        {
+          "type": "doc_title",
+          "index": 0,
+          "bbox": [
+            0.099,
+            0.064,
+            0.806,
+            0.143
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "DANH SÁCH CHỈ DẤU XÂM PHẠM CHIẾN DỊCH MÙA THU 2026"
+            }
+          ],
+          "level": 1
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.096,
+            0.176,
+            0.889,
+            0.216
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Dữ liệu mẫu phục vụ thử nghiệm hệ thống deep.io. Mọi số liệu, tên người, mã CVE và địa chỉ trong tài liệu là giả lập."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.097,
+            0.229,
+            0.707,
+            0.249
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Các URL và tên miền được vô hiệu hoá theo quy ước [.] để tránh bấm nhầm."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 4,
+          "bbox": [
+            0.126,
+            0.293,
+            0.872,
+            0.789
+          ],
+          "content": [
+            {
+              "type": "table_caption",
+              "index": 3,
+              "bbox": [
+                0.098,
+                0.262,
+                0.442,
+                0.281
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Bảng 1. Chỉ dấu xâm phạm của chiến dịch."
+                }
+              ]
+            },
+            {
+              "type": "table_body",
+              "index": 4,
+              "bbox": [
+                0.126,
+                0.293,
+                0.872,
+                0.789
+              ],
+              "content": "<table><tbody><tr><td>STT</td><td>Loại</td><td>Giá trị (đã vô hiệu hoá)</td><td>Độ tin cậy</td></tr><tr><td>1</td><td>URL</td><td>hxxps://dang-nhap-587[.]example[.]net/xac-thuc</td><td>Cao</td></tr><tr><td>2</td><td>URL</td><td>hxxps://dang-nhap-354[.]example[.]net/xac-thuc</td><td>Cao</td></tr><tr><td>3</td><td>IPv4</td><td>203.0.113[.]29</td><td>Trung bình</td></tr><tr><td>4</td><td>IPv4</td><td>203.0.113[.]231</td><td>Trung bình</td></tr><tr><td>5</td><td>Tên miền</td><td>cap-nhat-977[.]example[.]org</td><td>Trung bình</td></tr><tr><td>6</td><td>Tên miền</td><td>cap-nhat-631[.]example[.]org</td><td>Trung bình</td></tr><tr><td>7</td><td>URL</td><td>hxxps://dang-nhap-166[.]example[.]net/xac-thuc</td><td>Trung bình</td></tr><tr><td>8</td><td>URL</td><td>hxxps://dang-nhap-300[.]example[.]net/xac-thuc</td><td>Cao</td></tr><tr><td>9</td><td>URL</td><td>hxxps://dang-nhap-906[.]example[.]net/xac-thuc</td><td>Cao</td></tr><tr><td>10</td><td>URL</td><td>hxxps://dang-nhap-249[.]example[.]net/xac-thuc</td><td>Trung bình</td></tr><tr><td>11</td><td>IPv4</td><td>203.0.113[.]4</td><td>Trung bình</td></tr><tr><td>12</td><td>URL</td><td>hxxps://dang-nhap-639[.]example[.]net/xac-thuc</td><td>Cao</td></tr><tr><td>13</td><td>IPv4</td><td>203.0.113[.]14</td><td>Trung bình</td></tr><tr><td>14</td><td>URL</td><td>hxxps://dang-nhap-684[.]example[.]net/xac-thuc</td><td>Cao</td></tr><tr><td>15</td><td>IPv4</td><td>203.0.113[.]217</td><td>Cao</td></tr><tr><td>16</td><td>IPv4</td><td>203.0.113[.]160</td><td>Cao</td></tr><tr><td>17</td><td>URL</td><td>hxxps://dang-nhap-420[.]example[.]net/xac-thuc</td><td>Trung bình</td></tr><tr><td>18</td><td>IPv4</td><td>203.0.113[.]195</td><td>Cao</td></tr><tr><td>19</td><td>Tên miền</td><td>cap-nhat-696[.]example[.]org</td><td>Cao</td></tr><tr><td>20</td><td>IPv4</td><td>203.0.113[.]167</td><td>Cao</td></tr><tr><td>21</td><td>IPv4</td><td>203.0.113[.]123</td><td>Trung bình</td></tr><tr><td>22</td><td>IPv4</td><td>203.0.113[.]213</td><td>Trung bình</td></tr><tr><td>23</td><td>URL</td><td>hxxps://dang-nhap-279[.]example[.]net/xac-thuc</td><td>Trung bình</td></tr><tr><td>24</td><td>Tên miền</td><td>cap-nhat-978[.]example[.]org</td><td>Trung bình</td></tr><tr><td>25</td><td>URL</td><td>hxxps://dang-nhap-663[.]example[.]net/xac-thuc</td><td>Trung bình</td></tr><tr><td>26</td><td>Tên miền</td><td>cap-nhat-257[.]example[.]org</td><td>Trung bình</td></tr><tr><td>27</td><td>IPv4</td><td>203.0.113[.]119</td><td>Trung bình</td></tr><tr><td>28</td><td>URL</td><td>hxxps://dang-nhap-472[.]example[.]net/xac-thuc</td><td>Cao</td></tr><tr><td>29</td><td>URL</td><td>hxxps://dang-nhap-447[.]example[.]net/xac-thuc</td><td>Cao</td></tr><tr><td>30</td><td>URL</td><td>hxxps://dang-nhap-805[.]example[.]net/xac-thuc</td><td>Trung bình</td></tr></tbody></table>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 1,
+      "blocks": [
+        {
+          "type": "table",
+          "index": 1,
+          "bbox": [
+            0.126,
+            0.102,
+            0.872,
+            0.438
+          ],
+          "content": [
+            {
+              "type": "table_caption",
+              "index": 0,
+              "bbox": [
+                0.099,
+                0.071,
+                0.25,
+                0.09
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Bảng 1 (tiếp theo)."
+                }
+              ]
+            },
+            {
+              "type": "table_body",
+              "index": 1,
+              "bbox": [
+                0.126,
+                0.102,
+                0.872,
+                0.438
+              ],
+              "content": "<table><tbody><tr><td>STT</td><td>Loại</td><td>Giá trị (đã vô hiệu hoá)</td><td>Độ tin cậy</td></tr><tr><td>31</td><td>IPv4</td><td>203.0.113[.]198</td><td>Trung bình</td></tr><tr><td>32</td><td>URL</td><td>hxxps://dang-nhap-898[.]example[.]net/xac-thuc</td><td>Cao</td></tr><tr><td>33</td><td>IPv4</td><td>203.0.113[.]164</td><td>Trung bình</td></tr><tr><td>34</td><td>IPv4</td><td>203.0.113[.]32</td><td>Cao</td></tr><tr><td>35</td><td>IPv4</td><td>203.0.113[.]112</td><td>Trung bình</td></tr><tr><td>36</td><td>URL</td><td>hxxps://dang-nhap-895[.]example[.]net/xac-thuc</td><td>Cao</td></tr><tr><td>37</td><td>Tên miền</td><td>cap-nhat-663[.]example[.]org</td><td>Cao</td></tr><tr><td>38</td><td>URL</td><td>hxxps://dang-nhap-769[.]example[.]net/xac-thuc</td><td>Trung bình</td></tr><tr><td>39</td><td>IPv4</td><td>203.0.113[.]42</td><td>Trung bình</td></tr><tr><td>40</td><td>IPv4</td><td>203.0.113[.]110</td><td>Cao</td></tr><tr><td>41</td><td>URL</td><td>hxxps://dang-nhap-793[.]example[.]net/xac-thuc</td><td>Cao</td></tr><tr><td>42</td><td>URL</td><td>hxxps://dang-nhap-804[.]example[.]net/xac-thuc</td><td>Cao</td></tr><tr><td>43</td><td>URL</td><td>hxxps://dang-nhap-278[.]example[.]net/xac-thuc</td><td>Cao</td></tr><tr><td>44</td><td>Tên miền</td><td>cap-nhat-693[.]example[.]org</td><td>Trung bình</td></tr><tr><td>45</td><td>URL</td><td>hxxps://dang-nhap-842[.]example[.]net/xac-thuc</td><td>Trung bình</td></tr><tr><td>46</td><td>URL</td><td>hxxps://dang-nhap-494[.]example[.]net/xac-thuc</td><td>Cao</td></tr><tr><td>47</td><td>URL</td><td>hxxps://dang-nhap-267[.]example[.]net/xac-thuc</td><td>Trung bình</td></tr><tr><td>48</td><td>Tên miền</td><td>cap-nhat-643[.]example[.]org</td><td>Trung bình</td></tr><tr><td>49</td><td>Tên miền</td><td>cap-nhat-922[.]example[.]org</td><td>Cao</td></tr><tr><td>50</td><td>URL</td><td>hxxps://dang-nhap-533[.]example[.]net/xac-thuc</td><td>Cao</td></tr></tbody></table>"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "is_full_document": true,
+  "schema": "docvortex.middle",
+  "schema_version": "2.0"
+}

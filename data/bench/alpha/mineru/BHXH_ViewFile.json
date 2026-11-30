@@ -1,0 +1,4608 @@
+{
+  "metadata": {
+    "file_suffix": "pdf",
+    "producer": {
+      "name": "mineru",
+      "version": "4.2.3"
+    },
+    "document": {
+      "authors": [
+        "Minh  Nguyen Tuan"
+      ],
+      "languages": [
+        "vi-VN"
+      ],
+      "created_at": "2024-08-30T09:58:00Z",
+      "modified_at": "2024-09-09T14:18:48+07:00",
+      "creator_application": "Microsoft Office Word",
+      "producer_application": "Aspose.Words for .NET 19.5; modified using iTextSharp™ 5.5.13.1 ©2000-2019 iText Group NV (AGPL-version)",
+      "page_count": 16,
+      "page_count_kind": "physical"
+    }
+  },
+  "extensions": {
+    "mineru": {
+      "tier": "basic",
+      "parse_mode": "txt"
+    },
+    "docvortex_layout": {
+      "version": 1,
+      "pages": [
+        {
+          "page_idx": 0,
+          "width_pt": 595.3499755859375,
+          "height_pt": 842.0
+        },
+        {
+          "page_idx": 1,
+          "width_pt": 595.3499755859375,
+          "height_pt": 842.0
+        },
+        {
+          "page_idx": 2,
+          "width_pt": 595.3499755859375,
+          "height_pt": 842.0
+        },
+        {
+          "page_idx": 3,
+          "width_pt": 595.3499755859375,
+          "height_pt": 842.0
+        },
+        {
+          "page_idx": 4,
+          "width_pt": 595.3499755859375,
+          "height_pt": 842.0
+        },
+        {
+          "page_idx": 5,
+          "width_pt": 595.3499755859375,
+          "height_pt": 842.0
+        },
+        {
+          "page_idx": 6,
+          "width_pt": 595.3499755859375,
+          "height_pt": 842.0
+        },
+        {
+          "page_idx": 7,
+          "width_pt": 595.3499755859375,
+          "height_pt": 842.0
+        },
+        {
+          "page_idx": 8,
+          "width_pt": 595.3499755859375,
+          "height_pt": 842.0
+        },
+        {
+          "page_idx": 9,
+          "width_pt": 595.3499755859375,
+          "height_pt": 842.0
+        },
+        {
+          "page_idx": 10,
+          "width_pt": 595.3499755859375,
+          "height_pt": 842.0
+        },
+        {
+          "page_idx": 11,
+          "width_pt": 595.3499755859375,
+          "height_pt": 842.0
+        },
+        {
+          "page_idx": 12,
+          "width_pt": 595.3499755859375,
+          "height_pt": 842.0
+        },
+        {
+          "page_idx": 13,
+          "width_pt": 595.3499755859375,
+          "height_pt": 842.0
+        },
+        {
+          "page_idx": 14,
+          "width_pt": 595.3499755859375,
+          "height_pt": 842.0
+        },
+        {
+          "page_idx": 15,
+          "width_pt": 595.3499755859375,
+          "height_pt": 842.0
+        }
+      ]
+    }
+  },
+  "pages": [
+    {
+      "page_idx": 0,
+      "blocks": [
+        {
+          "type": "doc_title",
+          "index": 0,
+          "bbox": [
+            0.119,
+            0.081,
+            0.933,
+            0.126
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "BẢO HIỂM XÃ HỘI VIỆT NAM CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc"
+            }
+          ],
+          "level": 1
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.177,
+            0.14,
+            0.386,
+            0.161
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Số: /QĐ-BHXH"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.516,
+            0.142,
+            0.881,
+            0.162
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Hà Nội, ngày tháng năm 2024"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 3,
+          "bbox": [
+            0.276,
+            0.193,
+            0.771,
+            0.255
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "QUYẾT ĐỊNH Quy trình ứng cứu sự cố an toàn thông tin mạng ngành Bảo hiểm xã hội Việt Nam"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "paragraph_title",
+          "index": 4,
+          "bbox": [
+            0.247,
+            0.282,
+            0.799,
+            0.305
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "TỔNG GIÁM ĐỐC BẢO HIỂM XÃ HỘI VIỆT NAM"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.185,
+            0.338,
+            0.816,
+            0.358
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Căn cứ Luật An toàn thông tin mạng ngày 19 tháng 11 năm 2015;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.134,
+            0.364,
+            0.908,
+            0.404
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Căn cứ Nghị định số 85/2016/NĐ-CP ngày 01 tháng 7 năm 2016 của Chính phủ về bảo đảm an toàn hệ thống thông tin theo cấp độ;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.135,
+            0.41,
+            0.909,
+            0.468
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Căn cứ Nghị định 89/2020/NĐ-CP, ngày 04 tháng 8 năm 2020 của Chính phủ quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bảo hiểm xã hội Việt Nam;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.136,
+            0.473,
+            0.909,
+            0.533
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Căn cứ Quyết định số 05/2017/QĐ-TTg ngày 16 tháng 3 năm 2017 của Thủ tướng Chính phủ quy định về hệ thống phương án ứng cứu khẩn cấp bảo đảm an toàn thông tin mạng quốc gia;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.136,
+            0.538,
+            0.909,
+            0.598
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Căn cứ Thông tư số 20/2017/TT-BTTTT ngày 12 tháng 9 năm 2017 của Bộ trưởng Bộ Thông tin và Truyền thông quy định về điều phối, ứng cứu sự cố an toàn thông tin mạng trên toàn quốc;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.136,
+            0.602,
+            0.909,
+            0.681
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Căn cứ Thông tư số 12/2022/TT-BTTTT ngày 12 tháng 8 năm 2022 của Bộ trưởng Bộ Thông tin và Truyền thông quy định chi tiết và hướng dẫn một số điều của Nghị định 85/2016/NĐ-CP ngày 01 tháng 7 năm 2016 của Chính phủ về bảo đảm an toàn hệ thống thông tin theo cấp độ;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.136,
+            0.685,
+            0.91,
+            0.745
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Căn cứ Quyết định 957/QĐ-BHXH ngày 05 tháng 7 năm2024 của Tổng Giám đốc Bảo hiểm xã hội Việt Nam về việc kiện toàn ban chỉ đạo chuyển đổi số ngành Bảo hiểm xã hội;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.137,
+            0.75,
+            0.909,
+            0.81
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Căn cứ Quyết định số 987/QĐ-BHXH ngày 11 tháng 7 năm 2024 của Tổng Giám đốc Bảo hiểm xã hội Việt Nam kiện toàn đội ứng cứu sự cố an toàn thông tin mạng ngành Bảo hiểm xã hội Việt Nam;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.137,
+            0.814,
+            0.909,
+            0.875
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Căn cứ Quyết định số 1738/QĐ-BHXH ngày 29 tháng 11 năm 2021 của Tổng Giám đốc Bảo hiểm xã hội Việt Nam ban hành Quy chế hoạt động Ban chỉ đạo và Tổ giúp việc Ban chỉ đạo Chuyển đổi số ngành Bảo hiểm xã hội Việt Nam;"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 1,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.516,
+            0.044,
+            0.531,
+            0.058
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.137,
+            0.084,
+            0.908,
+            0.144
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Căn cứ Kế hoạch số 3280/KH-BHXH ngày 29 tháng 8 năm 2018 của Bảo hiểm xã hội Việt Nam ứng phó sự cố bảo đảm an toàn thông tin mạng trong ngành Bảo hiểm xã hội Việt Nam;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.137,
+            0.148,
+            0.909,
+            0.208
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Căn cứ Quyết định số 2358/QĐ-BHXH ngày 19 tháng 9 năm 2022 của Tổng Giám đốc Bảo hiểm xã hội Việt Nam phê duyệt kiến trúc Chính phủ điện tử ngành Bảo hiểm xã hội Việt Nam, phiên bản 2.0;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.186,
+            0.212,
+            0.762,
+            0.235
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Theo đề nghị của Giám đốc Trung tâm Công nghệ thông tin."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 4,
+          "bbox": [
+            0.463,
+            0.264,
+            0.63,
+            0.287
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "QUYẾT ĐỊNH:"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.137,
+            0.317,
+            0.908,
+            0.359
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Điều 1.",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " Ban hành kèm theo Quyết định này “Quy trình ứng cứu sự cố an toàn thông tin mạng ngành Bảo hiểm xã hội Việt Nam”."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.184,
+            0.363,
+            0.664,
+            0.385
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Điều 2.",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " Quyết định này có hiệu lực kể từ ngày ký."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.137,
+            0.389,
+            0.91,
+            0.469
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Điều 3.",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " Giám đốc Trung tâm Công nghệ thông tin, Chánh Văn phòng Bảo hiểm xã hội Việt Nam, Thủ trưởng các đơn vị trực thuộc Bảo hiểm xã hội Việt Nam, Giám đốc Bảo hiểm xã hội các tỉnh, thành phố trực thuộc Trung ương và các tổ chức, cá nhân có liên quan chịu trách nhiệm thi hành Quyết định này./."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.147,
+            0.5,
+            0.244,
+            0.517
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Nơi nhận:",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.147,
+            0.515,
+            0.256,
+            0.532
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Như điều 3;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.609,
+            0.497,
+            0.817,
+            0.52
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "TỔNG GIÁM ĐỐC",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.148,
+            0.531,
+            0.289,
+            0.547
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Tổng Giám đốc;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.148,
+            0.545,
+            0.354,
+            0.562
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Các Phó Tổng Giám đốc;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.147,
+            0.561,
+            0.294,
+            0.578
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Lưu: VT, CNTT."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.615,
+            0.612,
+            0.812,
+            0.637
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Nguyễn Thế Mạnh",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 2,
+      "blocks": [
+        {
+          "type": "doc_title",
+          "index": 0,
+          "bbox": [
+            0.117,
+            0.08,
+            0.93,
+            0.125
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "BẢO HIỂM XÃ HỘI VIỆT NAM CỘNG HOÀ XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc"
+            }
+          ],
+          "level": 1
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.513,
+            0.142,
+            0.878,
+            0.162
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Hà Nội, ngày tháng năm 2024"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.138,
+            0.193,
+            0.908,
+            0.293
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "QUY TRÌNH Ứng cứu sự cố an toàn thông tin mạng ngành Bảo hiểm xã hội Việt Nam",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " (Ban hành kèm theo Quyết định số /QĐ-BHXH ngày tháng năm 2024 của Tổng Giám đốc Bảo hiểm xã hội Việt Nam)"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 3,
+          "bbox": [
+            0.186,
+            0.323,
+            0.428,
+            0.343
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "I. QUY ĐỊNH CHUNG"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "paragraph_title",
+          "index": 4,
+          "bbox": [
+            0.186,
+            0.349,
+            0.413,
+            0.369
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1. Phạm vi điều chỉnh"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.137,
+            0.376,
+            0.908,
+            0.416
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Quy trình này quy định trình tự và hướng dẫn thực hiện hoạt động ứng cứu sự cố an toàn thông tin mạng trong ngành Bảo hiểm xã hội Việt Nam."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 6,
+          "bbox": [
+            0.185,
+            0.42,
+            0.408,
+            0.442
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2. Đối tượng áp dụng"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.136,
+            0.447,
+            0.909,
+            0.507
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "a) Công chức, viên chức và người lao động tham gia quản lý, vận hành, duy trì, phát triển và bảo đảm an toàn thông tin mạng phục vụ hoạt động của các hệ thống thông tin của ngành Bảo hiểm xã hội Việt Nam."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.136,
+            0.511,
+            0.909,
+            0.552
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "b) Các tổ chức, cá nhân có kết nối, chia sẻ, sử dụng, khai thác hệ thống thông tin của ngành Bảo hiểm xã hội Việt Nam."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.135,
+            0.557,
+            0.91,
+            0.654
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "c) Các tổ chức, cá nhân cung cấp dịch vụ đường truyền; dịch vụ an toàn thông tin mạng; cung cấp thiết bị, dịch vụ bảo hành và hỗ trợ kỹ thuật; dịch vụ quản lý, vận hành; dịch vụ nâng cấp, phát triển và bảo trì phục vụ hoạt động của các hệ thống thông tin của ngành Bảo hiểm xã hội Việt Nam (sau đây gọi chung là Đơn vị cung cấp dịch vụ)."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 10,
+          "bbox": [
+            0.184,
+            0.658,
+            0.362,
+            0.679
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3. Các từ viết tắt"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.183,
+            0.685,
+            0.711,
+            0.706
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "a) BHXH là chữ viết tắt của cụm từ “bảo hiểm xã hội”."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.184,
+            0.711,
+            0.739,
+            0.733
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "b) CNTT là chữ viết tắt của cụm từ “công nghệ thông tin”"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.184,
+            0.738,
+            0.709,
+            0.759
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "c) ATTT là chữ viết tắt của cụm từ “an toàn thông tin”"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.184,
+            0.764,
+            0.723,
+            0.785
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "d) HTTT là chữ viết tắt của cụm từ “hệ thống thông tin”"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 15,
+          "bbox": [
+            0.184,
+            0.79,
+            0.687,
+            0.811
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "đ) ƯCSC là chữ viết tắt của cụm từ “ứng cứu sự cố”"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 16,
+          "bbox": [
+            0.186,
+            0.818,
+            0.392,
+            0.837
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "4. Giải thích từ ngữ"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 17,
+          "bbox": [
+            0.136,
+            0.843,
+            0.909,
+            0.904
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "a) Cơ quan điều phối quốc gia (sau đây gọi là Cơ quan điều phối) là Trung tâm ứng cứu khẩn cấp không gian mạng Việt Nam (VNCERT/CC) thuộc Cục An toàn thông tin - Bộ Thông tin và Truyền thông."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 3,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.516,
+            0.044,
+            0.531,
+            0.058
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "4"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.137,
+            0.084,
+            0.908,
+            0.144
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "b) Thường trực Ban Chỉ đạo ứng cứu khẩn cấp sự cố ATTT mạng ngành BHXH Việt Nam (sau đây gọi là Thường trực Ban Chỉ đạo) là Phó Tổng Giám đốc BHXH Việt Nam phụ trách lĩnh vực CNTT."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.137,
+            0.147,
+            0.908,
+            0.189
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "c) Trung tâm CNTT là Cơ quan thường trực về ứng cứu khẩn cấp sự cố ATTT mạng ngành BHXH Việt Nam."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.137,
+            0.194,
+            0.909,
+            0.254
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "d) Đội ứng cứu sự cố ATTT mạng ngành BHXH Việt Nam (sau đây gọi là Đội ứng cứu sự cố) là công chức, viên chức và lao động hợp đồng làm công tác ATTT mạng theo Quyết định số 987/QĐ-BHXH ngày 11/7/2024."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.136,
+            0.259,
+            0.91,
+            0.336
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "đ) Đơn vị vận hành HTTT là Trung tâm CNTT, Văn phòng, các đơn vị sự nghiệp trực thuộc BHXH Việt Nam, BHXH các tỉnh, thành phố trực thuộc Trung ương (sau đây gọi là BHXH tỉnh) có quản lý trực tiếp HTTT và các đơn vị được thuê vận hành HTTT."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.184,
+            0.342,
+            0.895,
+            0.363
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "e) Trung tâm NOC là Trung tâm vận hành HTTT ngành BHXH Việt Nam."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.137,
+            0.369,
+            0.909,
+            0.447
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "g) Giám sát an toàn HTTT (sau đây gọi là giám sát ATTT) là hoạt động lựa chọn đối tượng, công cụ giám sát, thu thập, phân tích thông tin trạng thái của đối tượng giám sát, báo cáo, cảnh báo hành vi xâm phạm ATTT hoặc có khả năng gây ra sự cố ATTT đối với HTTT."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.137,
+            0.452,
+            0.909,
+            0.511
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "h) Bộ phận tác nghiệp ứng cứu sự cố bảo đảm ATTT mạng (sau đây gọi tắt là Bộ phận tác nghiệp ƯCSC) gồm các đơn vị: Đội ứng cứu sự cố, Trung tâm NOC, Đơn vị cung cấp dịch vụ."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 8,
+          "bbox": [
+            0.186,
+            0.516,
+            0.501,
+            0.537
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "II. QUY TRÌNH THỰC HIỆN"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "paragraph_title",
+          "index": 9,
+          "bbox": [
+            0.187,
+            0.543,
+            0.4,
+            0.564
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1. Nguyên tắc chung"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.136,
+            0.568,
+            0.909,
+            0.646
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Nguyên tắc điều phối, ƯCSC bảo đảm tuân thủ theo đúng quy định tại Điều 4 Thông tư số 20/2017/TT-BTTTT ngày 12/9/2017 của Bộ trưởng Bộ Thông tin và Truyền thông quy định về điều phối, ƯCSC ATTT mạng trên toàn quốc, cụ thể như sau:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.184,
+            0.652,
+            0.846,
+            0.674
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "a) Tuân thủ các quy định pháp luật về điều phối, ƯCSC ATTT mạng."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.184,
+            0.678,
+            0.84,
+            0.7
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "b) Chủ động, kịp thời, nhanh chóng, chính xác, đồng bộ và hiệu quả."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.137,
+            0.704,
+            0.907,
+            0.746
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "c) Phối hợp chặt chẽ, chính xác, đồng bộ và hiệu quả giữa các cơ quan tổ chức, doanh nghiệp trong nước và nước ngoài."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.137,
+            0.75,
+            0.907,
+            0.791
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "d) ƯCSC trước hết phải được thực hiện, xử lý bằng lực lượng tại chỗ và trách nhiệm chính của chủ quản HTTT."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 15,
+          "bbox": [
+            0.137,
+            0.795,
+            0.907,
+            0.836
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "đ) Tuân thủ các điều kiện, nguyên tắc ưu tiên về duy trì hoạt động của HTTT đã được cấp thẩm quyền phê duyệt trong kế hoạch ứng phó sự cố."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 16,
+          "bbox": [
+            0.137,
+            0.841,
+            0.909,
+            0.882
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "e) Thông tin trao đổi trong mạng lưới phải được kiểm tra, xác thực đối tượng trước khi thực hiện các bước tác nghiệp tiếp theo."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 4,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.516,
+            0.044,
+            0.531,
+            0.058
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "5"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.136,
+            0.084,
+            0.909,
+            0.144
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "g) Bảo đảm bí mật thông tin biết được khi tham gia, thực hiện các hoạt động ƯCSC theo yêu cầu của Cơ quan điều phối hoặc cơ quan tổ chức, cá nhân gặp sự cố."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 2,
+          "bbox": [
+            0.19,
+            0.149,
+            0.712,
+            0.17
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2. Quy trình ứng cứu sự cố an toàn thông tin mạng"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.137,
+            0.175,
+            0.908,
+            0.215
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "a) Quy trình ƯCSC ATTT mạng nghiêm trọng: Thực hiện theo các bước tại Mục 2 Phụ lục kèm theo."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.137,
+            0.221,
+            0.908,
+            0.26
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "b) Quy trình ƯCSC ATTT mạng thông thường: Thực hiện theo các bước tại Mục 3 Phụ lục kèm theo."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 5,
+          "bbox": [
+            0.186,
+            0.264,
+            0.487,
+            0.286
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "III. TỔ CHỨC THỰC HIỆN"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "paragraph_title",
+          "index": 6,
+          "bbox": [
+            0.186,
+            0.292,
+            0.538,
+            0.313
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1. Trung tâm Công nghệ thông tin"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.136,
+            0.318,
+            0.909,
+            0.358
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "a) Tổ chức triển khai quy trình ƯCSC ATTT mạng trong ngành BHXH Việt Nam."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.136,
+            0.364,
+            0.908,
+            0.403
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "b) Chủ trì, hướng dẫn thực hiện các quy trình ƯCSC ATTT trong ngành BHXH Việt Nam."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.137,
+            0.409,
+            0.908,
+            0.449
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "c) Theo dõi, đôn đốc, kiểm tra và đánh giá tình hình triển khai, tuân thủ quy trình ƯCSC ATTT mạng trong ngành BHXH Việt Nam."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.137,
+            0.455,
+            0.908,
+            0.495
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "d) Chủ trì, giám sát ATTT và thực hiện các quy trình ƯCSC ATTT tại các Trung tâm dữ liệu Ngành."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.136,
+            0.499,
+            0.909,
+            0.578
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "đ) Đề xuất, báo cáo Tổng Giám đốc BHXH Việt Nam xem xét, điều chỉnh quy trình ƯCSC ATTT mạng trong ngành BHXH Việt Nam khi có thay đổi về chính sách và yêu cầu thực tế triển khai ứng dụng CNTT phát triển Chính phủ số và bảo đảm ATTT mạng tại BHXH Việt Nam."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 12,
+          "bbox": [
+            0.184,
+            0.584,
+            0.576,
+            0.605
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2. Đơn vị vận hành hệ thống thông tin"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.137,
+            0.609,
+            0.909,
+            0.649
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "a) Tuân thủ triển khai quy trình ƯCSC ATTT mạng trong ngành BHXH Việt Nam."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.137,
+            0.655,
+            0.907,
+            0.695
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "b) Phối hợp với Trung tâm CNTT trong quá trình ƯCSC ATTT trong ngành BHXH Việt Nam."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 15,
+          "bbox": [
+            0.137,
+            0.7,
+            0.909,
+            0.74
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "c) Chủ trì trong việc triển khai các biện pháp giám sát ATTT tại đơn vị và các đơn vị trực thuộc."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 16,
+          "bbox": [
+            0.184,
+            0.745,
+            0.4,
+            0.767
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3. Đội ứng cứu sự cố"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 17,
+          "bbox": [
+            0.137,
+            0.773,
+            0.909,
+            0.811
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "a) Chủ trì các hoạt động ƯCSC theo các quy trình ƯCSC ATTT trong ngành BHXH Việt Nam."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 18,
+          "bbox": [
+            0.137,
+            0.817,
+            0.909,
+            0.856
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "b) Phối hợp với Trung tâm CNTT trong quá trình ƯCSC ATTT trong ngành BHXH Việt Nam./."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 5,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.516,
+            0.044,
+            0.531,
+            0.059
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "6"
+            }
+          ]
+        },
+        {
+          "type": "doc_title",
+          "index": 1,
+          "bbox": [
+            0.21,
+            0.084,
+            0.885,
+            0.144
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Phụ lục QUY TRÌNH ỨNG CỨU SỰ CỐ AN TOÀN THÔNG TIN MẠNG NGÀNH BẢO HIỂM XÃ HỘI VIỆT NAM"
+            }
+          ],
+          "level": 1
+        },
+        {
+          "type": "image",
+          "index": 3,
+          "bbox": [
+            0.189,
+            0.199,
+            0.903,
+            0.86
+          ],
+          "content": [
+            {
+              "type": "image_caption",
+              "index": 2,
+              "bbox": [
+                0.187,
+                0.173,
+                0.406,
+                0.195
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "1. Quy trình tổng thể"
+                }
+              ]
+            },
+            {
+              "type": "image_body",
+              "index": 3,
+              "bbox": [
+                0.189,
+                0.199,
+                0.903,
+                0.86
+              ],
+              "content": ""
+            },
+            {
+              "type": "image_caption",
+              "index": 4,
+              "bbox": [
+                0.235,
+                0.868,
+                0.86,
+                0.891
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Hình 1. Quy trình ứng cứu sự cố an toàn thông tin mạng tổng thể"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 6,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.518,
+            0.044,
+            0.53,
+            0.058
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "7"
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 2,
+          "bbox": [
+            0.188,
+            0.109,
+            0.905,
+            0.887
+          ],
+          "content": [
+            {
+              "type": "image_caption",
+              "index": 1,
+              "bbox": [
+                0.186,
+                0.084,
+                0.844,
+                0.106
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "2. Quy trình ứng cứu sự cố an toàn thông tin mạng nghiêm trọng"
+                }
+              ]
+            },
+            {
+              "type": "image_body",
+              "index": 2,
+              "bbox": [
+                0.188,
+                0.109,
+                0.905,
+                0.887
+              ],
+              "content": ""
+            },
+            {
+              "type": "image_caption",
+              "index": 3,
+              "bbox": [
+                0.21,
+                0.897,
+                0.885,
+                0.919
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Hình 2. Quy trình ứng cứu sự cố an toàn thông tin mạng nghiêm trọng"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 7,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.516,
+            0.044,
+            0.531,
+            0.058
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "8"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.137,
+            0.11,
+            0.907,
+            0.152
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Trường hợp có nhiều sự cố đơn lẻ xảy ra cùng lúc, thực hiện đồng thời các quy trình tương ứng với từng sự cố."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.136,
+            0.156,
+            0.907,
+            0.196
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Đơn vị chủ trì có trách nhiệm chủ động trong các bước thực hiện, đơn vị phối hợp bố trí nguồn lực để sẵn sàng tham gia với đơn vị chủ trì."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.184,
+            0.201,
+            0.831,
+            0.222
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Quy trình ƯCSC ATTT mạng nghiêm trọng bao gồm các bước sau:"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 4,
+          "bbox": [
+            0.186,
+            0.227,
+            0.541,
+            0.248
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2.1. Phát hiện hoặc tiếp nhận sự cố"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.184,
+            0.254,
+            0.797,
+            0.274
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "a) Đơn vị chủ trì: "
+            },
+            {
+              "type": "text",
+              "content": "Đơn vị vận hành HTTT, Trung tâm CNTT",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": "."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.184,
+            0.279,
+            0.904,
+            0.301
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "b) Đơn vị phối hợp: Đội ƯCSC, Trung tâm NOC, Đơn vị cung cấp dịch vụ."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.136,
+            0.307,
+            0.909,
+            0.423
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "c) Nội dung thực hiện: Đơn vị vận hành HTTT tin chịu trách nhiệm liên tục theo dõi, phát hiện các tấn công, sự cố đối với hệ thống được giao quản lý, vận hành. Trung tâm CNTT là đơn vị đầu mối tổ chức các hoạt động theo dõi, giám sát, phát hiện các sự cố, tấn công mạng trong ngành BHXH Việt Nam và tiếp nhận thông báo về sự cố ATTT mạng từ Cơ quan điều phối, nguồn xã hội, thông tin mạng lưới..."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 8,
+          "bbox": [
+            0.185,
+            0.428,
+            0.716,
+            0.449
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2.2. Xác minh, phân tích, đánh giá và phân loại sự cố"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.184,
+            0.455,
+            0.548,
+            0.475
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "a) Đơn vị chủ trì: "
+            },
+            {
+              "type": "text",
+              "content": "Trung tâm CNTT",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": "."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.137,
+            0.481,
+            0.907,
+            0.52
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "b) Đơn vị phối hợp: Đội ƯCSC, Trung tâm NOC, Đơn vị vận hành HTTT, Đơn vị cung cấp dịch vụ."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.185,
+            0.527,
+            0.407,
+            0.547
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "c) Nội dung thực hiện:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.136,
+            0.552,
+            0.908,
+            0.611
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Xác minh sự cố: Trung tâm CNTT phối hợp cùng Đội ƯCSC, Trung tâm NOC, Đơn vị vận hành HTTT, Đơn vị cung cấp dịch vụ xác minh sự cố bao gồm các thông tin sau:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.185,
+            0.617,
+            0.374,
+            0.637
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "+ Tình trạng sự cố;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.186,
+            0.643,
+            0.349,
+            0.663
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "+ Mức độ sự cố;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 15,
+          "bbox": [
+            0.185,
+            0.669,
+            0.498,
+            0.689
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "+ Phạm vi ảnh hưởng của sự cố;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 16,
+          "bbox": [
+            0.185,
+            0.694,
+            0.528,
+            0.716
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "+ Đối tượng, địa điểm xảy ra sự cố."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 17,
+          "bbox": [
+            0.137,
+            0.721,
+            0.907,
+            0.762
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Phân loại sự cố: Trung tâm CNTT có trách nhiệm phân loại sự cố và triển khai tiếp sau khi xác minh được sự cố:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 18,
+          "bbox": [
+            0.136,
+            0.767,
+            0.909,
+            0.827
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "+ Trường hợp sự cố được phân loại thông thường thì Trung tâm CNTT thông báo cho các bên liên quan để tiếp tục triển khai theo phương án ƯCSC ATTT thông thường;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 19,
+          "bbox": [
+            0.136,
+            0.832,
+            0.909,
+            0.911
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "+ Trường hợp sự cố được phân loại nghiêm trọng thì Trung tâm CNTT báo cáo Thường trực Ban chỉ đạo và Cơ quan điều phối về sự cố nghiêm trọng cùng với các đề xuất: Phương án ứng cứu; Các đơn vị tham gia lực lượng ứng cứu; Nguồn lực cần thiết để ƯCSC; Dự kiến triệu tập Bộ phận tác nghiệp ƯCSC."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 8,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.516,
+            0.044,
+            0.531,
+            0.057
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "9"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.135,
+            0.084,
+            0.908,
+            0.125
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2.3. Quyết định lựa chọn phương án và triệu tập các thành viên của Bộ phận tác nghiệp ứng cứu sự cố",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.184,
+            0.13,
+            0.623,
+            0.15
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "a) Đơn vị chủ trì: "
+            },
+            {
+              "type": "text",
+              "content": "Thường trực Ban chỉ đạo.",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.136,
+            0.156,
+            0.909,
+            0.254
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "b) Nội dung thực hiện: Thường trực Ban chỉ đạo căn cứ theo báo cáo của Trung tâm CNTT xem xét quyết định quyết định phương án ứng cứu khẩn cấp và triệu tập Bộ phận tác nghiệp ƯCSC để ứng cứu, xử lý sự cố. Tùy theo tình hình thực tế, các đơn vị thuộc Bộ phận tác nghiệp ƯCSC được huy động phù hợp với phương án ứng cứu được lựa chọn, đặc thù của sự cố."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 4,
+          "bbox": [
+            0.186,
+            0.258,
+            0.625,
+            0.279
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2.4. Triển khai phương án ứng cứu ban đầu"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.184,
+            0.285,
+            0.548,
+            0.305
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "a) Đơn vị chủ trì: "
+            },
+            {
+              "type": "text",
+              "content": "Trung tâm CNTT",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": "."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.137,
+            0.311,
+            0.907,
+            0.351
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "b) Đơn vị phối hợp: Đội ƯCSC, Trung tâm NOC, Đơn vị vận hành HTTT, Đơn vị cung cấp dịch vụ."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.137,
+            0.357,
+            0.909,
+            0.415
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "c) Nội dung thực hiện: Trung tâm CNTT phối hợp với Đơn vị vận hành HTTT, các đơn vị thuộc Bộ phận tác nghiệp ƯCSC tiến hành các biện pháp ứng cứu ban đầu gồm:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.185,
+            0.42,
+            0.699,
+            0.442
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Xác định phạm vi, đối tượng, mục tiêu cần ứng cứu:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.185,
+            0.447,
+            0.497,
+            0.468
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "+ Các sự cố liên quan đã xảy ra;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.185,
+            0.473,
+            0.498,
+            0.495
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "+ Đối tượng đang bị ảnh hưởng;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.185,
+            0.5,
+            0.429,
+            0.52
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "+ Phạm vi bị ảnh hưởng;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.136,
+            0.525,
+            0.907,
+            0.565
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "+ Các mục tiêu ưu tiên trong khắc phục sự cố (khôi phục hoạt động, bảo đảm bí mật dữ liệu; bảo đảm tính toàn vẹn dữ liệu);"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.185,
+            0.571,
+            0.729,
+            0.592
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "+ Diễn biến tình hình và phương thức thủ đoạn tấn công;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.188,
+            0.597,
+            0.643,
+            0.618
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "+ Dự đoán các diễn biến tiếp theo có thể xảy ra."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 15,
+          "bbox": [
+            0.136,
+            0.622,
+            0.909,
+            0.684
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Điều phối các hoạt động ứng cứu ban đầu: Trung tâm CNTT thực hiện điều phối và chia sẻ thông tin, tài liệu liên quan đến tình huống ứng cứu cho các thành viên tham gia theo chức năng, nhiệm vụ được giao."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 16,
+          "bbox": [
+            0.136,
+            0.688,
+            0.909,
+            0.748
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Báo cáo sự cố trên mạng lưới ứng cứu quốc gia: Trung tâm CNTT (thành viên mạng lưới ƯCSC quốc gia) thực hiện báo cáo với Cơ quan điều phối hoặc cảnh báo có khả năng xảy ra các sự cố tương tự đến Ban Điều hành mạng lưới."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 17,
+          "bbox": [
+            0.136,
+            0.752,
+            0.909,
+            0.851
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Tiến hành các biện pháp khôi phục tạm thời: Trung tâm CNTT phối hợp với Bộ phận tác nghiệp ƯCSC, Đơn vị cung cấp dịch vụ và các cơ quan chức năng tiến hành khôi phục một số hoạt động, dữ liệu hoặc kết nối cần thiết nhất để giảm thiểu thiệt hại đối với HTTT, ảnh hưởng uy tín của cơ quan BHXH Việt Nam hoặc gây ảnh hưởng xấu tới xã hội."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 18,
+          "bbox": [
+            0.137,
+            0.855,
+            0.909,
+            0.897
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Xử lý hậu quả ban đầu: Trung tâm CNTT tiến hành các biện pháp khắc phục khẩn cấp các hậu quả, thiệt hại do tấn công mạng gây ra làm ảnh hưởng đến"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 9,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.512,
+            0.043,
+            0.537,
+            0.059
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "10"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.135,
+            0.084,
+            0.908,
+            0.123
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "người dân, xã hội, cơ quan, tổ chức khác theo yêu cầu của Thường trực Ban Chỉ đạo:"
+            }
+          ],
+          "continues_prev": true
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.183,
+            0.128,
+            0.78,
+            0.151
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "+ Sẵn sàng hệ thống, thiết bị, đường truyền, kết nối dự phòng;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.184,
+            0.155,
+            0.907,
+            0.177
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "+ Chuẩn bị thực hiện chuyển đổi hoạt động sang hệ thống, thiết bị dự phòng."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.135,
+            0.182,
+            0.91,
+            0.3
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Ngăn chặn, xử lý các hành vi đã được phát hiện: Trung tâm CNTT phối hợp các cơ quan chức năng triển khai hỗ trợ phát hiện và xử lý các nguồn phát tán tấn công, ngăn chặn các tấn công từ bên ngoài vào HTTT bị sự cố. Thường trực Ban Chỉ đạo chỉ đạo cung cấp các thông tin, chứng cứ liên quan đến các hành vi vi phạm pháp luật có yếu tố cấu thành tội phạm (nếu có) để các cơ quan chức năng thuộc Bộ Công an tiến hành điều tra, xác minh và ngăn chặn tội phạm."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 5,
+          "bbox": [
+            0.184,
+            0.304,
+            0.636,
+            0.325
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2.5. Triển khai phương án ứng cứu khẩn cấp"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "paragraph_title",
+          "index": 6,
+          "bbox": [
+            0.185,
+            0.33,
+            0.438,
+            0.351
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2.5.1. Chỉ đạo xử lý sự cố"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.184,
+            0.357,
+            0.622,
+            0.378
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "a) Đơn vị chủ trì: "
+            },
+            {
+              "type": "text",
+              "content": "Thường trực Ban chỉ đạo",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": "."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.136,
+            0.383,
+            0.91,
+            0.481
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "b) Nội dung thực hiện: Thường trực Ban Chỉ đạo lựa chọn phương án ứng cứu và chỉ đạo Trung tâm CNTT, Bộ phận tác nghiệp ƯCSC triển khai theo phương án lựa chọn. Trong quá trình ứng cứu, tùy thuộc vào diễn biến tình hình thực tế, Thường trực Ban chỉ đạo có thể quyết định bổ sung thành phần tham gia tác nghiệp ứng cứu khẩn cấp."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 9,
+          "bbox": [
+            0.185,
+            0.485,
+            0.518,
+            0.507
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2.5.2. Điều phối công tác ứng cứu"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.184,
+            0.512,
+            0.548,
+            0.532
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "a) Đơn vị chủ trì: "
+            },
+            {
+              "type": "text",
+              "content": "Trung tâm CNTT",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": "."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.137,
+            0.537,
+            0.909,
+            0.596
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "b) Nội dung thực hiện: Trung tâm CNTT thực hiện công tác điều phối ứng cứu và giám sát cơ chế phối hợp, chia sẻ thông tin theo phương án ứng cứu được lựa chọn."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 12,
+          "bbox": [
+            0.185,
+            0.602,
+            0.551,
+            0.623
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2.5.3. Phát ngôn và công bố thông tin"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.184,
+            0.629,
+            0.622,
+            0.65
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "a) Đơn vị chủ trì: "
+            },
+            {
+              "type": "text",
+              "content": "Thường trực Ban chỉ đạo",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": "."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.136,
+            0.655,
+            0.91,
+            0.732
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "b) Nội dung thực hiện: Thường trực Ban Chỉ đạo chỉ định người phát ngôn, cung cấp thông tin; quyết định địa điểm, nội dung, thời điểm phát ngôn, cung cấp thông tin cho các cơ quan thông tin đại chúng, các cá nhân và tổ chức có liên quan đến sự cố."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 15,
+          "bbox": [
+            0.186,
+            0.739,
+            0.429,
+            0.759
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2.5.4. Thu thập thông tin"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 16,
+          "bbox": [
+            0.184,
+            0.765,
+            0.548,
+            0.785
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "a) Đơn vị chủ trì: "
+            },
+            {
+              "type": "text",
+              "content": "Trung tâm CNTT",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": "."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 17,
+          "bbox": [
+            0.136,
+            0.791,
+            0.908,
+            0.831
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "b) Đơn vị phối hợp: Đội ƯCSC, Trung tâm NOC, Đơn vị vận hành HTTT, Đơn vị cung cấp dịch vụ."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 18,
+          "bbox": [
+            0.135,
+            0.837,
+            0.91,
+            0.896
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "c) Nội dung thực hiện: Trung tâm CNTT cùng với Đơn vị vận hành HTTT phối hợp tiến hành thu thập, tổng hợp và chia sẻ, cung cấp thông tin cho các đơn vị thuộc thành phần tác nghiệp ƯCSC."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 10,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.512,
+            0.043,
+            0.535,
+            0.059
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "11"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 1,
+          "bbox": [
+            0.185,
+            0.084,
+            0.678,
+            0.105
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2.5.5. Phân tích, giám sát tình hình liên quan sự cố"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.184,
+            0.111,
+            0.549,
+            0.131
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "a) Đơn vị chủ trì: "
+            },
+            {
+              "type": "text",
+              "content": "Trung tâm CNTT",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": "."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.136,
+            0.136,
+            0.908,
+            0.177
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "b) Đơn vị phối hợp: Đội ƯCSC, Trung tâm NOC, Đơn vị vận hành HTTT, Đơn vị cung cấp dịch vụ."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.184,
+            0.183,
+            0.407,
+            0.203
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "c) Nội dung thực hiện:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.135,
+            0.208,
+            0.909,
+            0.268
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Trung tâm CNTT phối hợp với Đơn vị vận hành HTTT thực hiện giám sát liên tục diễn biến sự cố và thông báo, cập nhật đến các đơn vị trong Bộ phận tác nghiệp ƯCSC."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.135,
+            0.273,
+            0.91,
+            0.371
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Các đơn vị thuộc Bộ phận tác nghiệp ƯCSC dựa trên các thông tin thu thập được, sử dụng các nguồn lực, phương tiện và các quy trình nghiệp vụ của mình để tiến hành phân tích sự cố. Kết quả phân tích sự cố được báo cáo Thường trực Ban Chỉ đạo, Trung tâm CNTT và chia sẻ trong nhóm tác nghiệp ứng cứu khẩn cấp để phục vụ ứng cứu, khắc phục sự cố."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 7,
+          "bbox": [
+            0.186,
+            0.375,
+            0.412,
+            0.396
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2.5.6. Khắc phục sự cố"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.184,
+            0.402,
+            0.548,
+            0.422
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "a) Đơn vị chủ trì: "
+            },
+            {
+              "type": "text",
+              "content": "Trung tâm CNTT",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": "."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.137,
+            0.428,
+            0.908,
+            0.468
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "b) Đơn vị phối hợp: Đội ƯCSC, Trung tâm NOC, Đơn vị vận hành HTTT, Đơn vị cung cấp dịch vụ."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.185,
+            0.474,
+            0.407,
+            0.494
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "c) Nội dung thực hiện:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.185,
+            0.499,
+            0.641,
+            0.52
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Sao lưu hệ thống trước và sau khi xử lý sự cố;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.185,
+            0.525,
+            0.596,
+            0.546
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Tiêu diệt các mã độc, phần mềm độc hại;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.186,
+            0.551,
+            0.577,
+            0.572
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Khôi phục hệ thống, dữ liệu và kết nối;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.186,
+            0.578,
+            0.463,
+            0.599
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Cấu hình hệ thống an toàn;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 15,
+          "bbox": [
+            0.185,
+            0.603,
+            0.728,
+            0.625
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Kiểm tra thử toàn bộ hệ thống sau khi khắc phục sự cố;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 16,
+          "bbox": [
+            0.185,
+            0.63,
+            0.512,
+            0.651
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Khắc phục các điểm yếu ATTT;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 17,
+          "bbox": [
+            0.184,
+            0.655,
+            0.901,
+            0.678
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Bổ sung các thiết bị, phần cứng, phần mềm bảo đảm ATTT cho hệ thống;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 18,
+          "bbox": [
+            0.137,
+            0.683,
+            0.909,
+            0.723
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Triển khai theo dõi, giám sát, ngăn chặn khả năng lặp lại sự cố hoặc xảy ra các sự cố tương tự."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 19,
+          "bbox": [
+            0.185,
+            0.729,
+            0.498,
+            0.75
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2.5.7. Ngăn chặn, xử lý hậu quả"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 20,
+          "bbox": [
+            0.184,
+            0.755,
+            0.548,
+            0.776
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "a) Đơn vị chủ trì: "
+            },
+            {
+              "type": "text",
+              "content": "Trung tâm CNTT",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": "."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 21,
+          "bbox": [
+            0.185,
+            0.782,
+            0.409,
+            0.802
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "b) Nội dung thực hiện:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 22,
+          "bbox": [
+            0.136,
+            0.807,
+            0.909,
+            0.849
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Trung tâm CNTT có trách nhiệm xử lý các hậu quả do sự cố HTTT của mình gây ra ảnh hưởng đến người dân, cơ quan, tổ chức khác."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 23,
+          "bbox": [
+            0.136,
+            0.853,
+            0.909,
+            0.912
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Các đơn vị thuộc Bộ phận tác nghiệp ƯCSC dựa trên các kết quả phân tích, tiến hành điều tra và nghiệp vụ của mình để thực hiện ngăn chặn các hành vi gây ra sự cố hỗ trợ xử lý hậu quả, chống tái diễn tấn công."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 11,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.512,
+            0.043,
+            0.536,
+            0.059
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "12"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 1,
+          "bbox": [
+            0.185,
+            0.084,
+            0.682,
+            0.105
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2.5.8. Xác minh nguyên nhân và truy tìm nguồn gốc"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.184,
+            0.111,
+            0.548,
+            0.131
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "a) Đơn vị chủ trì: "
+            },
+            {
+              "type": "text",
+              "content": "Trung tâm CNTT",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": "."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.136,
+            0.137,
+            0.91,
+            0.253
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "b) Nội dung thực hiện: Trung tâm CNTT phối hợp với các đơn vị tham gia tác nghiệp ứng cứu khẩn cấp phân tích sự cố, tham khảo các kết quả phân tích sự cố của các đơn vị khác, sử dụng các nguồn tin và quy trình nghiệp vụ của mình, chủ động điều tra chi tiết nguyên nhân và truy tìm nguồn gốc, tổng hợp, báo cáo Thường trực Ban Chỉ đạo và Cơ quan điều phối các thông tin liên quan, cụ thể bao gồm:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.186,
+            0.257,
+            0.421,
+            0.28
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Đối tượng bị tấn công;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.137,
+            0.284,
+            0.907,
+            0.324
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Phương thức thủ đoạn tấn công (quy trình, kỹ thuật, mẫu mã độc, phần mềm độc hại);"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.186,
+            0.33,
+            0.426,
+            0.351
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Thời gian xảy ra sự cố;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.186,
+            0.357,
+            0.426,
+            0.377
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Các thiệt hại đã xảy ra;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.186,
+            0.381,
+            0.397,
+            0.404
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Đối tượng tấn công;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.185,
+            0.409,
+            0.739,
+            0.43
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Dự đoán khả năng xảy ra các sự cố tương tự và thiệt hại."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 10,
+          "bbox": [
+            0.137,
+            0.435,
+            0.907,
+            0.476
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2.6. Đánh giá kết quả triển khai phương án ứng cứu khẩn cấp an toàn thông tin mạng"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.184,
+            0.481,
+            0.628,
+            0.501
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "a) Đơn vị chủ trì: "
+            },
+            {
+              "type": "text",
+              "content": "Thường trực Ban Chỉ đạo",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": "."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.136,
+            0.507,
+            0.91,
+            0.585
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "b) Nội dung thực hiện: Thường trực Ban Chỉ đạo trên cơ sở tổng hợp báo cáo phân tích của Trung tâm CNTT, tổ chức họp phân tích, đánh giá nguyên nhân, rút kinh nghiệm trong hoạt động xử lý sự cố và các biện pháp bổ sung cho các sự cố tương tự."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 13,
+          "bbox": [
+            0.184,
+            0.59,
+            0.568,
+            0.611
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2.7. Kết thúc hoạt động ứng cứu sự cố"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.184,
+            0.617,
+            0.548,
+            0.637
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "a) Đơn vị chủ trì: "
+            },
+            {
+              "type": "text",
+              "content": "Trung tâm CNTT",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": "."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 15,
+          "bbox": [
+            0.136,
+            0.643,
+            0.907,
+            0.683
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "b) Đơn vị phối hợp: Đội ƯCSC, Trung tâm NOC, Đơn vị vận hành HTTT, Đơn vị cung cấp dịch vụ."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 16,
+          "bbox": [
+            0.136,
+            0.689,
+            0.909,
+            0.747
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "c) Nội dung thực hiện: Trung tâm CNTT căn cứ kết quả đánh giá của Thường trực Ban Chỉ đạo sẽ thực hiện hoàn tất các nhiệm vụ sau, kết thúc hoạt động ứng cứu sự cố khẩn cấp:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 17,
+          "bbox": [
+            0.185,
+            0.753,
+            0.457,
+            0.773
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Lưu hồ sơ, tài liệu lưu trữ;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 18,
+          "bbox": [
+            0.186,
+            0.779,
+            0.626,
+            0.799
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Xây dựng, đúc rút các bài học, kinh nghiệm;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 19,
+          "bbox": [
+            0.136,
+            0.805,
+            0.908,
+            0.845
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Đề xuất các kiến nghị về kỹ thuật, chính sách để hạn chế thiệt hại khi xảy ra các tấn công tương tự;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 20,
+          "bbox": [
+            0.137,
+            0.85,
+            0.907,
+            0.89
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Báo cáo cơ quan cấp trên, tổ chức họp báo hoặc gửi thông tin cho truyền thông nếu cần thiết."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 12,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.512,
+            0.044,
+            0.536,
+            0.058
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "13"
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 2,
+          "bbox": [
+            0.189,
+            0.109,
+            0.904,
+            0.887
+          ],
+          "content": [
+            {
+              "type": "image_caption",
+              "index": 1,
+              "bbox": [
+                0.186,
+                0.084,
+                0.845,
+                0.106
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "3. Quy trình ứng cứu sự cố an toàn thông tin mạng thông thường"
+                }
+              ]
+            },
+            {
+              "type": "image_body",
+              "index": 2,
+              "bbox": [
+                0.189,
+                0.109,
+                0.904,
+                0.887
+              ],
+              "content": ""
+            },
+            {
+              "type": "image_caption",
+              "index": 3,
+              "bbox": [
+                0.264,
+                0.897,
+                0.831,
+                0.919
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Hình 3. Quy trình ứng cứu sự cố ATTT mạng thông thường"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 13,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.512,
+            0.044,
+            0.537,
+            0.059
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "14"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.137,
+            0.11,
+            0.907,
+            0.152
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Trường hợp có nhiều sự cố đơn lẻ xảy ra cùng lúc, thực hiện đồng thời các quy trình tương ứng với từng sự cố."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.137,
+            0.156,
+            0.908,
+            0.196
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Đơn vị chủ trì có trách nhiệm chủ động trong các bước thực hiện, đơn vị phối hợp bố trí nguồn lực để sẵn sàng tham gia với đơn vị chủ trì."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.184,
+            0.201,
+            0.854,
+            0.222
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Quy trình ƯCSC ATTT mạng thông thường cụ thể gồm các bước sau:"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 4,
+          "bbox": [
+            0.185,
+            0.226,
+            0.494,
+            0.248
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3.1. Phát hiện, tiếp nhận sự cố"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.184,
+            0.254,
+            0.606,
+            0.274
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "a) Đơn vị chủ trì: "
+            },
+            {
+              "type": "text",
+              "content": "Đơn vị vận hành HTTT",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": "."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.184,
+            0.279,
+            0.839,
+            0.301
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "b) Đơn vị phối hợp: Trung tâm CNTT, Đội ƯCSC, Trung tâm NOC."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.137,
+            0.305,
+            0.909,
+            0.347
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "c) Nội dung thực hiện: Theo dõi, tiếp nhận, phân tích các cảnh báo, dấu hiệu sự cố từ các nguồn bên trong và bên ngoài."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 8,
+          "bbox": [
+            0.185,
+            0.351,
+            0.681,
+            0.372
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3.2. Triển khai các bước ưu tiên ứng cứu ban đầu"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.184,
+            0.378,
+            0.606,
+            0.398
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "a) Đơn vị chủ trì: "
+            },
+            {
+              "type": "text",
+              "content": "Đơn vị vận hành HTTT",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": "."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.137,
+            0.404,
+            0.908,
+            0.445
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "b) Đơn vị phối hợp: Trung tâm CNTT, Đội ƯCSC, Trung tâm NOC, Đơn vị cung cấp dịch vụ."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.137,
+            0.449,
+            0.908,
+            0.49
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "c) Nội dung thực hiện: Tổ chức ghi nhận, thu thập chứng cứ, xác định nguồn gốc sự cố để phân tích, xác minh sự cố đã xảy ra."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 12,
+          "bbox": [
+            0.185,
+            0.495,
+            0.632,
+            0.516
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3.3. Triển khai lựa chọn phương án ứng cứu"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.184,
+            0.521,
+            0.606,
+            0.542
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "a) Đơn vị chủ trì: "
+            },
+            {
+              "type": "text",
+              "content": "Đơn vị vận hành HTTT",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": "."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.137,
+            0.547,
+            0.908,
+            0.588
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "b) Đơn vị phối hợp: Trung tâm CNTT, Đội ƯCSC, Trung tâm NOC, Đơn vị cung cấp dịch vụ."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 15,
+          "bbox": [
+            0.136,
+            0.592,
+            0.909,
+            0.672
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "c) Nội dung thực hiện: Căn cứ theo kế hoạch ứng phó sự cố bảo đảm ATTT mạng trong ngành BHXH Việt Nam để lựa chọn phương án ngăn chặn và xử lý sự cố hoặc hướng dẫn của Trung tâm CNTT, Đội ƯCSC, Trung tâm NOC; báo cáo, đề xuất Thường trực Ban Chỉ đạo xin ý kiến chỉ đạo (nếu cần)."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 16,
+          "bbox": [
+            0.185,
+            0.676,
+            0.524,
+            0.697
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3.4. Chỉ đạo xử lý sự cố (nếu cần)"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 17,
+          "bbox": [
+            0.184,
+            0.703,
+            0.628,
+            0.723
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "a) Đơn vị chủ trì: "
+            },
+            {
+              "type": "text",
+              "content": "Thường trực Ban Chỉ đạo",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": "."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 18,
+          "bbox": [
+            0.184,
+            0.729,
+            0.558,
+            0.75
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "b) Đơn vị phối hợp: Trung tâm CNTT."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 19,
+          "bbox": [
+            0.136,
+            0.755,
+            0.911,
+            0.873
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "c) Nội dung thực hiện: Thường trực Ban Chỉ đạo có ý kiến chỉ đạo Trung tâm CNTT, triệu tập thành viên Bộ phận tác nghiệp ƯCSC thuộc phạm vi quản lý triển khai công tác ứng cứu, xử lý sự cố; chỉ đạo, phân công hoạt động phát ngôn, cung cấp thông tin. Trong quá trình ứng cứu, tùy thuộc vào diễn biến tình hình thực tế, Thường trực Ban Chỉ đạo có thể quyết định bổ sung thành phần tham gia Bộ phận tác nghiệp ƯCSC, chỉ đạo điều chỉnh phương án ƯCSC."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 14,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.512,
+            0.043,
+            0.537,
+            0.059
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "15"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 1,
+          "bbox": [
+            0.186,
+            0.083,
+            0.374,
+            0.104
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3.5. Báo cáo sự cố"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.184,
+            0.111,
+            0.606,
+            0.131
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "a) Đơn vị chủ trì: "
+            },
+            {
+              "type": "text",
+              "content": "Đơn vị vận hành HTTT",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": "."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.137,
+            0.137,
+            0.909,
+            0.177
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "b) Đơn vị phối hợp: Trung tâm CNTT, Đội ƯCSC, Trung tâm NOC, Đơn vị cung cấp dịch vụ."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.137,
+            0.182,
+            0.908,
+            0.222
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "c) Nội dung thực hiện: Đơn vị vận hành HTTT báo cáo sự cố đến Trung tâm CNTT sau khi đã triển khai các bước ưu tiên ứng cứu ban đầu."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 5,
+          "bbox": [
+            0.185,
+            0.227,
+            0.509,
+            0.249
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3.6. Điều phối công tác ứng cứu"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.183,
+            0.254,
+            0.814,
+            0.275
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "a) Đơn vị chủ trì: "
+            },
+            {
+              "type": "text",
+              "content": "Thường trực Ban chỉ đạo, Trung tâm CNTT",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": "."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.137,
+            0.28,
+            0.907,
+            0.32
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "b) Đơn vị phối hợp: Đơn vị vận hành HTTT, Đội ƯCSC, Trung tâm NOC, Đơn vị cung cấp dịch vụ."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.136,
+            0.326,
+            0.909,
+            0.385
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "c) Nội dung thực hiện: Thường trực Ban chỉ đạo, Trung tâm CNTT thực hiện công tác điều phối, giám sát cơ chế phối hợp, chia sẻ thông tin theo phạm vi, chức năng, nhiệm vụ của mình để huy động nguồn lực ƯCSC."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 9,
+          "bbox": [
+            0.185,
+            0.389,
+            0.684,
+            0.411
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3.7. Triển khai ứng cứu, ngăn chặn và xử lý sự cố"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.184,
+            0.416,
+            0.606,
+            0.437
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "a) Đơn vị chủ trì: "
+            },
+            {
+              "type": "text",
+              "content": "Đơn vị vận hành HTTT",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": "."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.137,
+            0.442,
+            0.908,
+            0.483
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "b) Đơn vị phối hợp: Trung tâm CNTT, Đội ƯCSC, Trung tâm NOC, Đơn vị cung cấp dịch vụ."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.184,
+            0.488,
+            0.407,
+            0.509
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "c) Nội dung thực hiện:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.184,
+            0.513,
+            0.9,
+            0.535
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Thu thập chứng cứ, phân tích, xác định phạm vi, đối tượng bị ảnh hưởng;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.137,
+            0.54,
+            0.909,
+            0.581
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Triển khai phân tích, xác định nguồn gốc tấn công, tổ chức ứng cứu và ngăn chặn, giảm thiểu tác động, thiệt hại đến HTTT."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 15,
+          "bbox": [
+            0.186,
+            0.585,
+            0.347,
+            0.606
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3.8. Xử lý sự cố"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 16,
+          "bbox": [
+            0.184,
+            0.612,
+            0.606,
+            0.632
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "a) Đơn vị chủ trì: "
+            },
+            {
+              "type": "text",
+              "content": "Đơn vị vận hành HTTT",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": "."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 17,
+          "bbox": [
+            0.137,
+            0.638,
+            0.908,
+            0.679
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "b) Đơn vị phối hợp: Trung tâm CNTT, Đội ƯCSC, Trung tâm NOC, Đơn vị cung cấp dịch vụ."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 18,
+          "bbox": [
+            0.135,
+            0.683,
+            0.911,
+            0.762
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "c) Nội dung thực hiện: Đơn vị vận hành HTTT phối hợp với Trung tâm CNTT, Đội ƯCSC, Đơn vị cung cấp dịch vụ triển khai tiêu diệt, gỡ bỏ các mã độc, phần mềm độc hại khắc phục các điểm yếu ATTT của HTTT sau khi đã triển khai ngăn chặn sự cố."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 19,
+          "bbox": [
+            0.185,
+            0.767,
+            0.533,
+            0.789
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3.9. Khôi phục hoạt động hệ thống"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 20,
+          "bbox": [
+            0.184,
+            0.794,
+            0.606,
+            0.814
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "a) Đơn vị chủ trì: "
+            },
+            {
+              "type": "text",
+              "content": "Đơn vị vận hành HTTT",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": "."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 21,
+          "bbox": [
+            0.137,
+            0.82,
+            0.908,
+            0.86
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "b) Đơn vị phối hợp: Trung tâm CNTT, Đội ƯCSC, Trung tâm NOC, Đơn vị cung cấp dịch vụ."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 22,
+          "bbox": [
+            0.136,
+            0.865,
+            0.911,
+            0.906
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "c) Nội dung thực hiện: Đơn vị vận hành HTTT chủ trì phối hợp với các đơn vị liên quan triển khai các hoạt động khôi phục HTTT dữ liệu và kết nối; cấu hình"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 15,
+      "blocks": [
+        {
+          "type": "page_number",
+          "index": 0,
+          "bbox": [
+            0.512,
+            0.044,
+            0.536,
+            0.059
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "16"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.136,
+            0.083,
+            0.908,
+            0.123
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "hệ thống an toàn; bổ sung các thiết bị, phần cứng phần mềm bảo đảm ATTT cho HTTT."
+            }
+          ],
+          "continues_prev": true
+        },
+        {
+          "type": "paragraph_title",
+          "index": 2,
+          "bbox": [
+            0.185,
+            0.129,
+            0.614,
+            0.15
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3.10. Kiểm tra, đánh giá hệ thống thông tin"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.184,
+            0.156,
+            0.606,
+            0.177
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "a) Đơn vị chủ trì: "
+            },
+            {
+              "type": "text",
+              "content": "Đơn vị vận hành HTTT",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": "."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.137,
+            0.182,
+            0.908,
+            0.223
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "b) Đơn vị phối hợp: Trung tâm CNTT, Đội ƯCSC, Trung tâm NOC, Đơn vị cung cấp dịch vụ."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.136,
+            0.227,
+            0.909,
+            0.325
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "c) Nội dung thực hiện: Đơn vị vận hành HTTT và các đơn vị liên quan triển khai kiểm tra, đánh giá hoạt động của toàn bộ HTTT sau khi khắc phục sự cố. Trường hợp hệ thống chưa hoạt động ổn định, cần tiếp tục tổ chức thu thập, xác minh lại nguyên nhân và thực hiện các bước tương ứng để xử lý dứt điểm, khôi phục hoạt động bình thường của HTTT."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 6,
+          "bbox": [
+            0.185,
+            0.33,
+            0.432,
+            0.351
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3.11. Tổng kết, đánh giá"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.184,
+            0.357,
+            0.605,
+            0.377
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "a) Đơn vị chủ trì: "
+            },
+            {
+              "type": "text",
+              "content": "Đơn vị vận hành HTTT",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": "."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.184,
+            0.382,
+            0.839,
+            0.404
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "b) Đơn vị phối hợp: Trung tâm CNTT, Đội ƯCSC, Trung tâm NOC."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.136,
+            0.409,
+            0.911,
+            0.527
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "c) Nội dung thực hiện: Đơn vị vận hành HTTT phối hợp với Trung tâm CNTT, Đội ƯCSC, Trung tâm NOC triển khai tổng hợp toàn bộ các thông tin, báo cáo, phân tích có liên quan đến sự cố, công tác triển khai phương án ƯCSC; tổ chức phân tích nguyên nhân, rút kinh nghiệm trong hoạt động xử lý sự cố và đề xuất các biện pháp bổ sung nhằm phòng ngừa, ứng cứu đối với các sự cố tương tự trong tương lai báo cáo Thường trực Ban Chỉ đạo./."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "is_full_document": true,
+  "schema": "docvortex.middle",
+  "schema_version": "2.0"
+}

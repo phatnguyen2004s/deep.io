@@ -1,0 +1,276 @@
+{
+  "metadata": {
+    "file_suffix": "pdf",
+    "producer": {
+      "name": "mineru",
+      "version": "4.2.3"
+    },
+    "document": {
+      "authors": [
+        "python-docx"
+      ],
+      "languages": [
+        "en-US"
+      ],
+      "created_at": "2026-11-18T19:17:16+07:00",
+      "modified_at": "2026-11-18T19:17:16+07:00",
+      "creator_application": "Writer",
+      "producer_application": "LibreOffice 26.8.2.2 (AARCH64)",
+      "page_count": 2,
+      "page_count_kind": "physical"
+    }
+  },
+  "extensions": {
+    "mineru": {
+      "tier": "basic",
+      "parse_mode": "txt"
+    },
+    "docvortex_layout": {
+      "version": 1,
+      "pages": [
+        {
+          "page_idx": 0,
+          "width_pt": 612.0,
+          "height_pt": 792.0
+        },
+        {
+          "page_idx": 1,
+          "width_pt": 612.0,
+          "height_pt": 792.0
+        }
+      ]
+    }
+  },
+  "pages": [
+    {
+      "page_idx": 0,
+      "blocks": [
+        {
+          "type": "doc_title",
+          "index": 0,
+          "bbox": [
+            0.099,
+            0.065,
+            0.862,
+            0.103
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "BẢN TIN TÌNH BÁO MỐI ĐE DOẠ SỐ 3/2026"
+            }
+          ],
+          "level": 1
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.096,
+            0.136,
+            0.89,
+            0.176
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Dữ liệu mẫu phục vụ thử nghiệm hệ thống deep.io. Mọi số liệu, tên người, mã CVE và địa chỉ trong tài liệu là giả lập."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 2,
+          "bbox": [
+            0.098,
+            0.204,
+            0.204,
+            0.224
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1. Tóm tắt"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.096,
+            0.231,
+            0.872,
+            0.272
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Bản tin ghi nhận hoạt động của Chiến dịch Bão Tuyết nhắm vào khối tài chính, sử dụng email lừa đảo đính kèm tệp nén chứa mã độc đánh cắp thông tin."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 4,
+          "bbox": [
+            0.098,
+            0.3,
+            0.305,
+            0.32
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2. Chỉ dấu xâm phạm"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.098,
+            0.327,
+            0.406,
+            0.346
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Bảng 1. Danh sách chỉ dấu xâm phạm."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 6,
+          "bbox": [
+            0.113,
+            0.357,
+            0.885,
+            0.47
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 6,
+              "bbox": [
+                0.113,
+                0.357,
+                0.885,
+                0.47
+              ],
+              "content": "<table><tbody><tr><td>Loại</td><td>Giá trị</td><td>Mô tả</td><td>Độ tin cậy</td></tr><tr><td>IPv4</td><td>203.0.113.171</td><td>Máy chủ điều khiển</td><td>Trung bình</td></tr><tr><td>IPv4</td><td>198.51.100.234</td><td>Máy chủ điều khiển</td><td>Trung bình</td></tr><tr><td>IPv4</td><td>192.0.2.15</td><td>Máy chủ điều khiển</td><td>Trung bình</td></tr><tr><td>Tên miền</td><td>cap-nhat-76.example.net</td><td>Trang giả mạo đăng nhập</td><td>Cao</td></tr><tr><td>Tên miền</td><td>login-secure4.example.org</td><td>Trang giả mạo đăng nhập</td><td>Cao</td></tr><tr><td>SHA-256</td><td>9223061a5191efbeb053052b67466e87ab2f0b73aef28fa56e046dd17da90d20</td><td>Tệp mã độc đính kèm</td><td>Cao</td></tr></tbody></table>"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 7,
+          "bbox": [
+            0.098,
+            0.497,
+            0.406,
+            0.518
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3. Kỹ thuật theo MITRE ATT&CK"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.098,
+            0.525,
+            0.429,
+            0.544
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Bảng 2. Kỹ thuật tấn công quan sát được."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 9,
+          "bbox": [
+            0.151,
+            0.555,
+            0.849,
+            0.637
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 9,
+              "bbox": [
+                0.151,
+                0.555,
+                0.849,
+                0.637
+              ],
+              "content": "<table><tbody><tr><td>Chiến thuật</td><td>Mã kỹ thuật</td><td>Tên kỹ thuật</td></tr><tr><td>Initial Access</td><td>T1566.001</td><td>Spearphishing Attachment</td></tr><tr><td>Execution</td><td>T1204.002</td><td>Malicious File</td></tr><tr><td>Credential Access</td><td>T1555</td><td>Credentials from Password Stores</td></tr><tr><td>Exfiltration</td><td>T1041</td><td>Exfiltration Over C2 Channel</td></tr></tbody></table>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 1,
+      "blocks": [
+        {
+          "type": "chart",
+          "index": 0,
+          "bbox": [
+            0.222,
+            0.077,
+            0.664,
+            0.348
+          ],
+          "content": [
+            {
+              "type": "chart_body",
+              "index": 0,
+              "bbox": [
+                0.222,
+                0.077,
+                0.664,
+                0.348
+              ],
+              "content": ""
+            },
+            {
+              "type": "chart_caption",
+              "index": 1,
+              "bbox": [
+                0.097,
+                0.383,
+                0.588,
+                0.405
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Hình 1. Tỷ lệ mục tiêu theo ngành của Chiến dịch Bão Tuyết."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "is_full_document": true,
+  "schema": "docvortex.middle",
+  "schema_version": "2.0"
+}

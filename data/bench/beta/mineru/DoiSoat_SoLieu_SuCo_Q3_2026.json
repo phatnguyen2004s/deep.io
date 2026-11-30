@@ -1,0 +1,137 @@
+{
+  "metadata": {
+    "file_suffix": "pdf",
+    "producer": {
+      "name": "mineru",
+      "version": "4.2.3"
+    },
+    "document": {
+      "authors": [
+        "python-docx"
+      ],
+      "languages": [
+        "en-US"
+      ],
+      "created_at": "2026-11-18T20:33:00+07:00",
+      "modified_at": "2026-11-18T20:33:00+07:00",
+      "creator_application": "Writer",
+      "producer_application": "LibreOffice 26.8.2.2 (AARCH64)",
+      "page_count": 1,
+      "page_count_kind": "physical"
+    }
+  },
+  "extensions": {
+    "mineru": {
+      "tier": "basic",
+      "parse_mode": "txt"
+    },
+    "docvortex_layout": {
+      "version": 1,
+      "pages": [
+        {
+          "page_idx": 0,
+          "width_pt": 612.0,
+          "height_pt": 792.0
+        }
+      ]
+    }
+  },
+  "pages": [
+    {
+      "page_idx": 0,
+      "blocks": [
+        {
+          "type": "doc_title",
+          "index": 0,
+          "bbox": [
+            0.099,
+            0.063,
+            0.807,
+            0.142
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "BIÊN BẢN ĐỐI SOÁT SỐ LIỆU SỰ CỐ QUÝ 3/2026"
+            }
+          ],
+          "level": 1
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.096,
+            0.176,
+            0.89,
+            0.217
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Dữ liệu mẫu phục vụ thử nghiệm hệ thống deep.io. Mọi số liệu, tên người, mã CVE và địa chỉ trong tài liệu là giả lập."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.097,
+            0.229,
+            0.892,
+            0.27
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Biên bản đối chiếu số liệu sự cố do các chi nhánh tự báo cáo. Bảng giữ nguyên số liệu chi nhánh gửi lên, kể cả các chỗ cộng sai, để phục vụ đối soát."
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 4,
+          "bbox": [
+            0.167,
+            0.313,
+            0.832,
+            0.411
+          ],
+          "content": [
+            {
+              "type": "table_caption",
+              "index": 3,
+              "bbox": [
+                0.098,
+                0.281,
+                0.509,
+                0.302
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Bảng 1. Số sự cố chi nhánh tự báo cáo, quý 3/2026."
+                }
+              ]
+            },
+            {
+              "type": "table_body",
+              "index": 4,
+              "bbox": [
+                0.167,
+                0.313,
+                0.832,
+                0.411
+              ],
+              "content": "<table><tbody><tr><td>Đơn vị</td><td>Tháng 7</td><td>Tháng 8</td><td>Tháng 9</td><td>Tổng quý</td></tr><tr><td>Chi nhánh Hà Nội</td><td>35</td><td>23</td><td>17</td><td>75</td></tr><tr><td>Chi nhánh Đà Nẵng</td><td>24</td><td>24</td><td>25</td><td>76</td></tr><tr><td>Chi nhánh Cần Thơ</td><td>17</td><td>37</td><td>15</td><td>69</td></tr><tr><td>Chi nhánh Hải Phòng</td><td>33</td><td>31</td><td>9</td><td>73</td></tr><tr><td>Tổng</td><td>109</td><td>120</td><td>66</td><td>293</td></tr></tbody></table>"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "is_full_document": true,
+  "schema": "docvortex.middle",
+  "schema_version": "2.0"
+}

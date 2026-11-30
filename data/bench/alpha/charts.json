@@ -1,0 +1,65 @@
+{
+ "all": {
+  "n": 4,
+  "detected": 4,
+  "typeOk": 4,
+  "relaxedAccuracy": 1.0,
+  "chartsAllCorrect": 4,
+  "points": 40,
+  "estimateShare": 0.0
+ },
+ "byBranch": {
+  "chartXml": {
+   "n": 0
+  },
+  "vector": {
+   "n": 0
+  },
+  "rasterLabeled": {
+   "n": 4,
+   "detected": 4,
+   "typeOk": 4,
+   "relaxedAccuracy": 1.0,
+   "chartsAllCorrect": 4,
+   "points": 40,
+   "estimateShare": 0.0
+  },
+  "rasterUnlabeled": {
+   "n": 0
+  }
+ },
+ "byType": {
+  "bar": {
+   "n": 4,
+   "detected": 4,
+   "typeOk": 4,
+   "relaxedAccuracy": 1.0,
+   "chartsAllCorrect": 4,
+   "points": 40,
+   "estimateShare": 0.0
+  },
+  "stackedBar": {
+   "n": 0
+  },
+  "line": {
+   "n": 0
+  },
+  "pie": {
+   "n": 0
+  }
+ },
+ "confusion": {
+  "bar": {
+   "bar": 4
+  }
+ },
+ "pieSumOk": {
+  "ok": 0,
+  "n": 0
+ },
+ "nonChartFigures": {
+  "n": 0,
+  "rejected": 0,
+  "rows": []
+ }
+}

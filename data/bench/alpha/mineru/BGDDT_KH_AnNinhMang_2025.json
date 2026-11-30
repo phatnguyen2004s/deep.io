@@ -1,0 +1,1045 @@
+{
+  "metadata": {
+    "file_suffix": "pdf",
+    "producer": {
+      "name": "mineru",
+      "version": "4.2.3"
+    },
+    "document": {
+      "languages": [
+        "en"
+      ],
+      "created_at": "2025-03-24T21:48:46+07:00",
+      "modified_at": "2025-03-24T21:48:46+07:00",
+      "creator_application": "Microsoft® Word for Microsoft 365",
+      "producer_application": "Microsoft® Word for Microsoft 365",
+      "page_count": 6,
+      "page_count_kind": "physical"
+    }
+  },
+  "extensions": {
+    "mineru": {
+      "tier": "basic",
+      "parse_mode": "txt"
+    },
+    "docvortex_layout": {
+      "version": 1,
+      "pages": [
+        {
+          "page_idx": 0,
+          "width_pt": 612.0,
+          "height_pt": 792.0
+        },
+        {
+          "page_idx": 1,
+          "width_pt": 612.0,
+          "height_pt": 792.0
+        },
+        {
+          "page_idx": 2,
+          "width_pt": 612.0,
+          "height_pt": 792.0
+        },
+        {
+          "page_idx": 3,
+          "width_pt": 612.0,
+          "height_pt": 792.0
+        },
+        {
+          "page_idx": 4,
+          "width_pt": 612.0,
+          "height_pt": 792.0
+        },
+        {
+          "page_idx": 5,
+          "width_pt": 612.0,
+          "height_pt": 792.0
+        }
+      ]
+    }
+  },
+  "pages": [
+    {
+      "page_idx": 0,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.122,
+            0.095,
+            0.391,
+            0.119
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "BỘ GIÁO DỤC VÀ ĐÀO TẠO"
+            }
+          ]
+        },
+        {
+          "type": "doc_title",
+          "index": 1,
+          "bbox": [
+            0.439,
+            0.095,
+            0.855,
+            0.136
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM Độc lập - Tự do - Hạnh phúc"
+            }
+          ],
+          "level": 1
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.164,
+            0.157,
+            0.349,
+            0.177
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Số: 4241/QĐ-BGDĐT"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.591,
+            0.158,
+            0.886,
+            0.178
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Hà Nội, ngày 11 tháng 12 năm 2023"
+            }
+          ]
+        },
+        {
+          "type": "doc_title",
+          "index": 4,
+          "bbox": [
+            0.432,
+            0.216,
+            0.566,
+            0.238
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "QUYẾT ĐỊNH"
+            }
+          ],
+          "level": 1
+        },
+        {
+          "type": "doc_title",
+          "index": 5,
+          "bbox": [
+            0.128,
+            0.25,
+            0.87,
+            0.308
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "BAN HÀNH KẾ HOẠCH HÀNH ĐỘNG TRIỂN KHAI THỰC HIỆN CHIẾN LƯỢC AN TOÀN, AN NINH MẠNG QUỐC GIA, CHỦ ĐỘNG ỨNG PHÓ VỚI CÁC THÁCH THỨC TỪ KHÔNG GIAN MẠNG ĐẾN NĂM 2025, TẦM NHÌN 2030"
+            }
+          ],
+          "level": 1
+        },
+        {
+          "type": "paragraph_title",
+          "index": 6,
+          "bbox": [
+            0.302,
+            0.321,
+            0.697,
+            0.343
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "BỘ TRƯỞNG BỘ GIÁO DỤC VÀ ĐÀO TẠO"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.112,
+            0.358,
+            0.877,
+            0.397
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Căn cứ Nghị định số 86/2022/NĐ-CP ngày 24 tháng 10 năm 2022 của Chính phủ quy định chức năng, nhiệm vụ, quyền hạn và cơ cấu tổ chức của Bộ Giáo dục và Đào tạo;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.112,
+            0.41,
+            0.854,
+            0.467
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Căn cứ Quyết định số 964/QĐ-TTg ngày 10 tháng 8 năm 2022 của Thủ tướng Chính phủ phê duyệt Chiến lược An toàn, An ninh mạng quốc gia, chủ động ứng phó với các thách thức từ không gian mạng đến năm 2025, tầm nhìn 2030;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.114,
+            0.48,
+            0.558,
+            0.501
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Theo đề nghị của Cục trưởng Cục Công nghệ thông tin."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 10,
+          "bbox": [
+            0.433,
+            0.514,
+            0.566,
+            0.535
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "QUYẾT ĐỊNH"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.112,
+            0.55,
+            0.866,
+            0.607
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Điều 1.",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " Ban hành Kế hoạch hành động triển khai thực hiện Chiến lược An toàn, An ninh mạng quốc gia, chủ động ứng phó với các thách thức từ không gian mạng đến năm 2025, tầm nhìn 2030 theo Phụ lục kèm theo Quyết định này."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.112,
+            0.62,
+            0.582,
+            0.642
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Điều 2.",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " Quyết định này có hiệu lực thi hành kể từ ngày ký."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.112,
+            0.655,
+            0.885,
+            0.712
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Điều 3.",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": " Chánh văn phòng, Cục trưởng Cục Công nghệ thông tin, Thủ trưởng các đơn vị thuộc Bộ Giáo dục và Đào tạo và Thủ trưởng các đơn vị có liên quan chịu trách nhiệm thi hành Quyết định này./."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.113,
+            0.786,
+            0.206,
+            0.804
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Nơi nhận:",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 15,
+          "bbox": [
+            0.612,
+            0.767,
+            0.778,
+            0.787
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "KT. BỘ TRƯỞNG",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 16,
+          "bbox": [
+            0.113,
+            0.803,
+            0.196,
+            0.816
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Như Điều 3;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 17,
+          "bbox": [
+            0.622,
+            0.786,
+            0.769,
+            0.805
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "THỨ TRƯỞNG",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 18,
+          "bbox": [
+            0.113,
+            0.815,
+            0.231,
+            0.829
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Bộ trưởng (để b/c);"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 19,
+          "bbox": [
+            0.112,
+            0.827,
+            0.301,
+            0.841
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Các Thứ trưởng (để p/h chỉ đạo);"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 20,
+          "bbox": [
+            0.113,
+            0.839,
+            0.199,
+            0.852
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Bộ Công an;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 21,
+          "bbox": [
+            0.113,
+            0.85,
+            0.292,
+            0.864
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Bộ Thông tin và Truyền thông;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 22,
+          "bbox": [
+            0.113,
+            0.862,
+            0.265,
+            0.875
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Ban chỉ đạo CĐS của Bộ;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 23,
+          "bbox": [
+            0.113,
+            0.873,
+            0.195,
+            0.886
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Website Bộ;"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 24,
+          "bbox": [
+            0.112,
+            0.885,
+            0.244,
+            0.899
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Lưu: VT, Cục CNTT."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 25,
+          "bbox": [
+            0.62,
+            0.874,
+            0.771,
+            0.893
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Hoàng Minh Sơn",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 1,
+      "blocks": [
+        {
+          "type": "paragraph_title",
+          "index": 0,
+          "bbox": [
+            0.442,
+            0.124,
+            0.557,
+            0.145
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "KẾ HOẠCH"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.123,
+            0.159,
+            0.875,
+            0.213
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "HÀNH ĐỘNG TRIỂN KHAI THỰC HIỆN CHIẾN LƯỢC AN TOÀN, AN NINH MẠNG QUỐC GIA, CHỦ ĐỘNG ỨNG PHÓ VỚI CÁC THÁCH THỨC TỪ KHÔNG GIAN MẠNG ĐẾN NĂM 2025, TẦM NHÌN 2030"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.121,
+            0.213,
+            0.876,
+            0.25
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "(Ban hành kèm theo Quyết định số 4241/QĐ-BGDĐT ngày 11/12/2023 của Bộ trưởng Bộ Giáo dục và Đào tạo)"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 3,
+          "bbox": [
+            0.113,
+            0.264,
+            0.339,
+            0.285
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "I. MỤC ĐÍCH, YÊU CẦU"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "paragraph_title",
+          "index": 4,
+          "bbox": [
+            0.115,
+            0.301,
+            0.22,
+            0.32
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1. Mục đích"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.112,
+            0.335,
+            0.879,
+            0.392
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Tổ chức triển khai có hiệu quả các nhiệm vụ được giao tại Quyết định số 964/QĐ-TTg ngày 10 tháng 8 năm 2022 của Thủ tướng Chính phủ phê duyệt Chiến lược An toàn, An ninh mạng quốc gia, chủ động ứng phó với các thách thức từ không gian mạng đến năm 2025, tầm nhìn 2030."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.112,
+            0.405,
+            0.864,
+            0.461
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Triển khai thực hiện Chiến lược góp phần nâng cao năng lực an toàn, an ninh mạng quốc gia, nhằm hiện thực hóa tầm nhìn đưa Việt Nam trở thành quốc gia có năng lực cao về bảo đảm an toàn, an ninh mạng; xác định nhiệm vụ và giao cho các đơn vị cụ thể."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 7,
+          "bbox": [
+            0.114,
+            0.475,
+            0.209,
+            0.494
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2. Yêu cầu"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.112,
+            0.51,
+            0.868,
+            0.547
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Bảo đảm triển khai kịp thời, đồng bộ, khoa học và hiệu quả các nhiệm vụ của Bộ Giáo dục và Đào tạo."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.112,
+            0.563,
+            0.878,
+            0.617
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Xác định rõ các công việc, phân công trách nhiệm thực hiện cụ thể; chủ động giải quyết kịp thời những khó khăn, vướng mắc trong quá trình thực hiện đảm bảo hoàn thành các nhiệm vụ đề ra."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.112,
+            0.634,
+            0.872,
+            0.69
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "- Các nhiệm vụ được xác định có trọng tâm, lộ trình thực hiện đảm bảo tính khả thi. Phân công trách nhiệm theo đúng chức năng, nhiệm vụ của các đơn vị; đảm bảo sự phối hợp chặt chẽ, hiệu quả, kịp thời giữa các đơn vị trong triển khai thực hiện nhiệm vụ."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 11,
+          "bbox": [
+            0.113,
+            0.703,
+            0.364,
+            0.723
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "II. NỘI DUNG THỰC HIỆN"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.114,
+            0.737,
+            0.697,
+            0.758
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1. Tổ chức xây dựng, ban hành Kế hoạch triển khai thực hiện Chiến lược."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.113,
+            0.773,
+            0.878,
+            0.81
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2. Tổ chức quán triệt và triển khai thực hiện nghiêm túc, tích cực các nhiệm vụ đã đề ra đảm bảo tiến độ, hiệu quả."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.112,
+            0.825,
+            0.876,
+            0.864
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3. Tổ chức điều phối, hướng dẫn, kiểm tra, đôn đốc các cơ quan, đơn vị thực hiện nhiệm vụ theo đúng Kế hoạch. (Chi tiết nhiệm vụ tại Phụ lục kèm theo)"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 15,
+          "bbox": [
+            0.113,
+            0.877,
+            0.442,
+            0.898
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "III. NGUỒN KINH PHÍ THỰC HIỆN"
+            }
+          ],
+          "level": 2
+        }
+      ]
+    },
+    {
+      "page_idx": 2,
+      "blocks": [
+        {
+          "type": "text",
+          "index": 0,
+          "bbox": [
+            0.112,
+            0.09,
+            0.866,
+            0.128
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Nguồn kinh phí thực hiện Kế hoạch này (đối với nhiệm vụ do các đơn vị thuộc Bộ Giáo dục và Đào tạo chủ trì) do Ngân sách nhà nước đảm bảo."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 1,
+          "bbox": [
+            0.113,
+            0.142,
+            0.363,
+            0.163
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "IV. TỔ CHỨC THỰC HIỆN"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.112,
+            0.178,
+            0.865,
+            0.215
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "1. Cục Công nghệ thông tin chủ trì, có trách nhiệm theo dõi, đôn đốc các đơn vị thuộc Bộ Giáo dục và Đào tạo triển khai Kế hoạch này."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.112,
+            0.229,
+            0.866,
+            0.269
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "2. Vụ Kế hoạch - Tài chính thẩm định, tổng hợp trình Lãnh đạo Bộ và báo cáo Bộ Kế hoạch và Đầu tư, Bộ Tài chính đề xuất bố trí kinh phí theo đúng quy định."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.112,
+            0.283,
+            0.875,
+            0.373
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "3. Các đơn vị thuộc Bộ Giáo dục và Đào tạo được giao nhiệm vụ tại Kế hoạch này, chịu trách nhiệm triển khai các Nhiệm vụ theo đúng kế hoạch, lộ trình, đảm bảo chất lượng, hiệu quả; định kỳ hàng năm, xây dựng báo cáo tình hình thực hiện các Nhiệm vụ và gửi về Cục Công nghệ thông tin trước ngày 05 tháng 12 để tổng hợp, báo cáo Bộ trưởng hoặc báo cáo đột xuất theo chỉ đạo của Lãnh đạo Bộ."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.112,
+            0.386,
+            0.874,
+            0.426
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Trong quá trình tổ chức thực hiện, nếu có khó khăn, vướng mắc cần điều chỉnh, sửa đổi hoặc bổ sung, Thủ trưởng các đơn vị báo cáo Lãnh đạo Bộ để xem xét, quyết định./."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 6,
+          "bbox": [
+            0.453,
+            0.475,
+            0.546,
+            0.495
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "PHỤ LỤC"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.12,
+            0.509,
+            0.878,
+            0.563
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "PHÂN CÔNG NHIỆM VỤ TRIỂN KHAI THỰC HIỆN CHIẾN LƯỢC AN TOÀN, AN NINH MẠNG QUỐC GIA CHỦ ĐỘNG ỨNG PHÓ VỚI CÁC THÁCH THỨC TỪ KHÔNG GIAN MẠNG ĐẾN NĂM 2025, TẦM NHÌN 2030"
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "index": 9,
+          "bbox": [
+            0.115,
+            0.614,
+            0.883,
+            0.904
+          ],
+          "content": [
+            {
+              "type": "table_caption",
+              "index": 8,
+              "bbox": [
+                0.122,
+                0.564,
+                0.876,
+                0.6
+              ],
+              "content": [
+                {
+                  "type": "text",
+                  "content": "(Ban hành kèm theo Quyết định số 4241/QĐ-BGDĐT ngày 11/12/2023 của Bộ trưởng Bộ Giáo dục và Đào tạo)"
+                }
+              ]
+            },
+            {
+              "type": "table_body",
+              "index": 9,
+              "bbox": [
+                0.115,
+                0.614,
+                0.883,
+                0.904
+              ],
+              "content": "<table><tbody><tr><td>STT</td><td>Nội dung thực hiện</td><td>Đơn vị chủ trì</td><td>Đơn vị phối hợp</td><td>Thời gian thực hiện</td></tr><tr><td>1</td><td>Thường xuyên phổ biến, quán triệt chủ trương của Đảng, chính sách, pháp luật của Nhà nước về an toàn, an ninh mạng</td><td>Các đơn vị thuộc Bộ</td><td></td><td>Thường xuyên</td></tr><tr><td>2</td><td>Người đứng đầu các đơn vị trực tiếp lãnh đạo, chỉ đạo, nâng cao trách nhiệm và chịu trách nhiệm về công tác an toàn, an ninh mạng; chủ động rà soát, xác định rõ những vấn đề trọng tâm, trọng điểm để chỉ đạo thực hiện hiệu quả việc bảo đảm an toàn, an ninh mạng với các hệ thống thông tin</td><td>Các đơn vị thuộc Bộ</td><td></td><td>Thường xuyên</td></tr></tbody></table>"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 3,
+      "blocks": [
+        {
+          "type": "table",
+          "index": 0,
+          "bbox": [
+            0.113,
+            0.089,
+            0.885,
+            0.895
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 0,
+              "bbox": [
+                0.113,
+                0.089,
+                0.885,
+                0.895
+              ],
+              "content": "<table><tbody><tr><td></td><td>thuộc phạm vi quản lý</td><td></td><td></td><td></td></tr><tr><td>3</td><td>Xây dựng, cập nhật, vận hành hệ thống thông tin theo tiêu chuẩn, quy chuẩn kỹ thuật về an toàn, an ninh mạng; xác định cấp độ và trách nhiệm bảo đảm an toàn hệ thống thông tin theo từng cấp độ và triển khai mô hình bảo vệ 4 lớp trước khi đưa vào sử dụng[1]</td><td>Cục HTQT, Cục QLCL, Thanh tra, Văn phòng</td><td>Cục CNTT</td><td>Thường xuyên</td></tr><tr><td>4</td><td>Chủ động giám sát, kịp thời phát hiện nguy cơ mất an toàn, an ninh mạng trong quá trình thi công, lắp đặt thiết bị trong các hệ thống thông tin. Ưu tiên sử dụng sản phẩm, giải pháp an toàn, an ninh mạng của Việt Nam</td><td>Các đơn vị có chủ trì hệ thống CNTT: Cục CNTT, Cục HTQT, Cục QLCL, Thanh tra, Văn phòng,</td><td>Cục CNTT</td><td>Thường xuyên</td></tr><tr><td>5</td><td>Thường xuyên nâng cấp hệ thống, cập nhật bản quyền, nâng cao nhận thức và kỹ năng an toàn, an ninh mạng cho cán bộ, công chức, viên chức và người lao động</td><td>Các đơn vị thuộc Bộ</td><td>Cục CNTT</td><td>Thường xuyên</td></tr><tr><td>6</td><td>Tổ chức tuyên truyền tới các đơn vị thuộc Bộ và thông tin đến các cơ quan thông tấn, báo chí về Chiến lược</td><td>Văn phòng Bộ</td><td>Cục CNTT</td><td>Thường xuyên</td></tr><tr><td>7</td><td>Bố trí nguồn kinh phí và điều kiện để triển khai hoạt động bảo đảm an toàn an ninh thông tin, an ninh mạng trong hoạt động của Bộ</td><td>Vụ KHTC</td><td>Các đơn vị liên quan</td><td>2023-2025</td></tr><tr><td>8</td><td>Tăng cường hợp tác song phương với các quốc gia trên thế giới về an toàn thông tin mạng trong giáo dục</td><td>Cục HTQT</td><td>Các đơn vị liên quan</td><td>2023-2025</td></tr><tr><td>9</td><td>Xây dựng chương trình, kế hoạch học tập, rèn luyện kỹ năng tư duy phản biện cho học sinh, sinh viên về an toàn, an ninh mạng đối với các thông tin sai lệch trên không gian mạng</td><td>Vụ GDCT&amp;CTHSSV</td><td>Cục CNTT</td><td>Hàng năm</td></tr><tr><td>10</td><td>Nghiên cứu, đề xuất phương án thúc đẩy hoạt động đào tạo và phát triển nguồn nhân lực an toàn thông tin</td><td>Vụ GDĐH</td><td>Các đơn vị liên quan</td><td>2023-2025</td></tr></tbody></table>"
+            }
+          ],
+          "continues_prev": true
+        }
+      ]
+    },
+    {
+      "page_idx": 4,
+      "blocks": [
+        {
+          "type": "table",
+          "index": 0,
+          "bbox": [
+            0.113,
+            0.088,
+            0.885,
+            0.85
+          ],
+          "content": [
+            {
+              "type": "table_body",
+              "index": 0,
+              "bbox": [
+                0.113,
+                0.088,
+                0.885,
+                0.85
+              ],
+              "content": "<table><tbody><tr><td>11</td><td>Tuyên truyền, nâng cao nhận thức, phổ biến, phổ cập kiến thức về an toàn thông tin và các sản phẩm, dịch vụ an toàn thông tin mạng cơ bản cho cán bộ, công chức, viên chức, người lao động trong công tác bảo đảm an toàn, an ninh mạng để chủ động ứng phó với các nguy cơ, thách thức từ không gian mạng</td><td>Vụ TCCB, Cục CNTT</td><td>Các đơn vị liên quan</td><td>Thường xuyên</td></tr><tr><td>12</td><td>Bảo đảm an toàn, an ninh mạng cho các hệ thống công nghệ thông tin của Bộ trong việc triển khai Chính phủ điện tử, chuyển đổi số</td><td>Cục CNTT</td><td>Các đơn vị liên quan</td><td>Thường xuyên</td></tr><tr><td>13</td><td>Tối thiểu 1 năm/1 lần tổ chức diễn tập, hướng dẫn, kiểm tra, ứng phó và ứng cứu sự cố an toàn, an ninh mạng; tổ chức rà quét, xử lý bóc gỡ mã độc trong phạm vi Bộ</td><td>Cục CNTT</td><td>Các đơn vị liên quan</td><td>Định kỳ</td></tr><tr><td>14</td><td>Rà soát, lập hồ sơ đề nghị đưa các hệ thống thông tin trọng yếu, phù hợp với quy định của pháp luật vào Danh mục hệ thống thông tin quan trọng về an ninh quốc gia</td><td>Cục CNTT</td><td>Các đơn vị liên quan</td><td>2023-2025</td></tr><tr><td>15</td><td>Triển khai Nền tảng điện toán đám mây riêng đáp ứng yêu cầu bảo đảm an toàn thông tin mạng, tạo cơ sở hạ tầng an toàn cho các ứng dụng Chính phủ điện tử dùng chung tại Bộ</td><td>Cục CNTT</td><td>Các đơn vị liên quan</td><td>2023-2025</td></tr><tr><td>16</td><td>Hướng dẫn, đôn đốc, kiểm tra các đơn vị thuộc Bộ tổ chức triển khai thực hiện các nội dung về an toàn thông tin mạng tại Chiến lược</td><td>Cục CNTT</td><td>Các đơn vị liên quan</td><td>Hàng năm</td></tr><tr><td>17</td><td>Tổ chức sơ kết, tổng kết, tổng hợp, báo cáo Bộ Thông tin và Truyền thông tình hình thực hiện và đề xuất, kiến nghị nhiệm vụ mới cho phù hợp với tình hình thực tiễn đối với các nội dung về an toàn thông tin mạng thuộc Chiến lược</td><td>Cục CNTT</td><td>Các đơn vị liên quan</td><td>Hàng năm</td></tr></tbody></table>"
+            }
+          ],
+          "continues_prev": true
+        }
+      ]
+    },
+    {
+      "page_idx": 5,
+      "blocks": [
+        {
+          "type": "page_footnote",
+          "index": 0,
+          "bbox": [
+            0.112,
+            0.149,
+            0.885,
+            0.204
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "[1] Thực hiện theo Nghị định 85/2016/NĐ-CP ngày 01/7/2016; Thông tư số 12/2022/TT-BTTTT ngày 12/8/2022; Chỉ thị số 14/CT-TTg ngày 07/6/2019; Công văn số 1598/BTTTT-CATTT ngày 28/4/2022."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "is_full_document": true,
+  "schema": "docvortex.middle",
+  "schema_version": "2.0"
+}

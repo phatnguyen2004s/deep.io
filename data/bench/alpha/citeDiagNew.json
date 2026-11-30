@@ -1,0 +1,401 @@
+{
+ "summary": {
+  "citations": 137,
+  "goodDoc": 125,
+  "goodPage": 104,
+  "wrongPage": 21,
+  "byCategory": {
+   "otherPassage": 12,
+   "goldIncomplete": 4,
+   "paraphrase": 3,
+   "tableCell": 2
+  },
+  "byStage": {
+   "Truy hồi và sinh": 12,
+   "Gold": 4,
+   "Sinh": 3,
+   "Gắn trích dẫn": 2
+  }
+ },
+ "rows": [
+  {
+   "id": "a001",
+   "type": "text",
+   "file": "NCSC_BCT_03_2024.pdf",
+   "goldPages": [
+    2
+   ],
+   "citedPage": 3,
+   "quotePages": [
+    3
+   ],
+   "category": "otherPassage",
+   "stage": "Truy hồi và sinh",
+   "why": "Câu trích có thật nhưng nằm ở trang khác, không chứa đáp án",
+   "quote": "Trong tháng 3/2024, hệ thống của NCSC đã phát hiện hơn 100 website giả mạo thương hiệu với mục đích lừa đảo được phát tán trên không gian mạng."
+  },
+  {
+   "id": "a006",
+   "type": "text",
+   "file": "DongNai_SCT_BC08_2024.pdf",
+   "goldPages": [
+    4
+   ],
+   "citedPage": 1,
+   "quotePages": [
+    1
+   ],
+   "category": "otherPassage",
+   "stage": "Truy hồi và sinh",
+   "why": "Câu trích có thật nhưng nằm ở trang khác, không chứa đáp án",
+   "quote": "Trong tháng 8/2024, hệ thống giám sát, cảnh báo sớm rủi ro của Trung tâm Giám sát an toàn không gian mạng quốc gia (NCSC), Cục An toàn thông tin đã ghi nhận hàn"
+  },
+  {
+   "id": "a019",
+   "type": "text",
+   "file": "BGDDT_KH_AnNinhMang_2025.pdf",
+   "goldPages": [
+    1,
+    2
+   ],
+   "citedPage": 3,
+   "quotePages": [
+    2,
+    3
+   ],
+   "category": "goldIncomplete",
+   "stage": "Gold",
+   "why": "Trang được trích cũng chứa đáp án; gold chỉ ghi một trang",
+   "quote": "(Ban hành kèm theo Quyết định số 4241/QĐ-BGDĐT ngày 11/12/2023 của Bộ trưởng Bộ Giáo dục và Đào tạo)"
+  },
+  {
+   "id": "a029",
+   "type": "text",
+   "file": "DeCuong_Luat_ANM_CTU.pdf",
+   "goldPages": [
+    1
+   ],
+   "citedPage": 38,
+   "quotePages": [
+    38
+   ],
+   "category": "otherPassage",
+   "stage": "Truy hồi và sinh",
+   "why": "Câu trích có thật nhưng nằm ở trang khác, không chứa đáp án",
+   "quote": "Chương VII quy định về Điều khoản thi hành (Điều 43). Theo đó, Luật an ninh mạng có hiệu lực thi hành từ ngày 01 tháng 01 năm 2019."
+  },
+  {
+   "id": "a035",
+   "type": "text",
+   "file": "VCCI_2024_tr1-50.pdf",
+   "goldPages": [
+    12
+   ],
+   "citedPage": 11,
+   "quotePages": [
+    11
+   ],
+   "category": "goldIncomplete",
+   "stage": "Gold",
+   "why": "Trang được trích cũng chứa đáp án; gold chỉ ghi một trang",
+   "quote": "Identify - nhận thức nguy cơ. (Mục III)"
+  },
+  {
+   "id": "a038",
+   "type": "table",
+   "file": "AnGiang_PL1_ChiTieu_2024.pdf",
+   "goldPages": [
+    2,
+    11
+   ],
+   "citedPage": 35,
+   "quotePages": [],
+   "category": "paraphrase",
+   "stage": "Sinh",
+   "why": "Câu trích không khớp nguyên văn với tài liệu",
+   "quote": "06 / Đánh giá = Chưa đạt (năm 2024 đạt tỷ lệ 71,8%) 06 / Chỉ tiêu = Tỷ lệ giải quyết hồ sơ thủ tục hành chính được trực tuyến đạt 80%"
+  },
+  {
+   "id": "a042",
+   "type": "text",
+   "file": "KhanhHoa_SCT_KH39_2025.pdf",
+   "goldPages": [
+    5
+   ],
+   "citedPage": 13,
+   "quotePages": [
+    6,
+    10,
+    13
+   ],
+   "category": "otherPassage",
+   "stage": "Truy hồi và sinh",
+   "why": "Câu trích có thật nhưng nằm ở trang khác, không chứa đáp án",
+   "quote": "(ban hành kèm theo Kế hoạch số:\n/KH-SCT ngày\n/5/2025 của Sở Công Thương)"
+  },
+  {
+   "id": "a046",
+   "type": "text",
+   "file": "QD742_BTTTT_2022.pdf",
+   "goldPages": [
+    2
+   ],
+   "citedPage": 1,
+   "quotePages": [
+    1
+   ],
+   "category": "otherPassage",
+   "stage": "Truy hồi và sinh",
+   "why": "Câu trích có thật nhưng nằm ở trang khác, không chứa đáp án",
+   "quote": "Điều 1. Ban hành kèm theo Quyết định này Yêu cầu an toàn cơ bản đối với Phần mềm nội bộ."
+  },
+  {
+   "id": "a051",
+   "type": "text",
+   "file": "ThanhHoa_DT_VBDTPT_2026.pdf",
+   "goldPages": [
+    5,
+    6
+   ],
+   "citedPage": 3,
+   "quotePages": [
+    3
+   ],
+   "category": "otherPassage",
+   "stage": "Truy hồi và sinh",
+   "why": "Câu trích có thật nhưng nằm ở trang khác, không chứa đáp án",
+   "quote": "Triển khai kiểm tra, đánh giá, rà soát các lỗ hổng bảo mật, an toàn thông tin và đánh giá mức độ an toàn thông tin của Cổng/trang thông tin điện tử của các cơ q"
+  },
+  {
+   "id": "a058",
+   "type": "text",
+   "file": "NIST_CSF_2.0.pdf",
+   "goldPages": [
+    8,
+    9,
+    20,
+    21
+   ],
+   "citedPage": 31,
+   "quotePages": [
+    31
+   ],
+   "category": "goldIncomplete",
+   "stage": "Gold",
+   "why": "Trang được trích cũng chứa đáp án; gold chỉ ghi một trang",
+   "quote": "There are six CSF Functions: Govern, Identify, Protect, Detect, Respond, and Recover."
+  },
+  {
+   "id": "a058",
+   "type": "text",
+   "file": "NIST_CSF_2.0.pdf",
+   "goldPages": [
+    8,
+    9,
+    20,
+    21
+   ],
+   "citedPage": 5,
+   "quotePages": [
+    5
+   ],
+   "category": "otherPassage",
+   "stage": "Truy hồi và sinh",
+   "why": "Câu trích có thật nhưng nằm ở trang khác, không chứa đáp án",
+   "quote": "Building on previous versions, CSF 2.0 contains new features that highlight the importance of governance and supply chains."
+  },
+  {
+   "id": "a084",
+   "type": "table",
+   "file": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+   "goldPages": [
+    16,
+    17
+   ],
+   "citedPage": 4,
+   "quotePages": [
+    4
+   ],
+   "category": "otherPassage",
+   "stage": "Truy hồi và sinh",
+   "why": "Câu trích có thật nhưng nằm ở trang khác, không chứa đáp án",
+   "quote": "163 cảnh báo máy tính thuộc các đơn vị kết nối đến domain độc hại, lừa đảo (BHXH tỉnh, thành phố: Thanh Hóa, Lạng Sơn, Phú Thọ, Hải Dương...)"
+  },
+  {
+   "id": "a084",
+   "type": "table",
+   "file": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+   "goldPages": [
+    16,
+    17
+   ],
+   "citedPage": 18,
+   "quotePages": [
+    8,
+    10,
+    13,
+    16,
+    18
+   ],
+   "category": "otherPassage",
+   "stage": "Truy hồi và sinh",
+   "why": "Câu trích có thật nhưng nằm ở trang khác, không chứa đáp án",
+   "quote": "56 / Tên đơn vị = Đồng Tháp"
+  },
+  {
+   "id": "a085",
+   "type": "table",
+   "file": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+   "goldPages": [
+    14,
+    15
+   ],
+   "citedPage": 11,
+   "quotePages": [
+    2,
+    4,
+    7,
+    9,
+    11,
+    14,
+    17
+   ],
+   "category": "otherPassage",
+   "stage": "Truy hồi và sinh",
+   "why": "Câu trích có thật nhưng nằm ở trang khác, không chứa đáp án",
+   "quote": "16 / Tên đơn vị = Phú Thọ\n16 / Số lượng máy tính bị mất kết nối = 11"
+  },
+  {
+   "id": "a087",
+   "type": "table",
+   "file": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+   "goldPages": [
+    14,
+    16
+   ],
+   "citedPage": 11,
+   "quotePages": [],
+   "category": "paraphrase",
+   "stage": "Sinh",
+   "why": "Câu trích không khớp nguyên văn với tài liệu",
+   "quote": "1 / Tên đơn vị = Hà Nội ... 1 / Số lượng máy tính bị mất kết nối = 91"
+  },
+  {
+   "id": "a087",
+   "type": "table",
+   "file": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+   "goldPages": [
+    14,
+    16
+   ],
+   "citedPage": 13,
+   "quotePages": [],
+   "category": "paraphrase",
+   "stage": "Sinh",
+   "why": "Câu trích không khớp nguyên văn với tài liệu",
+   "quote": "50 / Tên đơn vị = TP. Hồ Chí Minh ... 50 / Số lượng máy tính bị mất kết nối = 70"
+  },
+  {
+   "id": "a088",
+   "type": "table",
+   "file": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+   "goldPages": [
+    11
+   ],
+   "citedPage": 13,
+   "quotePages": [
+    5,
+    8,
+    10,
+    13,
+    16,
+    18
+   ],
+   "category": "otherPassage",
+   "stage": "Truy hồi và sinh",
+   "why": "Câu trích có thật nhưng nằm ở trang khác, không chứa đáp án",
+   "quote": "62 / Tên đơn vị = Bạc Liêu\n62 / Tổng số bản quyền = 220"
+  },
+  {
+   "id": "a092",
+   "type": "chart",
+   "file": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+   "goldPages": [
+    3
+   ],
+   "citedPage": 9,
+   "quotePages": [
+    2,
+    3,
+    5,
+    6,
+    7,
+    9,
+    11,
+    14,
+    17
+   ],
+   "category": "otherPassage",
+   "stage": "Truy hồi và sinh",
+   "why": "Câu trích có thật nhưng nằm ở trang khác, không chứa đáp án",
+   "quote": "2 / Tên đơn vị = Hà Giang\n2 / Số lượng IP LAN kết nối spyware = 38"
+  },
+  {
+   "id": "a093",
+   "type": "chart",
+   "file": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+   "goldPages": [
+    4
+   ],
+   "citedPage": 13,
+   "quotePages": [
+    2,
+    4
+   ],
+   "category": "tableCell",
+   "stage": "Gắn trích dẫn",
+   "why": "Câu trích là ô bảng; trang lấy theo ô khớp đầu tiên, không phải ô chứa đáp án",
+   "quote": "51 / Tên đơn vị = Long An\n51 / Số lượng máy tính phát hiện mã độc = 134\n1 / Tên đơn vị = Hà Nội\n1 / Số lượng máy tính phát hiện mã độc = 78"
+  },
+  {
+   "id": "a094",
+   "type": "chart",
+   "file": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+   "goldPages": [
+    5
+   ],
+   "citedPage": 17,
+   "quotePages": [
+    5,
+    6,
+    7,
+    9,
+    11,
+    14,
+    17
+   ],
+   "category": "goldIncomplete",
+   "stage": "Gold",
+   "why": "Trang được trích cũng chứa đáp án; gold chỉ ghi một trang",
+   "quote": "7 / Tên đơn vị = Điện Biên\n7 / Số máy tính chưa cập nhật bản vá = 104\n17 / Tên đơn vị = Vĩnh Phúc\n17 / Số máy tính chưa cập nhật bản vá = 104\n45 / Tên đơn vị = "
+  },
+  {
+   "id": "a095",
+   "type": "chart",
+   "file": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+   "goldPages": [
+    2
+   ],
+   "citedPage": 7,
+   "quotePages": [
+    2,
+    3,
+    4
+   ],
+   "category": "tableCell",
+   "stage": "Gắn trích dẫn",
+   "why": "Câu trích là ô bảng; trang lấy theo ô khớp đầu tiên, không phải ô chứa đáp án",
+   "quote": "1 / Tên đơn vị = Hà Nội\n1 / Số lượng IP LAN kết nối = 294\n14 / Tên đơn vị = Quảng Ninh\n14 / Số lượng IP LAN kết nối = 112\n50 / Tên đơn vị = TP. Hồ Chí Minh\n50 /"
+  }
+ ]
+}

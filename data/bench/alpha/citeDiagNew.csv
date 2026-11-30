@@ -1,0 +1,39 @@
+﻿id,loai,tai_lieu,trang_chuan,trang_trich,trang_co_cau_trich,nhom,khau,ly_do,cau_trich
+a001,text,NCSC_BCT_03_2024.pdf,[2],3,[3],otherPassage,Truy hồi và sinh,"Câu trích có thật nhưng nằm ở trang khác, không chứa đáp án","Trong tháng 3/2024, hệ thống của NCSC đã phát hiện hơn 100 website giả mạo thương hiệu với mục đích lừa đảo được phát tán trên không gian mạng."
+a006,text,DongNai_SCT_BC08_2024.pdf,[4],1,[1],otherPassage,Truy hồi và sinh,"Câu trích có thật nhưng nằm ở trang khác, không chứa đáp án","Trong tháng 8/2024, hệ thống giám sát, cảnh báo sớm rủi ro của Trung tâm Giám sát an toàn không gian mạng quốc gia (NCSC), Cục An toàn thông tin đã ghi nhận hàn"
+a019,text,BGDDT_KH_AnNinhMang_2025.pdf,"[1, 2]",3,"[2, 3]",goldIncomplete,Gold,Trang được trích cũng chứa đáp án; gold chỉ ghi một trang,(Ban hành kèm theo Quyết định số 4241/QĐ-BGDĐT ngày 11/12/2023 của Bộ trưởng Bộ Giáo dục và Đào tạo)
+a029,text,DeCuong_Luat_ANM_CTU.pdf,[1],38,[38],otherPassage,Truy hồi và sinh,"Câu trích có thật nhưng nằm ở trang khác, không chứa đáp án","Chương VII quy định về Điều khoản thi hành (Điều 43). Theo đó, Luật an ninh mạng có hiệu lực thi hành từ ngày 01 tháng 01 năm 2019."
+a035,text,VCCI_2024_tr1-50.pdf,[12],11,[11],goldIncomplete,Gold,Trang được trích cũng chứa đáp án; gold chỉ ghi một trang,Identify - nhận thức nguy cơ. (Mục III)
+a038,table,AnGiang_PL1_ChiTieu_2024.pdf,"[2, 11]",35,[],paraphrase,Sinh,Câu trích không khớp nguyên văn với tài liệu,"06 / Đánh giá = Chưa đạt (năm 2024 đạt tỷ lệ 71,8%) 06 / Chỉ tiêu = Tỷ lệ giải quyết hồ sơ thủ tục hành chính được trực tuyến đạt 80%"
+a042,text,KhanhHoa_SCT_KH39_2025.pdf,[5],13,"[6, 10, 13]",otherPassage,Truy hồi và sinh,"Câu trích có thật nhưng nằm ở trang khác, không chứa đáp án","(ban hành kèm theo Kế hoạch số:
+/KH-SCT ngày
+/5/2025 của Sở Công Thương)"
+a046,text,QD742_BTTTT_2022.pdf,[2],1,[1],otherPassage,Truy hồi và sinh,"Câu trích có thật nhưng nằm ở trang khác, không chứa đáp án",Điều 1. Ban hành kèm theo Quyết định này Yêu cầu an toàn cơ bản đối với Phần mềm nội bộ.
+a051,text,ThanhHoa_DT_VBDTPT_2026.pdf,"[5, 6]",3,[3],otherPassage,Truy hồi và sinh,"Câu trích có thật nhưng nằm ở trang khác, không chứa đáp án","Triển khai kiểm tra, đánh giá, rà soát các lỗ hổng bảo mật, an toàn thông tin và đánh giá mức độ an toàn thông tin của Cổng/trang thông tin điện tử của các cơ q"
+a058,text,NIST_CSF_2.0.pdf,"[8, 9, 20, 21]",31,[31],goldIncomplete,Gold,Trang được trích cũng chứa đáp án; gold chỉ ghi một trang,"There are six CSF Functions: Govern, Identify, Protect, Detect, Respond, and Recover."
+a058,text,NIST_CSF_2.0.pdf,"[8, 9, 20, 21]",5,[5],otherPassage,Truy hồi và sinh,"Câu trích có thật nhưng nằm ở trang khác, không chứa đáp án","Building on previous versions, CSF 2.0 contains new features that highlight the importance of governance and supply chains."
+a084,table,BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf,"[16, 17]",4,[4],otherPassage,Truy hồi và sinh,"Câu trích có thật nhưng nằm ở trang khác, không chứa đáp án","163 cảnh báo máy tính thuộc các đơn vị kết nối đến domain độc hại, lừa đảo (BHXH tỉnh, thành phố: Thanh Hóa, Lạng Sơn, Phú Thọ, Hải Dương...)"
+a084,table,BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf,"[16, 17]",18,"[8, 10, 13, 16, 18]",otherPassage,Truy hồi và sinh,"Câu trích có thật nhưng nằm ở trang khác, không chứa đáp án",56 / Tên đơn vị = Đồng Tháp
+a085,table,BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf,"[14, 15]",11,"[2, 4, 7, 9, 11, 14, 17]",otherPassage,Truy hồi và sinh,"Câu trích có thật nhưng nằm ở trang khác, không chứa đáp án","16 / Tên đơn vị = Phú Thọ
+16 / Số lượng máy tính bị mất kết nối = 11"
+a087,table,BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf,"[14, 16]",11,[],paraphrase,Sinh,Câu trích không khớp nguyên văn với tài liệu,1 / Tên đơn vị = Hà Nội ... 1 / Số lượng máy tính bị mất kết nối = 91
+a087,table,BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf,"[14, 16]",13,[],paraphrase,Sinh,Câu trích không khớp nguyên văn với tài liệu,50 / Tên đơn vị = TP. Hồ Chí Minh ... 50 / Số lượng máy tính bị mất kết nối = 70
+a088,table,BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf,[11],13,"[5, 8, 10, 13, 16, 18]",otherPassage,Truy hồi và sinh,"Câu trích có thật nhưng nằm ở trang khác, không chứa đáp án","62 / Tên đơn vị = Bạc Liêu
+62 / Tổng số bản quyền = 220"
+a092,chart,BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf,[3],9,"[2, 3, 5, 6, 7, 9, 11, 14, 17]",otherPassage,Truy hồi và sinh,"Câu trích có thật nhưng nằm ở trang khác, không chứa đáp án","2 / Tên đơn vị = Hà Giang
+2 / Số lượng IP LAN kết nối spyware = 38"
+a093,chart,BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf,[4],13,"[2, 4]",tableCell,Gắn trích dẫn,"Câu trích là ô bảng; trang lấy theo ô khớp đầu tiên, không phải ô chứa đáp án","51 / Tên đơn vị = Long An
+51 / Số lượng máy tính phát hiện mã độc = 134
+1 / Tên đơn vị = Hà Nội
+1 / Số lượng máy tính phát hiện mã độc = 78"
+a094,chart,BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf,[5],17,"[5, 6, 7, 9, 11, 14, 17]",goldIncomplete,Gold,Trang được trích cũng chứa đáp án; gold chỉ ghi một trang,"7 / Tên đơn vị = Điện Biên
+7 / Số máy tính chưa cập nhật bản vá = 104
+17 / Tên đơn vị = Vĩnh Phúc
+17 / Số máy tính chưa cập nhật bản vá = 104
+45 / Tên đơn vị = "
+a095,chart,BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf,[2],7,"[2, 3, 4]",tableCell,Gắn trích dẫn,"Câu trích là ô bảng; trang lấy theo ô khớp đầu tiên, không phải ô chứa đáp án","1 / Tên đơn vị = Hà Nội
+1 / Số lượng IP LAN kết nối = 294
+14 / Tên đơn vị = Quảng Ninh
+14 / Số lượng IP LAN kết nối = 112
+50 / Tên đơn vị = TP. Hồ Chí Minh
+50 /"

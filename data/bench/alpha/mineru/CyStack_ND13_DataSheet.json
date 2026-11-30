@@ -1,0 +1,2068 @@
+{
+  "metadata": {
+    "file_suffix": "pdf",
+    "producer": {
+      "name": "mineru",
+      "version": "4.2.3"
+    },
+    "document": {
+      "modified_at": "2023-10-06T07:35:00Z",
+      "producer_application": "iLovePDF",
+      "page_count": 5,
+      "page_count_kind": "physical"
+    }
+  },
+  "extensions": {
+    "mineru": {
+      "tier": "basic",
+      "parse_mode": "txt"
+    },
+    "docvortex_layout": {
+      "version": 1,
+      "pages": [
+        {
+          "page_idx": 0,
+          "width_pt": 595.280029296875,
+          "height_pt": 841.8900146484375
+        },
+        {
+          "page_idx": 1,
+          "width_pt": 595.280029296875,
+          "height_pt": 841.8900146484375
+        },
+        {
+          "page_idx": 2,
+          "width_pt": 595.0,
+          "height_pt": 842.0
+        },
+        {
+          "page_idx": 3,
+          "width_pt": 595.280029296875,
+          "height_pt": 841.8900146484375
+        },
+        {
+          "page_idx": 4,
+          "width_pt": 595.280029296875,
+          "height_pt": 841.8900146484375
+        }
+      ]
+    }
+  },
+  "pages": [
+    {
+      "page_idx": 0,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.785,
+            0.064,
+            0.938,
+            0.096
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "CyStack"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 1,
+          "bbox": [
+            0.067,
+            0.142,
+            0.166,
+            0.157
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "DATA SHEET",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "doc_title",
+          "index": 2,
+          "bbox": [
+            0.067,
+            0.174,
+            0.865,
+            0.254
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Giải pháp bảo mật tuân thủ Nghị định 13"
+            }
+          ],
+          "level": 1
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.065,
+            0.268,
+            0.826,
+            0.317
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Các giải pháp đến từ CyStack giúp doanh nghiệp tuân thủ Nghị định 13/2023/NĐ-CP về bảo vệ dữ liệu cá nhân."
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 4,
+          "bbox": [
+            0.001,
+            0.366,
+            1.0,
+            0.848
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 4,
+              "bbox": [
+                0.001,
+                0.366,
+                1.0,
+                0.848
+              ],
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "footer",
+          "index": 5,
+          "bbox": [
+            0.063,
+            0.884,
+            0.93,
+            0.937
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "©2023 CyStack. Bản quyền thuộc về CyStack. Toàn bộ văn bản và các văn mẫu sử dụng trong quá trình tạo ra văn bản là sản phẩm bản quyền của CyStack và không được sử dụng (toàn bộ hay một phần) bên ngoài khi chưa có sự đồng ý từ CyStack. CyStack và (các) tác giả văn bản không chịu trách nhiệm trước bất cứ lỗi, thiếu sót hay tổn hại xảy ra trong quá trình sử dụng các thông tin tại văn bản này. Việc sử dụng các dịch vụ của CyStack không đảm bảo việc hệ thống luôn đạt trạng thái an toàn bảo mật, hay các cuộc tấn công mạng sẽ không xảy ra."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 1,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.068,
+            0.058,
+            0.155,
+            0.071
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "DATA SHEET"
+            }
+          ]
+        },
+        {
+          "type": "header",
+          "index": 1,
+          "bbox": [
+            0.619,
+            0.056,
+            0.932,
+            0.072
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "GIẢI PHÁP BẢO MẬT TUÂN THỦ NGHỊ ĐỊNH 13"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 2,
+          "bbox": [
+            0.066,
+            0.125,
+            0.529,
+            0.157
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Tổng quan về Nghị định 13"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.065,
+            0.178,
+            0.933,
+            0.28
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Sau hơn 02 năm kể từ khi được đề cập lần đầu tiên trong Nghị quyết số 17/NQ-CP của Chính phủ, Nghị định 13/2023/NĐ-CP về Bảo vệ dữ liệu cá nhân, gọi tắt là Nghị định 13 đã chính thức có "
+            },
+            {
+              "type": "hyperlink",
+              "url": "https://bocongan.gov.vn/pbgdpl/van-ban-quy-pham.html?ItemId=2686#parentHorizontalTab4",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "văn bản hoàn chỉnh"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": ". Nghị định 13/2023/NĐ-CP về Bảo vệ dữ liệu cá nhân là văn bản pháp lý do Chính phủ Việt Nam ban hành ngày 17/04/2023 và chính thức có hiệu lực "
+            },
+            {
+              "type": "hyperlink",
+              "url": "https://bocongan.gov.vn/pbgdpl/gioi-thieu-van-ban/tu-0172023-bat-dau-ap-dung-quy-dinh-ve-bao-ve-du-lieu-ca-nhan-d1-t1062.html#:~:text=K%E1%BB%83%20t%E1%BB%AB%20ng%C3%A0y%2001%2F7,c%C3%A1%20nh%C3%A2n%20c%C3%B3%20li%C3%AAn%20quan.",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "kể từ ngày 01/07/2023"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": ". Văn bản ra đời với mục đích tăng cường khung pháp lý và điều chỉnh các hoạt động trên không gian mạng với các quy định chi tiết hơn về nghĩa vụ bảo vệ dữ liệu trong các hoạt động xử lý dữ liệu cá nhân."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.065,
+            0.287,
+            0.933,
+            0.339
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Nghị định 13 gồm tổng cộng 4 Chương và 44 Điều, có những khái niệm và quy định rõ ràng về Dữ liệu cá nhân và các thông tin liên quan. Theo đó, dữ liệu cá nhân được chia thành hai loại: Dữ liệu cá nhân cơ bản và Dữ liệu cá nhân nhạy cảm."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 5,
+          "bbox": [
+            0.066,
+            0.357,
+            0.391,
+            0.377
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Đối tượng tuân thủ Nghị định 13"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.065,
+            0.385,
+            0.933,
+            0.436
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Nghị định 13 áp dụng với tất cả các cơ quan, tổ chức, cá nhân trong và ngoài nước có liên quan trực tiếp và gián tiếp tới việc xử lý dữ liệu cá nhân trong Việt Nam, không ngoại trừ việc xử lý dữ liệu cá nhân diễn ra bên ngoài phạm vi Việt Nam."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.066,
+            0.443,
+            0.901,
+            0.46
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Nghị định 13 xác định rõ các vai trò và đối tượng cần tuân thủ trong quá trình xử lý dữ liệu cá nhân, bao gồm:"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.092,
+            0.467,
+            0.686,
+            0.484
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• "
+            },
+            {
+              "type": "text",
+              "content": "Chủ thể dữ liệu",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": ": Người lao động, ứng viên và khách hàng sử dụng dịch vụ"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.093,
+            0.491,
+            0.932,
+            0.508
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• "
+            },
+            {
+              "type": "text",
+              "content": "Bên Kiểm soát dữ liệu cá nhân",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": ": Tổ chức, cá nhân quyết định mục đích và phương tiện xử lý dữ liệu cá nhân"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.093,
+            0.515,
+            0.932,
+            0.549
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• "
+            },
+            {
+              "type": "text",
+              "content": "Bên Xử lý dữ liệu cá nhân",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": ": Tổ chức, cá nhân thực hiện việc xử lý dữ liệu thay mặt cho bên Bên kiểm soát dữ liệu, thông qua một hợp đồng hoặc thỏa thuận với Bên kiểm soát dữ liệu"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.093,
+            0.557,
+            0.932,
+            0.591
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• "
+            },
+            {
+              "type": "text",
+              "content": "Bên Kiểm soát và xử lý dữ liệu cá nhân",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": ": Tổ chức, cá nhân đồng thời quyết định mục đích phương tiện và trực tiếp xử lý dữ liệu cá nhân"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.093,
+            0.597,
+            0.932,
+            0.633
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "• "
+            },
+            {
+              "type": "text",
+              "content": "Bên thứ ba",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": ": Tổ chức cá nhân ngoài các đối tượng trên được phép xử lý dữ liệu cá nhân, ví dụ như là các nhà cung cấp dịch vụ khác cho doanh nghiệp (công ty viễn thông, tiếp thị quảng cáo...)"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 13,
+          "bbox": [
+            0.067,
+            0.65,
+            0.32,
+            0.67
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Ý nghĩa của Nghị định 13"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.065,
+            0.678,
+            0.933,
+            0.728
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Đối với xã hội",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": ", sự ra đời của Nghị định 13 đánh dấu cột mốc mới trong việc thúc đẩy các hoạt động nâng cao nhận thức, nghiêm khắc xử phạt sai phạm và bảo vệ tối đa quyền lợi của các đối tượng được nhắc đến trong văn bản."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 15,
+          "bbox": [
+            0.064,
+            0.736,
+            0.934,
+            0.822
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Đối với Chủ thể dữ liệu",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": ", họ đã chính thức được bảo vệ quyền lợi của mình thông qua việc chủ động quyền kiểm soát dữ liệu cá nhân như được hỏi ý kiến trước khi sử dụng dữ liệu; được quyền biết những ai đang nắm giữ dữ liệu cá nhân và chúng được sử dụng ra sao; được quyền yêu cầu xoá bỏ dữ liệu khi nhận thấy những dấu hiệu bất thường, hoặc khi chủ thể không muốn các tổ chức được tiếp tục sử dụng dữ liệu của họ; được quyền trình báo lên cơ quan chức năng khi phát hiện xảy ra sai phạm."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 16,
+          "bbox": [
+            0.065,
+            0.828,
+            0.933,
+            0.898
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Đối với các doanh nghiệp",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": ", Nghị định 13 đã cung cấp một cái nhìn bao quát hơn về vấn đề bảo vệ dữ liệu cá nhân cho những đối tượng trực thuộc tổ chức. Nghị định 13 trở thành cơ sở để các doanh nghiệp tiến hành xây dựng hoặc điều chỉnh chính sách phù hợp với luật pháp và nội bộ công ty, cũng như có sự phân bố nhân lực tiếp quản hoạt động xử lý dữ liệu một cách hợp lý hơn trước đây."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 2,
+      "blocks": [
+        {
+          "type": "image",
+          "index": 0,
+          "bbox": [
+            0.662,
+            0.44,
+            0.684,
+            0.461
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 0,
+              "bbox": [
+                0.662,
+                0.44,
+                0.684,
+                0.461
+              ],
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 1,
+          "bbox": [
+            0.071,
+            0.06,
+            0.929,
+            0.147
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Các giải pháp bảo mật của CyStack hỗ trợ tuân thủ Nghị định 13"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 2,
+          "bbox": [
+            0.08,
+            0.18,
+            0.209,
+            0.199
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Nhóm hoạt động"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.08,
+            0.294,
+            0.235,
+            0.327
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Xây dựng chính sách Bảo vệ dữ liệu"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.079,
+            0.537,
+            0.235,
+            0.572
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Triển khai hoạt động Bảo vệ dữ liệu"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.079,
+            0.767,
+            0.242,
+            0.817
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Giám sát và phản ứng trước nguy cơ Xâm phạm dữ liệu"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.274,
+            0.18,
+            0.334,
+            0.197
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Chi tiết"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.273,
+            0.213,
+            0.451,
+            0.297
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Đã xây dựng, công bố chính sách thu thập, sử dụng, bảo vệ, và xử lý vi phạm dữ liệu với chủ thể dữ liệu"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.273,
+            0.311,
+            0.438,
+            0.409
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Đã xây dựng các quy trình, quy định về việc thu thập, sử dụng, bảo vệ, và xử lý vi phạm dữ liệu giữa các bên liên quan"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.274,
+            0.421,
+            0.446,
+            0.504
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Đã có đánh giá an ninh độc lập để đảm bảo dữ liệu được sử dụng đúng mục đích và không bị xâm phạm"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.273,
+            0.528,
+            0.442,
+            0.581
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Đã thực hiện các quy trình, biện pháp công nghệ để bảo vệ dữ liệu"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.274,
+            0.702,
+            0.445,
+            0.754
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Đã giám sát an ninh để phát hiện dữ liệu không bị xâm phạm"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.273,
+            0.81,
+            0.438,
+            0.861
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Đã xử lý, khắc phục khi phát hiện có dữ liệu bị xâm phạm"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.469,
+            0.18,
+            0.612,
+            0.199
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Đối tượng áp dụng"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.469,
+            0.214,
+            0.612,
+            0.248
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Tất cả các bên kiểm soát và xử lý dữ liệu"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 15,
+          "bbox": [
+            0.468,
+            0.31,
+            0.612,
+            0.345
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Tất cả các bên kiểm soát và xử lý dữ liệu"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 16,
+          "bbox": [
+            0.468,
+            0.42,
+            0.612,
+            0.456
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Tất cả các bên kiểm soát và xử lý dữ liệu"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 17,
+          "bbox": [
+            0.468,
+            0.528,
+            0.612,
+            0.563
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Tất cả các bên kiểm soát và xử lý dữ liệu"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 18,
+          "bbox": [
+            0.469,
+            0.702,
+            0.612,
+            0.737
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Tất cả các bên kiểm soát và xử lý dữ liệu"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 19,
+          "bbox": [
+            0.469,
+            0.81,
+            0.612,
+            0.844
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Tất cả các bên kiểm soát và xử lý dữ liệu"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 20,
+          "bbox": [
+            0.65,
+            0.179,
+            0.807,
+            0.199
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Giải pháp từ CyStack"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 21,
+          "bbox": [
+            0.658,
+            0.286,
+            0.891,
+            0.337
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Dịch vụ Xây dựng chính sách an toàn thông tin cho doanh nghiệp"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 22,
+          "bbox": [
+            0.693,
+            0.425,
+            0.906,
+            0.477
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Dịch vụ kiểm tra và đánh giá bảo mật cho ứng dụng và hệ thống"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 23,
+          "bbox": [
+            0.661,
+            0.491,
+            0.875,
+            0.512
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Dịch vụ quản lý bảo mật"
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 24,
+          "bbox": [
+            0.661,
+            0.54,
+            0.685,
+            0.562
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 24,
+              "bbox": [
+                0.661,
+                0.54,
+                0.685,
+                0.562
+              ],
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 25,
+          "bbox": [
+            0.694,
+            0.534,
+            0.905,
+            0.569
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Phần mềm quản lý mật khẩu và dữ liệu bí mật Locker"
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 26,
+          "bbox": [
+            0.662,
+            0.604,
+            0.686,
+            0.622
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 26,
+              "bbox": [
+                0.662,
+                0.604,
+                0.686,
+                0.622
+              ],
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 27,
+          "bbox": [
+            0.693,
+            0.586,
+            0.909,
+            0.637
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Phần mềm quản lý thiết bị và quản lý truy cập WhiteHub Endpoint"
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 28,
+          "bbox": [
+            0.661,
+            0.659,
+            0.686,
+            0.68
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 28,
+              "bbox": [
+                0.661,
+                0.659,
+                0.686,
+                0.68
+              ],
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 29,
+          "bbox": [
+            0.665,
+            0.653,
+            0.901,
+            0.685
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Dịch vụ chống thất thoát dữ liệu"
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 30,
+          "bbox": [
+            0.662,
+            0.717,
+            0.685,
+            0.74
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 30,
+              "bbox": [
+                0.662,
+                0.717,
+                0.685,
+                0.74
+              ],
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 31,
+          "bbox": [
+            0.694,
+            0.712,
+            0.908,
+            0.746
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Dịch vụ giám sát và phản hồi xâm phạm dữ liệu"
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 32,
+          "bbox": [
+            0.661,
+            0.77,
+            0.686,
+            0.791
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 32,
+              "bbox": [
+                0.661,
+                0.77,
+                0.686,
+                0.791
+              ],
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 33,
+          "bbox": [
+            0.695,
+            0.763,
+            0.877,
+            0.797
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Dịch vụ giám sát an ninh mạng"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 34,
+          "bbox": [
+            0.659,
+            0.821,
+            0.898,
+            0.841
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Dịch vụ xử lý sự cố bảo mật"
+            }
+          ]
+        },
+        {
+          "type": "image",
+          "index": 35,
+          "bbox": [
+            0.66,
+            0.855,
+            0.686,
+            0.875
+          ],
+          "content": [
+            {
+              "type": "image_body",
+              "index": 35,
+              "bbox": [
+                0.66,
+                0.855,
+                0.686,
+                0.875
+              ],
+              "content": ""
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 36,
+          "bbox": [
+            0.661,
+            0.855,
+            0.904,
+            0.876
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Dịch vụ tư vấn an ninh mạng"
+            }
+          ]
+        },
+        {
+          "type": "footer",
+          "index": 37,
+          "bbox": [
+            0.777,
+            0.929,
+            0.93,
+            0.96
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "CyStack"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 3,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.067,
+            0.057,
+            0.155,
+            0.071
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "DATA SHEET"
+            }
+          ]
+        },
+        {
+          "type": "header",
+          "index": 1,
+          "bbox": [
+            0.619,
+            0.056,
+            0.932,
+            0.072
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "GIẢI PHÁP BẢO MẬT TUÂN THỦ NGHỊ ĐỊNH 13"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 2,
+          "bbox": [
+            0.066,
+            0.148,
+            0.563,
+            0.171
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Nhóm Xây dựng chính sách Bảo vệ dữ liệu"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "paragraph_title",
+          "index": 3,
+          "bbox": [
+            0.066,
+            0.185,
+            0.667,
+            0.206
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Xây dựng chính sách an toàn thông tin cho doanh nghiệp"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.103,
+            0.212,
+            0.933,
+            0.263
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Tư vấn xây dựng chính sách an toàn thông tin tại doanh nghiệp. Đối với Nghị định 13, CyStack tập trung đào sâu vào các chính sách, quy định và quy trình liên quan đến việc thu thập, sử dụng, bảo vệ và xử lý vi phạm dữ kiệu."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 5,
+          "bbox": [
+            0.066,
+            0.304,
+            0.563,
+            0.326
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Nhóm Triển khai hoạt động Bảo vệ dữ liệu"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "paragraph_title",
+          "index": 6,
+          "bbox": [
+            0.068,
+            0.344,
+            0.46,
+            0.382
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "P "
+            },
+            {
+              "type": "hyperlink",
+              "url": "https://cystack.net/vi/products/penetration-testing",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Kiểm tra và đánh giá bảo mật cho ứng dụng và hệ thống"
+                }
+              ]
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.103,
+            0.389,
+            0.46,
+            0.424
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Mô phỏng một cuộc tấn công thực tế để xác định các lỗ hổng đang tồn tại trong hệ thống."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 8,
+          "bbox": [
+            0.068,
+            0.443,
+            0.275,
+            0.464
+          ],
+          "content": [
+            {
+              "type": "hyperlink",
+              "url": "https://cystack.net/vi/products/vulnerability-management",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Quản lý bảo mật"
+                }
+              ]
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.103,
+            0.471,
+            0.461,
+            0.523
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Triển khai các giải pháp đánh giá và quản lý lỗ hổng bảo mật trong suốt vòng đời sản phẩm công nghệ."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 10,
+          "bbox": [
+            0.069,
+            0.543,
+            0.46,
+            0.58
+          ],
+          "content": [
+            {
+              "type": "hyperlink",
+              "url": "https://locker.io/",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Locker - Quản lý mật khẩu và dữ liệu bí mật"
+                }
+              ]
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 11,
+          "bbox": [
+            0.103,
+            0.587,
+            0.461,
+            0.656
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Giải pháp mã hóa bằng thuật toán mã hóa đầu cuối và mã hóa không thông tin, cho phép lưu trữ, quản lý, chia sẻ mật khẩu và dữ liệu bí mật một cách an toàn."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 12,
+          "bbox": [
+            0.537,
+            0.345,
+            0.932,
+            0.382
+          ],
+          "content": [
+            {
+              "type": "hyperlink",
+              "url": "https://whitehub.net/",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "WhiteHub endpoint - Quản lý thiết bị và quản lý truy cập"
+                }
+              ]
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.574,
+            0.388,
+            0.932,
+            0.473
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Nền tảng bảo mật toàn diện, nơi doanh nghiệp có thể quản lý các tài nguyên số, thiết bị; nhìn thấy toàn cảnh rủi ro an ninh thông tin; thiết lập chính sách và giao việc cho từng thành viên."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 14,
+          "bbox": [
+            0.54,
+            0.495,
+            0.821,
+            0.516
+          ],
+          "content": [
+            {
+              "type": "hyperlink",
+              "url": "https://cystack.net/vi/products/data-loss-prevention",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Chống thất thoát dữ liệu"
+                }
+              ]
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 15,
+          "bbox": [
+            0.574,
+            0.522,
+            0.932,
+            0.574
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Thiết kế và triển khai các giải pháp chống thất thoát dữ liệu (DLP) tùy chỉnh để đáp ứng các nhu cầu cụ thể của từng khách hàng."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 16,
+          "bbox": [
+            0.066,
+            0.698,
+            0.786,
+            0.721
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Nhóm Giám sát và phản ứng trước nguy cơ Xâm phạm dữ liệu"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "paragraph_title",
+          "index": 17,
+          "bbox": [
+            0.07,
+            0.738,
+            0.461,
+            0.776
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Giám sát và phản hồi xâm phạm dữ liệu"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 18,
+          "bbox": [
+            0.103,
+            0.783,
+            0.461,
+            0.818
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Giám sát liên tục, ngăn chặn, cảnh báo và xử lý nguy cơ lộ lọt dữ liệu tại doanh nghiệp."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 19,
+          "bbox": [
+            0.068,
+            0.838,
+            0.336,
+            0.858
+          ],
+          "content": [
+            {
+              "type": "hyperlink",
+              "url": "https://cystack.net/vi/products/security-monitoring",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Giám sát an ninh mạng"
+                }
+              ]
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 20,
+          "bbox": [
+            0.104,
+            0.865,
+            0.461,
+            0.899
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Giám sát và ứng phó trong thời gian thực với các vấn đề bảo mật tại doanh nghiệp."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 21,
+          "bbox": [
+            0.541,
+            0.738,
+            0.774,
+            0.76
+          ],
+          "content": [
+            {
+              "type": "hyperlink",
+              "url": "https://cystack.net/vi/products/incident-response",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Xử lý sự cố bảo mật"
+                }
+              ]
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 22,
+          "bbox": [
+            0.575,
+            0.766,
+            0.931,
+            0.8
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Ngăn chặn, ứng phó và điều tra các sự cố an ninh mạng."
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 23,
+          "bbox": [
+            0.54,
+            0.821,
+            0.785,
+            0.841
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "福 "
+            },
+            {
+              "type": "hyperlink",
+              "url": "https://cystack.net/vi/products/security-training",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "Tư vấn an ninh mạng"
+                }
+              ]
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 24,
+          "bbox": [
+            0.575,
+            0.848,
+            0.932,
+            0.9
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Đào tạo kiến thức, kỹ năng cũng như nâng cao nhận thức về an ninh mạng cho nhân viên doanh nghiệp."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "page_idx": 4,
+      "blocks": [
+        {
+          "type": "header",
+          "index": 0,
+          "bbox": [
+            0.067,
+            0.057,
+            0.156,
+            0.071
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "DATA SHEET"
+            }
+          ]
+        },
+        {
+          "type": "header",
+          "index": 1,
+          "bbox": [
+            0.619,
+            0.056,
+            0.932,
+            0.072
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "GIẢI PHÁP BẢO MẬT TUÂN THỦ NGHỊ ĐỊNH 13"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 2,
+          "bbox": [
+            0.066,
+            0.125,
+            0.261,
+            0.155
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Về CyStack"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 3,
+          "bbox": [
+            0.065,
+            0.193,
+            0.932,
+            0.244
+          ],
+          "content": [
+            {
+              "type": "hyperlink",
+              "url": "https://cystack.net/vi",
+              "content": [
+                {
+                  "type": "text",
+                  "content": "CyStack"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "content": " là một công ty đổi mới sáng tạo trong lĩnh vực an ninh mạng tại Việt Nam, được thành lập vào năm 2017. Các giải pháp của CyStack tập trung vào bảo vệ dữ liệu, phòng chống tấn công mạng và phát hiện/quản lý lỗ hổng bảo mật."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 4,
+          "bbox": [
+            0.065,
+            0.251,
+            0.932,
+            0.286
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Giấy phép hoạt động CyStack được Bộ Thông Tin và Truyền Thông cấp phép hoạt động trong lĩnh vực bảo mật/an ninh mạng tại Việt Nam vào năm 2018 theo Giấy phép số 272/GP-BTTTT."
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 5,
+          "bbox": [
+            0.068,
+            0.313,
+            0.122,
+            0.332
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "15+",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 6,
+          "bbox": [
+            0.369,
+            0.313,
+            0.44,
+            0.333
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "200+",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 7,
+          "bbox": [
+            0.67,
+            0.312,
+            0.772,
+            0.333
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "30000+",
+              "styles": [
+                "bold"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 8,
+          "bbox": [
+            0.067,
+            0.341,
+            0.217,
+            0.36
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Giải pháp bảo mật"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 9,
+          "bbox": [
+            0.368,
+            0.341,
+            0.579,
+            0.36
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Khách hàng doanh nghiệp"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 10,
+          "bbox": [
+            0.67,
+            0.341,
+            0.833,
+            0.36
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Khách hàng cá nhân"
+            }
+          ]
+        },
+        {
+          "type": "paragraph_title",
+          "index": 11,
+          "bbox": [
+            0.068,
+            0.424,
+            0.195,
+            0.454
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Liên hệ"
+            }
+          ],
+          "level": 2
+        },
+        {
+          "type": "text",
+          "index": 12,
+          "bbox": [
+            0.067,
+            0.491,
+            0.287,
+            0.509
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Email",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": ": contact@cystack.net"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 13,
+          "bbox": [
+            0.066,
+            0.514,
+            0.32,
+            0.532
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Điện thoại",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": ": (+84) 247 109 9656"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 14,
+          "bbox": [
+            0.066,
+            0.539,
+            0.603,
+            0.558
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Office",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": ": Tòa nhà Tân Hồng Hà, 317 Trường Chinh, Thanh Xuân, Hà Nội"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 15,
+          "bbox": [
+            0.067,
+            0.563,
+            0.294,
+            0.581
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Website",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": ": https://cystack.net"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 16,
+          "bbox": [
+            0.066,
+            0.587,
+            0.412,
+            0.605
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Twitter",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": ": https://twitter.com/CyStackSecurity"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 17,
+          "bbox": [
+            0.066,
+            0.611,
+            0.451,
+            0.629
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "Facebook",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": ": https://www.facebook.com/cystackvn"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "index": 18,
+          "bbox": [
+            0.066,
+            0.636,
+            0.533,
+            0.654
+          ],
+          "content": [
+            {
+              "type": "text",
+              "content": "LinkedIn",
+              "styles": [
+                "bold"
+              ]
+            },
+            {
+              "type": "text",
+              "content": ": https://www.linkedin.com/company/cystackcorp/"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "is_full_document": true,
+  "schema": "docvortex.middle",
+  "schema_version": "2.0"
+}

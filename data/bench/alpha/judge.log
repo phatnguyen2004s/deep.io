@@ -1,0 +1,8 @@
+{
+ "judgeModel": "ollama:qwen3.5:9b",
+ "answersJudged": 88,
+ "faithfulness": 0.991,
+ "citationRecall": 0.891,
+ "claims": 222,
+ "unsupportedClaims": 2
+}
