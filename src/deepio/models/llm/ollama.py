@@ -14,6 +14,9 @@ class OllamaLlm:
         self.think = think
         self.name = f"ollama:{model}"
 
+    def withThink(self, think: bool | None) -> OllamaLlm:
+        return self if think == self.think else OllamaLlm(self.http, self.model, think)
+
     def chat(
         self,
         messages: list[Message],

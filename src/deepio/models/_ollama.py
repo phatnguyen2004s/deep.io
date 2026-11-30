@@ -23,6 +23,7 @@ LOCAL_HOSTS = ("localhost", "127.0.0.1", "::1")
 class OllamaHttp:
     RUNAWAY_WS = 200
     STALL_S = 15.0
+    THINK_TOKENS = 4096
 
     def __init__(self, baseUrl: str, keepAlive: str = "10m", timeout: float = 600.0, numCtx: int = 8192):
         self.baseUrl = baseUrl.rstrip("/")
@@ -34,6 +35,15 @@ class OllamaHttp:
     RETRIES = 2
 
     def chat(self, model: str, messages: list[Message], **kw) -> LlmResponse:
+        resp = self._chatRetrying(model, messages, **kw)
+        if not kw.get("think") or resp.raw.get("done_reason") != "length":
+            return resp
+        out = self._chatRetrying(model, messages, **{**kw, "think": False})
+        out.ms += resp.ms
+        out.raw = {**out.raw, "thinkFallback": True, "thinkMs": round(resp.ms)}
+        return out
+
+    def _chatRetrying(self, model: str, messages: list[Message], **kw) -> LlmResponse:
         for attempt in range(self.RETRIES + 1):
             try:
                 return self._chat(model, messages, **kw)
@@ -63,7 +73,7 @@ class OllamaHttp:
             "messages": messages,
             "stream": False,
             "keep_alive": self.keepAlive,
-            "options": {"temperature": temperature, "num_predict": maxTokens, "num_ctx": self.numCtx},
+            "options": {"temperature": temperature, "num_predict": maxTokens + (self.THINK_TOKENS if think else 0), "num_ctx": self.numCtx},
         }
         if jsonSchema is not None:
             body["format"] = jsonSchema

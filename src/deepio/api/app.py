@@ -21,7 +21,9 @@ from ..settings import CONFIG_DIR, loadSettings
 
 WEB_DIR = Path(__file__).resolve().parents[1] / "web"
 ALLOWED = {".pdf", ".docx", ".txt"}
-MAX_BYTES = 50 * 1024 * 1024
+MAX_MB = 200
+MAX_BYTES = MAX_MB * 1024 * 1024
+CHUNK_BYTES = 1024 * 1024
 
 
 @asynccontextmanager
@@ -55,6 +57,7 @@ def orchestrator():
 class AskRequest(BaseModel):
     question: str
     history: list[dict] | None = None
+    think: bool = False
 
 
 @app.get("/health")
@@ -189,28 +192,57 @@ def warmupModel():
     return {**st, "parts": dict(st["parts"]), "serverNow": time.time()}
 
 
-def _answer(q: str, history: list[dict] | None = None, onEvent=None) -> dict:
+def _ensureLlm(llm, emit) -> None:
+    http = getattr(llm, "http", None)
+    if http is None or not hasattr(http, "isLoaded") or http.isLoaded(llm.model):
+        return
+    t0 = time.perf_counter()
+    emit({"type": "load", "phase": "start", "text": f"Đang nạp mô hình trả lời {llm.model} vào bộ nhớ"})
+    http.load(llm.model)
+    emit({"type": "load", "phase": "done", "ms": round((time.perf_counter() - t0) * 1000)})
+
+
+def ingestRunning() -> bool:
+    return any(j["status"] in ("queued", "running") for j in _jobs.values())
+
+
+def _answer(q: str, history: list[dict] | None = None, onEvent=None, think: bool = False) -> dict:
     from ..models.registry import llmLabel
-    from ..query.smalltalk import detectSmalltalk
+    from ..query.greeting import classify, hasGreeting
     from .view import answerHtml, buildAnswerView
 
+    emit = onEvent or (lambda ev: None)
     label = llmLabel()
-    if (reply := detectSmalltalk(q, label)) is not None:
-        return {"status": "outofscope", "statusLabel": "Ngoài phạm vi", "answerHtml": answerHtml(reply), "sources": [], "checks": [],
-                "warnings": [], "numbers": [], "debug": {}, "elapsedMs": 0, "model": None}
-
     with _askLock:
-        _warmUp(onEvent or (lambda ev: None))
         o = orchestrator()
-        ans, trace = o.ask(q, onEvent=onEvent, history=history)
+        greet = None
+        if hasGreeting(q):
+            _ensureLlm(o.llm, emit)
+            emit({"type": "phase", "text": "Đang đọc lời chào"})
+            greet = classify(o.llm, q, label)
+            info = {"kind": greet.kind, "text": greet.reply, "task": greet.task, "ms": greet.ms}
+            if greet.kind == "greeting":
+                return {"status": "greeting", "statusLabel": "", "answerHtml": answerHtml(greet.reply), "sources": [],
+                        "checks": [], "warnings": [], "numbers": [], "debug": {}, "elapsedMs": greet.ms,
+                        "model": label, "greeting": info}
+            if greet.kind == "mixed":
+                emit({"type": "greeting", "text": greet.reply, "task": greet.task, "ms": greet.ms})
+                q = greet.task
+        _warmUp(emit)
+        think = think or ingestRunning()
+        ans, trace = o.ask(q, onEvent=onEvent, history=history, think=think)
         view = buildAnswerView(o, ans, trace)
         view["model"] = label
+        view["think"] = think
+        if greet is not None:
+            view["greeting"] = info
+            view["elapsedMs"] = round((view.get("elapsedMs") or 0) + greet.ms)
         return view
 
 
 @app.post("/api/ask")
 def apiAsk(req: AskRequest):
-    return _answer(*_checkAsk(req))
+    return _answer(*_checkAsk(req), think=req.think)
 
 
 @app.post("/api/ask/stream")
@@ -222,7 +254,7 @@ def apiAskStream(req: AskRequest):
         if _askLock.locked():
             events.put({"type": "step", "kind": "wait", "text": "Đang chờ câu hỏi trước xử lý xong"})
         try:
-            events.put({"type": "done", "data": _answer(q, history, onEvent=events.put)})
+            events.put({"type": "done", "data": _answer(q, history, onEvent=events.put, think=req.think)})
         except Exception as e:
             events.put({"type": "error", "message": f"{e.__class__.__name__}: {e}"})
         events.put(None)
@@ -241,7 +273,8 @@ def apiAskStream(req: AskRequest):
 def uiConfig():
     f = CONFIG_DIR / "ui.yaml"
     data = yaml.safe_load(f.read_text(encoding="utf-8")) if f.exists() else {}
-    return {"welcome": data.get("welcome", "")}
+    return {"welcome": data.get("welcome", ""), "ingesting": ingestRunning(),
+            "ingestThink": bool(loadSettings().get("ingest.think", True))}
 
 
 def _runIngest(jobId: str, paths: list[Path]) -> None:
@@ -273,6 +306,9 @@ def _runIngest(jobId: str, paths: list[Path]) -> None:
         return
     ev["detail"] = f"BGE-M3 và Docling sẵn sàng sau {max(1, round(time.time() - t0))} giây" if time.time() - t0 > 1 else "đã có sẵn trong bộ nhớ"
     store = Store()
+    think = bool(loadSettings().get("ingest.think", True))
+    if think:
+        emit("think", "Bật chế độ suy luận của Qwen", "Qwen suy nghĩ trước khi đọc trang quét, bảng và biểu đồ")
     for k, p in enumerate(paths, 1):
         emit("file", f"Tệp {k}/{len(paths)}: {p.name}", file=p.name)
         same = next((d for d in store.listDocuments() if d["fileHash"] == sha256File(p)), None)
@@ -306,6 +342,8 @@ def _runIngest(jobId: str, paths: list[Path]) -> None:
                             "pages": len(doc.pages), "chunks": doc.metadata.get("chunks", 0),
                             "seconds": sec, "replaced": replaced})
     job["current"] = None
+    if think:
+        emit("think", "Tắt chế độ suy luận của Qwen", "Nạp xong, trở lại chế độ trả lời nhanh")
     job.update(status="done", storeCount=len(store.listDocuments()), finishedAt=time.time())
 
 
@@ -319,12 +357,19 @@ async def addDocuments(files: Annotated[list[UploadFile], File()]):
         if Path(name).suffix.lower() not in ALLOWED:
             rejected.append({"fileName": name, "reason": "Chỉ nhận PDF, DOCX, TXT"})
             continue
-        data = await f.read()
-        if len(data) > MAX_BYTES:
-            rejected.append({"fileName": name, "reason": "Tệp lớn hơn 50 MB"})
+        p, part = raw / name, raw / f".{name}.part"
+        size = 0
+        with part.open("wb") as out:
+            while chunk := await f.read(CHUNK_BYTES):
+                size += len(chunk)
+                if size > MAX_BYTES:
+                    break
+                out.write(chunk)
+        if size > MAX_BYTES:
+            part.unlink(missing_ok=True)
+            rejected.append({"fileName": name, "reason": f"Tệp lớn hơn {MAX_MB} MB"})
             continue
-        p = raw / name
-        p.write_bytes(data)
+        part.replace(p)
         saved.append(p)
     jobId = uuid.uuid4().hex[:10]
     _jobs[jobId] = {"id": jobId, "status": "queued" if saved else "done", "files": [p.name for p in saved],
@@ -348,7 +393,7 @@ def listDocuments():
 def deleteDocument(docId: str):
     from ..store.purge import purgeDocument
 
-    if any(j["status"] in ("queued", "running") for j in _jobs.values()):
+    if ingestRunning():
         raise HTTPException(409, "Đang nạp tài liệu, hãy xoá sau khi nạp xong.")
     if not _askLock.acquire(blocking=False):
         raise HTTPException(409, "Đang trả lời một câu hỏi, hãy xoá sau khi trả lời xong.")

@@ -32,9 +32,6 @@ def answerSchema(sids: list[str] | None = None) -> dict:
     }
 
 
-ANSWER_SCHEMA = answerSchema()
-
-
 def _template() -> Template:
     s = loadSettings()
     name = s.get("generation.answerPrompt", "answer.v1.j2")
@@ -91,4 +88,6 @@ def generate(llm: LlmClient, question: str, context: str, feedback: str | None =
         c["sourceId"] = normSid(c.get("sourceId", ""))
     for n in out.get("numbers", []):
         n["operands"] = [normSid(o) for o in n.get("operands", [])]
+    if (resp.raw or {}).get("thinkFallback"):
+        out["_thinkFallback"] = resp.raw.get("thinkMs")
     return out, resp.ms

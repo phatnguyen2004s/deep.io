@@ -11,6 +11,7 @@ ingest:
   useVlm: true
   renderDocx: true
   llmTableSummary: false
+  think: true
 retrieval:
   denseTopK: 50
   sparseTopK: 50

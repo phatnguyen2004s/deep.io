@@ -7,16 +7,6 @@ from pathlib import Path
 
 from ..ingest.enrich.entities import entityKeys, extractEntities
 
-SKILLS = {
-    "textFact": "Tra cứu văn bản",
-    "tableLookup": "Tra một ô bảng",
-    "tableCalc": "Tính toán trên bảng (tổng, chênh lệch, lớn nhất)",
-    "tableMultiPage": "Bảng trải nhiều trang",
-    "chartRead": "Đọc giá trị biểu đồ",
-    "chartCompare": "So sánh, xu hướng trên biểu đồ",
-    "entityExact": "Mã định danh (CVE, IP, hash, tên miền)",
-    "unanswerable": "Không có đáp án trong kho",
-}
 CALC = re.compile(r"tổng|cộng lại|chênh lệch|trung bình|nhiều nhất|ít nhất|cao nhất|thấp nhất|lớn nhất|nhỏ nhất|"
                   r"tăng bao nhiêu|giảm bao nhiêu|gấp|hơn bao nhiêu|kém bao nhiêu", re.IGNORECASE)
 COMPARE = re.compile(r"nhiều nhất|ít nhất|cao nhất|thấp nhất|lớn nhất|nhỏ nhất|xu hướng|tăng|giảm|so với|chênh",

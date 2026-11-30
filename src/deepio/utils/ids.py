@@ -1,12 +1,4 @@
-from pathlib import Path
-
-from .hashing import sha256File
-
 ABBR = {"heading": "h", "paragraph": "par", "listItem": "li", "table": "tbl", "chart": "chart", "figure": "fig"}
-
-
-def docIdFor(path: str | Path) -> str:
-    return "d" + sha256File(path)[:10]
 
 
 def elementId(docId: str, elementType: str, n: int, *, page: int | None = None,

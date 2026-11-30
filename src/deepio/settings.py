@@ -60,9 +60,6 @@ class Settings:
     def profile(self) -> str:
         return self.get("profile", "mac")
 
-    def asDict(self) -> dict[str, Any]:
-        return copy.deepcopy(self._data)
-
 
 def _loadDotenv() -> None:
     env = ROOT / ".env"

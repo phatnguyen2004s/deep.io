@@ -17,14 +17,14 @@ def _http(s: Settings) -> OllamaHttp:
                    s.get("ollama.numCtx", 8192))
 
 
-def getLlm(s: Settings | None = None, model: str | None = None) -> LlmClient:
+def getLlm(s: Settings | None = None, model: str | None = None, think: bool | None = None) -> LlmClient:
     s = s or loadSettings()
     cfg = s.get("models.llm")
     name = model or cfg["model"]
     if cfg["provider"] == "ollama":
         from .llm.ollama import OllamaLlm
 
-        return OllamaLlm(_http(s), name, think=cfg.get("think", False))
+        return OllamaLlm(_http(s), name, think=cfg.get("think", False) if think is None else think)
     if cfg["provider"] == "vllm":
         from .llm.vllm import VllmLlm
 
@@ -38,14 +38,14 @@ def llmLabel(s: Settings | None = None) -> str:
     return cfg.get("label") or cfg["model"]
 
 
-def getVlm(s: Settings | None = None, model: str | None = None) -> VlmClient:
+def getVlm(s: Settings | None = None, model: str | None = None, think: bool | None = None) -> VlmClient:
     s = s or loadSettings()
     cfg = s.get("models.vlm")
     name = model or cfg["model"]
     if cfg["provider"] == "ollama":
         from .vlm.ollama import OllamaVlm
 
-        return OllamaVlm(_http(s), name, think=cfg.get("think", False))
+        return OllamaVlm(_http(s), name, think=cfg.get("think", False) if think is None else think)
     if cfg["provider"] == "vllm":
         from .vlm.vllm import VllmVlm
 

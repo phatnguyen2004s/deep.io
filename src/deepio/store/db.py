@@ -91,10 +91,6 @@ class Store:
         rows = self.conn.execute(f"SELECT element_id, json FROM elements WHERE element_id IN ({q})", ids).fetchall()
         return {r[0]: _ELEMENT.validate_python(json.loads(r[1])) for r in rows}
 
-    def docElements(self, docId: str) -> list[Element]:
-        rows = self.conn.execute("SELECT json FROM elements WHERE doc_id = ? ORDER BY ord", (docId,)).fetchall()
-        return [_ELEMENT.validate_python(json.loads(r[0])) for r in rows]
-
     def getDocument(self, docId: str) -> Document | None:
         row = self.conn.execute("SELECT json FROM documents WHERE doc_id = ?", (docId,)).fetchone()
         return Document.model_validate(json.loads(row[0])) if row else None

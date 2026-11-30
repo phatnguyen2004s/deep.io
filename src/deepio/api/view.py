@@ -6,7 +6,7 @@ from functools import lru_cache
 
 from ..query.trail import TYPE_LABEL
 from ..schema import Answer, Chart, Element, Table, Trace
-from ..store.assets import assetUrl, resolve
+from ..store.assets import assetUrl
 from ..store.db import Store
 
 STATUS_LABEL = {"verified": "Đã kiểm chứng", "estimate": "Có giá trị ước lượng", "partial": "Kiểm chứng một phần",
@@ -146,7 +146,7 @@ def _txtView(meta: dict, el: Element, cells) -> dict | None:
 
 def _tableHtml(t: Table, hitIds: set[str]) -> str:
     parts = ['<div class="tableWrap"><table>']
-    headRows = [r for r in range(t.nHeaderRows)]
+    headRows = list(range(t.nHeaderRows))
     if headRows:
         parts.append("<thead>")
     for r in range(t.nRows):
@@ -355,7 +355,3 @@ def buildAnswerView(o, ans: Answer, trace: Trace) -> dict:
         "debug": debugView(trace, o.lastQuery, sources, o.lastRaw, o.store),
         "elapsedMs": round(sum(s.ms for s in trace.stages if not s.name.startswith("load"))),
     }
-
-
-def assetExists(rel: str) -> bool:
-    return resolve(rel).exists()

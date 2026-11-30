@@ -18,39 +18,6 @@ const orbPathAt = (el, theta) => { const [cx, cy, r] = el.dataset.orb.split(" ")
 function orbSvg(cls) {
   return `<svg class="orb spin ${cls}" viewBox="-1 -1 122 122" aria-hidden="true"><circle class="orbFace" cx="60" cy="60" r="60"/><path class="orbRed" data-orb="60 60 60" d="${orbRedPath(60, 60, 60, -orbTheta)}"/><circle class="orbRim" cx="60" cy="60" r="59.5"/></svg>`;
 }
-const GLYPH_GAP = 46, WORD_GAP = 80;
-const GLYPHS = {
-  d: [100, '<circle cx="50" cy="250" r="50"/><path d="M100 100 V300"/>'],
-  e: [100, '<path d="M0 250 H100"/><path d="M100 250 A50 50 0 1 0 88.3 282.1"/>'],
-  p: [100, '<path d="M0 200 V430"/><circle cx="50" cy="250" r="50"/>'],
-  i: [0, '<path d="M0 200 V300"/>', '<circle cx="0" cy="150" r="14"/>'],
-  n: [100, '<path d="M0 200 V300 M0 250 A50 50 0 0 1 100 250 V300"/>'],
-  t: [50, '<path d="M25 140 V300 M0 200 H50"/>'],
-  o: [100, '<circle cx="50" cy="250" r="50"/>'],
-  h: [100, '<path d="M0 100 V300 M0 250 A50 50 0 0 1 100 250 V300"/>'],
-  r: [50, '<path d="M0 200 V300 M0 250 A50 50 0 0 1 50 200"/>'],
-  g: [100, '<circle cx="50" cy="250" r="50"/><path d="M100 200 V380 A50 50 0 0 1 11.7 412.1"/>'],
-  a: [100, '<circle cx="50" cy="250" r="50"/><path d="M100 200 V300"/>'],
-  l: [0, '<path d="M0 100 V300"/>'],
-  "!": [0, '<path d="M0 100 V235"/>', '<circle cx="0" cy="293" r="14"/>'],
-  "-": [60, '<path d="M0 250 H60"/>'],
-};
-function taglineSvg(rest, cls) {
-  let x = 855, ink = "", fill = "";
-  for (const ch of rest) {
-    if (ch === " ") { x += WORD_GAP; continue; }
-    const [w, stroke, dots = ""] = GLYPHS[ch];
-    ink += `<g transform="translate(${x} 0)">${stroke}</g>`;
-    if (dots) fill += `<g transform="translate(${x} 0)">${dots}</g>`;
-    x += w + GLYPH_GAP;
-  }
-  const width = x - GLYPH_GAP + 20;
-  return `<svg class="wordmark ${cls}" viewBox="0 80 ${width} 370" aria-hidden="true"><g class="wmInk">
-    <circle cx="70" cy="250" r="50"/><line x1="120" y1="100" x2="120" y2="300"/><path d="M166 250 H266"/><path d="M266 250 A50 50 0 1 0 254.3 282.1"/>
-    <path d="M312 250 H412"/><path d="M412 250 A50 50 0 1 0 400.3 282.1"/><circle cx="508" cy="250" r="50"/><line x1="458" y1="200" x2="458" y2="430"/><line x1="663" y1="200" x2="663" y2="300"/>${ink}</g>
-    <circle class="wmDot" cx="610" cy="293" r="17"/><g class="wmIdot"><circle cx="663" cy="150" r="14"/>${fill}</g>
-    <circle class="orbFace" cx="759" cy="250" r="60"/><path class="orbRed" data-orb="759 250 60" d="${orbRedPath(759, 250, 60, -orbTheta)}"/><circle class="orbRim" cx="759" cy="250" r="59"/></svg>`;
-}
 function orbFrame(now) {
   if (orbLast !== null) orbTheta = (orbTheta + (now - orbLast) / ORB_TURN_MS * 360) % 360;
   orbLast = now;
@@ -212,7 +179,7 @@ function chartHtml(ch, label) {
   return `<figure class="chFig">${label ? `<figcaption>${label}</figcaption>` : ""}${body}${axis ? `<p class="chNote">${esc(axis)}</p>` : ""}</figure>`;
 }
 function answerChart(d) {
-  if (d.status === "refused" || d.status === "outofscope") return "";
+  if (d.status === "refused") return "";
   const used = new Set([...(d.answerHtml || "").matchAll(/\[(S\d+)\]/g)].map(m => m[1]));
   const src = d.sources.find(x => x.extract?.chart && (!used.size || used.has(x.sid)));
   if (!src) return "";
@@ -232,9 +199,7 @@ function srcCardHtml(x, i) {
   </button>`;
 }
 function welcomeHtml() {
-  return `<div class="msg bot welcome"><div class="botBody">
-      <h2 class="tagline" aria-label="deep.io - deep into the original!">${taglineSvg(" - deep into the original!", "spin")}</h2>
-    </div></div>`;
+  return `<div class="msg bot welcome"></div>`;
 }
 const icon = { ok: "✓", warn: "!", bad: "✕", info: "i" };
 
@@ -254,6 +219,7 @@ const stepIc = {
   compose: svgIc('<rect x="2.8" y="1.8" width="10.4" height="12.4" rx="1.8"/><path d="M5.5 5.6h5M5.5 8.2h5M5.5 10.8h2.2"/><path d="M9.4 11.2l1.1 1.1 2-2.2"/>'),
   cite: svgIc('<path d="M6.6 9.4L9.4 6.6"/><path d="M7.4 4.6l1.4-1.4a2.6 2.6 0 0 1 3.7 3.7l-1.4 1.4M8.6 11.4l-1.4 1.4a2.6 2.6 0 0 1-3.7-3.7l1.4-1.4"/>'),
   retry: svgIc('<path d="M13 8a5 5 0 1 1-1.5-3.6"/><path d="M11.8 1.8v2.8H9"/>'),
+  scope: svgIc('<rect x="2.2" y="3" width="11.6" height="10.6" rx="1.4"/><path d="M2.2 6.4h11.6M5.4 1.8v2.4M10.6 1.8v2.4"/>'),
 
   file: svgIc('<path d="M9.4 1.8H4.6a1.6 1.6 0 0 0-1.6 1.6v9.2a1.6 1.6 0 0 0 1.6 1.6h6.8a1.6 1.6 0 0 0 1.6-1.6V5.4z"/><path d="M9.4 1.8v3.6H13"/>'),
   check: svgIc('<path d="M2.5 4.2h11M2.5 8h7M2.5 11.8h5"/><path d="M10.6 11.4l1.4 1.4 2.4-2.6"/>'),
@@ -349,8 +315,12 @@ function reasonHtml(m, i, live) {
     <summary><span class="rHead">${reasonHead(r, false)}</span><span class="rChev" aria-hidden="true"></span></summary>
     <ol class="rList">${reasonItemsHtml(r)}</ol></details></div>`;
 }
+function greetHtml(m) {
+  return m.greeting ? `<div class="botBody greetBody"><p class="greetTx">${esc(m.greeting)}</p></div>` : "";
+}
 function botHtml(m, i) {
-  if (m.typing) return `<div class="msg bot thinking">${reasonHtml(m, i, true)}<div class="botBody"><p class="typing${m.loading ? " loadingModel" : ""}">${orbSvg("thinkDot")}<span class="tyTx">${esc(m.typingText || "Đang tìm trong tài liệu và kiểm chứng")}</span></p></div></div>`;
+  const hg = m.greeting ? " hasGreet" : "";
+  if (m.typing) return `<div class="msg bot thinking${hg}">${greetHtml(m)}${reasonHtml(m, i, true)}<div class="botBody"><p class="typing${m.loading ? " loadingModel" : ""}">${orbSvg("thinkDot")}<span class="tyTx">${esc(m.typingText || "Đang tìm trong tài liệu và kiểm chứng")}</span></p></div></div>`;
   if (m.error) return `<div class="msg bot">${reasonHtml(m, i, false)}<div class="botBody"><p class="status st-refused">Lỗi</p><p>${esc(m.error)}</p></div></div>`;
   if (m.cmd === "delete") return deleteHtml(m, i);
   if (m.cmd === "add") return addHtml(m, i);
@@ -359,7 +329,8 @@ function botHtml(m, i) {
   const d = m.data;
   const srcCards = d.sources.map(x => srcCardHtml(x, i)).join("");
   const warns = (d.warnings || []).length ? `<div class="warnList">${d.warnings.map(w => `<p>${esc(w)}</p>`).join("")}</div>` : "";
-  return `<div class="msg bot${m.streaming ? " streaming" : ""}">
+  return `<div class="msg bot${hg}${m.streaming ? " streaming" : ""}">
+    ${greetHtml(m)}
     ${reasonHtml(m, i, false)}
     <div class="botBody">
       ${d.statusLabel ? `<p class="status st-${d.status}">${esc(d.statusLabel)}</p>` : ""}
@@ -367,7 +338,7 @@ function botHtml(m, i) {
       ${answerChart(d)}
       ${srcCards ? `<div class="srcCards">${srcCards}</div>` : ""}
       ${warns}
-      ${d.status === "outofscope" ? "" : `<p class="muted small ansMeta">${(d.elapsedMs / 1000).toFixed(1)} giây${d.model ? " · " + esc(d.model) : ""}${m.loadMs ? ` · chưa tính ${fmtSecs(m.loadMs)} nạp mô hình lần đầu` : ""}</p>`}
+      <p class="muted small ansMeta">${(d.elapsedMs / 1000).toFixed(1)} giây${d.model ? " · " + esc(d.model) : ""}${m.loadMs ? ` · chưa tính ${fmtSecs(m.loadMs)} nạp mô hình lần đầu` : ""}</p>
     </div>
   </div>`;
 }
@@ -608,7 +579,34 @@ function streamMessage(idx, onDone) {
   requestAnimationFrame(step);
 }
 
+let thinkOn = false;
+try { thinkOn = localStorage.getItem("deepio.think") === "1"; } catch {}
+const thinkLocked = () => uploading || !!config.ingesting;
+const thinkWanted = () => thinkOn || thinkLocked();
+function syncThink() {
+  const b = $("thinkBtn"), lock = thinkLocked(), on = thinkWanted();
+  b.setAttribute("aria-pressed", String(on));
+  b.setAttribute("aria-disabled", String(lock));
+  b.classList.toggle("auto", lock);
+  b.title = lock ? "Đang nạp tài liệu: Qwen luôn suy luận, tự tắt khi nạp xong"
+    : on ? "Suy luận đang bật: Qwen suy nghĩ trước khi trả lời (chậm hơn). Bấm để tắt"
+    : "Bật suy luận: Qwen suy nghĩ trước khi trả lời";
+}
+$("thinkBtn").addEventListener("click", () => {
+  if (thinkLocked()) return;
+  thinkOn = !thinkOn;
+  try { localStorage.setItem("deepio.think", thinkOn ? "1" : "0"); } catch {}
+  syncThink();
+});
+async function watchIngest() {
+  while (config.ingesting) {
+    await sleep(2000);
+    try { config.ingesting = (await (await fetch("/api/config")).json()).ingesting; } catch {}
+  }
+  syncThink();
+}
 function syncComposer() {
+  syncThink();
   const c = $("composer"), b = c.querySelector(".send"), dot = warming || busy;
   c.classList.toggle("warming", warming);
   b.classList.toggle("dot", dot); b.disabled = dot;
@@ -624,7 +622,7 @@ function setWarming(v) {
   if (warming === v) return;
   const hadFocus = document.activeElement === document.body;
   warming = v; syncComposer();
-  if (v) return;
+  if (v || $("boot")) return;
   const c = $("composer");
   if (!reduceMotion) { c.classList.add("justReady"); setTimeout(() => c.classList.remove("justReady"), 950); }
   if (hadFocus) $("composerInput").focus({ preventScroll: true });
@@ -887,7 +885,7 @@ function chatHistory(limit = 3) {
   const out = [];
   for (let i = 0; i < messages.length - 1; i++) {
     const u = messages[i], b = messages[i + 1];
-    if (u.role !== "user" || b.role !== "bot" || !b.data || b.cmd || b.data.status === "outofscope") continue;
+    if (u.role !== "user" || b.role !== "bot" || !b.data || b.cmd || b.data.status === "greeting") continue;
     const d = document.createElement("div");
     d.innerHTML = b.data.answerHtml || "";
     out.push({ question: u.text, answer: d.textContent.trim().slice(0, 600) });
@@ -905,7 +903,7 @@ async function send(text, md) {
   bot.reason = { t0: Date.now(), items: [] };
   const live = liveReason(idx);
   try {
-    const r = await fetch("/api/ask/stream", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ question: text, history }) });
+    const r = await fetch("/api/ask/stream", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ question: text, history, think: thinkWanted() }) });
     if (!r.ok) throw new Error((await r.json().catch(() => ({}))).detail || `Lỗi máy chủ (${r.status})`);
     const reader = r.body.getReader(), dec = new TextDecoder();
     let buf = "";
@@ -921,6 +919,8 @@ async function send(text, md) {
         if (ev.type === "done") { bot.data = ev.data; live.rush(); }
         else if (ev.type === "error") throw new Error(ev.message);
         else if (ev.type === "load") live.load(ev);
+        else if (ev.type === "phase") { bot.typingText = ev.text; morphMsg(idx); }
+        else if (ev.type === "greeting") { bot.greeting = ev.text; bot.typingText = null; morphMsg(idx); threadFollow.kick(); }
         else live.push(ev);
       }
     }
@@ -958,7 +958,7 @@ const FMT = { pdf: "PDF", docx: "DOCX", txt: "TXT" };
 const DOC_TYPE = { incidentReport: "Báo cáo sự cố", playbook: "Playbook", procedure: "Quy trình", threatIntel: "Tình báo mối đe doạ",
   alertStats: "Thống kê cảnh báo", periodicReport: "Báo cáo định kỳ" };
 
-const ADD_EXT = ["pdf", "docx", "txt"], MAX_MB = 50;
+const ADD_EXT = ["pdf", "docx", "txt"], MAX_MB = 200;
 function fmtSize(b) {
   if (b < 1024) return `${b} B`;
   if (b < 1024 * 1024) return `${Math.round(b / 1024)} KB`;
@@ -1469,7 +1469,7 @@ cIn().addEventListener("paste", e => {
 cIn().addEventListener("drop", e => { if (!e.dataTransfer?.files?.length) e.preventDefault(); });
 cIn().addEventListener("click", e => { if (e.target.closest("a")) e.preventDefault(); });
 $("composer").addEventListener("mousedown", e => {
-  if (e.target === $("composer") && cIn().isContentEditable) { e.preventDefault(); cIn().focus(); caretToEnd(); }
+  if ((e.target === $("composer") || e.target.matches(".cTools, .cGap")) && cIn().isContentEditable) { e.preventDefault(); cIn().focus(); caretToEnd(); }
 });
 
 $("composer").addEventListener("submit", e => {
@@ -1518,7 +1518,7 @@ async function addAction(i, act, k) {
   if (act === "remove") { m.files.splice(+k, 1); if (!m.files.length) m.state = "pick"; return redrawMsg(i); }
   if (act === "cancel") { m.state = "cancelled"; return redrawMsg(i); }
   if (act !== "start" || uploading || !addValid(m).length) return;
-  uploading = true;
+  uploading = true; syncComposer();
   m.state = "uploading"; m.job = {}; redrawMsg(i);
   try {
     const fd = new FormData();
@@ -1535,7 +1535,7 @@ async function addAction(i, act, k) {
   } catch (e) {
     m.job = { ...m.job, status: "error", error: `Không nạp được: ${e.message}` }; m.state = "error";
   }
-  uploading = false;
+  uploading = false; syncComposer();
   m.files.forEach(x => { x.file = null; });
   redrawMsg(i);
 }
@@ -1554,4 +1554,4 @@ window.addEventListener("dragover", e => e.preventDefault());
 window.addEventListener("drop", e => { e.preventDefault(); dragDepth = 0; document.body.classList.remove("dragging"); stageFiles(e.dataTransfer.files); });
 
 syncComposer(); renderThread(false);
-fetch("/api/config").then(r => r.json()).then(c => { config = { ...config, ...c }; }).catch(() => {}).finally(ensureWarm);
+fetch("/api/config").then(r => r.json()).then(c => { config = { ...config, ...c }; if (config.ingesting) { syncThink(); watchIngest(); } }).catch(() => {}).finally(ensureWarm);

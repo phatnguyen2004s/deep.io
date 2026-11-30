@@ -60,7 +60,7 @@ def locateQuote(quote: str, pages: list[str]) -> list[int]:
     if not pieces:
         return []
     scores = []
-    for i, txt in enumerate(pages):
+    for txt in pages:
         hit = tot = 0
         for p in pieces:
             for w in _windows(p):

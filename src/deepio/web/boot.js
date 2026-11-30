@@ -1,6 +1,7 @@
 (() => {
   const boot = document.getElementById("boot");
-  if (!boot) return;
+  const body = document.body;
+  if (!boot) { body.classList.remove("booting"); return; }
   const app = document.querySelector(".app");
   app?.setAttribute("inert", "");
   const canvas = boot.querySelector(".bootSky");
@@ -12,7 +13,7 @@
   const still = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
   const MIN_SHOW = still ? 600 : 3600;
-  const EXIT_MS = still ? 450 : 1900;
+  const EXIT_MS = still ? 450 : 1700;
   const INTRO_MS = 1900;
   const CAM = 2.8;
   const WEIGHTS = { store: 0.2, search: 0.35, llm: 0.45 };
@@ -276,6 +277,8 @@ void main() {
     if (exitAt !== null) return;
     exitAt = now;
     app?.removeAttribute("inert");
+    body.classList.add("bootOut");
+    body.classList.remove("booting");
   }
 
   function finish() {
@@ -285,6 +288,7 @@ void main() {
     const input = document.getElementById("composerInput");
     if (input && !input.disabled) input.focus({ preventScroll: true });
     document.dispatchEvent(new CustomEvent("deepio:booted"));
+    setTimeout(() => body.classList.remove("bootOut"), 400);
   }
 
   const skip = () => { if (exitAt === null && lastNow !== null && isReady() && lastNow - t0 > 1200) startExit(lastNow); };
@@ -308,7 +312,9 @@ void main() {
     prog += (goal - prog) * (1 - Math.exp(-dt / (exitAt !== null ? 110 : 420)));
     if (exitAt === null && T >= MIN_SHOW && (ready || (errorAt !== null && now - errorAt > 2200))) startExit(now);
     const e = exitAt === null ? 0 : clamp((now - exitAt) / EXIT_MS);
-    const burst = still ? 0 : Math.pow(clamp((e - 0.16) / 0.84), 1.6);
+    const u = clamp(e / 0.97);
+    const reach = 1 + 6 * u * u;
+    const burst = still ? 0 : Math.sqrt(CAM * (reach - 1) / (5 * CAM + 2.2 * reach));
     const flare = Math.sin(Math.PI * clamp(e / 0.3));
     const t = T * 0.001;
     const introTilt = still ? 0 : 1 - easeOut(T / 2600);
@@ -327,7 +333,7 @@ void main() {
         boot.style.setProperty("--cy", `${(g.h / 2 - g.cy).toFixed(1)}px`);
       }
     }
-    boot.style.opacity = String(1 - smooth((e - (sky && !still ? 0.72 : 0)) / (sky && !still ? 0.28 : 1)));
+    boot.style.opacity = String(1 - smooth((e - (sky && !still ? 0.55 : 0)) / (sky && !still ? 0.32 : 1)));
     if (e >= 1) { finish(); return; }
     requestAnimationFrame(frame);
   }

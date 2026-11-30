@@ -83,8 +83,9 @@ def ingestPaths(paths: list[Path], reset: bool = False, onProgress=None, onStage
     s = loadSettings()
     store, vs = Store(), VectorStore(s)
     embedder = getEmbedder(s)
-    vlm = getVlm(s) if s.get("ingest.useVlm", True) else None
-    llm = getLlm(s) if s.get("ingest.llmTableSummary", False) else None
+    think = s.get("ingest.think", True)
+    vlm = getVlm(s, think=think) if s.get("ingest.useVlm", True) else None
+    llm = getLlm(s, think=think) if s.get("ingest.llmTableSummary", False) else None
     if reset:
         store.reset()
     parsedDir = s.path("paths.parsedDir")

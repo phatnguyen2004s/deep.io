@@ -15,10 +15,6 @@ class BBox(SchemaModel):
     x1: float
     y1: float
 
-    @classmethod
-    def fromList(cls, v: list[float] | tuple[float, ...]) -> BBox:
-        return cls(x0=v[0], y0=v[1], x1=v[2], y1=v[3])
-
     def asList(self) -> list[float]:
         return [self.x0, self.y0, self.x1, self.y1]
 
@@ -30,11 +26,6 @@ class BBox(SchemaModel):
         w = min(self.x1, other.x1) - max(self.x0, other.x0)
         h = min(self.y1, other.y1) - max(self.y0, other.y0)
         return max(0.0, w) * max(0.0, h)
-
-    def iou(self, other: BBox) -> float:
-        inter = self.intersection(other)
-        union = self.area + other.area - inter
-        return inter / union if union > 0 else 0.0
 
 
 class Location(SchemaModel):
@@ -111,6 +102,3 @@ class Entities(SchemaModel):
     mitre: list[str] = Field(default_factory=list)
     threatActor: list[str] = Field(default_factory=list)
     periods: list[Period] = Field(default_factory=list)
-
-    def isEmpty(self) -> bool:
-        return not any(getattr(self, f) for f in type(self).model_fields)

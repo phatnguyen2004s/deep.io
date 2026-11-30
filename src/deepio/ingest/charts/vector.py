@@ -204,7 +204,7 @@ def readVectorChart(page, bbox: pymupdf.Rect) -> dict | None:
             legend[_key(s["fill"])] = normalizeText(" ".join(t["text"] for _, t in cands))
             legendToks.update(i for i, _ in cands)
     if wedges and not bars and not lines:
-        return _pie(wedges, toks, legend, legendToks, rect)
+        return _pie(wedges, toks, legend, legendToks)
     if plot is None or (not bars and not lines and not markers):
         return None
     ticks, tickToks = [], set()
@@ -299,7 +299,7 @@ def readVectorChart(page, bbox: pymupdf.Rect) -> dict | None:
             "calibrated": fit is not None, "nTicks": len(ticks), "needsCategories": needsCategories}
 
 
-def _pie(wedges, toks, legend, legendToks, rect) -> dict | None:
+def _pie(wedges, toks, legend, legendToks) -> dict | None:
     allPts = [tuple(round(c, 0) for c in p) for w in wedges for p in _itemPoints(w)]
     common = Counter(allPts).most_common(1)
     if not common or common[0][1] < len(wedges):
@@ -321,7 +321,7 @@ def _pie(wedges, toks, legend, legendToks, rect) -> dict | None:
     for w, a in zip(wedges, angles):
         pct = 100 * a / total
         best = None
-        for i, t, lv in labels:
+        for i, _, lv in labels:
             if i not in used and abs(lv - pct) <= 2.5 and (best is None or abs(lv - pct) < abs(best[1] - pct)):
                 best = (i, lv)
         if best:

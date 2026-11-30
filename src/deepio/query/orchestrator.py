@@ -26,7 +26,7 @@ from .retrieve.gate import passesGate
 from .retrieve.hybrid import LISTS, hybridSearch
 from .retrieve.rerank import DocContext, RerankOptions, neededIds, rerank
 from .trail import candidateRows, interleave, mergeRows, readRows, rerankRows, sourceRows
-from .verify.checks import checkLines, isRefusal, runChecks
+from .verify.checks import answerNumbersText, checkLines, isRefusal, runChecks
 
 _BULLET = re.compile(r"^\s*(?:[-*•+]|\d+[.)])\s+", re.MULTILINE)
 
@@ -44,6 +44,14 @@ def _countPoints(answer: str) -> int:
     return n or len([p for p in re.split(r"\n\s*\n", answer or "") if p.strip()])
 
 
+def periodNote(q, ans: Answer) -> str | None:
+    files = list(dict.fromkeys(c.fileName for c in ans.citations if c.fileName))
+    if q.periods or len(files) < 2 or not re.search(r"\d", answerNumbersText(ans.answer)):
+        return None
+    return (f"Câu hỏi chưa nêu kỳ hay tài liệu cụ thể; số liệu trên gom từ {len(files)} tài liệu: "
+            f"{', '.join(files)}. Hãy nêu kỳ báo cáo nếu cần một con số duy nhất.")
+
+
 @lru_cache(maxsize=1)
 def _models():
     s = loadSettings()
@@ -58,11 +66,9 @@ class Orchestrator:
         self.embedder, self.reranker, self.llm = _models()
         self.docContext = DocContext(self.store.getChunks)
         self.lastSources: list[Source] = []
-        self.lastCandidates = []
         self.lastRaw: dict | None = None
         self.lastAttempts = 0
         self.lastQuery = None
-        self.lastPlan = None
 
     def bm25(self):
         r = self.s.get("retrieval")
@@ -74,14 +80,13 @@ class Orchestrator:
 
     def ask(self, question: str,
             onEvent: Callable[[dict], None] | None = None,
-            history: list[dict] | None = None) -> tuple[Answer, Trace]:
+            history: list[dict] | None = None, think: bool = False) -> tuple[Answer, Trace]:
         emit = onEvent or (lambda ev: None)
 
         def step(kind: str, text: str, **extra):
             emit({"type": "step", "kind": kind, "text": text, **extra})
 
         llm, maxTokens = self.llm, None
-        self.lastLlm = llm.name
         r = self.s.get("retrieval")
         trace = Trace(traceId=uuid.uuid4().hex[:12], question=question, startedAt=dt.datetime.now(),
                       profile=self.s.profile, models={"llm": llm.name, "embedder": self.embedder.name,
@@ -118,7 +123,6 @@ class Orchestrator:
              detail=("Nhận ra: " + ", ".join(hints)) if hints else "Không có mã định danh hay mốc thời gian: tìm theo nội dung")
 
         plan = decompose(q) if r.get("decompose", False) else None
-        self.lastPlan = plan
         if plan:
             q = mergePeriods(q, plan)
             self.lastQuery = q
@@ -137,7 +141,6 @@ class Orchestrator:
                  detail="Lần lượt lấy đoạn tốt nhất của từng ý rồi tới cả câu, bỏ đoạn trùng", rows=mergeRows(top, origin))
         else:
             top = lists[0][1]
-        self.lastCandidates = top
         trace.retrieved = [RetrievedItem(chunkId=c.chunkId, elementIds=c.elementIds, rank=i + 1,
                                          scoreDense=c.scoreDense, scoreSparse=c.scoreSparse, scoreRrf=c.rrf,
                                          scoreBm25=c.scoreBm25, scoreRerank=c.rerank, via=c.extras.get("via", []))
@@ -203,6 +206,7 @@ class Orchestrator:
 
         feedback, raw, checks = None, None, []
         lastValid = None
+        genLlm = llm.withThink(True) if think and hasattr(llm, "withThink") else llm
         self.lastJsonErrors, self.lastRechecked = 0, False
         recheck = g.get("refusalRecheck")
         attempts = 1 + g.get("retries", 1)
@@ -222,7 +226,7 @@ class Orchestrator:
                     step("think", "Mô hình suy nghĩ" if not attempt else "Mô hình suy nghĩ lại")
                 emit({"type": "think", "text": t})
 
-            def onContent(piece, live=live, tracker=tracker, t0=t0, attempt=attempt):
+            def onContent(piece, live=live, tracker=tracker, attempt=attempt):
                 if live["write"] is None and piece.strip():
                     live["write"] = time.perf_counter()
                     thought = (live["write"] - live["think"]) * 1000 if live["think"] else None
@@ -231,11 +235,14 @@ class Orchestrator:
                 for ev in tracker.feed(piece):
                     emit(ev)
 
-            raw, _ = generate(llm, q.text, context, feedback, maxTokens=maxTokens,
+            raw, _ = generate(genLlm, q.text, context, feedback, maxTokens=maxTokens,
                               onThinking=onThink if onEvent else None, onContent=onContent if onEvent else None,
                               sids=list(smap))
             self.lastRaw, self.lastAttempts = raw, attempt + 1
             stage("generate", t0, attempt=attempt + 1)
+            if "_thinkFallback" in raw:
+                step("think", "Suy nghĩ vượt ngân sách token, viết câu trả lời không suy luận",
+                     detail=f"Đã suy nghĩ {_secs(raw.pop('_thinkFallback'))}")
             if not raw.get("_error") and not isRefusal(raw):
                 cites, nums = raw.get("citations", []), [n for n in raw.get("numbers", []) if isinstance(n, dict)]
                 nSrc = len({c.get("sourceId") for c in cites})
@@ -321,6 +328,10 @@ class Orchestrator:
                            if any(s.isEstimate for s in sources
                                   if s.sid in {c.get("sourceId") for c in raw.get("citations", [])}) else [])),
             )
+            note = periodNote(q, ans)
+            if note:
+                ans.warnings.append(note)
+                step("scope", "Câu hỏi chưa nêu kỳ: câu trả lời gom số liệu nhiều tài liệu")
             if ans.citations:
                 files = list(dict.fromkeys(c.fileName for c in ans.citations))
                 step("cite", f"Gắn {len(ans.citations)} trích dẫn vào đúng vị trí trong {len(files)} tài liệu gốc",

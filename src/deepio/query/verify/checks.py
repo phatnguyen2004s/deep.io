@@ -260,7 +260,7 @@ def safeEval(formula: str) -> tuple[float, list[float]]:
         operands.append(v)
         return repr(v)
 
-    expr = NUM_RE.sub(repl, f).replace("%", "")
+    expr = NUM_RE.sub(repl, f).replace("%", "").strip()
     return _eval(ast.parse(expr, mode="eval").body), operands
 
 

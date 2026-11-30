@@ -133,7 +133,7 @@ def runTables(corpusDir: Path, outDir: Path, mineruDir: Path | None = None) -> d
     gold = json.loads((corpusDir / "gold/tables.json").read_text(encoding="utf-8"))
     pdfView = corpusDir / "pdfView"
     viewPages = _viewPages(corpusDir, gold)
-    rows, timing = [], {t: 0.0 for t in TOOLS}
+    rows, timing = [], dict.fromkeys(TOOLS, 0.0)
     byFile: dict[str, list[dict]] = {}
     for g in gold:
         byFile.setdefault(g["file"], []).append(g)

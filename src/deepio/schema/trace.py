@@ -36,7 +36,3 @@ class Trace(SchemaModel):
     stages: list[StageTiming] = Field(default_factory=list)
     retrieved: list[RetrievedItem] = Field(default_factory=list)
     answer: Answer | None = None
-
-    @property
-    def totalMs(self) -> float:
-        return sum(s.ms for s in self.stages)

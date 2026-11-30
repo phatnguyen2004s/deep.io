@@ -1,6 +1,6 @@
 DOCS ?= data/raw
 
-.PHONY: setup models ingest serve ui test lint corpus bench benchAlpha
+.PHONY: setup models ingest serve ui test lint corpus bench benchAlpha benchMini
 
 setup:
 	uv sync --all-extras
@@ -39,3 +39,6 @@ benchAlpha:
 	DEEPIO_STORE=alpha uv run deepio bench export --out data/export/alpha
 	DEEPIO_STORE=alpha uv run deepio bench retrieval --questions data/alphaCorpus/questions.json --out data/bench/alpha
 	DEEPIO_STORE=alpha uv run deepio bench qa --questions data/alphaCorpus/questions.json --out data/bench/alpha
+
+benchMini:
+	DEEPIO_STORE=alpha uv run deepio bench qa --questions data/alphaCorpus/questionsMini.json --out data/bench/alphaMini

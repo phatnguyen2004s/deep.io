@@ -49,7 +49,3 @@ def findPeriods(text: str) -> list[Period]:
         y = int(m.group(1))
         add(m, str(y), dt.date(y, 1, 1), dt.date(y, 12, 31))
     return out
-
-
-def overlaps(a: Period, start: dt.date, end: dt.date) -> bool:
-    return a.start <= end and start <= a.end

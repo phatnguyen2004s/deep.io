@@ -14,12 +14,6 @@ class LlmResponse:
     completionTokens: int | None = None
     raw: dict[str, Any] = field(default_factory=dict)
 
-    @property
-    def tokensPerS(self) -> float | None:
-        if self.completionTokens and self.ms:
-            return self.completionTokens / (self.ms / 1000)
-        return None
-
 
 Message = dict[str, Any]
 

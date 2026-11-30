@@ -63,6 +63,18 @@ def _rate(xs: list) -> float | None:
     return round(sum(xs) / len(xs), 3) if xs else None
 
 
+def _wrate(rs: list[dict], key: str) -> float | None:
+    total = sum(r.get("weight", 1) for r in rs)
+    return round(sum(r.get("weight", 1) * bool(r.get(key)) for r in rs) / total, 3) if total else None
+
+
+def weighted(rows: list[dict]) -> dict:
+    ans = [r for r in rows if r["type"] != "none"]
+    return {"answerAccuracy": _wrate(ans, "correct"), "recallAt5": _wrate(ans, "recall5"),
+            "falseRefusal": _wrate(ans, "falseRefusal"),
+            "correctRefusal": _wrate([r for r in rows if r["type"] == "none"], "correct")}
+
+
 def summarize(rows: list[dict]) -> dict:
     ans = [r for r in rows if r["type"] != "none"]
     secs = sorted(r["seconds"] for r in rows)
@@ -110,6 +122,8 @@ def summarize(rows: list[dict]) -> dict:
     for cs in dict.fromkeys(r.get("case") for r in rows if r.get("case")):
         rs = [r for r in rows if r.get("case") == cs]
         summary["byCase"][cs] = {"n": len(rs), "accuracy": _rate([r["correct"] for r in rs])}
+    if any(r.get("weight", 1) != 1 for r in rows):
+        summary["weighted"] = weighted(rows)
     for f, rs in fileTypes.items():
         summary["byFormat"][f] = {"n": len(rs), "recallAt5": _rate([r["recall5"] for r in rs]),
                                   "answerAccuracy": _rate([r["correct"] for r in rs]),
@@ -132,6 +146,7 @@ def runQa(questionsPath: Path, outDir: Path, onRow=None) -> dict:
             ans, trace = orc.ask(g["question"], history=g.get("history"))
         except Exception as e:
             rec = {"id": g["id"], "type": g["type"], "skill": g.get("skill"), "split": g.get("split"), "case": g.get("case"),
+                   "weight": g.get("weight", 1),
                    "question": g["question"], "goldFile": g["file"], "goldPage": g["page"], "status": "error",
                    "answer": f"{e.__class__.__name__}: {e}", "seconds": round(time.perf_counter() - t0, 2),
                    "correct": False, "error": True}
@@ -151,6 +166,7 @@ def runQa(questionsPath: Path, outDir: Path, onRow=None) -> dict:
         rec = {"id": g["id"], "type": g["type"], "skill": g.get("skill"), "split": g.get("split"),
                "question": g["question"], "goldFile": g["file"], "goldPage": g["page"],
                "status": str(ans.status), "answer": ans.answer, "seconds": round(secs, 2), "case": g.get("case"),
+               "weight": g.get("weight", 1),
                "rewritten": getattr(orc, "lastRewritten", None),
                "jsonErrors": getattr(orc, "lastJsonErrors", 0), "jsonFailed": any("JSON" in w or "định dạng" in w
                                                                                for w in ans.warnings) and refused,

@@ -1,8 +1,6 @@
 from __future__ import annotations
 
 import re
-from pathlib import Path
-from typing import Protocol
 
 from ...schema import (
     Chart,
@@ -33,10 +31,6 @@ def headingLevelFromText(text: str, default: int = 1) -> int:
         return default
     num = m.group(1).rstrip(".")
     return num.count(".") + 1 if num[0].isdigit() else 1
-
-
-class Parser(Protocol):
-    def parse(self, path: Path, doc: Document) -> Document: ...
 
 
 class ElementSink:

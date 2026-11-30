@@ -96,3 +96,23 @@ def testL4PercentConstantAndRounding():
     assert not l4Formula(bad, _src()).passed
     fake = {"answer": "x", "numbers": [{"value": 200, "formula": "100 + 100", "operands": ["S1"]}]}
     assert not l4Formula(fake, _src()).passed
+
+
+def testFormulaEvalApproxPrefix():
+    assert safeEval("> 100") == (100.0, [100.0])
+    assert safeEval("hơn 100")[0] == 100
+    assert safeEval("khoảng 55")[0] == 55
+
+
+def testPeriodNoteOnlyWhenNoPeriodAndManyFiles():
+    from types import SimpleNamespace
+
+    from deepio.query.orchestrator import periodNote
+    cit = lambda f: SimpleNamespace(fileName=f)
+    two = SimpleNamespace(citations=[cit("a.pdf"), cit("b.pdf")], answer="Có 124.579 [S1] và 125.226 [S2].")
+    assert "a.pdf, b.pdf" in periodNote(SimpleNamespace(periods=[]), two)
+    assert periodNote(SimpleNamespace(periods=["x"]), two) is None
+    one = SimpleNamespace(citations=[cit("a.pdf")], answer="Có 124.579 [S1].")
+    assert periodNote(SimpleNamespace(periods=[]), one) is None
+    words = SimpleNamespace(citations=[cit("a.pdf"), cit("b.pdf")], answer="Cả hai đều yêu cầu báo cáo [S1][S2].")
+    assert periodNote(SimpleNamespace(periods=[]), words) is None

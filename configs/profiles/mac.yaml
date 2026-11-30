@@ -13,7 +13,6 @@ models:
     provider: ollama
     model: qwen3.5:9b
     think: false
-    offlineOnly: true
   embedder:
     provider: flag
     model: BAAI/bge-m3

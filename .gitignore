@@ -3,6 +3,13 @@ __pycache__/
 *.pyc
 .env
 .DS_Store
-data/
+data/*
+!data/alphaCorpus/
+!data/betaCorpus/
+data/alphaCorpus/docs/
+data/alphaCorpus/pdfView/
+data/betaCorpus/docs/
+data/betaCorpus/pdfView/
+!data/bench/
 .pytest_cache/
 .ruff_cache/
