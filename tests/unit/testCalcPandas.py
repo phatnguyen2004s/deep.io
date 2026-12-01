@@ -116,3 +116,16 @@ def testMatchedRowsAddsNamedRow():
     out, got = _matchedRows([t], _fold("BHXH tỉnh Lạng Sơn có bao nhiêu lượt?"), "")
     assert "| Lạng Sơn | 134.941 |" in out and "Hà Nội" not in out and got
     assert _matchedRows([t], _fold("BHXH tỉnh Lạng Sơn?"), "| Lạng Sơn | 134.941 |")[0] == ""
+
+
+def testCitationFindsMarkdownRowPage():
+    from deepio.query.cite import _rowByMarkdown
+    from deepio.schema import Cell
+
+    rows = [["Số TT", "Tên đơn vị", "Lượt"], ["10", "Hà Nội", "19.417"], ["13", "Lạng Sơn", "134.941"]]
+    cells = [Cell(cellId=f"c{r}{c}", row=r, col=c, text=t, isHeader=r == 0, page=6 if r < 2 else 8)
+             for r, row in enumerate(rows) for c, t in enumerate(row)]
+    t = Table(elementId="t", docId="d", cells=cells, nRows=3, nCols=3,
+              provenance=Provenance(docId="d", fileName="a.pdf", sourceFormat="pdf", locations=[Location(page=6)]))
+    row = _rowByMarkdown("| 13 | Lạng Sơn | 134.941 |", t)
+    assert row and {c.page for c in row} == {8}

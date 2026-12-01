@@ -40,6 +40,22 @@ def _cellByText(quote: str, table: Table):
     return best if score >= 0.6 else None
 
 
+def _rowByMarkdown(quote: str, table: Table):
+    parts = {_n(x) for x in quote.split("|") if _n(x)}
+    if len(parts) < 2:
+        return None
+    rows: dict[int, list] = {}
+    for c in table.cells:
+        if not c.isHeader and c.text:
+            rows.setdefault(c.row, []).append(c)
+    best, score = None, 0
+    for cells in rows.values():
+        hit = sum(1 for c in cells if _n(c.text) in parts)
+        if hit > score:
+            best, score = cells, hit
+    return best if score >= max(2, len(parts) // 2) else None
+
+
 def attach(rawCitations: list[dict], sources: dict[str, Source], locator: QuoteLocator | None = None) -> list[Citation]:
     locator = locator or QuoteLocator()
     out = []
@@ -53,7 +69,13 @@ def attach(rawCitations: list[dict], sources: dict[str, Source], locator: QuoteL
             (el.provenance.shownPageStart, el.provenance.shownBbox)
         cit = Citation(sourceId=c["sourceId"], quote=quote, elementId=el.elementId, docId=el.docId,
                        fileName=el.provenance.fileName, page=page, bbox=bbox)
-        if isinstance(el, Table) and "=" not in cit.quote:
+        row = _rowByMarkdown(quote, el) if isinstance(el, Table) and quote.count("|") >= 2 else None
+        if row:
+            cit.cellIds = [c.cellId for c in row]
+            page = next((c.page for c in row if c.page), None)
+            cit.page = page or cit.page
+            cit.bbox = next((c.bbox for c in row if c.bbox), None) or cit.bbox
+        elif isinstance(el, Table) and "=" not in cit.quote:
             cell = _cellByText(quote, el)
             if cell is not None:
                 cit.cellIds = [cell.cellId]

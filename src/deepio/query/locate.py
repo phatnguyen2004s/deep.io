@@ -52,6 +52,13 @@ def _pageText(path: str | None, page: int, clip: BBox | None) -> str:
     return pg.get_text(clip=r)
 
 
+def _elementText(e) -> str:
+    cells = getattr(e, "cells", None)
+    if cells:
+        return " ".join(c.text for c in cells if c.text)
+    return e.text or getattr(e, "caption", None) or ""
+
+
 class QuoteLocator:
     def __init__(self, store=None):
         self.store = store
@@ -66,7 +73,7 @@ class QuoteLocator:
     def bestElement(self, elements: list[Element], quote: str) -> Element:
         if len(elements) == 1 or not quote:
             return elements[0]
-        scored = [(overlap(quote, e.text or ""), -i, e) for i, e in enumerate(elements)]
+        scored = [(overlap(quote, _elementText(e)), -i, e) for i, e in enumerate(elements)]
         best = max(scored, key=lambda x: (x[0], x[1]))
         return best[2] if best[0] > 0 else elements[0]
 

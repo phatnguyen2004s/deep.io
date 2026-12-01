@@ -84,4 +84,4 @@ def docInfoChunk(doc: Document) -> Chunk | None:
                            entityKeys=entityKeys(ents), chunker="docInfo")
     return Chunk(chunkId=f"{doc.docId}_info", elementIds=[e.elementId for e in els],
                  embedText=f"{head}\nThông tin văn bản: số hiệu, ngày ban hành, người ký, chức vụ người ký\n{body}",
-                 displayText=f"Thông tin văn bản {doc.title or doc.fileName}\n{body}", payload=payload, entities=ents)
+                 displayText=body, payload=payload, entities=ents)
