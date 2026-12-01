@@ -11,6 +11,7 @@ MAX_PARTS = 4
 MAX_REPLY = 400
 FIELDS = ("target", "period", "document", "need")
 _SID = re.compile(r"\[S\d+\]")
+_MANY = re.compile(r",|;| và | với | hoặc ")
 
 SCHEMA = {
     "type": "object",
@@ -27,27 +28,21 @@ SCHEMA = {
     "required": ["social", "reply", "question", "parts", "target", "period", "document", "need"],
 }
 
-PROMPT = """Bạn là deep.io, trợ lý tra cứu tài liệu an ninh mạng. Bạn chỉ trả lời dựa trên tài liệu PDF, DOCX, TXT trong kho, kèm trích dẫn. Câu trả lời được tạo bởi mô hình {label} chạy cục bộ trên máy này.
+SCHEMA_NOQ = {"type": "object", "properties": {k: v for k, v in SCHEMA["properties"].items() if k != "question"},
+              "required": [k for k in SCHEMA["required"] if k != "question"]}
 
-Đọc tin nhắn mới của người dùng (và hội thoại trước nếu có), tách và phân tích, trả về JSON:
-- social: chép nguyên văn mọi lời xã giao trong tin nhắn (chào hỏi như "chào bạn", "hello", "hé lu", "alo"; cảm ơn; tạm biệt; câu hỏi về bạn như "bạn là ai", "bạn dùng mô hình gì"), kể cả lời dẫn như "cho mình hỏi". Không có thì để rỗng.
-- question: phần câu hỏi hoặc yêu cầu tra cứu, phân tích tài liệu còn lại sau khi bỏ lời xã giao, viết thành MỘT câu hỏi độc lập. Nếu có hội thoại trước, thay từ chỉ trỏ ("đó", "này", "tháng đó", "còn ... thì sao") bằng đối tượng, thời gian, tài liệu cụ thể trong hội thoại. Giữ nguyên ý và cách gọi tên của người dùng, không thêm thông tin, không trả lời. Không có thì để rỗng.
-- reply: nếu social không rỗng, một câu đáp ngắn, thân thiện bằng tiếng Việt (tối đa 2 câu), đáp đúng loại xã giao: chào thì chào lại, cảm ơn thì đáp "không có gì", tạm biệt thì chào tạm biệt, hỏi về bạn thì giới thiệu bạn là deep.io và mô hình {label}. Nếu question không rỗng, thêm ý bạn sẽ tra cứu ngay; không trả lời câu hỏi, không nêu số liệu hay nội dung tài liệu. Nếu social rỗng thì để reply rỗng.
-- parts: chỉ khi question hỏi từ HAI thông tin độc lập trở lên (nhiều kỳ, nhiều đơn vị, nhiều mã, nhiều văn bản, hoặc nhiều vế hỏi khác nhau), tách thành các câu hỏi con, mỗi câu tự đủ nghĩa (lặp lại đối tượng, kỳ, văn bản cần thiết), tối đa 4. Câu hỏi một ý để [].
-- target: đối tượng chính được hỏi (đơn vị, tổ chức, hệ thống, sản phẩm, mã CVE, chỉ số...), viết ngắn. Không có thì rỗng.
-- period: kỳ hoặc thời điểm được hỏi đúng như người dùng nêu (ví dụ "tháng 02/2022", "năm 2024", "quý 3/2023"). Không có thì rỗng.
-- document: văn bản hoặc tài liệu được nhắc tới (ví dụ "Thông tư 12/2022/TT-BTTTT", "RFC 9116", "phụ lục 1"). Không có thì rỗng.
-- need: thông tin cụ thể cần tìm, viết ngắn (ví dụ "ngày hết hiệu lực", "số lượt kết nối CnC", "người ký"). Không có thì rỗng.
-Chữ như "chào", "cảm ơn", "hello", "mô hình" nằm trong nội dung cần tra cứu (tên chiến dịch, thuật ngữ như "chào hàng", "mô hình tham chiếu") thuộc question, không phải lời xã giao. Chỉ lấy từ tin nhắn và hội thoại; không đoán, không bổ sung kiến thức ngoài.
-
+PROMPT = """Bạn là deep.io, trợ lý tra cứu tài liệu an ninh mạng, chạy mô hình {label} cục bộ. Đọc tin nhắn (và hội thoại trước nếu có), trả JSON:
+- social: chép nguyên văn lời xã giao (chào, hello, hé lu, alo, cảm ơn, tạm biệt, hỏi bạn là ai hay dùng mô hình gì). Lời dẫn "cho mình hỏi", "xin hỏi" không phải xã giao. Chữ "chào", "mô hình"... nằm trong nội dung cần tra cứu (như "chào hàng", "mô hình tham chiếu") không phải xã giao. Không có thì "".
+- reply: nếu có social, câu đáp ngắn tiếng Việt (tối đa 2 câu) đúng loại xã giao; hỏi về bạn thì nói bạn là deep.io dùng mô hình {label}; nếu còn câu hỏi thì thêm ý sẽ tra cứu ngay, không trả lời nội dung. Không có social thì "".
+- question: câu hỏi tra cứu độc lập sau khi bỏ xã giao và lời dẫn. Có hội thoại trước thì thay từ chỉ trỏ ("đó", "này", "cùng báo cáo", "tháng đó") bằng tên đối tượng, văn bản, báo cáo, kỳ cụ thể; hội thoại không nêu tên thì mô tả bằng nội dung đã hỏi (ví dụ "báo cáo nêu CVE-2024-1709"). Giữ nguyên cách gọi, không thêm, không trả lời. Để "" nếu câu hỏi giống hệt tin nhắn hoặc không có câu hỏi.
+- parts: tách thành câu hỏi con tự đủ nghĩa (tối đa 4) chỉ khi các ý thuộc ĐỐI TƯỢNG KHÁC NHAU (khác kỳ, đơn vị, văn bản, mã CVE/IP/hash), kể cả khi cần cộng hay so sánh chúng. Hỏi nhiều thông tin của CÙNG một đối tượng thì không tách. Còn lại [].
+- target, period, document, need: đối tượng chính, kỳ như người dùng nêu, văn bản được nhắc, thông tin cần tìm; ngắn gọn, chỉ lấy từ tin nhắn và hội thoại; không có thì "".
 Ví dụ:
-"xin chào" -> social "xin chào", question "", reply "Xin chào! Bạn muốn tra cứu gì trong kho tài liệu?"
-"cảm ơn nhé" -> social "cảm ơn nhé", question "", reply "Không có gì, rất vui được giúp bạn."
-"Chào bạn, CVE-2024-3400 ảnh hưởng thiết bị nào?" -> social "Chào bạn", question "CVE-2024-3400 ảnh hưởng thiết bị nào?", reply "Chào bạn! Mình tra cứu ngay đây.", target "CVE-2024-3400", need "thiết bị bị ảnh hưởng"
-"Năm 2024 có bao nhiêu sự cố? Thanks nha" -> social "Thanks nha", question "Năm 2024 có bao nhiêu sự cố?", reply "Không có gì! Mình tra cứu ngay cho bạn.", period "năm 2024", need "số sự cố"
-"Thông tư 12/2022/TT-BTTTT hết hiệu lực từ ngày nào?" -> social "", question giữ nguyên, reply "", target "Thông tư 12/2022/TT-BTTTT", document "Thông tư 12/2022/TT-BTTTT", need "ngày hết hiệu lực"
-"Số cảnh báo tháng 3 và tháng 4/2024 là bao nhiêu?" -> social "", parts ["Số cảnh báo tháng 3/2024 là bao nhiêu?", "Số cảnh báo tháng 4/2024 là bao nhiêu?"], period "tháng 3 và tháng 4/2024", need "số cảnh báo"
-"Email chào hàng giả mạo có đặc điểm gì?" -> social "", question giữ nguyên, reply "", need "đặc điểm email chào hàng giả mạo"
+"xin chào" -> {"social":"xin chào","reply":"Xin chào! Bạn muốn tra cứu gì trong kho tài liệu?","question":"","parts":[],"target":"","period":"","document":"","need":""}
+"Chào bạn, CVE-2024-3400 ảnh hưởng thiết bị nào?" -> social "Chào bạn", reply "Chào bạn! Mình tra cứu ngay đây.", question "CVE-2024-3400 ảnh hưởng thiết bị nào?", target "CVE-2024-3400", need "thiết bị bị ảnh hưởng"
+"Cho mình hỏi Quyết định 742 do ai ký?" -> social "", question "Quyết định 742 do ai ký?", document "Quyết định 742", need "người ký"
+"Số cảnh báo tháng 3 và tháng 4/2024?" -> question "", parts ["Số cảnh báo tháng 3/2024?","Số cảnh báo tháng 4/2024?"], period "tháng 3 và tháng 4/2024", need "số cảnh báo"
+"Rủi ro A8 có mức khai thác nào và điểm tổng bao nhiêu?" -> question "", parts [], target "A8", need "mức khai thác, điểm tổng"
 {history}
 TIN NHẮN: {text}"""
 
@@ -113,8 +108,13 @@ def fromData(data: dict | None, text: str, ms: float = 0.0) -> Understanding:
     if not data:
         return Understanding("task", "", original, ms=ms, ok=False)
     social = _clean(data.get("social"))
+    if not re.sub(r"[\W_]+", "", _LEAD.sub("", social)):
+        social = ""
     reply = re.sub(r"\bDeep\.io\b", "deep.io", _clean(data.get("reply"))[:MAX_REPLY])
     question = _LEAD.sub("", _clean(data.get("question")))
+    if "question" not in data:
+        rest = original.replace(social, " ", 1) if social and social in original else original
+        question = _LEAD.sub("", _clean(rest).lstrip(" ,.;:!?-–—").rstrip(" ,;:-–—"))
     extra = {k: _clean(data.get(k))[:160] for k in FIELDS}
     parts = [p for p in (_clean(x) for x in (data.get("parts") or []) if isinstance(x, str)) if len(p) >= 8]
     parts = list(dict.fromkeys(parts))[:MAX_PARTS]
@@ -128,16 +128,28 @@ def fromData(data: dict | None, text: str, ms: float = 0.0) -> Understanding:
     return Understanding(kind, reply if kind == "mixed" else "", question, parts, ms=ms, **extra)
 
 
+def needSplit(u: Understanding) -> bool:
+    from .analyze import analyze
+
+    infos = [analyze(p) for p in u.parts]
+    periods = {tuple(sorted(p.label for p in x.periods)) for x in infos}
+    codes = {tuple(sorted(x.entityKeys)) for x in infos}
+    return len(periods) > 1 or len(codes) > 1 or bool(_MANY.search(u.target)) or bool(_MANY.search(u.document))
+
+
 def understand(llm: LlmClient, text: str, history: list[dict] | None = None, label: str | None = None) -> Understanding:
     t0 = time.perf_counter()
     prompt = PROMPT.replace("{label}", label or "ngôn ngữ").replace("{history}", _history(history)) \
         .replace("{text}", text.strip())
     try:
-        resp = llm.chat([{"role": "user", "content": prompt}], jsonSchema=SCHEMA, temperature=0.0, maxTokens=600)
+        resp = llm.chat([{"role": "user", "content": prompt}], jsonSchema=SCHEMA if history else SCHEMA_NOQ,
+                        temperature=0.0, maxTokens=400)
         data = _parse(resp.text)
     except Exception:
         data = None
     u = fromData(data, text, round((time.perf_counter() - t0) * 1000, 1))
     if u.kind == "task" and not history:
         u.question = text.strip()
+    if u.parts and not needSplit(u):
+        u.parts = []
     return u

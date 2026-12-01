@@ -2,7 +2,7 @@ import json
 
 from deepio.models.base import LlmResponse
 from deepio.query.orchestrator import llmPlan
-from deepio.query.understand import fromData, understand
+from deepio.query.understand import fromData, needSplit, understand
 
 
 class FakeLlm:
@@ -73,6 +73,7 @@ def testSinglePartIsDropped():
 def testPartsBecomePlan():
     parts = ["Số cảnh báo tháng 3/2024 là bao nhiêu?", "Số cảnh báo tháng 4/2024 là bao nhiêu?"]
     u = fromData(data(question="Số cảnh báo tháng 3 và 4/2024?", parts=parts + [parts[0]]), "x")
+    assert needSplit(u)
     plan = llmPlan(u)
     assert plan.kind == "llm" and [p.text for p in plan.parts] == parts
     assert [p.periods[0].label for p in plan.parts] == ["03/2024", "04/2024"]
@@ -94,3 +95,40 @@ def testFocusNote():
 def testTaskWithoutHistoryKeepsOriginal():
     u = understand(FakeLlm(data(question="Nghị định 13 gồm bao nhiêu điều?")), "Theo CyStack, Nghị định 13 gồm bao nhiêu điều?")
     assert u.question == "Theo CyStack, Nghị định 13 gồm bao nhiêu điều?"
+
+
+def testLeadPhraseIsNotSocial():
+    u = fromData(data(social="Cho mình hỏi", reply="Chào bạn! Mình tra cứu ngay.", question="Quyết định 742 do ai ký?"),
+                 "Cho mình hỏi Quyết định 742 do ai ký?")
+    assert u.kind == "task" and u.reply == ""
+
+
+def testGreetingWithLeadStaysMixed():
+    u = fromData(data(social="Chào bạn, cho mình hỏi", reply="Chào bạn! Mình tra cứu ngay.", question="Quyết định 742 do ai ký?"),
+                 "Chào bạn, cho mình hỏi Quyết định 742 do ai ký?")
+    assert u.kind == "mixed"
+
+
+def testQuestionDerivedWithoutHistory():
+    d = data(social="Chào bạn", reply="Chào bạn! Mình tra cứu ngay.")
+    d.pop("question")
+    u = fromData(d, "Chào bạn, CVE-2024-3400 ảnh hưởng thiết bị nào?")
+    assert u.kind == "mixed" and u.question == "CVE-2024-3400 ảnh hưởng thiết bị nào?"
+
+
+def testSocialOnlyWithoutQuestionField():
+    d = data(social="xin chào", reply="Xin chào!")
+    d.pop("question")
+    assert fromData(d, "xin chào").kind == "social"
+
+
+def testSameObjectIsNotSplit():
+    parts = ["Rủi ro A8 có mức khai thác nào?", "Rủi ro A8 có điểm tổng bao nhiêu?"]
+    u = understand(FakeLlm(data(parts=parts, target="A8")), "Rủi ro A8 có mức khai thác nào và điểm tổng bao nhiêu?")
+    assert u.parts == []
+
+
+def testDifferentUnitsAreSplit():
+    parts = ["Số lượt kết nối CnC của BHXH Hà Nội?", "Số lượt kết nối CnC của BHXH Quảng Ninh?"]
+    u = understand(FakeLlm(data(parts=parts, target="BHXH Hà Nội, BHXH Quảng Ninh")), "Tổng kết nối CnC của BHXH Hà Nội và Quảng Ninh?")
+    assert len(u.parts) == 2

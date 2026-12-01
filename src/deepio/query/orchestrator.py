@@ -6,6 +6,7 @@ import re
 import time
 import uuid
 from collections.abc import Callable
+from concurrent.futures import ThreadPoolExecutor
 from functools import lru_cache
 
 from ..ingest.enrich.periods import findPeriods
@@ -70,6 +71,9 @@ def withPeriods(q, extra):
     return replace(q, periods=q.periods + add) if add else q
 
 
+_POOL = ThreadPoolExecutor(max_workers=1, thread_name_prefix="prefetch")
+
+
 @lru_cache(maxsize=1)
 def _models():
     s = loadSettings()
@@ -88,6 +92,8 @@ class Orchestrator:
         self.lastAttempts = 0
         self.lastQuery = None
         self.lastUnderstanding: Understanding | None = None
+        self._pending = None
+        self.lastPrefetchUsed = False
 
     def bm25(self):
         r = self.s.get("retrieval")
@@ -102,6 +108,9 @@ class Orchestrator:
         from ..models.registry import llmLabel
 
         emit = onEvent or (lambda ev: None)
+        self._drain()
+        if not history and self.s.get("query.prefetch", True):
+            self._pending = _POOL.submit(self._prefetch, question.strip())
         u = understand(self.llm, question, history, llmLabel(self.s))
         rows = [{"t": t, "q": v} for t, v in (("Câu tìm", u.question), ("Đối tượng", u.target), ("Kỳ", u.period),
                                               ("Văn bản", u.document), ("Cần tìm", u.need)) if v]
@@ -111,6 +120,29 @@ class Orchestrator:
         emit({"type": "step", "kind": "analyze", "text": "LLM đọc hiểu câu hỏi", "detail": detail, "rows": rows})
         self.lastUnderstanding = u
         return u
+
+    def _prefetch(self, text: str) -> dict:
+        r = self.s.get("retrieval")
+        events, stages = [], []
+
+        def stage(name, t0, **info):
+            stages.append(StageTiming(name=name, ms=round((time.perf_counter() - t0) * 1000, 1), info=info))
+
+        def step(kind: str, msg: str, **extra):
+            events.append({"type": "step", "kind": kind, "text": msg, **extra})
+
+        q = analyze(text)
+        top, chunkMap = self._retrieve(q, r, stage, step)
+        return {"q": q, "top": top, "chunkMap": chunkMap, "events": events, "stages": stages}
+
+    def _drain(self):
+        pre, self._pending = self._pending, None
+        if pre is None:
+            return None
+        try:
+            return pre.result()
+        except Exception:
+            return None
 
     def ask(self, question: str,
             onEvent: Callable[[dict], None] | None = None,
@@ -188,10 +220,20 @@ class Orchestrator:
         jobs = ([(f"Ý {i + 1}", p) for i, p in enumerate(plan.parts)] + [("Cả câu", q)]) if plan else [("", q)]
         chunkMap: dict = {}
         lists = []
-        for label, qi in jobs:
-            got, cm = self._retrieve(qi, r, stage, step, label)
-            chunkMap.update(cm)
-            lists.append((label, got))
+        pre = self._drain()
+        if pre and not plan and pre["q"].text == q.text and pre["q"].periods == q.periods:
+            for ev in pre["events"]:
+                emit(ev)
+            trace.stages += pre["stages"]
+            chunkMap.update(pre["chunkMap"])
+            lists.append(("", pre["top"]))
+            self.lastPrefetchUsed = True
+        else:
+            self.lastPrefetchUsed = False
+            for label, qi in jobs:
+                got, cm = self._retrieve(qi, r, stage, step, label)
+                chunkMap.update(cm)
+                lists.append((label, got))
         if plan:
             top, origin = interleave(lists, r["finalTopK"])
             step("merge", f"Ghép {len(top)} đoạn từ {len(jobs)} lượt tìm",
