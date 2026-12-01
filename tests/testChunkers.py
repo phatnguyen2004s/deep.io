@@ -15,7 +15,7 @@ def testFixedOverlap():
 
 
 def testRecursiveRespectsSize():
-    text = "\n\n".join(("Câu số %d nói về an ninh mạng. " % i) * 12 for i in range(20))
+    text = "\n\n".join(f"Câu số {i} nói về an ninh mạng. " * 12 for i in range(20))
     spans = recursiveSpans(FakeStream(text))
     assert all(e - s <= SIZE for s, e in spans)
     assert spans[0][0] == 0 and spans[-1][1] == len(text)
