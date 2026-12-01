@@ -12,6 +12,7 @@ ingest:
   renderDocx: true
   llmTableSummary: false
   think: true
+  chunking: docBased
 query:
   understand: true
   prefetch: true

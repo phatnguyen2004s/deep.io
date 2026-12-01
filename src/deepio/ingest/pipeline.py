@@ -12,7 +12,7 @@ from ..store.db import Store
 from ..store.vector.qdrantStore import VectorStore
 from ..utils.hashing import sha256File
 from ..utils.logging import getLogger
-from .chunking import chunkDocument
+from .chunkers import chunkWith
 from .router import UnsupportedFormat, detectDocType, detectFormat, iterFiles
 from .summarize import summarizeTables
 
@@ -86,6 +86,8 @@ def ingestPaths(paths: list[Path], reset: bool = False, onProgress=None, onStage
     think = s.get("ingest.think", True)
     vlm = getVlm(s, think=think) if s.get("ingest.useVlm", True) else None
     llm = getLlm(s, think=think) if s.get("ingest.llmTableSummary", False) else None
+    method = s.get("ingest.chunking", "docBased")
+    chunkLlm = getLlm(s, think=False) if method == "llm" else None
     if reset:
         store.reset()
     parsedDir = s.path("paths.parsedDir")
@@ -116,7 +118,7 @@ def ingestPaths(paths: list[Path], reset: bool = False, onProgress=None, onStage
                   kind="summary")
         doc.cacheFiles += summarizeTables(tables, llm)
         ev = stage("Chia đoạn và gắn ngữ cảnh (đề mục, trang, mốc thời gian)", kind="chunk")
-        chunks = chunkDocument(doc)
+        chunks, _ = chunkWith(doc, method, embedder, chunkLlm)
         avg = round(sum(len(c.displayText) for c in chunks) / len(chunks)) if chunks else 0
         ev["detail"] = f"{len(chunks)} đoạn, trung bình {avg} ký tự"
         keys = sorted({k for c in chunks for k in c.payload.entityKeys})
@@ -171,3 +173,36 @@ def reindexAll() -> None:
     vs.ensure(len(dense[0]), reset=True)
     vs.upsert(chunks, dense, sparse)
     log.info("Đã index lại %d chunk", len(chunks))
+
+
+def rechunkAll(onDoc=None) -> dict:
+    s = loadSettings()
+    store, vs = Store(), VectorStore(s)
+    method = s.get("ingest.chunking", "docBased")
+    emb = getEmbedder(s)
+    llm = getLlm(s, think=False) if method == "llm" else None
+    stats = {"method": method, "docs": 0, "chunks": 0, "llmCalls": 0, "seconds": 0.0, "perDoc": {}}
+    t0 = time.perf_counter()
+    first = True
+    for meta in store.listDocuments():
+        d0 = time.perf_counter()
+        doc = store.loadDocument(meta["docId"])
+        chunks, calls = chunkWith(doc, method, emb, llm)
+        secs = time.perf_counter() - d0
+        texts = [c.embedText for c in chunks]
+        dense, sparse = emb.embedDense(texts), emb.embedSparse(texts)
+        vs.ensure(len(dense[0]), reset=first)
+        first = False
+        vs.deleteDoc(doc.docId)
+        vs.upsert(chunks, dense, sparse)
+        store.save(doc, chunks)
+        stats["docs"] += 1
+        stats["chunks"] += len(chunks)
+        stats["llmCalls"] += calls
+        stats["perDoc"][doc.fileName] = {"chunks": len(chunks), "llmCalls": calls, "chunkSeconds": round(secs, 1),
+                                         "lengths": [len(c.displayText) for c in chunks if c.payload.representation == "main"]}
+        log.info("%s: %d chunk (%s), %.1fs", doc.fileName, len(chunks), method, secs)
+        if onDoc:
+            onDoc(doc, chunks)
+    stats["seconds"] = round(time.perf_counter() - t0, 1)
+    return stats

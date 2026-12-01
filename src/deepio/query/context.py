@@ -47,6 +47,13 @@ def _loc(el: Element) -> str:
     return ""
 
 
+def _spanLoc(ch: Chunk) -> str:
+    a, b = ch.payload.pageStart, ch.payload.pageEnd
+    if not a:
+        return ""
+    return f"tr. {a}" + (f"–{b}" if b and b != a else "")
+
+
 _TITLE = re.compile(r"^Tài liệu: (.+?) \(")
 
 
@@ -78,9 +85,13 @@ def buildSources(cands: list[Candidate], chunks: dict[str, Chunk], elements: dic
         els = [elements[e] for e in ch.elementIds if e in elements]
         if not els:
             continue
-        key = "|".join(ch.elementIds)
+        span = ch.payload.chunker != "docBased"
+        key = ch.chunkId if span else "|".join(ch.elementIds)
         main = els[0]
-        if isinstance(main, Table):
+        if span:
+            body, cells = ch.displayText, {}
+            est = any(p.isEstimate for e in els if isinstance(e, Chart) for s_ in e.series for p in s_.points)
+        elif isinstance(main, Table):
             rows = (ch.payload.rowStart, ch.payload.rowEnd)
             sel = [x for x in main.cells if not x.isHeader and x.text and
                    (rows[0] is None or rows[0] <= x.row <= rows[1])]
@@ -129,10 +140,11 @@ def buildSources(cands: list[Candidate], chunks: dict[str, Chunk], elements: dic
         if len(sources) >= maxSources or used + len(body) > maxChars and sources:
             continue
         sid = f"S{len(sources) + 1}"
-        head = " > ".join(main.headingPath)
+        head = "" if span else " > ".join(main.headingPath)
         title = _docTitle(ch)
+        loc = _spanLoc(ch) if span else _loc(main)
         header = f"[{sid}] {main.provenance.fileName}" + (f" | Tài liệu: {title}" if title else "") + \
-                 (f" | {_loc(main)}" if _loc(main) else "") + \
+                 (f" | {loc}" if loc else "") + \
                  (f" | Mục: {head}" if head else "")
         s = Source(sid=sid, elementIds=ch.elementIds, elements=els, chunkIds=[c.chunkId],
                    fileName=main.provenance.fileName, header=header, body=body,

@@ -95,6 +95,14 @@ class Store:
         row = self.conn.execute("SELECT json FROM documents WHERE doc_id = ?", (docId,)).fetchone()
         return Document.model_validate(json.loads(row[0])) if row else None
 
+    def loadDocument(self, docId: str) -> Document | None:
+        doc = self.getDocument(docId)
+        if doc is None:
+            return None
+        rows = self.conn.execute("SELECT json FROM elements WHERE doc_id = ? ORDER BY ord", (docId,)).fetchall()
+        doc.elements = [_ELEMENT.validate_python(json.loads(r[0])) for r in rows]
+        return doc
+
     def listDocuments(self) -> list[dict]:
         rows = self.conn.execute(
             "SELECT doc_id, file_name, source_format, doc_type, title, n_pages, ingested_at, file_hash FROM documents "

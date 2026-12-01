@@ -23,6 +23,16 @@ def reindex():
 
 
 @app.command()
+def rechunk(out: Path | None = None):
+    from .ingest.pipeline import rechunkAll
+
+    stats = rechunkAll()
+    print(stats["method"], stats["docs"], "tài liệu", stats["chunks"], "chunk", stats["llmCalls"], "lượt LLM", stats["seconds"], "s")
+    if out:
+        out.write_text(json.dumps(stats, ensure_ascii=False, indent=1), encoding="utf-8")
+
+
+@app.command()
 def ask(question: str, debug: bool = False):
     from .query.orchestrator import Orchestrator
 

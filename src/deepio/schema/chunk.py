@@ -23,6 +23,7 @@ class ChunkPayload(SchemaModel):
     rowEnd: int | None = None
     representation: str = "main"
     parentChunkId: str | None = None
+    chunker: str = "docBased"
 
 
 class Chunk(SchemaModel):
