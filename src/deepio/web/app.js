@@ -590,22 +590,17 @@ function streamMessage(idx, onDone) {
 }
 
 let thinkOn = false;
-try { thinkOn = localStorage.getItem("deepio.think") === "1"; } catch {}
-const thinkLocked = () => uploading || !!config.ingesting;
-const thinkWanted = () => thinkOn || thinkLocked();
+const thinkWanted = () => thinkOn;
 function syncThink() {
-  const b = $("thinkBtn"), lock = thinkLocked(), on = thinkWanted();
+  const b = $("thinkBtn"), on = thinkWanted();
   b.setAttribute("aria-pressed", String(on));
-  b.setAttribute("aria-disabled", String(lock));
-  b.classList.toggle("auto", lock);
-  b.title = lock ? "Đang nạp tài liệu: Qwen luôn suy luận, tự tắt khi nạp xong"
-    : on ? "Tính toán đang bật: với câu cần tính trên bảng, Qwen cân nhắc kỹ cách tính trước khi pandas chạy (chậm hơn); câu tra cứu vẫn trả lời nhanh. Bấm để tắt"
+  b.setAttribute("aria-disabled", "false");
+  b.classList.remove("auto");
+  b.title = on ? "Tính toán đang bật: với câu cần tính trên bảng, Qwen cân nhắc kỹ cách tính trước khi pandas chạy (chậm hơn); câu tra cứu vẫn trả lời nhanh. Bấm để tắt"
     : "Bật tính toán: với câu cần tính trên bảng (tổng, chênh lệch, lớn nhất…), Qwen cân nhắc kỹ cách tính trước khi pandas chạy; câu tra cứu không bị chậm";
 }
 $("thinkBtn").addEventListener("click", () => {
-  if (thinkLocked()) return;
   thinkOn = !thinkOn;
-  try { localStorage.setItem("deepio.think", thinkOn ? "1" : "0"); } catch {}
   syncThink();
 });
 async function watchIngest() {

@@ -208,35 +208,31 @@ def ingestRunning() -> bool:
 
 def _answer(q: str, history: list[dict] | None = None, onEvent=None, think: bool = False) -> dict:
     from ..models.registry import llmLabel
-    from ..query.greeting import classify, hasGreeting
     from .view import answerHtml, buildAnswerView
 
     emit = onEvent or (lambda ev: None)
     label = llmLabel()
     with _askLock:
         o = orchestrator()
-        greet = None
-        if hasGreeting(q):
-            _ensureLlm(o.llm, emit)
-            emit({"type": "phase", "text": "Đang đọc lời chào"})
-            greet = classify(o.llm, q, label)
-            info = {"kind": greet.kind, "text": greet.reply, "task": greet.task, "ms": greet.ms}
-            if greet.kind == "greeting":
-                return {"status": "greeting", "statusLabel": "", "answerHtml": answerHtml(greet.reply), "sources": [],
-                        "checks": [], "warnings": [], "numbers": [], "debug": {}, "elapsedMs": greet.ms,
-                        "model": label, "greeting": info}
-            if greet.kind == "mixed":
-                emit({"type": "greeting", "text": greet.reply, "task": greet.task, "ms": greet.ms})
-                q = greet.task
+        _ensureLlm(o.llm, emit)
+        emit({"type": "phase", "text": "Đang đọc câu hỏi"})
+        u = o.understand(q, history, onEvent)
+        info = {"kind": u.kind, "text": u.reply, "task": u.question, "ms": u.ms}
+        if u.kind == "social":
+            return {"status": "greeting", "statusLabel": "", "answerHtml": answerHtml(u.reply), "sources": [],
+                    "checks": [], "warnings": [], "numbers": [], "debug": {}, "elapsedMs": u.ms,
+                    "model": label, "greeting": info}
+        if u.kind == "mixed":
+            emit({"type": "greeting", "text": u.reply, "task": u.question, "ms": u.ms})
         _warmUp(emit)
-        think = think or ingestRunning()
-        ans, trace = o.ask(q, onEvent=onEvent, history=history, think=think)
+        ans, trace = o.ask(q, onEvent=onEvent, history=history, think=think, understood=u)
         view = buildAnswerView(o, ans, trace)
         view["model"] = label
         view["think"] = think
-        if greet is not None:
+        view["understanding"] = u.toDict()
+        if u.kind == "mixed":
             view["greeting"] = info
-            view["elapsedMs"] = round((view.get("elapsedMs") or 0) + greet.ms)
+        view["elapsedMs"] = round((view.get("elapsedMs") or 0) + u.ms)
         return view
 
 

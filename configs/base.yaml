@@ -12,6 +12,8 @@ ingest:
   renderDocx: true
   llmTableSummary: false
   think: true
+query:
+  understand: true
 retrieval:
   denseTopK: 50
   sparseTopK: 50

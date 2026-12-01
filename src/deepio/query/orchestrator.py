@@ -8,6 +8,7 @@ import uuid
 from collections.abc import Callable
 from functools import lru_cache
 
+from ..ingest.enrich.periods import findPeriods
 from ..models.registry import getEmbedder, getLlm, getReranker
 from ..schema import Answer, AnswerStatus, CheckResult, Computation, RetrievedItem, StageTiming, Table, Trace
 from ..settings import loadSettings
@@ -16,7 +17,7 @@ from ..store.vector.qdrantStore import VectorStore
 from .analyze import analyze
 from .cite import attach, dropMarkers, pruneCitations
 from .context import Source, buildSources, renderContext
-from .decompose import decompose, mergePeriods
+from .decompose import Plan, decompose, mergePeriods
 from .draft import DraftTracker
 from .followup import standalone
 from .generate import generate
@@ -26,6 +27,7 @@ from .retrieve.gate import passesGate
 from .retrieve.hybrid import LISTS, hybridSearch
 from .retrieve.rerank import DocContext, RerankOptions, neededIds, rerank
 from .trail import candidateRows, interleave, mergeRows, readRows, rerankRows, sourceRows
+from .understand import Understanding, understand
 from .verify.checks import answerNumbersText, checkLines, isRefusal, runChecks
 
 _BULLET = re.compile(r"^\s*(?:[-*•+]|\d+[.)])\s+", re.MULTILINE)
@@ -52,6 +54,22 @@ def periodNote(q, ans: Answer) -> str | None:
             f"{', '.join(files)}. Hãy nêu kỳ báo cáo nếu cần một con số duy nhất.")
 
 
+def llmPlan(u: Understanding | None) -> Plan | None:
+    if u is None or len(u.parts) < 2:
+        return None
+    return Plan("llm", [analyze(p) for p in u.parts], "LLM tách thành các câu hỏi con")
+
+
+def withPeriods(q, extra):
+    from dataclasses import replace
+
+    add = []
+    for p in extra:
+        if p.label not in {x.label for x in q.periods + add}:
+            add.append(p)
+    return replace(q, periods=q.periods + add) if add else q
+
+
 @lru_cache(maxsize=1)
 def _models():
     s = loadSettings()
@@ -69,6 +87,7 @@ class Orchestrator:
         self.lastRaw: dict | None = None
         self.lastAttempts = 0
         self.lastQuery = None
+        self.lastUnderstanding: Understanding | None = None
 
     def bm25(self):
         r = self.s.get("retrieval")
@@ -78,9 +97,25 @@ class Orchestrator:
 
         return loadIndex(self.store, r.get("bm25Mode", "word"), self.s.path("paths.dbPath").parent)
 
+    def understand(self, question: str, history: list[dict] | None = None,
+                   onEvent: Callable[[dict], None] | None = None) -> Understanding:
+        from ..models.registry import llmLabel
+
+        emit = onEvent or (lambda ev: None)
+        u = understand(self.llm, question, history, llmLabel(self.s))
+        rows = [{"t": t, "q": v} for t, v in (("Câu tìm", u.question), ("Đối tượng", u.target), ("Kỳ", u.period),
+                                              ("Văn bản", u.document), ("Cần tìm", u.need)) if v]
+        rows += [{"t": f"Ý {i + 1}", "q": p} for i, p in enumerate(u.parts)]
+        kinds = {"social": "chỉ có lời xã giao", "mixed": "lời xã giao kèm câu hỏi", "task": "câu hỏi tra cứu"}
+        detail = f"{kinds[u.kind]} · {_secs(u.ms)}" + ("" if u.ok else " · không đọc được kết quả, dùng nguyên câu hỏi")
+        emit({"type": "step", "kind": "analyze", "text": "LLM đọc hiểu câu hỏi", "detail": detail, "rows": rows})
+        self.lastUnderstanding = u
+        return u
+
     def ask(self, question: str,
             onEvent: Callable[[dict], None] | None = None,
-            history: list[dict] | None = None, think: bool = False) -> tuple[Answer, Trace]:
+            history: list[dict] | None = None, think: bool = False,
+            understood: Understanding | None = None) -> tuple[Answer, Trace]:
         emit = onEvent or (lambda ev: None)
         self.lastThink = None
 
@@ -105,7 +140,21 @@ class Orchestrator:
             emit({"type": "load", "phase": "done", "ms": trace.stages[-1].ms})
 
         self.lastRewritten = None
-        if history:
+        u = understood
+        if u is None and self.s.get("query.understand", True):
+            t0 = time.perf_counter()
+            u = self.understand(question, history, onEvent)
+            stage("understand", t0, kind=u.kind, ok=u.ok, parts=len(u.parts))
+        self.lastUnderstanding = u
+        if u is not None and u.kind == "social":
+            ans = Answer(status=AnswerStatus.ANSWERED, answer=u.reply, traceId=trace.traceId)
+            self.lastSources = []
+            return self._finish(ans, trace)
+        if u is not None:
+            if u.question and u.question != question:
+                self.lastRewritten = u.question
+                question = u.question
+        elif history:
             t0 = time.perf_counter()
             rewritten = standalone(llm, history, question)
             stage("followup", t0, rewritten=rewritten)
@@ -116,6 +165,8 @@ class Orchestrator:
 
         t0 = time.perf_counter()
         q = analyze(question)
+        if u is not None and u.period:
+            q = withPeriods(q, findPeriods(u.period))
         self.lastQuery = q
         self.lastRaw, self.lastAttempts = None, 0
         stage("analyze", t0, entities=q.entityKeys, periods=[p.label for p in q.periods])
@@ -123,8 +174,13 @@ class Orchestrator:
         step("analyze", "Phân tích câu hỏi",
              detail=("Nhận ra: " + ", ".join(hints)) if hints else "Không có mã định danh hay mốc thời gian: tìm theo nội dung")
 
-        plan = decompose(q) if r.get("decompose", False) else None
-        if plan:
+        plan = llmPlan(u) or (decompose(q) if r.get("decompose", False) else None)
+        if plan and plan.kind == "llm":
+            q = withPeriods(q, [p for x in plan.parts for p in x.periods])
+            self.lastQuery = q
+            step("decompose", f"LLM tách câu hỏi thành {len(plan.parts)} ý", detail="Tìm riêng từng ý rồi ghép",
+                 rows=[{"t": f"Ý {i + 1}", "q": p.text} for i, p in enumerate(plan.parts)])
+        elif plan:
             q = mergePeriods(q, plan)
             self.lastQuery = q
             step("decompose", f"Phân rã câu hỏi thành {len(plan.parts)} ý", detail=plan.reason + " · tìm riêng từng ý",
@@ -207,6 +263,8 @@ class Orchestrator:
                         + ". Không suy ra thông tin về mã này từ mã khác.")
             step("analyze", "Mã định danh không có trong kho tài liệu",
                  detail=", ".join(k.split(":", 1)[1] for k in missing))
+        if u is not None:
+            context += u.focusNote()
         if plan:
             context += ("\n\nCÂU HỎI GỒM CÁC Ý:\n" + "\n".join(f"- {p.text}" for p in plan.parts) +
                         "\nTrả lời đủ từng ý. Mỗi ý chỉ dùng nguồn đúng mốc thời gian hoặc mã của ý đó; ý nào không có "

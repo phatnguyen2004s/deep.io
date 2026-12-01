@@ -172,6 +172,7 @@ def runQa(questionsPath: Path, outDir: Path, onRow=None, think: bool = False) ->
                "status": str(ans.status), "answer": ans.answer, "seconds": round(secs, 2), "case": g.get("case"),
                "weight": g.get("weight", 1), "tier": g.get("tier"),
                "rewritten": getattr(orc, "lastRewritten", None),
+               "understanding": u.toDict() if (u := getattr(orc, "lastUnderstanding", None)) else None,
                "jsonErrors": getattr(orc, "lastJsonErrors", 0), "jsonFailed": any("JSON" in w or "định dạng" in w
                                                                                for w in ans.warnings) and refused,
                "rechecked": getattr(orc, "lastRechecked", False), "think": getattr(orc, "lastThink", None),
