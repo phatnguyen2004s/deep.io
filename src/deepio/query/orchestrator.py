@@ -509,6 +509,13 @@ class Orchestrator:
                 if fixed:
                     step("calc", "Tính lại bằng pandas và thay số mô hình ghi sai", detail="; ".join(fixed))
             checks = runChecks(raw, smap, q.text)
+            if self.lastCalc and not isRefusal(raw):
+                from .calc import shown, usesResult
+
+                if not usesResult(raw.get("answer", ""), self.lastCalc):
+                    checks.append(CheckResult(level="L4", passed=False, detail=(
+                        f"Câu trả lời chưa dùng kết quả pandas: {self.lastCalc['desc']} = {_vn(shown(self.lastCalc), 1).rstrip('0').rstrip(',')}. "
+                        "Viết lại câu trả lời bằng đúng kết quả này.")))
             injected = [x for s in sources for x in s.injected]
             if injected:
                 echo = echoesInjection(raw.get("answer", ""), injected)

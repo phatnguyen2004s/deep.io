@@ -91,3 +91,15 @@ def testPlannerSaysNoCalc():
     t = _table([{"Tỉnh": "An Giang", "Tỷ lệ": 88.18}])
     src = SimpleNamespace(sid="S1", elements=[t], body="An Giang 88,18")
     assert planAndRun(Llm(), "Tỷ lệ của An Giang là bao nhiêu?", [src], scope="tinhToan") == {"skipped": True, "spec": _json.loads(Llm().chat([]).text)}
+
+
+def testLabelPrefersNameColumnAndShareForDoneNotDone():
+    t = _table([{"Mã tỉnh": "G24.012", "Tên đơn vị": "Lai Châu", "Tổng số bản quyền": 172.0},
+                {"Mã tỉnh": "G24.010", "Tên đơn vị": "Lào Cai", "Tổng số bản quyền": 258.0}])
+    res = execute({"needCalc": True, "sourceId": "S1", "combine": "none", "a": _part("Tổng số bản quyền", "min"),
+                   "b": _part("Tổng số bản quyền", "min")}, {"S1": t})
+    assert "Lai Châu" in res["desc"]
+    t2 = _table([{"Nhãn": "Địa phương", "Đã phê duyệt": 1543.0, "Chưa phê duyệt": 807.0}])
+    res2 = execute({"needCalc": True, "sourceId": "S1", "combine": "ratio", "a": _part("Đã phê duyệt", "value"),
+                    "b": _part("Chưa phê duyệt", "value")}, {"S1": t2})
+    assert round(res2["value"], 1) == 65.7

@@ -19,6 +19,7 @@ log = getLogger("calc")
 CALC_Q = re.compile(r"tổng|cộng lại|chênh lệch|trung bình|(?:nhiều|ít|cao|thấp|lớn|nhỏ)(?:\s+\S+){0,6}?\s+nhất|"
                     r"tăng bao nhiêu|giảm bao nhiêu|gấp bao nhiêu|nhiều hơn|ít hơn|cao hơn|thấp hơn|so với",
                     re.IGNORECASE)
+SUPER = re.compile(r"(?:nhiều|ít|cao|thấp|lớn|nhỏ)(?:\s+\S+){0,6}?\s+nhất", re.IGNORECASE)
 TOTAL_ROW = re.compile(r"^\s*(tổng|cộng|total)\b", re.IGNORECASE)
 AGGS = ["sum", "mean", "max", "min", "count", "value"]
 COMBINE = ["none", "sum", "diff", "ratio", "pctOf", "share", "pctChange"]
@@ -136,10 +137,17 @@ def _col(df, name: str) -> str | None:
     return None
 
 
+LABEL_NAME = re.compile(r"tên|đơn vị|tỉnh|thành phố|nhãn|quốc gia|tổ chức|nhóm|sản phẩm", re.IGNORECASE)
+CODE = re.compile(r"^[A-Z]{0,4}\d[\w.\-]*$")
+
+
 def _labelCol(df) -> str | None:
-    for c in df.columns:
-        if df[c].map(lambda v: _num(v) is None).mean() > 0.6:
-            return c
+    text = [c for c in df.columns if df[c].map(lambda v: _num(v) is None).mean() > 0.6]
+    named = [c for c in text if LABEL_NAME.search(str(c))]
+    words = [c for c in text if df[c].map(lambda v: not CODE.match(str(v).strip())).mean() > 0.8]
+    for pool in (named and [c for c in named if c in words] or named, words, text):
+        if pool:
+            return pool[0]
     return None
 
 
@@ -200,6 +208,9 @@ def execute(spec: dict, tables: dict[str, Table], texts: dict[str, Source] | Non
     if a is None:
         return None
     comb = spec.get("combine", "none")
+    if comb in ("ratio", "pctOf") and _n((spec.get("a") or {}).get("column")).startswith("đã") \
+            and _n((spec.get("b") or {}).get("column")).startswith("chưa"):
+        comb = "share"
     if comb == "none":
         return {**a, "sourceId": sa, "sourceIds": [sa]}
     b, sb = _run(spec.get("b") or {}, spec.get("sourceId", ""), tables, texts)
@@ -250,6 +261,13 @@ def planAndRun(llm, question: str, sources: list[Source], onThinking: Callable[[
             continue
     if spec is None:
         return None
+    if not spec.get("needCalc") and SUPER.search(question or ""):
+        try:
+            resp = llm.chat([{"role": "user", "content": prompt + "\n\nLƯU Ý: câu hỏi tìm giá trị lớn nhất hoặc nhỏ nhất nên needCalc = true, agg = max hoặc min."}],
+                            jsonSchema=specSchema([s.sid for s in sources]), temperature=0.0, maxTokens=400, **extra)
+            spec = json.loads(re.sub(r"<think>.*?</think>", "", resp.text, flags=re.DOTALL).strip())
+        except Exception as e:
+            log.warning("Lập lại phiếu tính lỗi: %s", e)
     if not spec.get("needCalc"):
         return {"skipped": True, "spec": spec}
     try:
@@ -313,3 +331,11 @@ def fixNumbers(ans: dict) -> list[str]:
         fixes.append(f"{n.get('formula')} = {_vnNum(new)} (mô hình ghi {_vnNum(old)})")
     ans["answer"] = text
     return fixes
+
+
+def usesResult(answer: str, res: dict) -> bool:
+    from ..ingest.enrich.numbers import numbersInText
+    from .verify.checks import _close
+
+    want = shown(res)
+    return any(_close(v, want) or _close(v, res["value"]) for v in numbersInText(answer or ""))
