@@ -105,6 +105,19 @@ def snapQuote(quote: str, src: Source) -> tuple[str, float] | None:
     return (best, score) if best and score >= SNAP_MIN else None
 
 
+def dropBadQuotes(ans: dict, sources: dict[str, Source]) -> int:
+    cites = ans.get("citations", [])
+    keep = [c for c in cites if c.get("sourceId") in sources and (_quoteOk(c.get("quote", ""), sources[c["sourceId"]])
+                                                                  or snapQuote(c.get("quote", ""), sources[c["sourceId"]]))]
+    if not keep or len(keep) == len(cites):
+        return 0
+    kept = {c.get("sourceId") for c in keep}
+    if any(sid not in kept for sid in set(re.findall(r"S\d+", ans.get("answer", ""))) if sid in sources):
+        return 0
+    ans["citations"] = keep
+    return len(cites) - len(keep)
+
+
 def l2Quote(ans: dict, sources: dict[str, Source]) -> CheckResult:
     bad, snapped = [], 0
     for c in ans.get("citations", []):

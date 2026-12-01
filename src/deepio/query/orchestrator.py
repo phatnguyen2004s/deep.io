@@ -522,6 +522,15 @@ class Orchestrator:
                 checks.append(CheckResult(level="L5", passed=not echo,
                                           detail="Câu trả lời lặp lại câu lệnh chèn trong tài liệu: bỏ phần đó, chỉ "
                                                  "trả lời bằng dữ liệu." if echo else "Không làm theo câu lệnh trong tài liệu"))
+            failed = {c.level for c in checks if not c.passed}
+            if failed == {"L2"} and self.s.get("generation.dropBadQuotes", True):
+                from .verify.checks import dropBadQuotes
+
+                dropped = dropBadQuotes(raw, smap)
+                if dropped:
+                    checks = runChecks(raw, smap, q.text)
+                    step("verify", f"Bỏ {dropped} trích dẫn không khớp nguồn thay vì sinh lại",
+                         detail="Các trích dẫn còn lại vẫn đủ cho mọi mã nguồn trong câu trả lời")
             lastValid = (raw, checks)
             stage("verify", t0, passed=[c.level for c in checks if c.passed], failed=[c.level for c in checks if not c.passed])
             nOk = sum(c.passed for c in checks)

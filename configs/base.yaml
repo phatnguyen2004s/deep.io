@@ -43,5 +43,6 @@ generation:
   refusalRecheck: 0.9
   answerPrompt: answer.v3.j2
   tableFormat: markdown
+  dropBadQuotes: true
 qdrant:
   collection: deepioChunks

@@ -126,3 +126,16 @@ def testL4ExactForIntegerSums():
            "numbers": [{"value": 50964, "formula": "19417 + 31587", "operands": ["S1", "S1"]}]}
     good = {**bad, "numbers": [{"value": 51004, "formula": "19417 + 31587", "operands": ["S1", "S1"]}]}
     assert not l4Formula(bad, src).passed and l4Formula(good, src).passed
+
+
+def testDropBadQuotesKeepsVerifiedOnes():
+    from types import SimpleNamespace
+
+    from deepio.query.verify.checks import dropBadQuotes
+
+    src = SimpleNamespace(body="Trong tháng, NCSC ghi nhận 49.589 điểm yếu.", display="")
+    ans = {"answer": "Có 49.589 điểm yếu S1.", "citations": [
+        {"sourceId": "S1", "quote": "NCSC ghi nhận 49.589 điểm yếu"}, {"sourceId": "S1", "quote": "một câu không hề có trong nguồn này"}]}
+    assert dropBadQuotes(ans, {"S1": src}) == 1 and len(ans["citations"]) == 1
+    only = {"answer": "x S1", "citations": [{"sourceId": "S1", "quote": "một câu không hề có trong nguồn này"}]}
+    assert dropBadQuotes(only, {"S1": src}) == 0
