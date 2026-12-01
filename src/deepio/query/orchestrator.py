@@ -82,6 +82,40 @@ def _fold(t: str) -> str:
     return " ".join("".join(c for c in t if unicodedata.category(c) != "Mn").split())
 
 
+_FILE_MONTH = re.compile(r"(?:_T|BCT_|BC)(0[1-9]|1[0-2])_(20\d{2})(?!\d)")
+
+
+def filePeriods(fileName: str, title: str = "") -> list:
+    import calendar
+
+    from ..schema import Period
+
+    out = [p for p in findPeriods(title or "") if (p.end - p.start).days <= 31]
+    for m, y in _FILE_MONTH.findall(fileName or ""):
+        mm, yy = int(m), int(y)
+        out.append(Period(label=f"{mm:02d}/{yy}", start=dt.date(yy, mm, 1), end=dt.date(yy, mm, calendar.monthrange(yy, mm)[1])))
+    return out
+
+
+def periodMismatch(asked, raw: dict, smap: dict, docPeriods=None) -> list[str] | None:
+    months = [p for p in asked if (p.end - p.start).days <= 31]
+    if not months:
+        return None
+    cited = {c.get("sourceId") for c in raw.get("citations", [])} | set(re.findall(r"S\d+", raw.get("answer", "")))
+    cited = [smap[s] for s in cited if s in smap]
+    if not cited:
+        return None
+    seen = []
+    for src in cited:
+        found = [p for p in findPeriods(src.header + "\n" + src.body[:4000]) if (p.end - p.start).days <= 31]
+        if not found and docPeriods is not None:
+            found = docPeriods(src.fileName)
+        if not found or any(a.start <= p.end and p.start <= a.end for p in found for a in months):
+            return None
+        seen += [p.label for p in found]
+    return list(dict.fromkeys(seen))
+
+
 def checkClarify(raw: dict, smap: dict, q, u: Understanding | None, allowed: bool) -> tuple[dict | None, str]:
     if not allowed:
         return None, "câu hỏi đã được làm rõ một lần"
@@ -156,6 +190,13 @@ class Orchestrator:
         emit({"type": "step", "kind": "analyze", "text": "LLM đọc hiểu câu hỏi", "detail": detail, "rows": rows})
         self.lastUnderstanding = u
         return u
+
+    def docPeriods(self, fileName: str) -> list:
+        cache = self.__dict__.setdefault("_docPeriodCache", {})
+        if fileName not in cache:
+            row = self.store.conn.execute("SELECT title FROM documents WHERE file_name = ?", (fileName,)).fetchone()
+            cache[fileName] = filePeriods(fileName, row[0] if row else "")
+        return cache[fileName]
 
     def _prefetch(self, text: str) -> dict:
         r = self.s.get("retrieval")
@@ -234,6 +275,7 @@ class Orchestrator:
 
         t0 = time.perf_counter()
         q = analyze(question)
+        textPeriods = list(q.periods)
         if u is not None and u.period:
             q = withPeriods(q, findPeriods(u.period))
         self.lastQuery = q
@@ -486,6 +528,13 @@ class Orchestrator:
                          rows=[{"t": o["sourceId"], "q": o["label"]} for o in clarified["options"]])
                 else:
                     step("clarify", "Không hỏi lại", detail=why)
+        if not clarified and raw and not raw.get("_error") and not isRefusal(raw):
+            other = periodMismatch(textPeriods, raw, smap, self.docPeriods)
+            if other:
+                step("scope", "Nguồn chỉ nói về kỳ khác với kỳ được hỏi: từ chối",
+                     detail=f"Hỏi {', '.join(p.label for p in textPeriods)} · nguồn có {', '.join(other)}")
+                raw = {"answer": Answer.REFUSAL_TEXT, "citations": [], "numbers": [], "status": "refused"}
+                self.lastRaw = raw
         if clarified:
             ans = Answer(status=AnswerStatus.CLARIFY, answer=(raw.get("answer") or "Bạn muốn xem trường hợp nào?").strip(),
                          traceId=trace.traceId, clarify=clarified)

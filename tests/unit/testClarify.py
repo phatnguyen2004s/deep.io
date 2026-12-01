@@ -61,3 +61,34 @@ def testLabelCleanup():
     opts = [{"label": "Tháng 3/2024 · NCSC_BCT_03_2024.pdf", "sourceId": "S1"}, {"label": "Tháng 8/2024 · S2", "sourceId": "S2"}]
     out, _ = checkClarify(raw(opts=opts), SMAP, analyze("Có bao nhiêu website giả mạo?"), u(), True)
     assert [o["label"] for o in out["options"]] == ["Tháng 3/2024 · NCSC_BCT_03_2024", "Tháng 8/2024"]
+
+
+def testPeriodMismatchRefuses():
+    from deepio.query.orchestrator import periodMismatch
+
+    src = SimpleNamespace(header="[S1] BHXH.pdf | Tài liệu: Báo cáo tháng 01/2022", body="Tháng 01/2022 ghi nhận 1.228 IP")
+    raw = {"answer": "1.228 IP [S1]", "citations": [{"sourceId": "S1"}]}
+    assert periodMismatch(analyze("Tháng 02/2022 có bao nhiêu IP?").periods, raw, {"S1": src}) == ["01/2022"]
+    assert periodMismatch(analyze("Tháng 01/2022 có bao nhiêu IP?").periods, raw, {"S1": src}) is None
+    assert periodMismatch(analyze("Có bao nhiêu IP?").periods, raw, {"S1": src}) is None
+    bare = SimpleNamespace(header="[S1] BHXH.pdf", body="ghi nhận 1.228 IP")
+    assert periodMismatch(analyze("Tháng 02/2022 có bao nhiêu IP?").periods, raw, {"S1": bare}) is None
+
+
+def testFilePeriods():
+    from deepio.query.orchestrator import filePeriods
+
+    assert [p.label for p in filePeriods("BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf")] == ["01/2022"]
+    assert [p.label for p in filePeriods("NCSC_BCT_03_2024.pdf")] == ["03/2024"]
+    assert [p.label for p in filePeriods("DongNai_SCT_BC08_2024.pdf")] == ["08/2024"]
+    assert filePeriods("TT12_2022_BTTTT.pdf") == [] and filePeriods("KhanhHoa_SCT_KH39_2025.pdf") == []
+
+
+def testPeriodMismatchFromFile():
+    from deepio.query.orchestrator import filePeriods, periodMismatch
+
+    bare = SimpleNamespace(header="[S1] BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf", body="ghi nhận 1.228 IP",
+                           fileName="BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf")
+    raw = {"answer": "1.228 IP [S1]", "citations": [{"sourceId": "S1"}]}
+    assert periodMismatch(analyze("Tháng 02/2022 có bao nhiêu IP?").periods, raw, {"S1": bare}, filePeriods) == ["01/2022"]
+    assert periodMismatch(analyze("Tháng 01/2022 có bao nhiêu IP?").periods, raw, {"S1": bare}, filePeriods) is None

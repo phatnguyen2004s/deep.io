@@ -136,6 +136,13 @@ def fromData(data: dict | None, text: str, ms: float = 0.0) -> Understanding:
     return Understanding(kind, reply if kind == "mixed" else "", question, parts, scope, ms=ms, **extra)
 
 
+def _fold(t: str) -> str:
+    import unicodedata
+
+    t = unicodedata.normalize("NFD", (t or "").lower().replace("đ", "d"))
+    return " ".join("".join(c for c in t if unicodedata.category(c) != "Mn").split())
+
+
 def needSplit(u: Understanding) -> bool:
     from .analyze import analyze
 
@@ -158,6 +165,11 @@ def understand(llm: LlmClient, text: str, history: list[dict] | None = None, lab
     u = fromData(data, text, round((time.perf_counter() - t0) * 1000, 1))
     if u.kind == "task" and not history:
         u.question = text.strip()
+    if history and u.kind != "social":
+        grounded = _fold(u.question + " " + text)
+        for k in FIELDS[:3]:
+            if getattr(u, k) and _fold(getattr(u, k)) not in grounded:
+                setattr(u, k, "")
     if u.parts and not needSplit(u):
         u.parts = []
     return u
