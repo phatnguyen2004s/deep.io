@@ -15,3 +15,9 @@ def testMergesSmallNeighbours():
 def testKeepsTablesAndFarPages():
     out = mergeSmall([_c(1, "ngắn", 1), _c(2, "bảng", 1, "table"), _c(3, "ngắn", 5), _c(4, "y" * 300, 9)], 250)
     assert [c.chunkId for c in out] == ["d_c1", "d_c2", "d_c3", "d_c4"]
+
+
+def testSmallTailJoinsPreviousWithoutDuplicates():
+    out = mergeSmall([_c(1, "a" * 300, 1), _c(2, "bảng", 1, "table"), _c(3, "b" * 300, 2), _c(4, "cuối", 2)], 250)
+    ids = [c.chunkId for c in out]
+    assert ids == ["d_c1", "d_c2", "d_c3"] and len(set(ids)) == len(ids) and out[-1].elementIds == ["e3", "e4"]

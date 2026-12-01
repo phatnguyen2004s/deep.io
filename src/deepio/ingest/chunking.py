@@ -136,7 +136,8 @@ def mergeSmall(chunks: list[Chunk], minChars: int) -> list[Chunk]:
         tail, prev = groups[-1], groups[-2]
         if (all(_textMain(c) for c in tail + prev[-1:]) and sum(len(x.displayText) for x in tail) < minChars
                 and _near(prev[-1], tail[0])):
-            groups[-2] = prev + groups.pop()
+            groups.pop()
+            groups[-1] = prev + tail
     return [_join(g) for g in groups]
 
 
