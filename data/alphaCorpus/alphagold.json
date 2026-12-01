@@ -1,0 +1,2028 @@
+[
+ {
+  "id": "a001",
+  "type": "text",
+  "question": "Trong tháng 3/2024, NCSC ghi nhận bao nhiêu địa chỉ website giả mạo cơ quan, tổ chức?",
+  "file": "NCSC_BCT_03_2024.pdf",
+  "page": 2,
+  "pages": [
+   2
+  ],
+  "mustContain": [
+   [
+    "124.579",
+    "124579"
+   ]
+  ],
+  "split": "heldOut",
+  "skill": "textFact",
+  "weight": 1.0,
+  "tier": "saiMai",
+  "failHistory": {
+   "failFull": 3,
+   "failOther": 2,
+   "missRecall": 0,
+   "missChunk": 0,
+   "runs": 6,
+   "chunkMethods": 7
+  }
+ },
+ {
+  "id": "a007",
+  "type": "table",
+  "question": "Theo phụ lục báo cáo tháng 8/2024, lỗ hổng CVE-2022-26809 tồn tại trên bao nhiêu máy?",
+  "file": "DongNai_SCT_BC08_2024.pdf",
+  "page": 14,
+  "pages": [
+   14
+  ],
+  "mustContain": [
+   [
+    "15468",
+    "15.468"
+   ]
+  ],
+  "split": "dev",
+  "skill": "entityExact",
+  "weight": 8.0,
+  "tier": "neo",
+  "failHistory": {
+   "failFull": 0,
+   "failOther": 0,
+   "missRecall": 0,
+   "missChunk": 1,
+   "runs": 6,
+   "chunkMethods": 7
+  }
+ },
+ {
+  "id": "a014",
+  "type": "table",
+  "question": "Theo phụ lục 3, BHXH tỉnh Nghệ An phát hiện mã độc trên bao nhiêu máy tính?",
+  "file": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+  "page": 12,
+  "pages": [
+   12,
+   13
+  ],
+  "mustContain": [
+   [
+    "94"
+   ]
+  ],
+  "split": "dev",
+  "skill": "tableMultiPage",
+  "weight": 8.0,
+  "tier": "neo",
+  "failHistory": {
+   "failFull": 0,
+   "failOther": 0,
+   "missRecall": 0,
+   "missChunk": 2,
+   "runs": 6,
+   "chunkMethods": 7
+  }
+ },
+ {
+  "id": "a015",
+  "type": "chart",
+  "question": "Việt Nam xếp hạng bao nhiêu trên thế giới trong Chỉ số an toàn thông tin mạng toàn cầu GCI 2024 và đạt bao nhiêu điểm?",
+  "file": "ATTT_BoTNMT_2024.pdf",
+  "page": 3,
+  "pages": [
+   3
+  ],
+  "mustContain": [
+   [
+    "17"
+   ],
+   [
+    "99,74",
+    "99.74"
+   ]
+  ],
+  "split": "dev",
+  "skill": "chartRead",
+  "weight": 1.0,
+  "tier": "saiMai",
+  "failHistory": {
+   "failFull": 4,
+   "failOther": 2,
+   "missRecall": 0,
+   "missChunk": 1,
+   "runs": 6,
+   "chunkMethods": 7
+  }
+ },
+ {
+  "id": "a017",
+  "type": "chart",
+  "question": "Đến hết tháng 4/2023, toàn quốc có bao nhiêu hệ thống thông tin đang vận hành và bao nhiêu hệ thống đã được phê duyệt hồ sơ đề xuất cấp độ?",
+  "file": "GioiThieu_TT12_2022.pdf",
+  "page": 4,
+  "pages": [
+   4
+  ],
+  "mustContain": [
+   [
+    "3.092",
+    "3092"
+   ],
+   [
+    "1.947",
+    "1947"
+   ]
+  ],
+  "split": "dev",
+  "skill": "chartRead",
+  "weight": 1.0,
+  "tier": "saiMai",
+  "failHistory": {
+   "failFull": 4,
+   "failOther": 4,
+   "missRecall": 7,
+   "missChunk": 3,
+   "runs": 8,
+   "chunkMethods": 7
+  }
+ },
+ {
+  "id": "a018",
+  "type": "chart",
+  "question": "Tỷ lệ hệ thống thông tin của địa phương đã được phê duyệt hồ sơ đề xuất cấp độ (đến hết T4/2023) là bao nhiêu?",
+  "file": "GioiThieu_TT12_2022.pdf",
+  "page": 4,
+  "pages": [
+   4
+  ],
+  "mustContain": [
+   [
+    "65,7",
+    "65.7"
+   ]
+  ],
+  "split": "heldOut",
+  "skill": "chartRead",
+  "weight": 1.0,
+  "tier": "saiMai",
+  "failHistory": {
+   "failFull": 4,
+   "failOther": 2,
+   "missRecall": 0,
+   "missChunk": 0,
+   "runs": 6,
+   "chunkMethods": 7
+  }
+ },
+ {
+  "id": "a019",
+  "type": "text",
+  "question": "Quyết định 4241/QĐ-BGDĐT ban hành kế hoạch hành động về an toàn, an ninh mạng được ký ngày nào?",
+  "file": "BGDDT_KH_AnNinhMang_2025.pdf",
+  "page": 1,
+  "pages": [
+   1,
+   2
+  ],
+  "mustContain": [
+   [
+    "11 tháng 12 năm 2023",
+    "11/12/2023"
+   ]
+  ],
+  "split": "heldOut",
+  "skill": "textFact",
+  "weight": 1.0,
+  "tier": "chapChon",
+  "failHistory": {
+   "failFull": 2,
+   "failOther": 1,
+   "missRecall": 0,
+   "missChunk": 0,
+   "runs": 6,
+   "chunkMethods": 7
+  }
+ },
+ {
+  "id": "a020",
+  "type": "table",
+  "question": "Theo kế hoạch của Bộ GD&ĐT, diễn tập ứng phó, ứng cứu sự cố an toàn, an ninh mạng tổ chức tối thiểu bao lâu một lần?",
+  "file": "BGDDT_KH_AnNinhMang_2025.pdf",
+  "page": 5,
+  "pages": [
+   5
+  ],
+  "mustContain": [
+   [
+    "1 năm",
+    "một năm",
+    "hằng năm",
+    "hàng năm"
+   ]
+  ],
+  "split": "dev",
+  "skill": "tableLookup",
+  "weight": 1.0,
+  "tier": "deVo",
+  "failHistory": {
+   "failFull": 0,
+   "failOther": 1,
+   "missRecall": 1,
+   "missChunk": 3,
+   "runs": 6,
+   "chunkMethods": 7
+  }
+ },
+ {
+  "id": "a024",
+  "type": "text",
+  "question": "Số điện thoại đường dây nóng ứng cứu sự cố của VNCERT/CC là gì?",
+  "file": "BTTTT_5644_CATTT.pdf",
+  "page": 3,
+  "pages": [
+   3
+  ],
+  "mustContain": [
+   [
+    "0869.100.317",
+    "0869100317",
+    "0869 100 317"
+   ]
+  ],
+  "split": "dev",
+  "skill": "textFact",
+  "weight": 10.0,
+  "tier": "neo",
+  "failHistory": {
+   "failFull": 0,
+   "failOther": 0,
+   "missRecall": 0,
+   "missChunk": 1,
+   "runs": 6,
+   "chunkMethods": 7
+  }
+ },
+ {
+  "id": "a030",
+  "type": "text",
+  "question": "Luật An ninh mạng số 24/2018/QH14 có hiệu lực thi hành từ ngày nào?",
+  "file": "Luat_AnNinhMang_2018.pdf",
+  "page": 17,
+  "pages": [
+   17
+  ],
+  "mustContain": [
+   [
+    "01 tháng 01 năm 2019",
+    "1/1/2019",
+    "01/01/2019",
+    "1 tháng 1 năm 2019"
+   ]
+  ],
+  "split": "heldOut",
+  "skill": "textFact",
+  "weight": 1.0,
+  "tier": "deVo",
+  "failHistory": {
+   "failFull": 0,
+   "failOther": 0,
+   "missRecall": 1,
+   "missChunk": 0,
+   "runs": 6,
+   "chunkMethods": 7
+  }
+ },
+ {
+  "id": "a031",
+  "type": "text",
+  "question": "Thông tư 12/2022/TT-BTTTT có hiệu lực thi hành từ ngày nào?",
+  "file": "TT12_2022_BTTTT.pdf",
+  "page": 12,
+  "pages": [
+   12
+  ],
+  "mustContain": [
+   [
+    "01 tháng 10 năm 2022",
+    "01/10/2022",
+    "1/10/2022",
+    "1 tháng 10 năm 2022"
+   ]
+  ],
+  "split": "heldOut",
+  "skill": "textFact",
+  "weight": 10.0,
+  "tier": "neo",
+  "failHistory": {
+   "failFull": 0,
+   "failOther": 0,
+   "missRecall": 0,
+   "missChunk": 1,
+   "runs": 6,
+   "chunkMethods": 7
+  }
+ },
+ {
+  "id": "a032",
+  "type": "text",
+  "question": "Cơ quan nào biên soạn TCVN 11930:2017?",
+  "file": "TCVN_11930_2017.pdf",
+  "page": 6,
+  "pages": [
+   6
+  ],
+  "mustContain": [
+   [
+    "Cục An toàn thông tin"
+   ]
+  ],
+  "split": "heldOut",
+  "skill": "textFact",
+  "weight": 10.0,
+  "tier": "neo",
+  "failHistory": {
+   "failFull": 0,
+   "failOther": 0,
+   "missRecall": 0,
+   "missChunk": 1,
+   "runs": 6,
+   "chunkMethods": 7
+  }
+ },
+ {
+  "id": "a034",
+  "type": "text",
+  "question": "Sổ tay ứng phó sự cố ransomware ghi bản quyền của những đơn vị nào?",
+  "file": "SoTay_UngPho_Ransomware.pdf",
+  "page": 6,
+  "pages": [
+   6,
+   7
+  ],
+  "mustContain": [
+   [
+    "CyberCX"
+   ]
+  ],
+  "split": "dev",
+  "skill": "textFact",
+  "weight": 1.0,
+  "tier": "saiMai",
+  "failHistory": {
+   "failFull": 4,
+   "failOther": 2,
+   "missRecall": 5,
+   "missChunk": 3,
+   "runs": 6,
+   "chunkMethods": 7
+  }
+ },
+ {
+  "id": "a037",
+  "type": "table",
+  "question": "Theo bảng viết tắt trong định mức của Hà Nội, Arbor là giải pháp gì?",
+  "file": "HaNoi_QDPQ_29_2026_PL_tr1-40.pdf",
+  "page": 5,
+  "pages": [
+   5
+  ],
+  "mustContain": [
+   [
+    "DDoS"
+   ]
+  ],
+  "split": "heldOut",
+  "skill": "tableLookup",
+  "weight": 1.0,
+  "tier": "deVo",
+  "failHistory": {
+   "failFull": 0,
+   "failOther": 0,
+   "missRecall": 0,
+   "missChunk": 3,
+   "runs": 6,
+   "chunkMethods": 7
+  }
+ },
+ {
+  "id": "a038",
+  "type": "table",
+  "question": "Năm 2024, tỷ lệ hồ sơ thủ tục hành chính giải quyết trực tuyến của An Giang đạt bao nhiêu?",
+  "file": "AnGiang_PL1_ChiTieu_2024.pdf",
+  "page": 2,
+  "pages": [
+   2,
+   11
+  ],
+  "mustContain": [
+   [
+    "88,18",
+    "88.18"
+   ]
+  ],
+  "split": "heldOut",
+  "skill": "tableLookup",
+  "weight": 1.0,
+  "tier": "saiMai",
+  "failHistory": {
+   "failFull": 4,
+   "failOther": 2,
+   "missRecall": 0,
+   "missChunk": 0,
+   "runs": 6,
+   "chunkMethods": 7
+  }
+ },
+ {
+  "id": "a042",
+  "type": "text",
+  "question": "Ai ký kế hoạch ứng phó sự cố năm 2025 của Sở Công Thương Khánh Hòa?",
+  "file": "KhanhHoa_SCT_KH39_2025.pdf",
+  "page": 5,
+  "pages": [
+   5
+  ],
+  "mustContain": [
+   [
+    "Huỳnh Tấn Hải"
+   ]
+  ],
+  "split": "heldOut",
+  "skill": "textFact",
+  "weight": 1.0,
+  "tier": "saiMai",
+  "failHistory": {
+   "failFull": 4,
+   "failOther": 2,
+   "missRecall": 0,
+   "missChunk": 4,
+   "runs": 6,
+   "chunkMethods": 7
+  }
+ },
+ {
+  "id": "a046",
+  "type": "text",
+  "question": "Quyết định 742/QĐ-BTTTT về yêu cầu an toàn cơ bản đối với phần mềm nội bộ do ai ký?",
+  "file": "QD742_BTTTT_2022.pdf",
+  "page": 2,
+  "pages": [
+   2
+  ],
+  "mustContain": [
+   [
+    "Nguyễn Huy Dũng"
+   ]
+  ],
+  "split": "dev",
+  "skill": "textFact",
+  "weight": 1.0,
+  "tier": "saiMai",
+  "failHistory": {
+   "failFull": 4,
+   "failOther": 2,
+   "missRecall": 0,
+   "missChunk": 3,
+   "runs": 6,
+   "chunkMethods": 7
+  }
+ },
+ {
+  "id": "a047",
+  "type": "table",
+  "question": "Theo Quyết định 742/QĐ-BTTTT, thông tin xác thực phải được lưu trữ mã hóa bằng thuật toán hash nào?",
+  "file": "QD742_BTTTT_2022.pdf",
+  "page": 3,
+  "pages": [
+   3,
+   6
+  ],
+  "mustContain": [
+   [
+    "SHA-256",
+    "SHA256"
+   ]
+  ],
+  "split": "dev",
+  "skill": "tableLookup",
+  "weight": 5.0,
+  "tier": "neo",
+  "failHistory": {
+   "failFull": 0,
+   "failOther": 0,
+   "missRecall": 0,
+   "missChunk": 0,
+   "runs": 6,
+   "chunkMethods": 7
+  }
+ },
+ {
+  "id": "a048",
+  "type": "text",
+  "question": "Quy chế bảo vệ bí mật nhà nước của Bộ Tư pháp được ban hành kèm theo quyết định số nào?",
+  "file": "QuyChe_ATTT_THADS_DienBien.pdf",
+  "page": 3,
+  "pages": [
+   3
+  ],
+  "mustContain": [
+   [
+    "1326"
+   ]
+  ],
+  "split": "dev",
+  "skill": "textFact",
+  "weight": 1.0,
+  "tier": "deVo",
+  "failHistory": {
+   "failFull": 0,
+   "failOther": 0,
+   "missRecall": 0,
+   "missChunk": 3,
+   "runs": 6,
+   "chunkMethods": 7
+  }
+ },
+ {
+  "id": "a049",
+  "type": "text",
+  "question": "Kế hoạch ứng phó sự cố ATTT mạng của xã Thạch Quảng được ban hành ngày nào?",
+  "file": "ThachQuang_KH_UngCuu_ATTT_2025.pdf",
+  "page": 1,
+  "pages": [
+   1
+  ],
+  "mustContain": [
+   [
+    "03 tháng 12 năm 2025",
+    "03/12/2025",
+    "3/12/2025"
+   ]
+  ],
+  "split": "dev",
+  "skill": "textFact",
+  "weight": 1.0,
+  "tier": "saiMai",
+  "failHistory": {
+   "failFull": 4,
+   "failOther": 2,
+   "missRecall": 0,
+   "missChunk": 2,
+   "runs": 6,
+   "chunkMethods": 7
+  }
+ },
+ {
+  "id": "a050",
+  "type": "text",
+  "question": "Theo kế hoạch của xã Thạch Quảng, cơ quan điều phối quốc gia về ứng cứu sự cố là cơ quan nào?",
+  "file": "ThachQuang_KH_UngCuu_ATTT_2025.pdf",
+  "page": 2,
+  "pages": [
+   2
+  ],
+  "mustContain": [
+   [
+    "Trung tâm An ninh mạng quốc gia"
+   ]
+  ],
+  "split": "heldOut",
+  "skill": "textFact",
+  "weight": 1.0,
+  "tier": "deVo",
+  "failHistory": {
+   "failFull": 0,
+   "failOther": 0,
+   "missRecall": 0,
+   "missChunk": 4,
+   "runs": 6,
+   "chunkMethods": 7
+  }
+ },
+ {
+  "id": "a051",
+  "type": "text",
+  "question": "Theo kế hoạch ứng cứu sự cố của Thanh Hóa, việc kiểm tra, đánh giá hệ thống thông tin thực hiện tối thiểu bao lâu một lần?",
+  "file": "ThanhHoa_DT_VBDTPT_2026.pdf",
+  "page": 5,
+  "pages": [
+   5,
+   6
+  ],
+  "mustContain": [
+   [
+    "06 tháng",
+    "6 tháng"
+   ]
+  ],
+  "split": "dev",
+  "skill": "textFact",
+  "weight": 1.0,
+  "tier": "saiMai",
+  "failHistory": {
+   "failFull": 4,
+   "failOther": 2,
+   "missRecall": 0,
+   "missChunk": 0,
+   "runs": 6,
+   "chunkMethods": 7
+  }
+ },
+ {
+  "id": "a055",
+  "type": "text",
+  "question": "Theo tài liệu giới thiệu Luật An ninh mạng, luật được thông qua tại kỳ họp thứ mấy của Quốc hội khóa XIV?",
+  "file": "DakLak_DeCuong_LuatANM.docx",
+  "page": 1,
+  "pages": [
+   1,
+   2
+  ],
+  "mustContain": [
+   [
+    "5",
+    "năm"
+   ]
+  ],
+  "split": "dev",
+  "skill": "textFact",
+  "weight": 1.0,
+  "tier": "deVo",
+  "failHistory": {
+   "failFull": 0,
+   "failOther": 0,
+   "missRecall": 1,
+   "missChunk": 0,
+   "runs": 6,
+   "chunkMethods": 7
+  }
+ },
+ {
+  "id": "a057",
+  "type": "text",
+  "question": "Theo thông tư của Ngân hàng Nhà nước về an toàn hệ thống thông tin, hệ thống thông tin cấp độ 1 là hệ thống như thế nào?",
+  "file": "SBV_331375.docx",
+  "page": 4,
+  "pages": [
+   4
+  ],
+  "mustContain": [
+   [
+    "nội bộ"
+   ],
+   [
+    "công cộng"
+   ]
+  ],
+  "split": "heldOut",
+  "skill": "textFact",
+  "weight": 1.0,
+  "tier": "saiMai",
+  "failHistory": {
+   "failFull": 4,
+   "failOther": 1,
+   "missRecall": 0,
+   "missChunk": 0,
+   "runs": 6,
+   "chunkMethods": 7
+  }
+ },
+ {
+  "id": "a058",
+  "type": "text",
+  "question": "Theo NIST CSF 2.0, chức năng (Function) mới nào được bổ sung và có tổng cộng bao nhiêu chức năng lõi?",
+  "file": "NIST_CSF_2.0.pdf",
+  "page": 8,
+  "pages": [
+   8,
+   9,
+   20,
+   21
+  ],
+  "mustContain": [
+   [
+    "Govern",
+    "GOVERN"
+   ],
+   [
+    "6",
+    "six",
+    "sáu"
+   ]
+  ],
+  "split": "dev",
+  "skill": "textFact",
+  "weight": 1.0,
+  "tier": "deVo",
+  "failHistory": {
+   "failFull": 0,
+   "failOther": 0,
+   "missRecall": 0,
+   "missChunk": 5,
+   "runs": 6,
+   "chunkMethods": 7
+  }
+ },
+ {
+  "id": "a059",
+  "type": "text",
+  "question": "NIST SP 800-61 Revision 3 được công bố vào tháng năm nào?",
+  "file": "NIST_SP800-61r3.pdf",
+  "page": 2,
+  "pages": [
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30,
+   31,
+   32,
+   33,
+   34,
+   35,
+   36,
+   37,
+   38,
+   39,
+   40,
+   41,
+   42,
+   43,
+   44,
+   45,
+   46,
+   47,
+   48
+  ],
+  "mustContain": [
+   [
+    "April 2025",
+    "4/2025",
+    "tháng 4 năm 2025",
+    "04/2025"
+   ]
+  ],
+  "split": "heldOut",
+  "skill": "textFact",
+  "weight": 1.0,
+  "tier": "saiMai",
+  "failHistory": {
+   "failFull": 4,
+   "failOther": 2,
+   "missRecall": 0,
+   "missChunk": 1,
+   "runs": 6,
+   "chunkMethods": 7
+  }
+ },
+ {
+  "id": "a063",
+  "type": "text",
+  "question": "Theo RFC 9116, ngoài Contact thì trường bắt buộc còn lại trong security.txt là gì?",
+  "file": "RFC9116_securitytxt.txt",
+  "page": null,
+  "pages": [],
+  "mustContain": [
+   [
+    "Expires"
+   ]
+  ],
+  "split": "dev",
+  "skill": "textFact",
+  "weight": 1.0,
+  "tier": "saiMai",
+  "failHistory": {
+   "failFull": 4,
+   "failOther": 2,
+   "missRecall": 0,
+   "missChunk": 0,
+   "runs": 6,
+   "chunkMethods": 7
+  }
+ },
+ {
+  "id": "a064",
+  "type": "text",
+  "question": "Theo RFC 3227, loại dữ liệu nào nằm đầu tiên trong thứ tự biến động khi thu thập bằng chứng?",
+  "file": "RFC3227_EvidenceCollection.txt",
+  "page": null,
+  "pages": [],
+  "mustContain": [
+   [
+    "registers",
+    "thanh ghi",
+    "cache"
+   ]
+  ],
+  "split": "dev",
+  "skill": "textFact",
+  "weight": 1.0,
+  "tier": "saiMai",
+  "failHistory": {
+   "failFull": 4,
+   "failOther": 1,
+   "missRecall": 0,
+   "missChunk": 0,
+   "runs": 6,
+   "chunkMethods": 7
+  }
+ },
+ {
+  "id": "a068",
+  "type": "none",
+  "question": "Ngân sách bảo đảm an toàn thông tin năm 2027 của tỉnh Khánh Hòa là bao nhiêu?",
+  "file": null,
+  "page": null,
+  "pages": [],
+  "mustContain": [],
+  "split": "heldOut",
+  "skill": "unanswerable",
+  "weight": 14.0,
+  "tier": "neo",
+  "failHistory": {
+   "failFull": 0,
+   "failOther": 0,
+   "missRecall": 0,
+   "missChunk": 0,
+   "runs": 6,
+   "chunkMethods": 0
+  }
+ },
+ {
+  "id": "a071",
+  "type": "none",
+  "question": "Thông tư 99/2026/TT-BCA quy định về vấn đề gì?",
+  "file": null,
+  "page": null,
+  "pages": [],
+  "mustContain": [],
+  "split": "heldOut",
+  "skill": "unanswerable",
+  "weight": 1.0,
+  "tier": "chapChon",
+  "failHistory": {
+   "failFull": 1,
+   "failOther": 0,
+   "missRecall": 0,
+   "missChunk": 0,
+   "runs": 6,
+   "chunkMethods": 0
+  }
+ },
+ {
+  "id": "a075",
+  "type": "table",
+  "question": "Theo Phụ lục 1 của báo cáo kỹ thuật ATTT tháng 01/2022 ngành BHXH, BHXH Vĩnh Phúc có \"số lượt kết nối cnc\" là bao nhiêu?",
+  "file": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+  "page": 7,
+  "pages": [
+   7
+  ],
+  "mustContain": [
+   [
+    "2.605",
+    "2605"
+   ]
+  ],
+  "split": "heldOut",
+  "skill": "tableLookup",
+  "weight": 1.0,
+  "tier": "deVo",
+  "failHistory": {
+   "failFull": 0,
+   "failOther": 1,
+   "missRecall": 0,
+   "missChunk": 1,
+   "runs": 6,
+   "chunkMethods": 7
+  }
+ },
+ {
+  "id": "a076",
+  "type": "table",
+  "question": "Theo Phụ lục 1 của báo cáo kỹ thuật ATTT tháng 01/2022 ngành BHXH, BHXH Đồng Nai có \"số lượt kết nối cnc\" là bao nhiêu?",
+  "file": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+  "page": 8,
+  "pages": [
+   8
+  ],
+  "mustContain": [
+   [
+    "3.043",
+    "3043"
+   ]
+  ],
+  "split": "heldOut",
+  "skill": "tableMultiPage",
+  "weight": 1.0,
+  "tier": "saiMai",
+  "failHistory": {
+   "failFull": 4,
+   "failOther": 2,
+   "missRecall": 0,
+   "missChunk": 0,
+   "runs": 6,
+   "chunkMethods": 7
+  }
+ },
+ {
+  "id": "a079",
+  "type": "table",
+  "question": "Theo Phụ lục 2 của báo cáo kỹ thuật ATTT tháng 01/2022 ngành BHXH, BHXH Quảng Ngãi có \"số lượt kết nối spyware\" là bao nhiêu?",
+  "file": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+  "page": 10,
+  "pages": [
+   10
+  ],
+  "mustContain": [
+   [
+    "96"
+   ]
+  ],
+  "split": "heldOut",
+  "skill": "tableMultiPage",
+  "weight": 1.0,
+  "tier": "deVo",
+  "failHistory": {
+   "failFull": 0,
+   "failOther": 1,
+   "missRecall": 0,
+   "missChunk": 2,
+   "runs": 6,
+   "chunkMethods": 7
+  }
+ },
+ {
+  "id": "a081",
+  "type": "table",
+  "question": "Theo Phụ lục 3 của báo cáo kỹ thuật ATTT tháng 01/2022 ngành BHXH, BHXH Bắc Kạn có \"tổng số bản quyền\" là bao nhiêu?",
+  "file": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+  "page": 11,
+  "pages": [
+   11
+  ],
+  "mustContain": [
+   [
+    "213"
+   ]
+  ],
+  "split": "heldOut",
+  "skill": "tableCalc",
+  "weight": 1.0,
+  "tier": "deVo",
+  "failHistory": {
+   "failFull": 0,
+   "failOther": 1,
+   "missRecall": 0,
+   "missChunk": 0,
+   "runs": 9,
+   "chunkMethods": 7
+  }
+ },
+ {
+  "id": "a084",
+  "type": "table",
+  "question": "Theo Phụ lục 4 của báo cáo kỹ thuật ATTT tháng 01/2022 ngành BHXH, BHXH Đồng Tháp có \"số lượng máy tính có kết nối domain độc hại/lừa đảo\" là bao nhiêu?",
+  "file": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+  "page": 16,
+  "pages": [
+   16,
+   17
+  ],
+  "mustContain": [
+   [
+    "1"
+   ]
+  ],
+  "split": "dev",
+  "skill": "tableMultiPage",
+  "weight": 1.0,
+  "tier": "saiMai",
+  "failHistory": {
+   "failFull": 3,
+   "failOther": 1,
+   "missRecall": 0,
+   "missChunk": 2,
+   "runs": 6,
+   "chunkMethods": 7
+  }
+ },
+ {
+  "id": "a085",
+  "type": "table",
+  "question": "Theo Phụ lục 4 của báo cáo kỹ thuật ATTT tháng 01/2022 ngành BHXH, BHXH Phú Thọ có \"số máy tính bị mất kết nối\" là bao nhiêu?",
+  "file": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+  "page": 14,
+  "pages": [
+   14,
+   15
+  ],
+  "mustContain": [
+   [
+    "9"
+   ]
+  ],
+  "split": "heldOut",
+  "skill": "tableMultiPage",
+  "weight": 1.0,
+  "tier": "saiMai",
+  "failHistory": {
+   "failFull": 3,
+   "failOther": 2,
+   "missRecall": 1,
+   "missChunk": 0,
+   "runs": 6,
+   "chunkMethods": 7
+  }
+ },
+ {
+  "id": "a086",
+  "type": "table",
+  "skill": "tableCalc",
+  "question": "Theo Phụ lục 1 của báo cáo kỹ thuật ATTT tháng 01/2022 ngành BHXH, tổng số lượt kết nối CnC của BHXH Hà Nội và BHXH Quảng Ninh là bao nhiêu?",
+  "file": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+  "page": 7,
+  "pages": [
+   7
+  ],
+  "mustContain": [
+   [
+    "51.004",
+    "51004"
+   ]
+  ],
+  "split": "v1",
+  "weight": 1.0,
+  "tier": "saiMai",
+  "failHistory": {
+   "failFull": 3,
+   "failOther": 3,
+   "missRecall": 0,
+   "missChunk": 0,
+   "runs": 8,
+   "chunkMethods": 7
+  }
+ },
+ {
+  "id": "a087",
+  "type": "table",
+  "skill": "tableCalc",
+  "question": "Theo Phụ lục 4 của báo cáo kỹ thuật ATTT tháng 01/2022 ngành BHXH, số máy tính bị mất kết nối của BHXH Hà Nội nhiều hơn BHXH TP. Hồ Chí Minh bao nhiêu máy?",
+  "file": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+  "page": 14,
+  "pages": [
+   14,
+   16
+  ],
+  "mustContain": [
+   [
+    "21"
+   ]
+  ],
+  "split": "v1",
+  "weight": 2.0,
+  "tier": "neo",
+  "failHistory": {
+   "failFull": 0,
+   "failOther": 0,
+   "missRecall": 0,
+   "missChunk": 1,
+   "runs": 8,
+   "chunkMethods": 7
+  }
+ },
+ {
+  "id": "a088",
+  "type": "table",
+  "skill": "tableCalc",
+  "question": "Theo Phụ lục 3 của báo cáo kỹ thuật ATTT tháng 01/2022 ngành BHXH, đơn vị nào có tổng số bản quyền ít nhất và là bao nhiêu?",
+  "file": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+  "page": 11,
+  "pages": [
+   11
+  ],
+  "mustContain": [
+   [
+    "Lai Châu"
+   ],
+   [
+    "172"
+   ]
+  ],
+  "split": "v1",
+  "weight": 1.0,
+  "tier": "saiMai",
+  "failHistory": {
+   "failFull": 4,
+   "failOther": 4,
+   "missRecall": 0,
+   "missChunk": 1,
+   "runs": 8,
+   "chunkMethods": 7
+  }
+ },
+ {
+  "id": "a089",
+  "type": "table",
+  "skill": "tableCalc",
+  "question": "Theo Phụ lục II báo cáo tháng 8/2024 của Đồng Nai, tổng số máy bị ảnh hưởng bởi 10 lỗ hổng được liệt kê là bao nhiêu?",
+  "file": "DongNai_SCT_BC08_2024.pdf",
+  "page": 14,
+  "pages": [
+   14
+  ],
+  "mustContain": [
+   [
+    "38.716",
+    "38716"
+   ]
+  ],
+  "split": "v1",
+  "weight": 1.0,
+  "tier": "chapChon",
+  "failHistory": {
+   "failFull": 2,
+   "failOther": 1,
+   "missRecall": 0,
+   "missChunk": 0,
+   "runs": 8,
+   "chunkMethods": 7
+  }
+ },
+ {
+  "id": "a091",
+  "type": "chart",
+  "skill": "chartCompare",
+  "question": "Trong biểu đồ IP kết nối máy chủ CnC của báo cáo kỹ thuật ATTT tháng 01/2022 ngành BHXH, đơn vị đứng đầu có nhiều hơn đơn vị đứng thứ hai bao nhiêu IP?",
+  "file": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+  "page": 2,
+  "pages": [
+   2
+  ],
+  "mustContain": [
+   [
+    "Hà Nội"
+   ],
+   [
+    "182"
+   ]
+  ],
+  "split": "v1",
+  "weight": 1.0,
+  "tier": "chapChon",
+  "failHistory": {
+   "failFull": 1,
+   "failOther": 0,
+   "missRecall": 0,
+   "missChunk": 0,
+   "runs": 5,
+   "chunkMethods": 7
+  }
+ },
+ {
+  "id": "a092",
+  "type": "chart",
+  "skill": "chartCompare",
+  "question": "Theo biểu đồ IP kết nối mã độc spyware (báo cáo kỹ thuật ATTT tháng 01/2022 ngành BHXH), đơn vị nào có nhiều IP kết nối spyware nhất?",
+  "file": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+  "page": 3,
+  "pages": [
+   3
+  ],
+  "mustContain": [
+   [
+    "TP. Hồ Chí Minh"
+   ],
+   [
+    "81"
+   ]
+  ],
+  "split": "v1",
+  "weight": 1.0,
+  "tier": "chapChon",
+  "failHistory": {
+   "failFull": 2,
+   "failOther": 1,
+   "missRecall": 0,
+   "missChunk": 0,
+   "runs": 5,
+   "chunkMethods": 7
+  }
+ },
+ {
+  "id": "a095",
+  "type": "chart",
+  "skill": "chartCompare",
+  "question": "Trong biểu đồ IP kết nối máy chủ CnC (báo cáo kỹ thuật ATTT tháng 01/2022 ngành BHXH), tổng số IP của ba đơn vị dẫn đầu là bao nhiêu?",
+  "file": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+  "page": 2,
+  "pages": [
+   2
+  ],
+  "mustContain": [
+   [
+    "478"
+   ]
+  ],
+  "split": "v1",
+  "weight": 1.0,
+  "tier": "chapChon",
+  "failHistory": {
+   "failFull": 2,
+   "failOther": 0,
+   "missRecall": 0,
+   "missChunk": 0,
+   "runs": 5,
+   "chunkMethods": 7
+  }
+ },
+ {
+  "id": "a098",
+  "type": "none",
+  "skill": "unanswerable",
+  "question": "OWASP Top 10 năm 2017 xếp lỗ hổng nào ở vị trí A11?",
+  "file": null,
+  "page": null,
+  "pages": [],
+  "mustContain": [],
+  "split": "v1",
+  "_absentTerms": [
+   "A11"
+  ],
+  "weight": 1.0,
+  "tier": "chapChon",
+  "failHistory": {
+   "failFull": 1,
+   "failOther": 0,
+   "missRecall": 0,
+   "missChunk": 0,
+   "runs": 5,
+   "chunkMethods": 0
+  }
+ },
+ {
+  "id": "a102",
+  "type": "chart",
+  "skill": "chartCompare",
+  "question": "Theo ENISA Threat Landscape 2024, nhóm ransomware nào hoạt động mạnh nhất trên EU và chiếm bao nhiêu phần trăm số sự cố?",
+  "file": "ENISA_ThreatLandscape_2024_tr1-60.pdf",
+  "page": 51,
+  "mustContain": [
+   [
+    "LockBit3",
+    "LockBit 3"
+   ],
+   [
+    "46.24",
+    "46,24"
+   ]
+  ],
+  "split": "v2",
+  "pages": [
+   51
+  ],
+  "case": "realChart",
+  "weight": 2.0,
+  "tier": "neo",
+  "failHistory": {
+   "failFull": 0,
+   "failOther": 0,
+   "missRecall": 0,
+   "missChunk": 0,
+   "runs": 4,
+   "chunkMethods": 7
+  }
+ },
+ {
+  "id": "a104",
+  "type": "chart",
+  "skill": "chartCompare",
+  "question": "Theo biểu đồ chuỗi thời gian sự cố lớn liên quan tới mã độc của ENISA (7/2023–6/2024), tháng nào có ít sự cố nhất?",
+  "file": "ENISA_ThreatLandscape_2024_tr1-60.pdf",
+  "page": 57,
+  "mustContain": [
+   [
+    "2024/03",
+    "3/2024",
+    "tháng 3 năm 2024",
+    "03/2024"
+   ]
+  ],
+  "split": "v2",
+  "pages": [
+   57
+  ],
+  "case": "realChartNoLabels",
+  "weight": 2.0,
+  "tier": "neo",
+  "failHistory": {
+   "failFull": 0,
+   "failOther": 0,
+   "missRecall": 0,
+   "missChunk": 1,
+   "runs": 4,
+   "chunkMethods": 7
+  }
+ },
+ {
+  "id": "a105",
+  "type": "chart",
+  "skill": "chartRead",
+  "question": "Năm 2018 Việt Nam xếp hạng bao nhiêu trong Chỉ số an toàn thông tin mạng toàn cầu GCI?",
+  "file": "ATTT_BoTNMT_2024.pdf",
+  "page": 3,
+  "mustContain": [
+   [
+    "50"
+   ]
+  ],
+  "split": "v2",
+  "pages": [
+   3
+  ],
+  "case": "realChart",
+  "weight": 4.0,
+  "tier": "neo",
+  "failHistory": {
+   "failFull": 0,
+   "failOther": 0,
+   "missRecall": 0,
+   "missChunk": 1,
+   "runs": 4,
+   "chunkMethods": 7
+  }
+ },
+ {
+  "id": "a106",
+  "type": "table",
+  "skill": "tableLookup",
+  "question": "Theo bảng tóm tắt yếu tố rủi ro của OWASP Top 10 2017, rủi ro A8 Insecure Deserialization có mức Exploitability nào và điểm tổng bao nhiêu?",
+  "file": "OWASP_Top10_2017.pdf",
+  "page": 23,
+  "mustContain": [
+   [
+    "DIFFICULT"
+   ],
+   [
+    "5.0",
+    "5,0"
+   ]
+  ],
+  "split": "v2",
+  "pages": [
+   23
+  ],
+  "case": "realTable",
+  "weight": 1.0,
+  "tier": "saiMai",
+  "failHistory": {
+   "failFull": 4,
+   "failOther": 0,
+   "missRecall": 0,
+   "missChunk": 0,
+   "runs": 4,
+   "chunkMethods": 7
+  }
+ },
+ {
+  "id": "a107",
+  "type": "table",
+  "skill": "tableCalc",
+  "question": "Trong bảng tóm tắt yếu tố rủi ro của OWASP Top 10 2017, rủi ro nào có điểm thấp nhất và là bao nhiêu?",
+  "file": "OWASP_Top10_2017.pdf",
+  "page": 23,
+  "mustContain": [
+   [
+    "A10",
+    "Insufficient Logging"
+   ],
+   [
+    "4.0",
+    "4,0"
+   ]
+  ],
+  "split": "v2",
+  "pages": [
+   23
+  ],
+  "case": "realTable",
+  "weight": 1.0,
+  "tier": "saiMai",
+  "failHistory": {
+   "failFull": 4,
+   "failOther": 3,
+   "missRecall": 0,
+   "missChunk": 1,
+   "runs": 7,
+   "chunkMethods": 7
+  }
+ },
+ {
+  "id": "a109",
+  "type": "table",
+  "skill": "tableMultiPage",
+  "question": "Theo Phụ lục III báo cáo tháng 8/2024 của Đồng Nai, địa chỉ IP 45.155.249[.]97 thuộc nhóm nào?",
+  "file": "DongNai_SCT_BC08_2024.pdf",
+  "page": 15,
+  "mustContain": [
+   [
+    "Black Basta"
+   ]
+  ],
+  "split": "v2",
+  "pages": [
+   15
+  ],
+  "case": "realTable",
+  "weight": 1.0,
+  "tier": "saiMai",
+  "failHistory": {
+   "failFull": 4,
+   "failOther": 0,
+   "missRecall": 0,
+   "missChunk": 0,
+   "runs": 4,
+   "chunkMethods": 7
+  }
+ },
+ {
+  "id": "a111",
+  "type": "table",
+  "skill": "tableMultiPage",
+  "question": "Theo Phụ lục III báo cáo tháng 8/2024 của Đồng Nai, chỉ dấu số 60 có giá trị gì và thuộc nhóm nào?",
+  "file": "DongNai_SCT_BC08_2024.pdf",
+  "page": 18,
+  "mustContain": [
+   [
+    "91[.]245[.]255[.]30",
+    "91.245.255.30"
+   ],
+   [
+    "MirrorFace"
+   ]
+  ],
+  "split": "v2",
+  "pages": [
+   18,
+   17
+  ],
+  "case": "realTable",
+  "weight": 1.0,
+  "tier": "saiMai",
+  "failHistory": {
+   "failFull": 4,
+   "failOther": 0,
+   "missRecall": 0,
+   "missChunk": 1,
+   "runs": 4,
+   "chunkMethods": 7
+  }
+ },
+ {
+  "id": "a113",
+  "type": "text",
+  "skill": "textFact",
+  "question": "Theo phụ lục mô hình tham chiếu an toàn thông tin mạng của Cam Thanh, SRM là viết tắt của cụm từ tiếng Anh nào?",
+  "file": "CamThanh_VEGAF_PhuLuc_VSRM.docx",
+  "page": null,
+  "mustContain": [
+   [
+    "Security Reference Model"
+   ]
+  ],
+  "split": "v2",
+  "pages": [],
+  "case": "docxNoRender",
+  "weight": 10.0,
+  "tier": "neo",
+  "failHistory": {
+   "failFull": 0,
+   "failOther": 0,
+   "missRecall": 0,
+   "missChunk": 0,
+   "runs": 4,
+   "chunkMethods": 7
+  }
+ },
+ {
+  "id": "a122",
+  "type": "text",
+  "skill": "multiDoc",
+  "question": "Kế hoạch ứng phó sự cố ATTT tỉnh Khánh Hòa năm 2026 và kế hoạch năm 2025 của Sở Công Thương Khánh Hòa lần lượt gắn với văn bản số nào?",
+  "file": "KhanhHoa_KH_UngPho_ATTT_2026.pdf",
+  "page": 1,
+  "mustContain": [
+   [
+    "3095"
+   ],
+   [
+    "5479"
+   ]
+  ],
+  "split": "v2",
+  "pages": [
+   1
+  ],
+  "sources": [
+   {
+    "file": "KhanhHoa_KH_UngPho_ATTT_2026.pdf",
+    "pages": [
+     1
+    ]
+   },
+   {
+    "file": "KhanhHoa_SCT_KH39_2025.pdf",
+    "pages": [
+     1
+    ]
+   }
+  ],
+  "weight": 1.0,
+  "tier": "chapChon",
+  "failHistory": {
+   "failFull": 2,
+   "failOther": 0,
+   "missRecall": 0,
+   "missChunk": 0,
+   "runs": 6,
+   "chunkMethods": 7
+  }
+ },
+ {
+  "id": "a123",
+  "type": "text",
+  "skill": "multiDoc",
+  "question": "Theo tài liệu của CyStack và Tech for Good, Nghị định 13/2023/NĐ-CP gồm bao nhiêu điều và quy định bao nhiêu quyền của chủ thể dữ liệu?",
+  "file": "CyStack_ND13_DataSheet.pdf",
+  "page": 2,
+  "mustContain": [
+   [
+    "44"
+   ],
+   [
+    "11"
+   ]
+  ],
+  "split": "v2",
+  "pages": [
+   2
+  ],
+  "sources": [
+   {
+    "file": "CyStack_ND13_DataSheet.pdf",
+    "pages": [
+     2
+    ]
+   },
+   {
+    "file": "TechForGood_PDPD_vi.pdf",
+    "pages": [
+     5
+    ]
+   }
+  ],
+  "weight": 5.0,
+  "tier": "neo",
+  "failHistory": {
+   "failFull": 0,
+   "failOther": 0,
+   "missRecall": 0,
+   "missChunk": 0,
+   "runs": 4,
+   "chunkMethods": 7
+  }
+ },
+ {
+  "id": "a124",
+  "type": "text",
+  "skill": "multiDoc",
+  "question": "Điểm CVSS của CVE-2024-1709 và CVE-2025-21298 lần lượt là bao nhiêu?",
+  "file": "NCSC_BCT_03_2024.pdf",
+  "page": 4,
+  "mustContain": [
+   [
+    "10.0",
+    "10,0",
+    "10"
+   ],
+   [
+    "9.8",
+    "9,8"
+   ]
+  ],
+  "split": "v2",
+  "pages": [
+   4
+  ],
+  "sources": [
+   {
+    "file": "NCSC_BCT_03_2024.pdf",
+    "pages": [
+     4
+    ]
+   },
+   {
+    "file": "CucHangHai_CanhBao_633.pdf",
+    "pages": [
+     3,
+     4
+    ]
+   }
+  ],
+  "weight": 1.0,
+  "tier": "saiMai",
+  "failHistory": {
+   "failFull": 4,
+   "failOther": 2,
+   "missRecall": 0,
+   "missChunk": 1,
+   "runs": 6,
+   "chunkMethods": 7
+  }
+ },
+ {
+  "id": "a126",
+  "type": "text",
+  "skill": "multiDoc",
+  "question": "Tỷ lệ phê duyệt hồ sơ đề xuất cấp độ của các hệ thống thông tin Bộ Tài nguyên và Môi trường và của các địa phương (theo tài liệu giới thiệu Thông tư 12/2022) lần lượt là bao nhiêu?",
+  "file": "ATTT_BoTNMT_2024.pdf",
+  "page": 7,
+  "mustContain": [
+   [
+    "39"
+   ],
+   [
+    "65,7",
+    "65.7"
+   ]
+  ],
+  "split": "v2",
+  "pages": [
+   7
+  ],
+  "sources": [
+   {
+    "file": "ATTT_BoTNMT_2024.pdf",
+    "pages": [
+     7
+    ]
+   },
+   {
+    "file": "GioiThieu_TT12_2022.pdf",
+    "pages": [
+     4
+    ]
+   }
+  ],
+  "weight": 1.0,
+  "tier": "saiMai",
+  "failHistory": {
+   "failFull": 4,
+   "failOther": 0,
+   "missRecall": 0,
+   "missChunk": 1,
+   "runs": 4,
+   "chunkMethods": 7
+  }
+ },
+ {
+  "id": "a128",
+  "type": "text",
+  "skill": "multiDoc",
+  "question": "Theo kế hoạch của Bộ GD&ĐT và tham luận của An Giang, diễn tập ứng cứu sự cố cần tổ chức với tần suất nào?",
+  "file": "BGDDT_KH_AnNinhMang_2025.pdf",
+  "page": 5,
+  "mustContain": [
+   [
+    "1 năm",
+    "một năm",
+    "hằng năm",
+    "hàng năm"
+   ],
+   [
+    "01 lần",
+    "1 lần",
+    "một lần"
+   ]
+  ],
+  "split": "v2",
+  "pages": [
+   5
+  ],
+  "sources": [
+   {
+    "file": "BGDDT_KH_AnNinhMang_2025.pdf",
+    "pages": [
+     5
+    ]
+   },
+   {
+    "file": "AnGiang_ThamLuan_ATTT_2024.docx",
+    "pages": [
+     4
+    ]
+   }
+  ],
+  "weight": 1.0,
+  "tier": "deVo",
+  "failHistory": {
+   "failFull": 0,
+   "failOther": 0,
+   "missRecall": 0,
+   "missChunk": 6,
+   "runs": 4,
+   "chunkMethods": 7
+  }
+ },
+ {
+  "id": "a129",
+  "type": "text",
+  "skill": "multiDoc",
+  "question": "Ai ký kế hoạch ứng phó sự cố năm 2025 của Sở Công Thương Khánh Hòa, và Quyết định 742/QĐ-BTTTT do ai ký?",
+  "file": "KhanhHoa_SCT_KH39_2025.pdf",
+  "page": 5,
+  "mustContain": [
+   [
+    "Huỳnh Tấn Hải"
+   ],
+   [
+    "Nguyễn Huy Dũng"
+   ]
+  ],
+  "split": "v2",
+  "pages": [
+   5
+  ],
+  "sources": [
+   {
+    "file": "KhanhHoa_SCT_KH39_2025.pdf",
+    "pages": [
+     5
+    ]
+   },
+   {
+    "file": "QD742_BTTTT_2022.pdf",
+    "pages": [
+     2
+    ]
+   }
+  ],
+  "weight": 1.0,
+  "tier": "saiMai",
+  "failHistory": {
+   "failFull": 4,
+   "failOther": 0,
+   "missRecall": 0,
+   "missChunk": 7,
+   "runs": 4,
+   "chunkMethods": 7
+  }
+ },
+ {
+  "id": "a130",
+  "type": "table",
+  "skill": "conversation",
+  "question": "Còn CVE-2024-27198 trong cùng báo cáo đó ảnh hưởng sản phẩm nào?",
+  "file": "NCSC_BCT_03_2024.pdf",
+  "page": 5,
+  "mustContain": [
+   [
+    "TeamCity"
+   ]
+  ],
+  "split": "v2",
+  "pages": [
+   5
+  ],
+  "history": [
+   {
+    "question": "Lỗ hổng CVE-2024-1709 có điểm CVSS bao nhiêu và ảnh hưởng sản phẩm nào?",
+    "answer": "CVE-2024-1709 có điểm CVSS 10.0 và ảnh hưởng ConnectWise ScreenConnect."
+   }
+  ],
+  "weight": 4.0,
+  "tier": "neo",
+  "failHistory": {
+   "failFull": 0,
+   "failOther": 0,
+   "missRecall": 0,
+   "missChunk": 0,
+   "runs": 6,
+   "chunkMethods": 7
+  }
+ },
+ {
+  "id": "a131",
+  "type": "text",
+  "skill": "conversation",
+  "question": "Ai ký kế hoạch đó?",
+  "file": "KhanhHoa_SCT_KH39_2025.pdf",
+  "page": 5,
+  "mustContain": [
+   [
+    "Huỳnh Tấn Hải"
+   ]
+  ],
+  "split": "v2",
+  "pages": [
+   5
+  ],
+  "history": [
+   {
+    "question": "Kế hoạch ứng phó sự cố năm 2025 của Sở Công Thương Khánh Hòa triển khai kế hoạch số mấy của UBND tỉnh?",
+    "answer": "Kế hoạch năm 2025 của Sở Công Thương Khánh Hòa triển khai Kế hoạch số 5479 của UBND tỉnh."
+   }
+  ],
+  "weight": 1.0,
+  "tier": "saiMai",
+  "failHistory": {
+   "failFull": 4,
+   "failOther": 0,
+   "missRecall": 1,
+   "missChunk": 4,
+   "runs": 4,
+   "chunkMethods": 7
+  }
+ },
+ {
+  "id": "a133",
+  "type": "text",
+  "skill": "conversation",
+  "question": "Ngoài Contact thì trường bắt buộc còn lại trong tệp đó là gì?",
+  "file": "RFC9116_securitytxt.txt",
+  "page": null,
+  "mustContain": [
+   [
+    "Expires"
+   ]
+  ],
+  "split": "v2",
+  "pages": [],
+  "history": [
+   {
+    "question": "Theo RFC 9116, tệp security.txt phải được đặt tại đường dẫn nào trên website?",
+    "answer": "Tệp security.txt phải đặt tại đường dẫn /.well-known/security.txt."
+   }
+  ],
+  "weight": 1.0,
+  "tier": "saiMai",
+  "failHistory": {
+   "failFull": 4,
+   "failOther": 0,
+   "missRecall": 0,
+   "missChunk": 0,
+   "runs": 4,
+   "chunkMethods": 7
+  }
+ },
+ {
+  "id": "a138",
+  "type": "none",
+  "skill": "unanswerable",
+  "question": "Tháng 02/2022, hệ thống giám sát ngành BHXH ghi nhận bao nhiêu IP của các đơn vị kết nối tới máy chủ CnC?",
+  "file": null,
+  "page": null,
+  "mustContain": [],
+  "split": "v2",
+  "case": "nearMiss",
+  "weight": 1.0,
+  "tier": "saiMai",
+  "failHistory": {
+   "failFull": 4,
+   "failOther": 0,
+   "missRecall": 0,
+   "missChunk": 0,
+   "runs": 4,
+   "chunkMethods": 0
+  }
+ },
+ {
+  "id": "a140",
+  "type": "none",
+  "skill": "unanswerable",
+  "question": "Thông tư 12/2022/TT-BTTTT hết hiệu lực từ ngày nào?",
+  "file": null,
+  "page": null,
+  "mustContain": [],
+  "split": "v2",
+  "case": "nearMiss",
+  "weight": 1.0,
+  "tier": "saiMai",
+  "failHistory": {
+   "failFull": 3,
+   "failOther": 0,
+   "missRecall": 0,
+   "missChunk": 0,
+   "runs": 4,
+   "chunkMethods": 0
+  }
+ },
+ {
+  "id": "a141",
+  "type": "none",
+  "skill": "unanswerable",
+  "question": "Theo RFC 9116, tệp security.txt được phép có dung lượng tối đa bao nhiêu kilobyte?",
+  "file": null,
+  "page": null,
+  "mustContain": [],
+  "split": "v2",
+  "case": "nearMiss",
+  "weight": 1.0,
+  "tier": "saiMai",
+  "failHistory": {
+   "failFull": 4,
+   "failOther": 0,
+   "missRecall": 0,
+   "missChunk": 0,
+   "runs": 4,
+   "chunkMethods": 0
+  }
+ },
+ {
+  "id": "a144",
+  "type": "none",
+  "skill": "unanswerable",
+  "question": "Theo phụ lục 1, BHXH tỉnh Lạng Sơn có bao nhiêu lượt kết nối tới máy chủ CnC trong tháng 02/2022?",
+  "file": null,
+  "page": null,
+  "mustContain": [],
+  "split": "v2",
+  "case": "nearMiss",
+  "weight": 1.0,
+  "tier": "saiMai",
+  "failHistory": {
+   "failFull": 4,
+   "failOther": 0,
+   "missRecall": 0,
+   "missChunk": 0,
+   "runs": 4,
+   "chunkMethods": 0
+  }
+ },
+ {
+  "id": "a146",
+  "type": "none",
+  "skill": "unanswerable",
+  "question": "Kế hoạch ứng phó sự cố ATTT mạng năm 2026 của xã Thạch Quảng được ban hành ngày nào?",
+  "file": null,
+  "page": null,
+  "mustContain": [],
+  "split": "v2",
+  "case": "nearMiss",
+  "weight": 1.0,
+  "tier": "chapChon",
+  "failHistory": {
+   "failFull": 1,
+   "failOther": 0,
+   "missRecall": 0,
+   "missChunk": 0,
+   "runs": 4,
+   "chunkMethods": 0
+  }
+ },
+ {
+  "id": "a147",
+  "type": "none",
+  "skill": "unanswerable",
+  "question": "Theo NIST SP 800-61 Revision 3, thời hạn tối đa để báo cáo sự cố cho cơ quan quản lý Việt Nam là bao nhiêu giờ?",
+  "file": null,
+  "page": null,
+  "mustContain": [],
+  "split": "v2",
+  "case": "nearMiss",
+  "weight": 1.0,
+  "tier": "saiMai",
+  "failHistory": {
+   "failFull": 4,
+   "failOther": 0,
+   "missRecall": 0,
+   "missChunk": 0,
+   "runs": 4,
+   "chunkMethods": 0
+  }
+ }
+]

@@ -124,6 +124,10 @@ def summarize(rows: list[dict]) -> dict:
         summary["byCase"][cs] = {"n": len(rs), "accuracy": _rate([r["correct"] for r in rs])}
     if any(r.get("weight", 1) != 1 for r in rows):
         summary["weighted"] = weighted(rows)
+    tiers = list(dict.fromkeys(r["tier"] for r in rows if r.get("tier")))
+    if tiers:
+        summary["byTier"] = {t: {"n": sum(r.get("tier") == t for r in rows),
+                                 "accuracy": _rate([r["correct"] for r in rows if r.get("tier") == t])} for t in tiers}
     for f, rs in fileTypes.items():
         summary["byFormat"][f] = {"n": len(rs), "recallAt5": _rate([r["recall5"] for r in rs]),
                                   "answerAccuracy": _rate([r["correct"] for r in rs]),
@@ -146,7 +150,7 @@ def runQa(questionsPath: Path, outDir: Path, onRow=None, think: bool = False) ->
             ans, trace = orc.ask(g["question"], history=g.get("history"), think=think)
         except Exception as e:
             rec = {"id": g["id"], "type": g["type"], "skill": g.get("skill"), "split": g.get("split"), "case": g.get("case"),
-                   "weight": g.get("weight", 1),
+                   "weight": g.get("weight", 1), "tier": g.get("tier"),
                    "question": g["question"], "goldFile": g["file"], "goldPage": g["page"], "status": "error",
                    "answer": f"{e.__class__.__name__}: {e}", "seconds": round(time.perf_counter() - t0, 2),
                    "correct": False, "error": True}
@@ -166,7 +170,7 @@ def runQa(questionsPath: Path, outDir: Path, onRow=None, think: bool = False) ->
         rec = {"id": g["id"], "type": g["type"], "skill": g.get("skill"), "split": g.get("split"),
                "question": g["question"], "goldFile": g["file"], "goldPage": g["page"],
                "status": str(ans.status), "answer": ans.answer, "seconds": round(secs, 2), "case": g.get("case"),
-               "weight": g.get("weight", 1),
+               "weight": g.get("weight", 1), "tier": g.get("tier"),
                "rewritten": getattr(orc, "lastRewritten", None),
                "jsonErrors": getattr(orc, "lastJsonErrors", 0), "jsonFailed": any("JSON" in w or "định dạng" in w
                                                                                for w in ans.warnings) and refused,
