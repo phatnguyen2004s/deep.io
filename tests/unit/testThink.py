@@ -62,3 +62,32 @@ def testThinkWithinBudgetNoFallback():
     http = makeHttp("stop")
     resp = OllamaLlm(http, "m", think=True).chat([{"role": "user", "content": "x"}], maxTokens=100)
     assert len(http.client.bodies) == 1 and "thinkFallback" not in resp.raw
+
+
+def testPlanAndRunStreamsThinkingAndTimesPlan():
+    import json
+    from types import SimpleNamespace
+
+    from deepio.query import calc
+    from deepio.schema import Table
+
+    class PlanLlm:
+        def __init__(self):
+            self.kw = None
+
+        def chat(self, messages, *, jsonSchema=None, temperature=0.0, maxTokens=400, onThinking=None, onContent=None):
+            self.kw = {"maxTokens": maxTokens, "onThinking": onThinking}
+            if onThinking:
+                onThinking("cân nhắc")
+            spec = {"needCalc": True, "sourceId": "S1", "combine": "diff",
+                    "a": {"column": "Số", "agg": "value", "where": [{"column": "Tháng", "contains": "9"}]},
+                    "b": {"column": "Số", "agg": "value", "where": [{"column": "Tháng", "contains": "8"}]}}
+            return SimpleNamespace(text=json.dumps(spec), raw={})
+
+    t = Table.model_construct(contentRecords=[{"Tháng": "Tháng 8", "Số": "12"}, {"Tháng": "Tháng 9", "Số": "20"}], caption="Sự cố")
+    src = SimpleNamespace(sid="S1", elements=[t])
+    seen = []
+    llm = PlanLlm()
+    res = calc.planAndRun(llm, "Tháng 9 tăng bao nhiêu so với tháng 8?", [src], onThinking=seen.append)
+    assert res["value"] == 8 and res["formula"] == "20 - 12"
+    assert seen == ["cân nhắc"] and "planMs" in res and llm.kw["maxTokens"] == 400

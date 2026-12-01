@@ -58,10 +58,15 @@ td.hit { color: var(--red); font-weight: 700; box-shadow: inset 0 -2px 0 var(--r
 .orb { display: inline-block; overflow: visible; }
 .orbFace { fill: var(--orbLight); }
 .orbRed, .wmDot { fill: var(--red); }
-.orbRim { fill: none; stroke: var(--ink); stroke-width: 1.25px; vector-effect: non-scaling-stroke; }
-.thinkDot { width: .73em; height: .73em; vertical-align: .065em; margin-left: -26px; margin-right: calc(26px - .73em); }
+.orbRim { fill: none; stroke: #000; stroke-width: .5px; vector-effect: non-scaling-stroke; }
+.thinkDot { --cap: calc((.72em - .5px) * 1.025); width: var(--cap); height: var(--cap); vertical-align: .07em; translate: 0 -.5px; margin-left: -26px; margin-right: calc(26px - var(--cap)); }
 .miniDot { width: 10px; height: 10px; vertical-align: -1px; }
-.streamDot { display: inline-block; width: .5em; height: .5em; border-radius: 50%; background: var(--red); margin-left: .12em; vertical-align: .02em; }
+.streamDot { --cap: calc((.72em - .5px) * 1.025); width: var(--cap); height: var(--cap); vertical-align: .07em; translate: 0 -.5px; margin-left: .2em; transform-origin: 50% 50%; animation: orbIn .42s cubic-bezier(.2, .8, .2, 1) both; }
+.streamDot.out { animation: orbOut .32s ease forwards; }
+.sFade { animation: charIn .34s ease-out both; }
+@keyframes charIn { from { opacity: 0; } to { opacity: 1; } }
+@keyframes orbIn { from { opacity: 0; transform: scale(.3); } to { opacity: 1; transform: none; } }
+@keyframes orbOut { to { opacity: 0; transform: scale(.3); } }
 .wordmark { display: inline-block; height: 1.665em; width: auto; overflow: visible; }
 .wmInk { fill: none; stroke: var(--ink); stroke-width: 20; stroke-linecap: round; stroke-linejoin: round; }
 .wmIdot { fill: var(--ink); }
@@ -88,10 +93,13 @@ body.panelOpen .app { grid-template-columns: minmax(0, 1fr) minmax(0, .95fr); }
 
 .botBody { position: relative; padding-left: 26px; display: grid; grid-template-columns: minmax(0, 1fr); gap: 12px; }
 .botBody > * { min-width: 0; margin: 0; }
-.botBody::before { content: ""; position: absolute; left: 0; top: 4px; width: 0; height: 0; border-top: 6px solid transparent; border-bottom: 6px solid transparent; border-left: 8px solid var(--red); }
+.botBody::before { content: ""; position: absolute; left: 0; top: calc(var(--lead, 26.4px) / 2 - 6px); width: 0; height: 0; border-top: 6px solid transparent; border-bottom: 6px solid transparent; border-left: 8px solid var(--red); }
 .msg.thinking .botBody::before, .welcome .botBody::before { display: none; }
+.botBody:has(> .status:first-child) { --lead: 18.75px; }
+.botBody:has(> .ansBody:first-child), .botBody:has(> .greetTx:first-child) { --lead: 30.6px; }
 .typing { color: var(--grey); transition: color .2s ease; }
 .typing.loadingModel { color: var(--ink); }
+.msg.thinking .typing .thinkDot { margin-left: calc(6.5px - var(--cap) / 2); margin-right: calc(18.5px - var(--cap) / 2); }
 
 .tyTx { display: inline-block; }
 .tyTx.swap, details.reason.settle > summary { animation: riseIn .28s ease both; }
@@ -522,7 +530,7 @@ body.dragging .dropHint { display: flex; }
   .thread > .msg, .tyTx.swap, details.reason.settle > summary,
   .reason.live .rList, .reason.live .rList > li, .msg.justDone .srcCards, .msg.justDone .warnList, .msg.justDone .ansMeta,
   .composer button.send.dot::after, .composer.warming::after, .composer.justReady, .composer .thinkBtn.auto .tOrbit,
-  .panelBody.swap > *, .sheet.page, .sheet.loaded .hl, .pBar.ind span, .pIc.pop, .fRow, .selBar { animation: none; }
+  .streamDot, .streamDot.out, .sFade, .panelBody.swap > *, .sheet.page, .sheet.loaded .hl, .pBar.ind span, .pIc.pop, .fRow, .selBar { animation: none; }
   .app, .panelInner, .sheet img, .hl, .frame, .composer button.send::before, .composer button.send svg, .composerStatus,
   details.reason::details-content, .pBar span { transition: none; }
   .rToggle .rHead { animation: none; background: none; color: var(--ink); }

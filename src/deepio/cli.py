@@ -81,13 +81,13 @@ def benchCharts(corpus: Path = Path("data/betaCorpus"), parsed: Path | None = No
 
 
 @bench.command("qa")
-def benchQa(questions: Path = Path("data/betaCorpus/questionsV0.json"), out: Path = Path("data/bench/beta")):
+def benchQa(questions: Path = Path("data/betaCorpus/questionsV0.json"), out: Path = Path("data/bench/beta"), think: bool = False):
     from .bench.qa import runQa
 
     def show(r):
         print(f"{r['id']} {r['type']:<5} đúng={r['correct']} hạng={r.get('rank')} {r['seconds']:.1f}s", flush=True)
 
-    print(json.dumps(runQa(questions, out, show), ensure_ascii=False, indent=1))
+    print(json.dumps(runQa(questions, out, show, think=think), ensure_ascii=False, indent=1))
 
 
 @bench.command("retrieval")

@@ -82,6 +82,7 @@ class Orchestrator:
             onEvent: Callable[[dict], None] | None = None,
             history: list[dict] | None = None, think: bool = False) -> tuple[Answer, Trace]:
         emit = onEvent or (lambda ev: None)
+        self.lastThink = None
 
         def step(kind: str, text: str, **extra):
             emit({"type": "step", "kind": kind, "text": text, **extra})
@@ -172,13 +173,24 @@ class Orchestrator:
              rows=sourceRows(sources))
         g = self.s.get("generation")
         self.lastCalc = None
+        planThink = False
         if g.get("pandasTool", True):
             from .calc import contextNote, isCalcQuestion, planAndRun
 
             if isCalcQuestion(q.text) and any(isinstance(x.elements[0], Table) for x in sources):
                 t1 = time.perf_counter()
-                res = planAndRun(llm, q.text, sources)
-                stage("calc", t1, ok=res is not None)
+                planThink = think and hasattr(llm, "withThink")
+                planLive = {"think": None}
+
+                def onPlanThink(t, planLive=planLive):
+                    if planLive["think"] is None:
+                        planLive["think"] = time.perf_counter()
+                        step("think", "Mô hình cân nhắc cách tính")
+                    emit({"type": "think", "text": t})
+
+                res = planAndRun(llm.withThink(True) if planThink else llm, q.text, sources,
+                                 onThinking=onPlanThink if planThink and onEvent else None)
+                stage("calc", t1, ok=res is not None, think=planThink)
                 if res:
                     self.lastCalc = res
                     smap[res["sourceId"]].numbers += res["operands"] + [res["value"]]
@@ -206,7 +218,8 @@ class Orchestrator:
 
         feedback, raw, checks = None, None, []
         lastValid = None
-        genLlm = llm.withThink(True) if think and hasattr(llm, "withThink") else llm
+        genLlm = llm.withThink(False) if hasattr(llm, "withThink") else llm
+        self.lastThink = "plan" if planThink else None
         self.lastJsonErrors, self.lastRechecked = 0, False
         recheck = g.get("refusalRecheck")
         attempts = 1 + g.get("retries", 1)

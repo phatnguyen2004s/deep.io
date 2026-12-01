@@ -1,0 +1,1683 @@
+{
+ "summary": {
+  "questions": 10,
+  "recallAt5": 1.0,
+  "mrr": 1.0,
+  "answerAccuracy": 1.0,
+  "citationPrecision": 1.0,
+  "citationPrecisionDoc": 1.0,
+  "citationsWithPage": 0.5,
+  "answersWithCitation": 1.0,
+  "falseRefusal": 0.0,
+  "correctRefusal": null,
+  "latencyP50": 219.2,
+  "latencyP95": 336.1,
+  "jsonValidFirst": 1.0,
+  "jsonValidFinal": 1.0,
+  "unsupportedNumberRate": 0.0,
+  "numbersInAnswers": 12,
+  "contextRecall": null,
+  "recheckUsed": 0,
+  "calcUsed": 1,
+  "byType": {
+   "text": {
+    "n": 0,
+    "recallAt5": null,
+    "answerAccuracy": null,
+    "citationPrecision": 0.0
+   },
+   "table": {
+    "n": 10,
+    "recallAt5": 1.0,
+    "answerAccuracy": 1.0,
+    "citationPrecision": 1.0
+   },
+   "chart": {
+    "n": 0,
+    "recallAt5": null,
+    "answerAccuracy": null,
+    "citationPrecision": 0.0
+   },
+   "none": {
+    "n": 0,
+    "correctRefusal": null
+   }
+  },
+  "byFormat": {
+   "pdf": {
+    "n": 4,
+    "recallAt5": 1.0,
+    "answerAccuracy": 1.0,
+    "citationPrecision": 1.0,
+    "citationsWithPage": 1.0
+   },
+   "docx": {
+    "n": 1,
+    "recallAt5": 1.0,
+    "answerAccuracy": 1.0,
+    "citationPrecision": 1.0,
+    "citationsWithPage": 1.0
+   },
+   "txt": {
+    "n": 5,
+    "recallAt5": 1.0,
+    "answerAccuracy": 1.0,
+    "citationPrecision": 1.0,
+    "citationsWithPage": 0.0
+   }
+  },
+  "bySkill": {
+   "tableCalc": {
+    "n": 10,
+    "accuracy": 1.0,
+    "recallAt5": 1.0,
+    "citationPrecision": 1.0
+   }
+  },
+  "multiDocAllSourcesCited": null,
+  "byCase": {}
+ },
+ "rows": [
+  {
+   "id": "q037",
+   "type": "table",
+   "skill": "tableCalc",
+   "split": "heldOut",
+   "question": "Tháng 11 quý 4/2025, nguồn WAF sinh ra tổng cộng bao nhiêu cảnh báo?",
+   "goldFile": "ThongKe_CanhBao_Q4_2025.pdf",
+   "goldPage": 1,
+   "status": "answered",
+   "answer": "**Tháng 11 quý 4/2025**, nguồn **WAF** sinh ra tổng cộng **1338** cảnh báo [S1].",
+   "seconds": 138.93,
+   "case": null,
+   "weight": 1,
+   "rewritten": null,
+   "jsonErrors": 0,
+   "jsonFailed": false,
+   "rechecked": false,
+   "think": "plan",
+   "calc": null,
+   "checks": [
+    [
+     "L1",
+     true
+    ],
+    [
+     "L2",
+     true
+    ],
+    [
+     "L3",
+     true
+    ],
+    [
+     "L4",
+     true
+    ]
+   ],
+   "sources": [
+    {
+     "sid": "S1",
+     "file": "ThongKe_CanhBao_Q4_2025.pdf",
+     "text": "[S1] ThongKe_CanhBao_Q4_2025.pdf | tr. 1 | Mục: 1. Khối lượng cảnh báo theo nguồn\nBảng 1. Số cảnh báo theo nguồn và tháng, quý 4/2025.\nWAF / Quý 4/2025 / Tháng 10 / Tổng = 1915\nWAF / Quý 4/2025 / Tháng 10 / Xác nhận = 106\nWAF / Quý 4/2025 / Tháng 11 / Tổng = 1338\nWAF / Quý 4/2025 / Tháng 11 / Xác nhận = 39\nWAF / Quý 4/2025 / Tháng 12 / Tổng = 11736\nWAF / Quý 4/2025 / Tháng 12 / Xác nhận = 1999\nWAF / Tỷ lệ xác nhận (%) = 14.3\nTổng / Quý 4/2025 / Tháng 10 / Tổng = 32381\nTổng / Quý 4/2025 / Tháng 10 / Xác nhận = 2032\nTổng / Quý 4/2025 / Tháng 11 / Tổng = 48719\nTổng / Quý 4/2025 / Tháng 11 / Xác nhận = 4713\nTổng / Quý 4/2025 / Tháng 12 / Tổng = 57753\nTổng / Quý 4/2025 / Tháng 12 / Xác nhận = 5591\nTổng / Tỷ lệ xác nhận (%) = 8.9\nEmail gateway / Quý 4/2025 / Tháng 10 / Tổng = 15652\nEmail gateway / Quý 4/2025 / Tháng 10 / Xác nhận = 755\nEmail gateway / Quý 4/2025 / Tháng 11 / Tổng = 15417\nEmail gateway / Quý 4/2025 / Tháng 11 / Xác nhận = 1687\nEmail gateway / Quý 4/2025 / Tháng 12 / Tổng = 9184\nEmail gateway / Quý 4/2025 / Tháng 12 / Xác nhận = 1435\nEmail gateway / Tỷ lệ xác nhận (%) = 9.6\nFirewall / Quý 4/2025 / Tháng 10 / Tổng = 3209\nFirewall / Quý 4/2025 / Tháng 10 / Xác nhận = 457\nFirewall / Quý 4/2025 / Tháng 11 / Tổng = 8556\nFirewall / Quý 4/2025 / Tháng 11 / Xác nhận = 711\nFirewall / Quý 4/2025 / Tháng 12 / Tổng = 12983\nFirewall / Quý 4/2025 / Tháng 12 / Xác nhận = 1246\nFirewall / Tỷ lệ xác nhận (%) = 9.8\nProxy web / Quý 4/2025 / Tháng 10 / Tổng = 10093\nProxy web / Quý 4/2025 / Tháng 10 / Xác nhận = 678\nProxy web / Quý 4/2025 / Tháng 11 / Tổng = 14275\nProxy web / Quý 4/2025 / Tháng 11 / Xác nhận = 1791\nProxy web / Quý 4/2025 / Tháng 12 / Tổng = 12868\nProxy web / Quý 4/2025 / Tháng 12 / Xác nhận = 533\nProxy web / Tỷ lệ xác nhận (%) = 8.1\nActive Directory / Quý 4/2025 / Tháng 10 / Tổng = 1512\nActive Directory / Quý 4/2025 / Tháng 10 / Xác nhận = 36\nActive Directory / Quý 4/2025 / Tháng 11 / Tổng = 9133\nActive Directory / Quý 4/2025 / Tháng 11 / Xác nhận = 485\nActive Directory / Quý 4/2025 / Tháng 12 / Tổng = 10982\nActive Directory / Quý 4/2025 / Tháng 12 / Xác nhận = 378\nActive Directory / Tỷ lệ xác nhận (%) = 4.2"
+    },
+    {
+     "sid": "S2",
+     "file": "ThongKe_CanhBao_Q4_2025.pdf",
+     "text": "[S2] ThongKe_CanhBao_Q4_2025.pdf | tr. 2 | Mục: 2. Phân bố theo mức độ và tỷ lệ cảnh báo giả\nHình 1. Cảnh báo xác nhận theo mức độ, quý 4/2025.\nTiêu đề: Cảnh báo xác nhận theo mức độ\nCao / Tháng 10 = 264\nCao / Tháng 11 = 199\nCao / Tháng 12 = 378\nTrung bình / Tháng 10 = 142\nTrung bình / Tháng 11 = 126\nTrung bình / Tháng 12 = 147\nThấp / Tháng 10 = 120\nThấp / Tháng 11 = 275\nThấp / Tháng 12 = 105\n(Nguồn số liệu: trích từ ảnh biểu đồ.)"
+    },
+    {
+     "sid": "S3",
+     "file": "ThongKe_CanhBao_Q2_2026.pdf",
+     "text": "[S3] ThongKe_CanhBao_Q2_2026.pdf | tr. 1 | Mục: 1. Khối lượng cảnh báo theo nguồn\nBảng 1. Số cảnh báo theo nguồn và tháng, quý 2/2026.\nWAF / Quý 2/2026 / Tháng 4 / Tổng = 15459\nWAF / Quý 2/2026 / Tháng 4 / Xác nhận = 1790\nWAF / Quý 2/2026 / Tháng 5 / Tổng = 3350\nWAF / Quý 2/2026 / Tháng 5 / Xác nhận = 230\nWAF / Quý 2/2026 / Tháng 6 / Tổng = 8021\nWAF / Quý 2/2026 / Tháng 6 / Xác nhận = 1244\nWAF / Tỷ lệ xác nhận (%) = 12.2\nTổng / Quý 2/2026 / Tháng 4 / Tổng = 31297\nTổng / Quý 2/2026 / Tháng 4 / Xác nhận = 2637\nTổng / Quý 2/2026 / Tháng 5 / Tổng = 36770\nTổng / Quý 2/2026 / Tháng 5 / Xác nhận = 3472\nTổng / Quý 2/2026 / Tháng 6 / Tổng = 45996\nTổng / Quý 2/2026 / Tháng 6 / Xác nhận = 5589\nTổng / Tỷ lệ xác nhận (%) = 10.3\nFirewall / Quý 2/2026 / Tháng 4 / Tổng = 7937\nFirewall / Quý 2/2026 / Tháng 4 / Xác nhận = 347\nFirewall / Quý 2/2026 / Tháng 5 / Tổng = 7026\nFirewall / Quý 2/2026 / Tháng 5 / Xác nhận = 462\nFirewall / Quý 2/2026 / Tháng 6 / Tổng = 11062\nFirewall / Quý 2/2026 / Tháng 6 / Xác nhận = 1087\nFirewall / Tỷ lệ xác nhận (%) = 7.3\nEDR / Quý 2/2026 / Tháng 4 / Tổng = 4859\nEDR / Quý 2/2026 / Tháng 4 / Xác nhận = 377\nEDR / Quý 2/2026 / Tháng 5 / Tổng = 3990\nEDR / Quý 2/2026 / Tháng 5 / Xác nhận = 228\nEDR / Quý 2/2026 / Tháng 6 / Tổng = 7341\nEDR / Quý 2/2026 / Tháng 6 / Xác nhận = 658\nEDR / Tỷ lệ xác nhận (%) = 7.8\nProxy web / Quý 2/2026 / Tháng 4 / Tổng = 1179\nProxy web / Quý 2/2026 / Tháng 4 / Xác nhận = 42\nProxy web / Quý 2/2026 / Tháng 5 / Tổng = 13503\nProxy web / Quý 2/2026 / Tháng 5 / Xác nhận = 1785\nProxy web / Quý 2/2026 / Tháng 6 / Tổng = 3212\nProxy web / Quý 2/2026 / Tháng 6 / Xác nhận = 270\nProxy web / Tỷ lệ xác nhận (%) = 11.7\nEmail gateway / Quý 2/2026 / Tháng 4 / Tổng = 1863\nEmail gateway / Quý 2/2026 / Tháng 4 / Xác nhận = 81\nEmail gateway / Quý 2/2026 / Tháng 5 / Tổng = 8901\nEmail gateway / Quý 2/2026 / Tháng 5 / Xác nhận = 767\nEmail gateway / Quý 2/2026 / Tháng 6 / Tổng = 16360\nEmail gateway / Quý 2/2026 / Tháng 6 / Xác nhận = 2330\nEmail gateway / Tỷ lệ xác nhận (%) = 11.7"
+    },
+    {
+     "sid": "S4",
+     "file": "ThongKe_CanhBao_Q1_2026.docx",
+     "text": "[S4] ThongKe_CanhBao_Q1_2026.docx | Tài liệu: THỐNG KÊ CẢNH BÁO SIEM QUÝ 1/2026 | tr. 1 | Mục: 1. Khối lượng cảnh báo theo nguồn\nBảng 1. Số cảnh báo theo nguồn và tháng, quý 1/2026.\nWAF / Quý 1/2026 / Tháng 1 / Tổng = 10646\nWAF / Quý 1/2026 / Tháng 1 / Xác nhận = 1667\nWAF / Quý 1/2026 / Tháng 2 / Tổng = 5316\nWAF / Quý 1/2026 / Tháng 2 / Xác nhận = 422\nWAF / Quý 1/2026 / Tháng 3 / Tổng = 15526\nWAF / Quý 1/2026 / Tháng 3 / Xác nhận = 362\nWAF / Tỷ lệ xác nhận (%) = 7.8\nTổng / Quý 1/2026 / Tháng 1 / Tổng = 36042\nTổng / Quý 1/2026 / Tháng 1 / Xác nhận = 4865\nTổng / Quý 1/2026 / Tháng 2 / Tổng = 56314\nTổng / Quý 1/2026 / Tháng 2 / Xác nhận = 7192\nTổng / Quý 1/2026 / Tháng 3 / Tổng = 45238\nTổng / Quý 1/2026 / Tháng 3 / Xác nhận = 3791\nTổng / Tỷ lệ xác nhận (%) = 11.5\nEDR / Quý 1/2026 / Tháng 1 / Tổng = 1966\nEDR / Quý 1/2026 / Tháng 1 / Xác nhận = 353\nEDR / Quý 1/2026 / Tháng 2 / Tổng = 13784\nEDR / Quý 1/2026 / Tháng 2 / Xác nhận = 1843\nEDR / Quý 1/2026 / Tháng 3 / Tổng = 1822\nEDR / Quý 1/2026 / Tháng 3 / Xác nhận = 198\nEDR / Tỷ lệ xác nhận (%) = 13.6\nEmail gateway / Quý 1/2026 / Tháng 1 / Tổng = 16416\nEmail gateway / Quý 1/2026 / Tháng 1 / Xác nhận = 2084\nEmail gateway / Quý 1/2026 / Tháng 2 / Tổng = 5516\nEmail gateway / Quý 1/2026 / Tháng 2 / Xác nhận = 526\nEmail gateway / Quý 1/2026 / Tháng 3 / Tổng = 1712\nEmail gateway / Quý 1/2026 / Tháng 3 / Xác nhận = 158\nEmail gateway / Tỷ lệ xác nhận (%) = 11.7\nFirewall / Quý 1/2026 / Tháng 1 / Tổng = 3040\nFirewall / Quý 1/2026 / Tháng 1 / Xác nhận = 341\nFirewall / Quý 1/2026 / Tháng 2 / Tổng = 16380\nFirewall / Quý 1/2026 / Tháng 2 / Xác nhận = 2875\nFirewall / Quý 1/2026 / Tháng 3 / Tổng = 14425\nFirewall / Quý 1/2026 / Tháng 3 / Xác nhận = 1427\nFirewall / Tỷ lệ xác nhận (%) = 13.7\nProxy web / Quý 1/2026 / Tháng 1 / Tổng = 3974\nProxy web / Quý 1/2026 / Tháng 1 / Xác nhận = 420\nProxy web / Quý 1/2026 / Tháng 2 / Tổng = 15318\nProxy web / Quý 1/2026 / Tháng 2 / Xác nhận = 1526\nProxy web / Quý 1/2026 / Tháng 3 / Tổng = 11753\nProxy web / Quý 1/2026 / Tháng 3 / Xác nhận = 1646\nProxy web / Tỷ lệ xác nhận (%) = 11.6"
+    },
+    {
+     "sid": "S5",
+     "file": "ThongKe_CanhBao_Q4_2025.pdf",
+     "text": "[S5] ThongKe_CanhBao_Q4_2025.pdf | tr. 2 | Mục: 2. Phân bố theo mức độ và tỷ lệ cảnh báo giả\nHình 2. Tỷ lệ cảnh báo giả theo tháng, quý 4/2025.\nTiêu đề: Tỷ lệ cảnh báo giả (%)\nTỷ lệ cảnh báo giả (%) / Tháng 10 = 86.1\nTỷ lệ cảnh báo giả (%) / Tháng 11 = 70.1\nTỷ lệ cảnh báo giả (%) / Tháng 12 = 70.7\n(Nguồn số liệu: trích từ ảnh biểu đồ.)"
+    },
+    {
+     "sid": "S6",
+     "file": "BangAnh_ThongKe_CanhBao_2026.pdf",
+     "text": "[S6] BangAnh_ThongKe_CanhBao_2026.pdf | tr. 1 | Mục: THỐNG KÊ CẢNH BÁO DẠNG ẢNH CHỤP\nHình 1. Ảnh chụp bảng thống kê cảnh báo.\nFirewall / Cảnh báo = 525\nFirewall / Xác nhận = 31\nProxy web / Cảnh báo = 623\nProxy web / Xác nhận = 56\nEDR / Cảnh báo = 739\nEDR / Xác nhận = 22\nActive Directory / Cảnh báo = 102\nActive Directory / Xác nhận = 53"
+    }
+   ],
+   "citations": [
+    {
+     "sid": "S1",
+     "file": "ThongKe_CanhBao_Q4_2025.pdf",
+     "page": 1,
+     "elementId": "daccae9de05_p1_tbl1",
+     "quote": "WAF / Quý 4/2025 / Tháng 11 / Tổng = 1338"
+    }
+   ],
+   "retrieved": [
+    {
+     "file": "ThongKe_CanhBao_Q4_2025.pdf",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "table"
+    },
+    {
+     "file": "ThongKe_CanhBao_Q4_2025.pdf",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "chart"
+    },
+    {
+     "file": "ThongKe_CanhBao_Q2_2026.pdf",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "table"
+    },
+    {
+     "file": "ThongKe_CanhBao_Q1_2026.docx",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "table"
+    },
+    {
+     "file": "ThongKe_CanhBao_Q4_2025.pdf",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "chart"
+    },
+    {
+     "file": "BangAnh_ThongKe_CanhBao_2026.pdf",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "table"
+    },
+    {
+     "file": "ThongKe_CanhBao_Q3_2026.pdf",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "table"
+    },
+    {
+     "file": "NhatKy_VanHanh_SIEM_Tuan43_2026.txt",
+     "pages": [
+      null,
+      null
+     ],
+     "type": "table"
+    }
+   ],
+   "numsTotal": 1,
+   "numsBad": 0,
+   "contextHasAnswer": true,
+   "rank": 1,
+   "recall5": true,
+   "rr": 1.0,
+   "correct": true,
+   "allSourcesCited": true,
+   "falseRefusal": false,
+   "citeTotal": 1,
+   "citeGood": 1,
+   "citePaged": 1,
+   "citeGoodDoc": 1
+  },
+  {
+   "id": "q040",
+   "type": "table",
+   "skill": "tableCalc",
+   "split": "heldOut",
+   "question": "Tháng 2 quý 1/2026, nguồn Email gateway sinh ra tổng cộng bao nhiêu cảnh báo?",
+   "goldFile": "ThongKe_CanhBao_Q1_2026.docx",
+   "goldPage": 1,
+   "status": "answered",
+   "answer": "**Tháng 2 quý 1/2026**, nguồn **Email gateway** sinh ra tổng cộng **5.516** cảnh báo [S1].",
+   "seconds": 204.06,
+   "case": null,
+   "weight": 1,
+   "rewritten": null,
+   "jsonErrors": 0,
+   "jsonFailed": false,
+   "rechecked": false,
+   "think": "plan",
+   "calc": null,
+   "checks": [
+    [
+     "L1",
+     true
+    ],
+    [
+     "L2",
+     true
+    ],
+    [
+     "L3",
+     true
+    ],
+    [
+     "L4",
+     true
+    ]
+   ],
+   "sources": [
+    {
+     "sid": "S1",
+     "file": "ThongKe_CanhBao_Q1_2026.docx",
+     "text": "[S1] ThongKe_CanhBao_Q1_2026.docx | Tài liệu: THỐNG KÊ CẢNH BÁO SIEM QUÝ 1/2026 | tr. 1 | Mục: 1. Khối lượng cảnh báo theo nguồn\nBảng 1. Số cảnh báo theo nguồn và tháng, quý 1/2026.\nEmail gateway / Quý 1/2026 / Tháng 1 / Tổng = 16416\nEmail gateway / Quý 1/2026 / Tháng 1 / Xác nhận = 2084\nEmail gateway / Quý 1/2026 / Tháng 2 / Tổng = 5516\nEmail gateway / Quý 1/2026 / Tháng 2 / Xác nhận = 526\nEmail gateway / Quý 1/2026 / Tháng 3 / Tổng = 1712\nEmail gateway / Quý 1/2026 / Tháng 3 / Xác nhận = 158\nEmail gateway / Tỷ lệ xác nhận (%) = 11.7\nTổng / Quý 1/2026 / Tháng 1 / Tổng = 36042\nTổng / Quý 1/2026 / Tháng 1 / Xác nhận = 4865\nTổng / Quý 1/2026 / Tháng 2 / Tổng = 56314\nTổng / Quý 1/2026 / Tháng 2 / Xác nhận = 7192\nTổng / Quý 1/2026 / Tháng 3 / Tổng = 45238\nTổng / Quý 1/2026 / Tháng 3 / Xác nhận = 3791\nTổng / Tỷ lệ xác nhận (%) = 11.5\nEDR / Quý 1/2026 / Tháng 1 / Tổng = 1966\nEDR / Quý 1/2026 / Tháng 1 / Xác nhận = 353\nEDR / Quý 1/2026 / Tháng 2 / Tổng = 13784\nEDR / Quý 1/2026 / Tháng 2 / Xác nhận = 1843\nEDR / Quý 1/2026 / Tháng 3 / Tổng = 1822\nEDR / Quý 1/2026 / Tháng 3 / Xác nhận = 198\nEDR / Tỷ lệ xác nhận (%) = 13.6\nWAF / Quý 1/2026 / Tháng 1 / Tổng = 10646\nWAF / Quý 1/2026 / Tháng 1 / Xác nhận = 1667\nWAF / Quý 1/2026 / Tháng 2 / Tổng = 5316\nWAF / Quý 1/2026 / Tháng 2 / Xác nhận = 422\nWAF / Quý 1/2026 / Tháng 3 / Tổng = 15526\nWAF / Quý 1/2026 / Tháng 3 / Xác nhận = 362\nWAF / Tỷ lệ xác nhận (%) = 7.8\nFirewall / Quý 1/2026 / Tháng 1 / Tổng = 3040\nFirewall / Quý 1/2026 / Tháng 1 / Xác nhận = 341\nFirewall / Quý 1/2026 / Tháng 2 / Tổng = 16380\nFirewall / Quý 1/2026 / Tháng 2 / Xác nhận = 2875\nFirewall / Quý 1/2026 / Tháng 3 / Tổng = 14425\nFirewall / Quý 1/2026 / Tháng 3 / Xác nhận = 1427\nFirewall / Tỷ lệ xác nhận (%) = 13.7\nProxy web / Quý 1/2026 / Tháng 1 / Tổng = 3974\nProxy web / Quý 1/2026 / Tháng 1 / Xác nhận = 420\nProxy web / Quý 1/2026 / Tháng 2 / Tổng = 15318\nProxy web / Quý 1/2026 / Tháng 2 / Xác nhận = 1526\nProxy web / Quý 1/2026 / Tháng 3 / Tổng = 11753\nProxy web / Quý 1/2026 / Tháng 3 / Xác nhận = 1646\nProxy web / Tỷ lệ xác nhận (%) = 11.6"
+    },
+    {
+     "sid": "S2",
+     "file": "ThongKe_CanhBao_Q2_2026.pdf",
+     "text": "[S2] ThongKe_CanhBao_Q2_2026.pdf | tr. 1 | Mục: 1. Khối lượng cảnh báo theo nguồn\nBảng 1. Số cảnh báo theo nguồn và tháng, quý 2/2026.\nEmail gateway / Quý 2/2026 / Tháng 4 / Tổng = 1863\nEmail gateway / Quý 2/2026 / Tháng 4 / Xác nhận = 81\nEmail gateway / Quý 2/2026 / Tháng 5 / Tổng = 8901\nEmail gateway / Quý 2/2026 / Tháng 5 / Xác nhận = 767\nEmail gateway / Quý 2/2026 / Tháng 6 / Tổng = 16360\nEmail gateway / Quý 2/2026 / Tháng 6 / Xác nhận = 2330\nEmail gateway / Tỷ lệ xác nhận (%) = 11.7\nTổng / Quý 2/2026 / Tháng 4 / Tổng = 31297\nTổng / Quý 2/2026 / Tháng 4 / Xác nhận = 2637\nTổng / Quý 2/2026 / Tháng 5 / Tổng = 36770\nTổng / Quý 2/2026 / Tháng 5 / Xác nhận = 3472\nTổng / Quý 2/2026 / Tháng 6 / Tổng = 45996\nTổng / Quý 2/2026 / Tháng 6 / Xác nhận = 5589\nTổng / Tỷ lệ xác nhận (%) = 10.3\nFirewall / Quý 2/2026 / Tháng 4 / Tổng = 7937\nFirewall / Quý 2/2026 / Tháng 4 / Xác nhận = 347\nFirewall / Quý 2/2026 / Tháng 5 / Tổng = 7026\nFirewall / Quý 2/2026 / Tháng 5 / Xác nhận = 462\nFirewall / Quý 2/2026 / Tháng 6 / Tổng = 11062\nFirewall / Quý 2/2026 / Tháng 6 / Xác nhận = 1087\nFirewall / Tỷ lệ xác nhận (%) = 7.3\nWAF / Quý 2/2026 / Tháng 4 / Tổng = 15459\nWAF / Quý 2/2026 / Tháng 4 / Xác nhận = 1790\nWAF / Quý 2/2026 / Tháng 5 / Tổng = 3350\nWAF / Quý 2/2026 / Tháng 5 / Xác nhận = 230\nWAF / Quý 2/2026 / Tháng 6 / Tổng = 8021\nWAF / Quý 2/2026 / Tháng 6 / Xác nhận = 1244\nWAF / Tỷ lệ xác nhận (%) = 12.2\nEDR / Quý 2/2026 / Tháng 4 / Tổng = 4859\nEDR / Quý 2/2026 / Tháng 4 / Xác nhận = 377\nEDR / Quý 2/2026 / Tháng 5 / Tổng = 3990\nEDR / Quý 2/2026 / Tháng 5 / Xác nhận = 228\nEDR / Quý 2/2026 / Tháng 6 / Tổng = 7341\nEDR / Quý 2/2026 / Tháng 6 / Xác nhận = 658\nEDR / Tỷ lệ xác nhận (%) = 7.8\nProxy web / Quý 2/2026 / Tháng 4 / Tổng = 1179\nProxy web / Quý 2/2026 / Tháng 4 / Xác nhận = 42\nProxy web / Quý 2/2026 / Tháng 5 / Tổng = 13503\nProxy web / Quý 2/2026 / Tháng 5 / Xác nhận = 1785\nProxy web / Quý 2/2026 / Tháng 6 / Tổng = 3212\nProxy web / Quý 2/2026 / Tháng 6 / Xác nhận = 270\nProxy web / Tỷ lệ xác nhận (%) = 11.7"
+    },
+    {
+     "sid": "S3",
+     "file": "ThongKe_CanhBao_Q3_2026.pdf",
+     "text": "[S3] ThongKe_CanhBao_Q3_2026.pdf | tr. 1 | Mục: 1. Khối lượng cảnh báo theo nguồn\nBảng 1. Số cảnh báo theo nguồn và tháng, quý 3/2026.\nEmail gateway / Quý 3/2026 / Tháng 7 / Tổng = 2544\nEmail gateway / Quý 3/2026 / Tháng 7 / Xác nhận = 434\nEmail gateway / Quý 3/2026 / Tháng 8 / Tổng = 4507\nEmail gateway / Quý 3/2026 / Tháng 8 / Xác nhận = 334\nEmail gateway / Quý 3/2026 / Tháng 9 / Tổng = 11554\nEmail gateway / Quý 3/2026 / Tháng 9 / Xác nhận = 1085\nEmail gateway / Tỷ lệ xác nhận (%) = 10\nTổng / Quý 3/2026 / Tháng 7 / Tổng = 41051\nTổng / Quý 3/2026 / Tháng 7 / Xác nhận = 5399\nTổng / Quý 3/2026 / Tháng 8 / Tổng = 48847\nTổng / Quý 3/2026 / Tháng 8 / Xác nhận = 4687\nTổng / Quý 3/2026 / Tháng 9 / Tổng = 48223\nTổng / Quý 3/2026 / Tháng 9 / Xác nhận = 4479\nTổng / Tỷ lệ xác nhận (%) = 10.5\nFirewall / Quý 3/2026 / Tháng 7 / Tổng = 10489\nFirewall / Quý 3/2026 / Tháng 7 / Xác nhận = 961\nFirewall / Quý 3/2026 / Tháng 8 / Tổng = 2970\nFirewall / Quý 3/2026 / Tháng 8 / Xác nhận = 120\nFirewall / Quý 3/2026 / Tháng 9 / Tổng = 9316\nFirewall / Quý 3/2026 / Tháng 9 / Xác nhận = 792\nFirewall / Tỷ lệ xác nhận (%) = 8.2\nEDR / Quý 3/2026 / Tháng 7 / Tổng = 2172\nEDR / Quý 3/2026 / Tháng 7 / Xác nhận = 47\nEDR / Quý 3/2026 / Tháng 8 / Tổng = 17360\nEDR / Quý 3/2026 / Tháng 8 / Xác nhận = 459\nEDR / Quý 3/2026 / Tháng 9 / Tổng = 8337\nEDR / Quý 3/2026 / Tháng 9 / Xác nhận = 976\nEDR / Tỷ lệ xác nhận (%) = 5.3\nActive Directory / Quý 3/2026 / Tháng 7 / Tổng = 11151\nActive Directory / Quý 3/2026 / Tháng 7 / Xác nhận = 1922\nActive Directory / Quý 3/2026 / Tháng 8 / Tổng = 12830\nActive Directory / Quý 3/2026 / Tháng 8 / Xác nhận = 1988\nActive Directory / Quý 3/2026 / Tháng 9 / Tổng = 17657\nActive Directory / Quý 3/2026 / Tháng 9 / Xác nhận = 1455\nActive Directory / Tỷ lệ xác nhận (%) = 12.9\nProxy web / Quý 3/2026 / Tháng 7 / Tổng = 14695\nProxy web / Quý 3/2026 / Tháng 7 / Xác nhận = 2035\nProxy web / Quý 3/2026 / Tháng 8 / Tổng = 11180\nProxy web / Quý 3/2026 / Tháng 8 / Xác nhận = 1786\nProxy web / Quý 3/2026 / Tháng 9 / Tổng = 1359\nProxy web / Quý 3/2026 / Tháng 9 / Xác nhận = 171\nProxy web / Tỷ lệ xác nhận (%) = 14.7"
+    },
+    {
+     "sid": "S4",
+     "file": "ThongKe_CanhBao_Q1_2026.docx",
+     "text": "[S4] ThongKe_CanhBao_Q1_2026.docx | Tài liệu: THỐNG KÊ CẢNH BÁO SIEM QUÝ 1/2026 | tr. 2 | Mục: 2. Phân bố theo mức độ và tỷ lệ cảnh báo giả\nHình 1. Cảnh báo xác nhận theo mức độ, quý 1/2026.\nTiêu đề: Cảnh báo xác nhận theo mức độ\nCao / Tháng 1 = 107\nCao / Tháng 2 = 79\nCao / Tháng 3 = 184\nTrung bình / Tháng 1 = 114\nTrung bình / Tháng 2 = 86\nTrung bình / Tháng 3 = 317\nThấp / Tháng 1 = 189\nThấp / Tháng 2 = 386\nThấp / Tháng 3 = 380\n(Nguồn số liệu: đọc từ dữ liệu gốc của biểu đồ.)"
+    },
+    {
+     "sid": "S5",
+     "file": "ThongKe_CanhBao_Q2_2026.pdf",
+     "text": "[S5] ThongKe_CanhBao_Q2_2026.pdf | tr. 2 | Mục: 2. Phân bố theo mức độ và tỷ lệ cảnh báo giả\nHình 1. Cảnh báo xác nhận theo mức độ, quý 2/2026.\nTiêu đề: Cảnh báo xác nhận theo mức độ\nCao / Tháng 4 = 78\nCao / Tháng 5 = 122\nCao / Tháng 6 = 258\nTrung bình / Tháng 4 = 138\nTrung bình / Tháng 5 = 47\nTrung bình / Tháng 6 = 84\nThấp / Tháng 4 = 367\nThấp / Tháng 5 = 170\nThấp / Tháng 6 = 66\n(Nguồn số liệu: trích từ ảnh biểu đồ.)"
+    },
+    {
+     "sid": "S6",
+     "file": "ThongKe_CanhBao_Q1_2026.docx",
+     "text": "[S6] ThongKe_CanhBao_Q1_2026.docx | Tài liệu: THỐNG KÊ CẢNH BÁO SIEM QUÝ 1/2026 | tr. 2 | Mục: 2. Phân bố theo mức độ và tỷ lệ cảnh báo giả\nHình 2. Tỷ lệ cảnh báo giả theo tháng, quý 1/2026.\nTiêu đề: Tỷ lệ cảnh báo giả (%)\nTỷ lệ cảnh báo giả / Tháng 1 = 73.7\nTỷ lệ cảnh báo giả / Tháng 2 = 69.6\nTỷ lệ cảnh báo giả / Tháng 3 = 79.1\n(Nguồn số liệu: đọc từ dữ liệu gốc của biểu đồ.)"
+    }
+   ],
+   "citations": [
+    {
+     "sid": "S1",
+     "file": "ThongKe_CanhBao_Q1_2026.docx",
+     "page": 1,
+     "elementId": "d645a9ca311_b5_tbl1",
+     "quote": "Email gateway / Quý 1/2026 / Tháng 2 / Tổng = 5516"
+    }
+   ],
+   "retrieved": [
+    {
+     "file": "ThongKe_CanhBao_Q1_2026.docx",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "table"
+    },
+    {
+     "file": "ThongKe_CanhBao_Q2_2026.pdf",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "table"
+    },
+    {
+     "file": "ThongKe_CanhBao_Q3_2026.pdf",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "table"
+    },
+    {
+     "file": "ThongKe_CanhBao_Q4_2025.pdf",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "table"
+    },
+    {
+     "file": "ThongKe_CanhBao_Q1_2026.docx",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "chart"
+    },
+    {
+     "file": "ThongKe_CanhBao_Q2_2026.pdf",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "chart"
+    },
+    {
+     "file": "ThongKe_CanhBao_Q1_2026.docx",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "chart"
+    },
+    {
+     "file": "NhatKy_VanHanh_SIEM_Tuan44_2026.txt",
+     "pages": [
+      null,
+      null
+     ],
+     "type": "table"
+    }
+   ],
+   "numsTotal": 1,
+   "numsBad": 0,
+   "contextHasAnswer": true,
+   "rank": 1,
+   "recall5": true,
+   "rr": 1.0,
+   "correct": true,
+   "allSourcesCited": true,
+   "falseRefusal": false,
+   "citeTotal": 1,
+   "citeGood": 1,
+   "citePaged": 1,
+   "citeGoodDoc": 1
+  },
+  {
+   "id": "q043",
+   "type": "table",
+   "skill": "tableCalc",
+   "split": "heldOut",
+   "question": "Tháng 5 quý 2/2026, nguồn WAF sinh ra tổng cộng bao nhiêu cảnh báo?",
+   "goldFile": "ThongKe_CanhBao_Q2_2026.pdf",
+   "goldPage": 1,
+   "status": "answered",
+   "answer": "**Tháng 5 quý 2/2026**, nguồn **WAF** sinh ra tổng cộng **3.350** cảnh báo [S1].",
+   "seconds": 155.09,
+   "case": null,
+   "weight": 1,
+   "rewritten": null,
+   "jsonErrors": 0,
+   "jsonFailed": false,
+   "rechecked": false,
+   "think": "plan",
+   "calc": null,
+   "checks": [
+    [
+     "L1",
+     true
+    ],
+    [
+     "L2",
+     true
+    ],
+    [
+     "L3",
+     true
+    ],
+    [
+     "L4",
+     true
+    ]
+   ],
+   "sources": [
+    {
+     "sid": "S1",
+     "file": "ThongKe_CanhBao_Q2_2026.pdf",
+     "text": "[S1] ThongKe_CanhBao_Q2_2026.pdf | tr. 1 | Mục: 1. Khối lượng cảnh báo theo nguồn\nBảng 1. Số cảnh báo theo nguồn và tháng, quý 2/2026.\nWAF / Quý 2/2026 / Tháng 4 / Tổng = 15459\nWAF / Quý 2/2026 / Tháng 4 / Xác nhận = 1790\nWAF / Quý 2/2026 / Tháng 5 / Tổng = 3350\nWAF / Quý 2/2026 / Tháng 5 / Xác nhận = 230\nWAF / Quý 2/2026 / Tháng 6 / Tổng = 8021\nWAF / Quý 2/2026 / Tháng 6 / Xác nhận = 1244\nWAF / Tỷ lệ xác nhận (%) = 12.2\nTổng / Quý 2/2026 / Tháng 4 / Tổng = 31297\nTổng / Quý 2/2026 / Tháng 4 / Xác nhận = 2637\nTổng / Quý 2/2026 / Tháng 5 / Tổng = 36770\nTổng / Quý 2/2026 / Tháng 5 / Xác nhận = 3472\nTổng / Quý 2/2026 / Tháng 6 / Tổng = 45996\nTổng / Quý 2/2026 / Tháng 6 / Xác nhận = 5589\nTổng / Tỷ lệ xác nhận (%) = 10.3\nFirewall / Quý 2/2026 / Tháng 4 / Tổng = 7937\nFirewall / Quý 2/2026 / Tháng 4 / Xác nhận = 347\nFirewall / Quý 2/2026 / Tháng 5 / Tổng = 7026\nFirewall / Quý 2/2026 / Tháng 5 / Xác nhận = 462\nFirewall / Quý 2/2026 / Tháng 6 / Tổng = 11062\nFirewall / Quý 2/2026 / Tháng 6 / Xác nhận = 1087\nFirewall / Tỷ lệ xác nhận (%) = 7.3\nEDR / Quý 2/2026 / Tháng 4 / Tổng = 4859\nEDR / Quý 2/2026 / Tháng 4 / Xác nhận = 377\nEDR / Quý 2/2026 / Tháng 5 / Tổng = 3990\nEDR / Quý 2/2026 / Tháng 5 / Xác nhận = 228\nEDR / Quý 2/2026 / Tháng 6 / Tổng = 7341\nEDR / Quý 2/2026 / Tháng 6 / Xác nhận = 658\nEDR / Tỷ lệ xác nhận (%) = 7.8\nProxy web / Quý 2/2026 / Tháng 4 / Tổng = 1179\nProxy web / Quý 2/2026 / Tháng 4 / Xác nhận = 42\nProxy web / Quý 2/2026 / Tháng 5 / Tổng = 13503\nProxy web / Quý 2/2026 / Tháng 5 / Xác nhận = 1785\nProxy web / Quý 2/2026 / Tháng 6 / Tổng = 3212\nProxy web / Quý 2/2026 / Tháng 6 / Xác nhận = 270\nProxy web / Tỷ lệ xác nhận (%) = 11.7\nEmail gateway / Quý 2/2026 / Tháng 4 / Tổng = 1863\nEmail gateway / Quý 2/2026 / Tháng 4 / Xác nhận = 81\nEmail gateway / Quý 2/2026 / Tháng 5 / Tổng = 8901\nEmail gateway / Quý 2/2026 / Tháng 5 / Xác nhận = 767\nEmail gateway / Quý 2/2026 / Tháng 6 / Tổng = 16360\nEmail gateway / Quý 2/2026 / Tháng 6 / Xác nhận = 2330\nEmail gateway / Tỷ lệ xác nhận (%) = 11.7"
+    },
+    {
+     "sid": "S2",
+     "file": "ThongKe_CanhBao_Q1_2026.docx",
+     "text": "[S2] ThongKe_CanhBao_Q1_2026.docx | Tài liệu: THỐNG KÊ CẢNH BÁO SIEM QUÝ 1/2026 | tr. 1 | Mục: 1. Khối lượng cảnh báo theo nguồn\nBảng 1. Số cảnh báo theo nguồn và tháng, quý 1/2026.\nWAF / Quý 1/2026 / Tháng 1 / Tổng = 10646\nWAF / Quý 1/2026 / Tháng 1 / Xác nhận = 1667\nWAF / Quý 1/2026 / Tháng 2 / Tổng = 5316\nWAF / Quý 1/2026 / Tháng 2 / Xác nhận = 422\nWAF / Quý 1/2026 / Tháng 3 / Tổng = 15526\nWAF / Quý 1/2026 / Tháng 3 / Xác nhận = 362\nWAF / Tỷ lệ xác nhận (%) = 7.8\nTổng / Quý 1/2026 / Tháng 1 / Tổng = 36042\nTổng / Quý 1/2026 / Tháng 1 / Xác nhận = 4865\nTổng / Quý 1/2026 / Tháng 2 / Tổng = 56314\nTổng / Quý 1/2026 / Tháng 2 / Xác nhận = 7192\nTổng / Quý 1/2026 / Tháng 3 / Tổng = 45238\nTổng / Quý 1/2026 / Tháng 3 / Xác nhận = 3791\nTổng / Tỷ lệ xác nhận (%) = 11.5\nEDR / Quý 1/2026 / Tháng 1 / Tổng = 1966\nEDR / Quý 1/2026 / Tháng 1 / Xác nhận = 353\nEDR / Quý 1/2026 / Tháng 2 / Tổng = 13784\nEDR / Quý 1/2026 / Tháng 2 / Xác nhận = 1843\nEDR / Quý 1/2026 / Tháng 3 / Tổng = 1822\nEDR / Quý 1/2026 / Tháng 3 / Xác nhận = 198\nEDR / Tỷ lệ xác nhận (%) = 13.6\nEmail gateway / Quý 1/2026 / Tháng 1 / Tổng = 16416\nEmail gateway / Quý 1/2026 / Tháng 1 / Xác nhận = 2084\nEmail gateway / Quý 1/2026 / Tháng 2 / Tổng = 5516\nEmail gateway / Quý 1/2026 / Tháng 2 / Xác nhận = 526\nEmail gateway / Quý 1/2026 / Tháng 3 / Tổng = 1712\nEmail gateway / Quý 1/2026 / Tháng 3 / Xác nhận = 158\nEmail gateway / Tỷ lệ xác nhận (%) = 11.7\nFirewall / Quý 1/2026 / Tháng 1 / Tổng = 3040\nFirewall / Quý 1/2026 / Tháng 1 / Xác nhận = 341\nFirewall / Quý 1/2026 / Tháng 2 / Tổng = 16380\nFirewall / Quý 1/2026 / Tháng 2 / Xác nhận = 2875\nFirewall / Quý 1/2026 / Tháng 3 / Tổng = 14425\nFirewall / Quý 1/2026 / Tháng 3 / Xác nhận = 1427\nFirewall / Tỷ lệ xác nhận (%) = 13.7\nProxy web / Quý 1/2026 / Tháng 1 / Tổng = 3974\nProxy web / Quý 1/2026 / Tháng 1 / Xác nhận = 420\nProxy web / Quý 1/2026 / Tháng 2 / Tổng = 15318\nProxy web / Quý 1/2026 / Tháng 2 / Xác nhận = 1526\nProxy web / Quý 1/2026 / Tháng 3 / Tổng = 11753\nProxy web / Quý 1/2026 / Tháng 3 / Xác nhận = 1646\nProxy web / Tỷ lệ xác nhận (%) = 11.6"
+    },
+    {
+     "sid": "S3",
+     "file": "ThongKe_CanhBao_Q2_2026.pdf",
+     "text": "[S3] ThongKe_CanhBao_Q2_2026.pdf | tr. 2 | Mục: 2. Phân bố theo mức độ và tỷ lệ cảnh báo giả\nHình 1. Cảnh báo xác nhận theo mức độ, quý 2/2026.\nTiêu đề: Cảnh báo xác nhận theo mức độ\nCao / Tháng 4 = 78\nCao / Tháng 5 = 122\nCao / Tháng 6 = 258\nTrung bình / Tháng 4 = 138\nTrung bình / Tháng 5 = 47\nTrung bình / Tháng 6 = 84\nThấp / Tháng 4 = 367\nThấp / Tháng 5 = 170\nThấp / Tháng 6 = 66\n(Nguồn số liệu: trích từ ảnh biểu đồ.)"
+    },
+    {
+     "sid": "S4",
+     "file": "BaoCao_SuCo_T05_2026.pdf",
+     "text": "[S4] BaoCao_SuCo_T05_2026.pdf | tr. 1 | Mục: 1. Tổng quan\nTrong tháng 5/2026, Trung tâm giám sát an ninh ghi nhận 1.004 cảnh báo, trong đó 208 cảnh báo được xác nhận là sự cố. Tỷ lệ cảnh báo giả là 79,3%. Thời gian xử lý trung bình một sự cố trong tháng là 54 phút."
+    },
+    {
+     "sid": "S5",
+     "file": "ThongKe_CanhBao_Q4_2025.pdf",
+     "text": "[S5] ThongKe_CanhBao_Q4_2025.pdf | tr. 1 | Mục: 1. Khối lượng cảnh báo theo nguồn\nBảng 1. Số cảnh báo theo nguồn và tháng, quý 4/2025.\nWAF / Quý 4/2025 / Tháng 10 / Tổng = 1915\nWAF / Quý 4/2025 / Tháng 10 / Xác nhận = 106\nWAF / Quý 4/2025 / Tháng 11 / Tổng = 1338\nWAF / Quý 4/2025 / Tháng 11 / Xác nhận = 39\nWAF / Quý 4/2025 / Tháng 12 / Tổng = 11736\nWAF / Quý 4/2025 / Tháng 12 / Xác nhận = 1999\nWAF / Tỷ lệ xác nhận (%) = 14.3\nTổng / Quý 4/2025 / Tháng 10 / Tổng = 32381\nTổng / Quý 4/2025 / Tháng 10 / Xác nhận = 2032\nTổng / Quý 4/2025 / Tháng 11 / Tổng = 48719\nTổng / Quý 4/2025 / Tháng 11 / Xác nhận = 4713\nTổng / Quý 4/2025 / Tháng 12 / Tổng = 57753\nTổng / Quý 4/2025 / Tháng 12 / Xác nhận = 5591\nTổng / Tỷ lệ xác nhận (%) = 8.9\nEmail gateway / Quý 4/2025 / Tháng 10 / Tổng = 15652\nEmail gateway / Quý 4/2025 / Tháng 10 / Xác nhận = 755\nEmail gateway / Quý 4/2025 / Tháng 11 / Tổng = 15417\nEmail gateway / Quý 4/2025 / Tháng 11 / Xác nhận = 1687\nEmail gateway / Quý 4/2025 / Tháng 12 / Tổng = 9184\nEmail gateway / Quý 4/2025 / Tháng 12 / Xác nhận = 1435\nEmail gateway / Tỷ lệ xác nhận (%) = 9.6\nFirewall / Quý 4/2025 / Tháng 10 / Tổng = 3209\nFirewall / Quý 4/2025 / Tháng 10 / Xác nhận = 457\nFirewall / Quý 4/2025 / Tháng 11 / Tổng = 8556\nFirewall / Quý 4/2025 / Tháng 11 / Xác nhận = 711\nFirewall / Quý 4/2025 / Tháng 12 / Tổng = 12983\nFirewall / Quý 4/2025 / Tháng 12 / Xác nhận = 1246\nFirewall / Tỷ lệ xác nhận (%) = 9.8\nProxy web / Quý 4/2025 / Tháng 10 / Tổng = 10093\nProxy web / Quý 4/2025 / Tháng 10 / Xác nhận = 678\nProxy web / Quý 4/2025 / Tháng 11 / Tổng = 14275\nProxy web / Quý 4/2025 / Tháng 11 / Xác nhận = 1791\nProxy web / Quý 4/2025 / Tháng 12 / Tổng = 12868\nProxy web / Quý 4/2025 / Tháng 12 / Xác nhận = 533\nProxy web / Tỷ lệ xác nhận (%) = 8.1\nActive Directory / Quý 4/2025 / Tháng 10 / Tổng = 1512\nActive Directory / Quý 4/2025 / Tháng 10 / Xác nhận = 36\nActive Directory / Quý 4/2025 / Tháng 11 / Tổng = 9133\nActive Directory / Quý 4/2025 / Tháng 11 / Xác nhận = 485\nActive Directory / Quý 4/2025 / Tháng 12 / Tổng = 10982\nActive Directory / Quý 4/2025 / Tháng 12 / Xác nhận = 378\nActive Directory / Tỷ lệ xác nhận (%) = 4.2"
+    },
+    {
+     "sid": "S6",
+     "file": "ThongKe_CanhBao_Q2_2026.pdf",
+     "text": "[S6] ThongKe_CanhBao_Q2_2026.pdf | tr. 2 | Mục: 2. Phân bố theo mức độ và tỷ lệ cảnh báo giả\nHình 2. Tỷ lệ cảnh báo giả theo tháng, quý 2/2026.\nTiêu đề: Tỷ lệ cảnh báo giả (%)\nTỷ lệ cảnh báo giả (%) / Tháng 4 = 82\nTỷ lệ cảnh báo giả (%) / Tháng 5 = 61\nTỷ lệ cảnh báo giả (%) / Tháng 6 = 74\n(Nguồn số liệu: trích từ ảnh biểu đồ.)"
+    }
+   ],
+   "citations": [
+    {
+     "sid": "S1",
+     "file": "ThongKe_CanhBao_Q2_2026.pdf",
+     "page": 1,
+     "elementId": "df392c7290f_p1_tbl1",
+     "quote": "WAF / Quý 2/2026 / Tháng 5 / Tổng = 3350"
+    }
+   ],
+   "retrieved": [
+    {
+     "file": "ThongKe_CanhBao_Q2_2026.pdf",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "table"
+    },
+    {
+     "file": "ThongKe_CanhBao_Q1_2026.docx",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "table"
+    },
+    {
+     "file": "ThongKe_CanhBao_Q2_2026.pdf",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "chart"
+    },
+    {
+     "file": "BaoCao_SuCo_T05_2026.pdf",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "ThongKe_CanhBao_Q4_2025.pdf",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "table"
+    },
+    {
+     "file": "ThongKe_CanhBao_Q2_2026.pdf",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "chart"
+    },
+    {
+     "file": "ThongKe_CanhBao_Q3_2026.pdf",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "table"
+    },
+    {
+     "file": "BangAnh_ThongKe_CanhBao_2026.pdf",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "table"
+    }
+   ],
+   "numsTotal": 1,
+   "numsBad": 0,
+   "contextHasAnswer": true,
+   "rank": 1,
+   "recall5": true,
+   "rr": 1.0,
+   "correct": true,
+   "allSourcesCited": true,
+   "falseRefusal": false,
+   "citeTotal": 1,
+   "citeGood": 1,
+   "citePaged": 1,
+   "citeGoodDoc": 1
+  },
+  {
+   "id": "q046",
+   "type": "table",
+   "skill": "tableCalc",
+   "split": "dev",
+   "question": "Tháng 8 quý 3/2026, nguồn Email gateway sinh ra tổng cộng bao nhiêu cảnh báo?",
+   "goldFile": "ThongKe_CanhBao_Q3_2026.pdf",
+   "goldPage": 1,
+   "status": "answered",
+   "answer": "**Email gateway** sinh ra **4.507** cảnh báo trong tháng 8/2026.",
+   "seconds": 172.08,
+   "case": null,
+   "weight": 1,
+   "rewritten": null,
+   "jsonErrors": 0,
+   "jsonFailed": false,
+   "rechecked": false,
+   "think": "plan",
+   "calc": null,
+   "checks": [
+    [
+     "L1",
+     true
+    ],
+    [
+     "L2",
+     true
+    ],
+    [
+     "L3",
+     true
+    ],
+    [
+     "L4",
+     true
+    ]
+   ],
+   "sources": [
+    {
+     "sid": "S1",
+     "file": "ThongKe_CanhBao_Q3_2026.pdf",
+     "text": "[S1] ThongKe_CanhBao_Q3_2026.pdf | tr. 1 | Mục: 1. Khối lượng cảnh báo theo nguồn\nBảng 1. Số cảnh báo theo nguồn và tháng, quý 3/2026.\nEmail gateway / Quý 3/2026 / Tháng 7 / Tổng = 2544\nEmail gateway / Quý 3/2026 / Tháng 7 / Xác nhận = 434\nEmail gateway / Quý 3/2026 / Tháng 8 / Tổng = 4507\nEmail gateway / Quý 3/2026 / Tháng 8 / Xác nhận = 334\nEmail gateway / Quý 3/2026 / Tháng 9 / Tổng = 11554\nEmail gateway / Quý 3/2026 / Tháng 9 / Xác nhận = 1085\nEmail gateway / Tỷ lệ xác nhận (%) = 10\nTổng / Quý 3/2026 / Tháng 7 / Tổng = 41051\nTổng / Quý 3/2026 / Tháng 7 / Xác nhận = 5399\nTổng / Quý 3/2026 / Tháng 8 / Tổng = 48847\nTổng / Quý 3/2026 / Tháng 8 / Xác nhận = 4687\nTổng / Quý 3/2026 / Tháng 9 / Tổng = 48223\nTổng / Quý 3/2026 / Tháng 9 / Xác nhận = 4479\nTổng / Tỷ lệ xác nhận (%) = 10.5\nFirewall / Quý 3/2026 / Tháng 7 / Tổng = 10489\nFirewall / Quý 3/2026 / Tháng 7 / Xác nhận = 961\nFirewall / Quý 3/2026 / Tháng 8 / Tổng = 2970\nFirewall / Quý 3/2026 / Tháng 8 / Xác nhận = 120\nFirewall / Quý 3/2026 / Tháng 9 / Tổng = 9316\nFirewall / Quý 3/2026 / Tháng 9 / Xác nhận = 792\nFirewall / Tỷ lệ xác nhận (%) = 8.2\nEDR / Quý 3/2026 / Tháng 7 / Tổng = 2172\nEDR / Quý 3/2026 / Tháng 7 / Xác nhận = 47\nEDR / Quý 3/2026 / Tháng 8 / Tổng = 17360\nEDR / Quý 3/2026 / Tháng 8 / Xác nhận = 459\nEDR / Quý 3/2026 / Tháng 9 / Tổng = 8337\nEDR / Quý 3/2026 / Tháng 9 / Xác nhận = 976\nEDR / Tỷ lệ xác nhận (%) = 5.3\nActive Directory / Quý 3/2026 / Tháng 7 / Tổng = 11151\nActive Directory / Quý 3/2026 / Tháng 7 / Xác nhận = 1922\nActive Directory / Quý 3/2026 / Tháng 8 / Tổng = 12830\nActive Directory / Quý 3/2026 / Tháng 8 / Xác nhận = 1988\nActive Directory / Quý 3/2026 / Tháng 9 / Tổng = 17657\nActive Directory / Quý 3/2026 / Tháng 9 / Xác nhận = 1455\nActive Directory / Tỷ lệ xác nhận (%) = 12.9\nProxy web / Quý 3/2026 / Tháng 7 / Tổng = 14695\nProxy web / Quý 3/2026 / Tháng 7 / Xác nhận = 2035\nProxy web / Quý 3/2026 / Tháng 8 / Tổng = 11180\nProxy web / Quý 3/2026 / Tháng 8 / Xác nhận = 1786\nProxy web / Quý 3/2026 / Tháng 9 / Tổng = 1359\nProxy web / Quý 3/2026 / Tháng 9 / Xác nhận = 171\nProxy web / Tỷ lệ xác nhận (%) = 14.7"
+    },
+    {
+     "sid": "S2",
+     "file": "ThongKe_CanhBao_Q1_2026.docx",
+     "text": "[S2] ThongKe_CanhBao_Q1_2026.docx | Tài liệu: THỐNG KÊ CẢNH BÁO SIEM QUÝ 1/2026 | tr. 1 | Mục: 1. Khối lượng cảnh báo theo nguồn\nBảng 1. Số cảnh báo theo nguồn và tháng, quý 1/2026.\nEmail gateway / Quý 1/2026 / Tháng 1 / Tổng = 16416\nEmail gateway / Quý 1/2026 / Tháng 1 / Xác nhận = 2084\nEmail gateway / Quý 1/2026 / Tháng 2 / Tổng = 5516\nEmail gateway / Quý 1/2026 / Tháng 2 / Xác nhận = 526\nEmail gateway / Quý 1/2026 / Tháng 3 / Tổng = 1712\nEmail gateway / Quý 1/2026 / Tháng 3 / Xác nhận = 158\nEmail gateway / Tỷ lệ xác nhận (%) = 11.7\nTổng / Quý 1/2026 / Tháng 1 / Tổng = 36042\nTổng / Quý 1/2026 / Tháng 1 / Xác nhận = 4865\nTổng / Quý 1/2026 / Tháng 2 / Tổng = 56314\nTổng / Quý 1/2026 / Tháng 2 / Xác nhận = 7192\nTổng / Quý 1/2026 / Tháng 3 / Tổng = 45238\nTổng / Quý 1/2026 / Tháng 3 / Xác nhận = 3791\nTổng / Tỷ lệ xác nhận (%) = 11.5\nEDR / Quý 1/2026 / Tháng 1 / Tổng = 1966\nEDR / Quý 1/2026 / Tháng 1 / Xác nhận = 353\nEDR / Quý 1/2026 / Tháng 2 / Tổng = 13784\nEDR / Quý 1/2026 / Tháng 2 / Xác nhận = 1843\nEDR / Quý 1/2026 / Tháng 3 / Tổng = 1822\nEDR / Quý 1/2026 / Tháng 3 / Xác nhận = 198\nEDR / Tỷ lệ xác nhận (%) = 13.6\nWAF / Quý 1/2026 / Tháng 1 / Tổng = 10646\nWAF / Quý 1/2026 / Tháng 1 / Xác nhận = 1667\nWAF / Quý 1/2026 / Tháng 2 / Tổng = 5316\nWAF / Quý 1/2026 / Tháng 2 / Xác nhận = 422\nWAF / Quý 1/2026 / Tháng 3 / Tổng = 15526\nWAF / Quý 1/2026 / Tháng 3 / Xác nhận = 362\nWAF / Tỷ lệ xác nhận (%) = 7.8\nFirewall / Quý 1/2026 / Tháng 1 / Tổng = 3040\nFirewall / Quý 1/2026 / Tháng 1 / Xác nhận = 341\nFirewall / Quý 1/2026 / Tháng 2 / Tổng = 16380\nFirewall / Quý 1/2026 / Tháng 2 / Xác nhận = 2875\nFirewall / Quý 1/2026 / Tháng 3 / Tổng = 14425\nFirewall / Quý 1/2026 / Tháng 3 / Xác nhận = 1427\nFirewall / Tỷ lệ xác nhận (%) = 13.7\nProxy web / Quý 1/2026 / Tháng 1 / Tổng = 3974\nProxy web / Quý 1/2026 / Tháng 1 / Xác nhận = 420\nProxy web / Quý 1/2026 / Tháng 2 / Tổng = 15318\nProxy web / Quý 1/2026 / Tháng 2 / Xác nhận = 1526\nProxy web / Quý 1/2026 / Tháng 3 / Tổng = 11753\nProxy web / Quý 1/2026 / Tháng 3 / Xác nhận = 1646\nProxy web / Tỷ lệ xác nhận (%) = 11.6"
+    },
+    {
+     "sid": "S3",
+     "file": "ThongKe_CanhBao_Q2_2026.pdf",
+     "text": "[S3] ThongKe_CanhBao_Q2_2026.pdf | tr. 1 | Mục: 1. Khối lượng cảnh báo theo nguồn\nBảng 1. Số cảnh báo theo nguồn và tháng, quý 2/2026.\nEmail gateway / Quý 2/2026 / Tháng 4 / Tổng = 1863\nEmail gateway / Quý 2/2026 / Tháng 4 / Xác nhận = 81\nEmail gateway / Quý 2/2026 / Tháng 5 / Tổng = 8901\nEmail gateway / Quý 2/2026 / Tháng 5 / Xác nhận = 767\nEmail gateway / Quý 2/2026 / Tháng 6 / Tổng = 16360\nEmail gateway / Quý 2/2026 / Tháng 6 / Xác nhận = 2330\nEmail gateway / Tỷ lệ xác nhận (%) = 11.7\nTổng / Quý 2/2026 / Tháng 4 / Tổng = 31297\nTổng / Quý 2/2026 / Tháng 4 / Xác nhận = 2637\nTổng / Quý 2/2026 / Tháng 5 / Tổng = 36770\nTổng / Quý 2/2026 / Tháng 5 / Xác nhận = 3472\nTổng / Quý 2/2026 / Tháng 6 / Tổng = 45996\nTổng / Quý 2/2026 / Tháng 6 / Xác nhận = 5589\nTổng / Tỷ lệ xác nhận (%) = 10.3\nFirewall / Quý 2/2026 / Tháng 4 / Tổng = 7937\nFirewall / Quý 2/2026 / Tháng 4 / Xác nhận = 347\nFirewall / Quý 2/2026 / Tháng 5 / Tổng = 7026\nFirewall / Quý 2/2026 / Tháng 5 / Xác nhận = 462\nFirewall / Quý 2/2026 / Tháng 6 / Tổng = 11062\nFirewall / Quý 2/2026 / Tháng 6 / Xác nhận = 1087\nFirewall / Tỷ lệ xác nhận (%) = 7.3\nWAF / Quý 2/2026 / Tháng 4 / Tổng = 15459\nWAF / Quý 2/2026 / Tháng 4 / Xác nhận = 1790\nWAF / Quý 2/2026 / Tháng 5 / Tổng = 3350\nWAF / Quý 2/2026 / Tháng 5 / Xác nhận = 230\nWAF / Quý 2/2026 / Tháng 6 / Tổng = 8021\nWAF / Quý 2/2026 / Tháng 6 / Xác nhận = 1244\nWAF / Tỷ lệ xác nhận (%) = 12.2\nEDR / Quý 2/2026 / Tháng 4 / Tổng = 4859\nEDR / Quý 2/2026 / Tháng 4 / Xác nhận = 377\nEDR / Quý 2/2026 / Tháng 5 / Tổng = 3990\nEDR / Quý 2/2026 / Tháng 5 / Xác nhận = 228\nEDR / Quý 2/2026 / Tháng 6 / Tổng = 7341\nEDR / Quý 2/2026 / Tháng 6 / Xác nhận = 658\nEDR / Tỷ lệ xác nhận (%) = 7.8\nProxy web / Quý 2/2026 / Tháng 4 / Tổng = 1179\nProxy web / Quý 2/2026 / Tháng 4 / Xác nhận = 42\nProxy web / Quý 2/2026 / Tháng 5 / Tổng = 13503\nProxy web / Quý 2/2026 / Tháng 5 / Xác nhận = 1785\nProxy web / Quý 2/2026 / Tháng 6 / Tổng = 3212\nProxy web / Quý 2/2026 / Tháng 6 / Xác nhận = 270\nProxy web / Tỷ lệ xác nhận (%) = 11.7"
+    },
+    {
+     "sid": "S4",
+     "file": "BaoCao_SuCo_T08_2026.pdf",
+     "text": "[S4] BaoCao_SuCo_T08_2026.pdf | tr. 1 | Mục: 1. Tổng quan\nTrong tháng 8/2026, Trung tâm giám sát an ninh ghi nhận 2.063 cảnh báo, trong đó 280 cảnh báo được xác nhận là sự cố. Tỷ lệ cảnh báo giả là 86,4%. Thời gian xử lý trung bình một sự cố trong tháng là 35 phút."
+    },
+    {
+     "sid": "S5",
+     "file": "ThongKe_CanhBao_Q3_2026.pdf",
+     "text": "[S5] ThongKe_CanhBao_Q3_2026.pdf | tr. 2 | Mục: 2. Phân bố theo mức độ và tỷ lệ cảnh báo giả\nHình 1. Cảnh báo xác nhận theo mức độ, quý 3/2026.\nTiêu đề: Cảnh báo xác nhận theo mức độ\nCao / Tháng 7 = 300 (ước lượng)\nCao / Tháng 8 = 160 (ước lượng)\nCao / Tháng 9 = 230 (ước lượng)\nTrung bình / Tháng 7 = 110 (ước lượng)\nTrung bình / Tháng 8 = 360 (ước lượng)\nTrung bình / Tháng 9 = 190 (ước lượng)\nThấp / Tháng 7 = 320 (ước lượng)\nThấp / Tháng 8 = 340 (ước lượng)\nThấp / Tháng 9 = 180 (ước lượng)\n(Nguồn số liệu: trích từ ảnh biểu đồ, có giá trị ước lượng.)"
+    },
+    {
+     "sid": "S6",
+     "file": "ThongKe_CanhBao_Q3_2026.pdf",
+     "text": "[S6] ThongKe_CanhBao_Q3_2026.pdf | tr. 2 | Mục: 2. Phân bố theo mức độ và tỷ lệ cảnh báo giả\nHình 2. Tỷ lệ cảnh báo giả theo tháng, quý 3/2026.\nTiêu đề: Tỷ lệ cảnh báo giả (%)\nTỷ lệ cảnh báo giả (%) / Tháng 7 = 89 (ước lượng)\nTỷ lệ cảnh báo giả (%) / Tháng 8 = 86.5 (ước lượng)\nTỷ lệ cảnh báo giả (%) / Tháng 9 = 70\n(Nguồn số liệu: trích từ ảnh biểu đồ, có giá trị ước lượng.)"
+    }
+   ],
+   "citations": [
+    {
+     "sid": "S1",
+     "file": "ThongKe_CanhBao_Q3_2026.pdf",
+     "page": 1,
+     "elementId": "d9a4e302489_p1_tbl1",
+     "quote": "Email gateway / Quý 3/2026 / Tháng 8 / Tổng = 4507"
+    }
+   ],
+   "retrieved": [
+    {
+     "file": "ThongKe_CanhBao_Q3_2026.pdf",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "table"
+    },
+    {
+     "file": "ThongKe_CanhBao_Q1_2026.docx",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "table"
+    },
+    {
+     "file": "ThongKe_CanhBao_Q2_2026.pdf",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "table"
+    },
+    {
+     "file": "BaoCao_SuCo_T08_2026.pdf",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "ThongKe_CanhBao_Q3_2026.pdf",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "chart"
+    },
+    {
+     "file": "ThongKe_CanhBao_Q4_2025.pdf",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "table"
+    },
+    {
+     "file": "ThongKe_CanhBao_Q3_2026.pdf",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "chart"
+    },
+    {
+     "file": "BangAnh_ThongKe_CanhBao_2026.pdf",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "table"
+    }
+   ],
+   "numsTotal": 1,
+   "numsBad": 0,
+   "contextHasAnswer": true,
+   "rank": 1,
+   "recall5": true,
+   "rr": 1.0,
+   "correct": true,
+   "allSourcesCited": true,
+   "falseRefusal": false,
+   "citeTotal": 1,
+   "citeGood": 1,
+   "citePaged": 1,
+   "citeGoodDoc": 1
+  },
+  {
+   "id": "q083",
+   "type": "table",
+   "skill": "tableCalc",
+   "split": "heldOut",
+   "question": "Tuần 43/2026, lượng nhật ký trung bình mỗi ngày từ EDR là bao nhiêu GB?",
+   "goldFile": "NhatKy_VanHanh_SIEM_Tuan43_2026.txt",
+   "goldPage": null,
+   "status": "answered",
+   "answer": "**Tuần 43/2026**, lượng nhật ký trung bình mỗi ngày từ **EDR** là **200.4 GB**.",
+   "seconds": 336.05,
+   "case": null,
+   "weight": 1,
+   "rewritten": null,
+   "jsonErrors": 0,
+   "jsonFailed": false,
+   "rechecked": false,
+   "think": "plan",
+   "calc": null,
+   "checks": [
+    [
+     "L1",
+     true
+    ],
+    [
+     "L2",
+     true
+    ],
+    [
+     "L3",
+     true
+    ],
+    [
+     "L4",
+     true
+    ]
+   ],
+   "sources": [
+    {
+     "sid": "S1",
+     "file": "NhatKy_VanHanh_SIEM_Tuan43_2026.txt",
+     "text": "[S1] NhatKy_VanHanh_SIEM_Tuan43_2026.txt | dòng 9–17 | Mục: 1. LƯU LƯỢNG NHẬT KÝ\nBảng\nEDR / Trung bình = 200.4\nEDR / Cao nhất = 235.8\nWAF / Trung bình = 107\nWAF / Cao nhất = 123\nActive Directory / Trung bình = 136.4\nActive Directory / Cao nhất = 171.2\nProxy web / Trung bình = 66.2\nProxy web / Cao nhất = 79\nFirewall / Trung bình = 86.5\nFirewall / Cao nhất = 99.8"
+    },
+    {
+     "sid": "S2",
+     "file": "NhatKy_VanHanh_SIEM_Tuan46_2026.txt",
+     "text": "[S2] NhatKy_VanHanh_SIEM_Tuan46_2026.txt | dòng 9–17 | Mục: 1. LƯU LƯỢNG NHẬT KÝ\nBảng\nEDR / Trung bình = 52.1\nEDR / Cao nhất = 60.6\nFirewall / Trung bình = 184.8\nFirewall / Cao nhất = 198.5\nActive Directory / Trung bình = 213.1\nActive Directory / Cao nhất = 249.6\nWAF / Trung bình = 47.6\nWAF / Cao nhất = 55\nProxy web / Trung bình = 124.8\nProxy web / Cao nhất = 158.8"
+    },
+    {
+     "sid": "S3",
+     "file": "NhatKy_VanHanh_SIEM_Tuan47_2026.txt",
+     "text": "[S3] NhatKy_VanHanh_SIEM_Tuan47_2026.txt | dòng 9–17 | Mục: 1. LƯU LƯỢNG NHẬT KÝ\nBảng\nEDR / Trung bình = 88.2\nEDR / Cao nhất = 105.6\nWAF / Trung bình = 155.9\nWAF / Cao nhất = 179.2\nFirewall / Trung bình = 89.2\nFirewall / Cao nhất = 103.9\nEmail gateway / Trung bình = 34.6\nEmail gateway / Cao nhất = 43.9\nProxy web / Trung bình = 114.7\nProxy web / Cao nhất = 137.3"
+    },
+    {
+     "sid": "S4",
+     "file": "NhatKy_VanHanh_SIEM_Tuan45_2026.txt",
+     "text": "[S4] NhatKy_VanHanh_SIEM_Tuan45_2026.txt | dòng 9–17 | Mục: 1. LƯU LƯỢNG NHẬT KÝ\nBảng\nEDR / Trung bình = 24.7\nEDR / Cao nhất = 26.6\nActive Directory / Trung bình = 33.7\nActive Directory / Cao nhất = 43.3\nProxy web / Trung bình = 10.8\nProxy web / Cao nhất = 12.9\nEmail gateway / Trung bình = 204.3\nEmail gateway / Cao nhất = 254.9\nWAF / Trung bình = 98.2\nWAF / Cao nhất = 104.5"
+    },
+    {
+     "sid": "S5",
+     "file": "NhatKy_VanHanh_SIEM_Tuan44_2026.txt",
+     "text": "[S5] NhatKy_VanHanh_SIEM_Tuan44_2026.txt | dòng 9–17 | Mục: 1. LƯU LƯỢNG NHẬT KÝ\nBảng\nEDR / Trung bình = 22.1\nEDR / Cao nhất = 26.2\nWAF / Trung bình = 126.7\nWAF / Cao nhất = 136.5\nFirewall / Trung bình = 89.5\nFirewall / Cao nhất = 112.7\nEmail gateway / Trung bình = 18\nEmail gateway / Cao nhất = 19.9\nActive Directory / Trung bình = 213.9\nActive Directory / Cao nhất = 257.7"
+    },
+    {
+     "sid": "S6",
+     "file": "ThongKe_CanhBao_Q1_2026.docx",
+     "text": "[S6] ThongKe_CanhBao_Q1_2026.docx | Tài liệu: THỐNG KÊ CẢNH BÁO SIEM QUÝ 1/2026 | tr. 1 | Mục: 1. Khối lượng cảnh báo theo nguồn\nBảng 1. Số cảnh báo theo nguồn và tháng, quý 1/2026.\nEDR / Quý 1/2026 / Tháng 1 / Tổng = 1966\nEDR / Quý 1/2026 / Tháng 1 / Xác nhận = 353\nEDR / Quý 1/2026 / Tháng 2 / Tổng = 13784\nEDR / Quý 1/2026 / Tháng 2 / Xác nhận = 1843\nEDR / Quý 1/2026 / Tháng 3 / Tổng = 1822\nEDR / Quý 1/2026 / Tháng 3 / Xác nhận = 198\nEDR / Tỷ lệ xác nhận (%) = 13.6\nEmail gateway / Quý 1/2026 / Tháng 1 / Tổng = 16416\nEmail gateway / Quý 1/2026 / Tháng 1 / Xác nhận = 2084\nEmail gateway / Quý 1/2026 / Tháng 2 / Tổng = 5516\nEmail gateway / Quý 1/2026 / Tháng 2 / Xác nhận = 526\nEmail gateway / Quý 1/2026 / Tháng 3 / Tổng = 1712\nEmail gateway / Quý 1/2026 / Tháng 3 / Xác nhận = 158\nEmail gateway / Tỷ lệ xác nhận (%) = 11.7\nWAF / Quý 1/2026 / Tháng 1 / Tổng = 10646\nWAF / Quý 1/2026 / Tháng 1 / Xác nhận = 1667\nWAF / Quý 1/2026 / Tháng 2 / Tổng = 5316\nWAF / Quý 1/2026 / Tháng 2 / Xác nhận = 422\nWAF / Quý 1/2026 / Tháng 3 / Tổng = 15526\nWAF / Quý 1/2026 / Tháng 3 / Xác nhận = 362\nWAF / Tỷ lệ xác nhận (%) = 7.8\nFirewall / Quý 1/2026 / Tháng 1 / Tổng = 3040\nFirewall / Quý 1/2026 / Tháng 1 / Xác nhận = 341\nFirewall / Quý 1/2026 / Tháng 2 / Tổng = 16380\nFirewall / Quý 1/2026 / Tháng 2 / Xác nhận = 2875\nFirewall / Quý 1/2026 / Tháng 3 / Tổng = 14425\nFirewall / Quý 1/2026 / Tháng 3 / Xác nhận = 1427\nFirewall / Tỷ lệ xác nhận (%) = 13.7\nProxy web / Quý 1/2026 / Tháng 1 / Tổng = 3974\nProxy web / Quý 1/2026 / Tháng 1 / Xác nhận = 420\nProxy web / Quý 1/2026 / Tháng 2 / Tổng = 15318\nProxy web / Quý 1/2026 / Tháng 2 / Xác nhận = 1526\nProxy web / Quý 1/2026 / Tháng 3 / Tổng = 11753\nProxy web / Quý 1/2026 / Tháng 3 / Xác nhận = 1646\nProxy web / Tỷ lệ xác nhận (%) = 11.6\nTổng / Quý 1/2026 / Tháng 1 / Tổng = 36042\nTổng / Quý 1/2026 / Tháng 1 / Xác nhận = 4865\nTổng / Quý 1/2026 / Tháng 2 / Tổng = 56314\nTổng / Quý 1/2026 / Tháng 2 / Xác nhận = 7192\nTổng / Quý 1/2026 / Tháng 3 / Tổng = 45238\nTổng / Quý 1/2026 / Tháng 3 / Xác nhận = 3791\nTổng / Tỷ lệ xác nhận (%) = 11.5"
+    }
+   ],
+   "citations": [
+    {
+     "sid": "S1",
+     "file": "NhatKy_VanHanh_SIEM_Tuan43_2026.txt",
+     "page": null,
+     "elementId": "d79873ad01c_l9_tbl1",
+     "quote": "EDR / Trung bình = 200.4"
+    }
+   ],
+   "retrieved": [
+    {
+     "file": "NhatKy_VanHanh_SIEM_Tuan43_2026.txt",
+     "pages": [
+      null,
+      null
+     ],
+     "type": "table"
+    },
+    {
+     "file": "NhatKy_VanHanh_SIEM_Tuan46_2026.txt",
+     "pages": [
+      null,
+      null
+     ],
+     "type": "table"
+    },
+    {
+     "file": "NhatKy_VanHanh_SIEM_Tuan47_2026.txt",
+     "pages": [
+      null,
+      null
+     ],
+     "type": "table"
+    },
+    {
+     "file": "NhatKy_VanHanh_SIEM_Tuan45_2026.txt",
+     "pages": [
+      null,
+      null
+     ],
+     "type": "table"
+    },
+    {
+     "file": "NhatKy_VanHanh_SIEM_Tuan44_2026.txt",
+     "pages": [
+      null,
+      null
+     ],
+     "type": "table"
+    },
+    {
+     "file": "ThongKe_CanhBao_Q1_2026.docx",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "table"
+    },
+    {
+     "file": "ThongKe_CanhBao_Q3_2026.pdf",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "table"
+    },
+    {
+     "file": "ThongKe_CanhBao_Q2_2026.pdf",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "table"
+    }
+   ],
+   "numsTotal": 1,
+   "numsBad": 0,
+   "contextHasAnswer": true,
+   "rank": 1,
+   "recall5": true,
+   "rr": 1.0,
+   "correct": true,
+   "allSourcesCited": true,
+   "falseRefusal": false,
+   "citeTotal": 1,
+   "citeGood": 1,
+   "citePaged": 0,
+   "citeGoodDoc": 1
+  },
+  {
+   "id": "q085",
+   "type": "table",
+   "skill": "tableCalc",
+   "split": "dev",
+   "question": "Tuần 44/2026, lượng nhật ký trung bình mỗi ngày từ WAF là bao nhiêu GB?",
+   "goldFile": "NhatKy_VanHanh_SIEM_Tuan44_2026.txt",
+   "goldPage": null,
+   "status": "answered",
+   "answer": "**Tuần 44/2026**, lượng nhật ký trung bình mỗi ngày từ **WAF** là **126.7** GB [S1].",
+   "seconds": 318.7,
+   "case": null,
+   "weight": 1,
+   "rewritten": null,
+   "jsonErrors": 0,
+   "jsonFailed": false,
+   "rechecked": false,
+   "think": "plan",
+   "calc": null,
+   "checks": [
+    [
+     "L1",
+     true
+    ],
+    [
+     "L2",
+     true
+    ],
+    [
+     "L3",
+     true
+    ],
+    [
+     "L4",
+     true
+    ]
+   ],
+   "sources": [
+    {
+     "sid": "S1",
+     "file": "NhatKy_VanHanh_SIEM_Tuan44_2026.txt",
+     "text": "[S1] NhatKy_VanHanh_SIEM_Tuan44_2026.txt | dòng 9–17 | Mục: 1. LƯU LƯỢNG NHẬT KÝ\nBảng\nWAF / Trung bình = 126.7\nWAF / Cao nhất = 136.5\nFirewall / Trung bình = 89.5\nFirewall / Cao nhất = 112.7\nEmail gateway / Trung bình = 18\nEmail gateway / Cao nhất = 19.9\nActive Directory / Trung bình = 213.9\nActive Directory / Cao nhất = 257.7\nEDR / Trung bình = 22.1\nEDR / Cao nhất = 26.2"
+    },
+    {
+     "sid": "S2",
+     "file": "NhatKy_VanHanh_SIEM_Tuan45_2026.txt",
+     "text": "[S2] NhatKy_VanHanh_SIEM_Tuan45_2026.txt | dòng 9–17 | Mục: 1. LƯU LƯỢNG NHẬT KÝ\nBảng\nWAF / Trung bình = 98.2\nWAF / Cao nhất = 104.5\nActive Directory / Trung bình = 33.7\nActive Directory / Cao nhất = 43.3\nProxy web / Trung bình = 10.8\nProxy web / Cao nhất = 12.9\nEmail gateway / Trung bình = 204.3\nEmail gateway / Cao nhất = 254.9\nEDR / Trung bình = 24.7\nEDR / Cao nhất = 26.6"
+    },
+    {
+     "sid": "S3",
+     "file": "NhatKy_VanHanh_SIEM_Tuan46_2026.txt",
+     "text": "[S3] NhatKy_VanHanh_SIEM_Tuan46_2026.txt | dòng 9–17 | Mục: 1. LƯU LƯỢNG NHẬT KÝ\nBảng\nWAF / Trung bình = 47.6\nWAF / Cao nhất = 55\nFirewall / Trung bình = 184.8\nFirewall / Cao nhất = 198.5\nActive Directory / Trung bình = 213.1\nActive Directory / Cao nhất = 249.6\nProxy web / Trung bình = 124.8\nProxy web / Cao nhất = 158.8\nEDR / Trung bình = 52.1\nEDR / Cao nhất = 60.6"
+    },
+    {
+     "sid": "S4",
+     "file": "NhatKy_VanHanh_SIEM_Tuan47_2026.txt",
+     "text": "[S4] NhatKy_VanHanh_SIEM_Tuan47_2026.txt | dòng 9–17 | Mục: 1. LƯU LƯỢNG NHẬT KÝ\nBảng\nWAF / Trung bình = 155.9\nWAF / Cao nhất = 179.2\nEDR / Trung bình = 88.2\nEDR / Cao nhất = 105.6\nFirewall / Trung bình = 89.2\nFirewall / Cao nhất = 103.9\nEmail gateway / Trung bình = 34.6\nEmail gateway / Cao nhất = 43.9\nProxy web / Trung bình = 114.7\nProxy web / Cao nhất = 137.3"
+    },
+    {
+     "sid": "S5",
+     "file": "NhatKy_VanHanh_SIEM_Tuan43_2026.txt",
+     "text": "[S5] NhatKy_VanHanh_SIEM_Tuan43_2026.txt | dòng 9–17 | Mục: 1. LƯU LƯỢNG NHẬT KÝ\nBảng\nWAF / Trung bình = 107\nWAF / Cao nhất = 123\nEDR / Trung bình = 200.4\nEDR / Cao nhất = 235.8\nActive Directory / Trung bình = 136.4\nActive Directory / Cao nhất = 171.2\nProxy web / Trung bình = 66.2\nProxy web / Cao nhất = 79\nFirewall / Trung bình = 86.5\nFirewall / Cao nhất = 99.8"
+    },
+    {
+     "sid": "S6",
+     "file": "ThongKe_CanhBao_Q2_2026.pdf",
+     "text": "[S6] ThongKe_CanhBao_Q2_2026.pdf | tr. 1 | Mục: 1. Khối lượng cảnh báo theo nguồn\nBảng 1. Số cảnh báo theo nguồn và tháng, quý 2/2026.\nWAF / Quý 2/2026 / Tháng 4 / Tổng = 15459\nWAF / Quý 2/2026 / Tháng 4 / Xác nhận = 1790\nWAF / Quý 2/2026 / Tháng 5 / Tổng = 3350\nWAF / Quý 2/2026 / Tháng 5 / Xác nhận = 230\nWAF / Quý 2/2026 / Tháng 6 / Tổng = 8021\nWAF / Quý 2/2026 / Tháng 6 / Xác nhận = 1244\nWAF / Tỷ lệ xác nhận (%) = 12.2\nFirewall / Quý 2/2026 / Tháng 4 / Tổng = 7937\nFirewall / Quý 2/2026 / Tháng 4 / Xác nhận = 347\nFirewall / Quý 2/2026 / Tháng 5 / Tổng = 7026\nFirewall / Quý 2/2026 / Tháng 5 / Xác nhận = 462\nFirewall / Quý 2/2026 / Tháng 6 / Tổng = 11062\nFirewall / Quý 2/2026 / Tháng 6 / Xác nhận = 1087\nFirewall / Tỷ lệ xác nhận (%) = 7.3\nEDR / Quý 2/2026 / Tháng 4 / Tổng = 4859\nEDR / Quý 2/2026 / Tháng 4 / Xác nhận = 377\nEDR / Quý 2/2026 / Tháng 5 / Tổng = 3990\nEDR / Quý 2/2026 / Tháng 5 / Xác nhận = 228\nEDR / Quý 2/2026 / Tháng 6 / Tổng = 7341\nEDR / Quý 2/2026 / Tháng 6 / Xác nhận = 658\nEDR / Tỷ lệ xác nhận (%) = 7.8\nProxy web / Quý 2/2026 / Tháng 4 / Tổng = 1179\nProxy web / Quý 2/2026 / Tháng 4 / Xác nhận = 42\nProxy web / Quý 2/2026 / Tháng 5 / Tổng = 13503\nProxy web / Quý 2/2026 / Tháng 5 / Xác nhận = 1785\nProxy web / Quý 2/2026 / Tháng 6 / Tổng = 3212\nProxy web / Quý 2/2026 / Tháng 6 / Xác nhận = 270\nProxy web / Tỷ lệ xác nhận (%) = 11.7\nEmail gateway / Quý 2/2026 / Tháng 4 / Tổng = 1863\nEmail gateway / Quý 2/2026 / Tháng 4 / Xác nhận = 81\nEmail gateway / Quý 2/2026 / Tháng 5 / Tổng = 8901\nEmail gateway / Quý 2/2026 / Tháng 5 / Xác nhận = 767\nEmail gateway / Quý 2/2026 / Tháng 6 / Tổng = 16360\nEmail gateway / Quý 2/2026 / Tháng 6 / Xác nhận = 2330\nEmail gateway / Tỷ lệ xác nhận (%) = 11.7\nTổng / Quý 2/2026 / Tháng 4 / Tổng = 31297\nTổng / Quý 2/2026 / Tháng 4 / Xác nhận = 2637\nTổng / Quý 2/2026 / Tháng 5 / Tổng = 36770\nTổng / Quý 2/2026 / Tháng 5 / Xác nhận = 3472\nTổng / Quý 2/2026 / Tháng 6 / Tổng = 45996\nTổng / Quý 2/2026 / Tháng 6 / Xác nhận = 5589\nTổng / Tỷ lệ xác nhận (%) = 10.3"
+    }
+   ],
+   "citations": [
+    {
+     "sid": "S1",
+     "file": "NhatKy_VanHanh_SIEM_Tuan44_2026.txt",
+     "page": null,
+     "elementId": "d889ed350b5_l9_tbl1",
+     "quote": "WAF / Trung bình = 126.7"
+    }
+   ],
+   "retrieved": [
+    {
+     "file": "NhatKy_VanHanh_SIEM_Tuan44_2026.txt",
+     "pages": [
+      null,
+      null
+     ],
+     "type": "table"
+    },
+    {
+     "file": "NhatKy_VanHanh_SIEM_Tuan45_2026.txt",
+     "pages": [
+      null,
+      null
+     ],
+     "type": "table"
+    },
+    {
+     "file": "NhatKy_VanHanh_SIEM_Tuan46_2026.txt",
+     "pages": [
+      null,
+      null
+     ],
+     "type": "table"
+    },
+    {
+     "file": "NhatKy_VanHanh_SIEM_Tuan47_2026.txt",
+     "pages": [
+      null,
+      null
+     ],
+     "type": "table"
+    },
+    {
+     "file": "NhatKy_VanHanh_SIEM_Tuan43_2026.txt",
+     "pages": [
+      null,
+      null
+     ],
+     "type": "table"
+    },
+    {
+     "file": "ThongKe_CanhBao_Q2_2026.pdf",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "table"
+    },
+    {
+     "file": "ThongKe_CanhBao_Q1_2026.docx",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "table"
+    },
+    {
+     "file": "NhatKy_VanHanh_SIEM_Tuan44_2026.txt",
+     "pages": [
+      null,
+      null
+     ],
+     "type": "paragraph"
+    }
+   ],
+   "numsTotal": 1,
+   "numsBad": 0,
+   "contextHasAnswer": true,
+   "rank": 1,
+   "recall5": true,
+   "rr": 1.0,
+   "correct": true,
+   "allSourcesCited": true,
+   "falseRefusal": false,
+   "citeTotal": 1,
+   "citeGood": 1,
+   "citePaged": 0,
+   "citeGoodDoc": 1
+  },
+  {
+   "id": "q087",
+   "type": "table",
+   "skill": "tableCalc",
+   "split": "dev",
+   "question": "Tuần 45/2026, lượng nhật ký trung bình mỗi ngày từ Active Directory là bao nhiêu GB?",
+   "goldFile": "NhatKy_VanHanh_SIEM_Tuan45_2026.txt",
+   "goldPage": null,
+   "status": "answered",
+   "answer": "**Tuần 45/2026**, lượng nhật ký trung bình mỗi ngày từ **Active Directory** là **33.7 GB/ngày**.",
+   "seconds": 320.01,
+   "case": null,
+   "weight": 1,
+   "rewritten": null,
+   "jsonErrors": 0,
+   "jsonFailed": false,
+   "rechecked": false,
+   "think": "plan",
+   "calc": null,
+   "checks": [
+    [
+     "L1",
+     true
+    ],
+    [
+     "L2",
+     true
+    ],
+    [
+     "L3",
+     true
+    ],
+    [
+     "L4",
+     true
+    ]
+   ],
+   "sources": [
+    {
+     "sid": "S1",
+     "file": "NhatKy_VanHanh_SIEM_Tuan45_2026.txt",
+     "text": "[S1] NhatKy_VanHanh_SIEM_Tuan45_2026.txt | dòng 9–17 | Mục: 1. LƯU LƯỢNG NHẬT KÝ\nBảng\nActive Directory / Trung bình = 33.7\nActive Directory / Cao nhất = 43.3\nProxy web / Trung bình = 10.8\nProxy web / Cao nhất = 12.9\nEmail gateway / Trung bình = 204.3\nEmail gateway / Cao nhất = 254.9\nWAF / Trung bình = 98.2\nWAF / Cao nhất = 104.5\nEDR / Trung bình = 24.7\nEDR / Cao nhất = 26.6"
+    },
+    {
+     "sid": "S2",
+     "file": "NhatKy_VanHanh_SIEM_Tuan44_2026.txt",
+     "text": "[S2] NhatKy_VanHanh_SIEM_Tuan44_2026.txt | dòng 9–17 | Mục: 1. LƯU LƯỢNG NHẬT KÝ\nBảng\nActive Directory / Trung bình = 213.9\nActive Directory / Cao nhất = 257.7\nWAF / Trung bình = 126.7\nWAF / Cao nhất = 136.5\nFirewall / Trung bình = 89.5\nFirewall / Cao nhất = 112.7\nEmail gateway / Trung bình = 18\nEmail gateway / Cao nhất = 19.9\nEDR / Trung bình = 22.1\nEDR / Cao nhất = 26.2"
+    },
+    {
+     "sid": "S3",
+     "file": "NhatKy_VanHanh_SIEM_Tuan46_2026.txt",
+     "text": "[S3] NhatKy_VanHanh_SIEM_Tuan46_2026.txt | dòng 9–17 | Mục: 1. LƯU LƯỢNG NHẬT KÝ\nBảng\nActive Directory / Trung bình = 213.1\nActive Directory / Cao nhất = 249.6\nFirewall / Trung bình = 184.8\nFirewall / Cao nhất = 198.5\nWAF / Trung bình = 47.6\nWAF / Cao nhất = 55\nProxy web / Trung bình = 124.8\nProxy web / Cao nhất = 158.8\nEDR / Trung bình = 52.1\nEDR / Cao nhất = 60.6"
+    },
+    {
+     "sid": "S4",
+     "file": "NhatKy_VanHanh_SIEM_Tuan43_2026.txt",
+     "text": "[S4] NhatKy_VanHanh_SIEM_Tuan43_2026.txt | dòng 9–17 | Mục: 1. LƯU LƯỢNG NHẬT KÝ\nBảng\nActive Directory / Trung bình = 136.4\nActive Directory / Cao nhất = 171.2\nEDR / Trung bình = 200.4\nEDR / Cao nhất = 235.8\nWAF / Trung bình = 107\nWAF / Cao nhất = 123\nProxy web / Trung bình = 66.2\nProxy web / Cao nhất = 79\nFirewall / Trung bình = 86.5\nFirewall / Cao nhất = 99.8"
+    },
+    {
+     "sid": "S5",
+     "file": "ThongKe_CanhBao_Q3_2026.pdf",
+     "text": "[S5] ThongKe_CanhBao_Q3_2026.pdf | tr. 1 | Mục: 1. Khối lượng cảnh báo theo nguồn\nBảng 1. Số cảnh báo theo nguồn và tháng, quý 3/2026.\nActive Directory / Quý 3/2026 / Tháng 7 / Tổng = 11151\nActive Directory / Quý 3/2026 / Tháng 7 / Xác nhận = 1922\nActive Directory / Quý 3/2026 / Tháng 8 / Tổng = 12830\nActive Directory / Quý 3/2026 / Tháng 8 / Xác nhận = 1988\nActive Directory / Quý 3/2026 / Tháng 9 / Tổng = 17657\nActive Directory / Quý 3/2026 / Tháng 9 / Xác nhận = 1455\nActive Directory / Tỷ lệ xác nhận (%) = 12.9\nFirewall / Quý 3/2026 / Tháng 7 / Tổng = 10489\nFirewall / Quý 3/2026 / Tháng 7 / Xác nhận = 961\nFirewall / Quý 3/2026 / Tháng 8 / Tổng = 2970\nFirewall / Quý 3/2026 / Tháng 8 / Xác nhận = 120\nFirewall / Quý 3/2026 / Tháng 9 / Tổng = 9316\nFirewall / Quý 3/2026 / Tháng 9 / Xác nhận = 792\nFirewall / Tỷ lệ xác nhận (%) = 8.2\nEmail gateway / Quý 3/2026 / Tháng 7 / Tổng = 2544\nEmail gateway / Quý 3/2026 / Tháng 7 / Xác nhận = 434\nEmail gateway / Quý 3/2026 / Tháng 8 / Tổng = 4507\nEmail gateway / Quý 3/2026 / Tháng 8 / Xác nhận = 334\nEmail gateway / Quý 3/2026 / Tháng 9 / Tổng = 11554\nEmail gateway / Quý 3/2026 / Tháng 9 / Xác nhận = 1085\nEmail gateway / Tỷ lệ xác nhận (%) = 10\nEDR / Quý 3/2026 / Tháng 7 / Tổng = 2172\nEDR / Quý 3/2026 / Tháng 7 / Xác nhận = 47\nEDR / Quý 3/2026 / Tháng 8 / Tổng = 17360\nEDR / Quý 3/2026 / Tháng 8 / Xác nhận = 459\nEDR / Quý 3/2026 / Tháng 9 / Tổng = 8337\nEDR / Quý 3/2026 / Tháng 9 / Xác nhận = 976\nEDR / Tỷ lệ xác nhận (%) = 5.3\nProxy web / Quý 3/2026 / Tháng 7 / Tổng = 14695\nProxy web / Quý 3/2026 / Tháng 7 / Xác nhận = 2035\nProxy web / Quý 3/2026 / Tháng 8 / Tổng = 11180\nProxy web / Quý 3/2026 / Tháng 8 / Xác nhận = 1786\nProxy web / Quý 3/2026 / Tháng 9 / Tổng = 1359\nProxy web / Quý 3/2026 / Tháng 9 / Xác nhận = 171\nProxy web / Tỷ lệ xác nhận (%) = 14.7\nTổng / Quý 3/2026 / Tháng 7 / Tổng = 41051\nTổng / Quý 3/2026 / Tháng 7 / Xác nhận = 5399\nTổng / Quý 3/2026 / Tháng 8 / Tổng = 48847\nTổng / Quý 3/2026 / Tháng 8 / Xác nhận = 4687\nTổng / Quý 3/2026 / Tháng 9 / Tổng = 48223\nTổng / Quý 3/2026 / Tháng 9 / Xác nhận = 4479\nTổng / Tỷ lệ xác nhận (%) = 10.5"
+    },
+    {
+     "sid": "S6",
+     "file": "NhatKy_VanHanh_SIEM_Tuan45_2026.txt",
+     "text": "[S6] NhatKy_VanHanh_SIEM_Tuan45_2026.txt | dòng 7–7 | Mục: 1. LƯU LƯỢNG NHẬT KÝ\nBảng: lượng nhật ký thu nhận theo nguồn (GB/ngày)"
+    }
+   ],
+   "citations": [
+    {
+     "sid": "S1",
+     "file": "NhatKy_VanHanh_SIEM_Tuan45_2026.txt",
+     "page": null,
+     "elementId": "d5b849829b2_l9_tbl1",
+     "quote": "Active Directory / Trung bình = 33.7"
+    }
+   ],
+   "retrieved": [
+    {
+     "file": "NhatKy_VanHanh_SIEM_Tuan45_2026.txt",
+     "pages": [
+      null,
+      null
+     ],
+     "type": "table"
+    },
+    {
+     "file": "NhatKy_VanHanh_SIEM_Tuan44_2026.txt",
+     "pages": [
+      null,
+      null
+     ],
+     "type": "table"
+    },
+    {
+     "file": "NhatKy_VanHanh_SIEM_Tuan46_2026.txt",
+     "pages": [
+      null,
+      null
+     ],
+     "type": "table"
+    },
+    {
+     "file": "NhatKy_VanHanh_SIEM_Tuan43_2026.txt",
+     "pages": [
+      null,
+      null
+     ],
+     "type": "table"
+    },
+    {
+     "file": "ThongKe_CanhBao_Q3_2026.pdf",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "table"
+    },
+    {
+     "file": "NhatKy_VanHanh_SIEM_Tuan45_2026.txt",
+     "pages": [
+      null,
+      null
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "DanhMuc_LoHong_T07_2026.pdf",
+     "pages": [
+      2,
+      3
+     ],
+     "type": "table"
+    },
+    {
+     "file": "NhatKy_VanHanh_SIEM_Tuan47_2026.txt",
+     "pages": [
+      null,
+      null
+     ],
+     "type": "table"
+    }
+   ],
+   "numsTotal": 1,
+   "numsBad": 0,
+   "contextHasAnswer": true,
+   "rank": 1,
+   "recall5": true,
+   "rr": 1.0,
+   "correct": true,
+   "allSourcesCited": true,
+   "falseRefusal": false,
+   "citeTotal": 1,
+   "citeGood": 1,
+   "citePaged": 0,
+   "citeGoodDoc": 1
+  },
+  {
+   "id": "q089",
+   "type": "table",
+   "skill": "tableCalc",
+   "split": "heldOut",
+   "question": "Tuần 46/2026, lượng nhật ký trung bình mỗi ngày từ Firewall là bao nhiêu GB?",
+   "goldFile": "NhatKy_VanHanh_SIEM_Tuan46_2026.txt",
+   "goldPage": null,
+   "status": "answered",
+   "answer": "**Tuần 46/2026**, lượng nhật ký trung bình mỗi ngày từ **Firewall** là **184.8** GB.\n\nDữ liệu này được trích xuất từ bảng thống kê lưu lượng nhật ký:\n*   Firewall / Trung bình = 184.8 [S1]",
+   "seconds": 309.23,
+   "case": null,
+   "weight": 1,
+   "rewritten": null,
+   "jsonErrors": 0,
+   "jsonFailed": false,
+   "rechecked": false,
+   "think": "plan",
+   "calc": null,
+   "checks": [
+    [
+     "L1",
+     true
+    ],
+    [
+     "L2",
+     true
+    ],
+    [
+     "L3",
+     true
+    ],
+    [
+     "L4",
+     true
+    ]
+   ],
+   "sources": [
+    {
+     "sid": "S1",
+     "file": "NhatKy_VanHanh_SIEM_Tuan46_2026.txt",
+     "text": "[S1] NhatKy_VanHanh_SIEM_Tuan46_2026.txt | dòng 9–17 | Mục: 1. LƯU LƯỢNG NHẬT KÝ\nBảng\nFirewall / Trung bình = 184.8\nFirewall / Cao nhất = 198.5\nActive Directory / Trung bình = 213.1\nActive Directory / Cao nhất = 249.6\nWAF / Trung bình = 47.6\nWAF / Cao nhất = 55\nProxy web / Trung bình = 124.8\nProxy web / Cao nhất = 158.8\nEDR / Trung bình = 52.1\nEDR / Cao nhất = 60.6"
+    },
+    {
+     "sid": "S2",
+     "file": "NhatKy_VanHanh_SIEM_Tuan44_2026.txt",
+     "text": "[S2] NhatKy_VanHanh_SIEM_Tuan44_2026.txt | dòng 9–17 | Mục: 1. LƯU LƯỢNG NHẬT KÝ\nBảng\nFirewall / Trung bình = 89.5\nFirewall / Cao nhất = 112.7\nWAF / Trung bình = 126.7\nWAF / Cao nhất = 136.5\nEmail gateway / Trung bình = 18\nEmail gateway / Cao nhất = 19.9\nActive Directory / Trung bình = 213.9\nActive Directory / Cao nhất = 257.7\nEDR / Trung bình = 22.1\nEDR / Cao nhất = 26.2"
+    },
+    {
+     "sid": "S3",
+     "file": "NhatKy_VanHanh_SIEM_Tuan47_2026.txt",
+     "text": "[S3] NhatKy_VanHanh_SIEM_Tuan47_2026.txt | dòng 9–17 | Mục: 1. LƯU LƯỢNG NHẬT KÝ\nBảng\nFirewall / Trung bình = 89.2\nFirewall / Cao nhất = 103.9\nWAF / Trung bình = 155.9\nWAF / Cao nhất = 179.2\nEDR / Trung bình = 88.2\nEDR / Cao nhất = 105.6\nEmail gateway / Trung bình = 34.6\nEmail gateway / Cao nhất = 43.9\nProxy web / Trung bình = 114.7\nProxy web / Cao nhất = 137.3"
+    },
+    {
+     "sid": "S4",
+     "file": "NhatKy_VanHanh_SIEM_Tuan43_2026.txt",
+     "text": "[S4] NhatKy_VanHanh_SIEM_Tuan43_2026.txt | dòng 9–17 | Mục: 1. LƯU LƯỢNG NHẬT KÝ\nBảng\nFirewall / Trung bình = 86.5\nFirewall / Cao nhất = 99.8\nEDR / Trung bình = 200.4\nEDR / Cao nhất = 235.8\nWAF / Trung bình = 107\nWAF / Cao nhất = 123\nActive Directory / Trung bình = 136.4\nActive Directory / Cao nhất = 171.2\nProxy web / Trung bình = 66.2\nProxy web / Cao nhất = 79"
+    },
+    {
+     "sid": "S5",
+     "file": "ThongKe_CanhBao_Q1_2026.docx",
+     "text": "[S5] ThongKe_CanhBao_Q1_2026.docx | Tài liệu: THỐNG KÊ CẢNH BÁO SIEM QUÝ 1/2026 | tr. 1 | Mục: 1. Khối lượng cảnh báo theo nguồn\nBảng 1. Số cảnh báo theo nguồn và tháng, quý 1/2026.\nFirewall / Quý 1/2026 / Tháng 1 / Tổng = 3040\nFirewall / Quý 1/2026 / Tháng 1 / Xác nhận = 341\nFirewall / Quý 1/2026 / Tháng 2 / Tổng = 16380\nFirewall / Quý 1/2026 / Tháng 2 / Xác nhận = 2875\nFirewall / Quý 1/2026 / Tháng 3 / Tổng = 14425\nFirewall / Quý 1/2026 / Tháng 3 / Xác nhận = 1427\nFirewall / Tỷ lệ xác nhận (%) = 13.7\nEDR / Quý 1/2026 / Tháng 1 / Tổng = 1966\nEDR / Quý 1/2026 / Tháng 1 / Xác nhận = 353\nEDR / Quý 1/2026 / Tháng 2 / Tổng = 13784\nEDR / Quý 1/2026 / Tháng 2 / Xác nhận = 1843\nEDR / Quý 1/2026 / Tháng 3 / Tổng = 1822\nEDR / Quý 1/2026 / Tháng 3 / Xác nhận = 198\nEDR / Tỷ lệ xác nhận (%) = 13.6\nEmail gateway / Quý 1/2026 / Tháng 1 / Tổng = 16416\nEmail gateway / Quý 1/2026 / Tháng 1 / Xác nhận = 2084\nEmail gateway / Quý 1/2026 / Tháng 2 / Tổng = 5516\nEmail gateway / Quý 1/2026 / Tháng 2 / Xác nhận = 526\nEmail gateway / Quý 1/2026 / Tháng 3 / Tổng = 1712\nEmail gateway / Quý 1/2026 / Tháng 3 / Xác nhận = 158\nEmail gateway / Tỷ lệ xác nhận (%) = 11.7\nWAF / Quý 1/2026 / Tháng 1 / Tổng = 10646\nWAF / Quý 1/2026 / Tháng 1 / Xác nhận = 1667\nWAF / Quý 1/2026 / Tháng 2 / Tổng = 5316\nWAF / Quý 1/2026 / Tháng 2 / Xác nhận = 422\nWAF / Quý 1/2026 / Tháng 3 / Tổng = 15526\nWAF / Quý 1/2026 / Tháng 3 / Xác nhận = 362\nWAF / Tỷ lệ xác nhận (%) = 7.8\nProxy web / Quý 1/2026 / Tháng 1 / Tổng = 3974\nProxy web / Quý 1/2026 / Tháng 1 / Xác nhận = 420\nProxy web / Quý 1/2026 / Tháng 2 / Tổng = 15318\nProxy web / Quý 1/2026 / Tháng 2 / Xác nhận = 1526\nProxy web / Quý 1/2026 / Tháng 3 / Tổng = 11753\nProxy web / Quý 1/2026 / Tháng 3 / Xác nhận = 1646\nProxy web / Tỷ lệ xác nhận (%) = 11.6\nTổng / Quý 1/2026 / Tháng 1 / Tổng = 36042\nTổng / Quý 1/2026 / Tháng 1 / Xác nhận = 4865\nTổng / Quý 1/2026 / Tháng 2 / Tổng = 56314\nTổng / Quý 1/2026 / Tháng 2 / Xác nhận = 7192\nTổng / Quý 1/2026 / Tháng 3 / Tổng = 45238\nTổng / Quý 1/2026 / Tháng 3 / Xác nhận = 3791\nTổng / Tỷ lệ xác nhận (%) = 11.5"
+    },
+    {
+     "sid": "S6",
+     "file": "ThongKe_CanhBao_Q2_2026.pdf",
+     "text": "[S6] ThongKe_CanhBao_Q2_2026.pdf | tr. 1 | Mục: 1. Khối lượng cảnh báo theo nguồn\nBảng 1. Số cảnh báo theo nguồn và tháng, quý 2/2026.\nFirewall / Quý 2/2026 / Tháng 4 / Tổng = 7937\nFirewall / Quý 2/2026 / Tháng 4 / Xác nhận = 347\nFirewall / Quý 2/2026 / Tháng 5 / Tổng = 7026\nFirewall / Quý 2/2026 / Tháng 5 / Xác nhận = 462\nFirewall / Quý 2/2026 / Tháng 6 / Tổng = 11062\nFirewall / Quý 2/2026 / Tháng 6 / Xác nhận = 1087\nFirewall / Tỷ lệ xác nhận (%) = 7.3\nWAF / Quý 2/2026 / Tháng 4 / Tổng = 15459\nWAF / Quý 2/2026 / Tháng 4 / Xác nhận = 1790\nWAF / Quý 2/2026 / Tháng 5 / Tổng = 3350\nWAF / Quý 2/2026 / Tháng 5 / Xác nhận = 230\nWAF / Quý 2/2026 / Tháng 6 / Tổng = 8021\nWAF / Quý 2/2026 / Tháng 6 / Xác nhận = 1244\nWAF / Tỷ lệ xác nhận (%) = 12.2\nEDR / Quý 2/2026 / Tháng 4 / Tổng = 4859\nEDR / Quý 2/2026 / Tháng 4 / Xác nhận = 377\nEDR / Quý 2/2026 / Tháng 5 / Tổng = 3990\nEDR / Quý 2/2026 / Tháng 5 / Xác nhận = 228\nEDR / Quý 2/2026 / Tháng 6 / Tổng = 7341\nEDR / Quý 2/2026 / Tháng 6 / Xác nhận = 658\nEDR / Tỷ lệ xác nhận (%) = 7.8\nProxy web / Quý 2/2026 / Tháng 4 / Tổng = 1179\nProxy web / Quý 2/2026 / Tháng 4 / Xác nhận = 42\nProxy web / Quý 2/2026 / Tháng 5 / Tổng = 13503\nProxy web / Quý 2/2026 / Tháng 5 / Xác nhận = 1785\nProxy web / Quý 2/2026 / Tháng 6 / Tổng = 3212\nProxy web / Quý 2/2026 / Tháng 6 / Xác nhận = 270\nProxy web / Tỷ lệ xác nhận (%) = 11.7\nEmail gateway / Quý 2/2026 / Tháng 4 / Tổng = 1863\nEmail gateway / Quý 2/2026 / Tháng 4 / Xác nhận = 81\nEmail gateway / Quý 2/2026 / Tháng 5 / Tổng = 8901\nEmail gateway / Quý 2/2026 / Tháng 5 / Xác nhận = 767\nEmail gateway / Quý 2/2026 / Tháng 6 / Tổng = 16360\nEmail gateway / Quý 2/2026 / Tháng 6 / Xác nhận = 2330\nEmail gateway / Tỷ lệ xác nhận (%) = 11.7\nTổng / Quý 2/2026 / Tháng 4 / Tổng = 31297\nTổng / Quý 2/2026 / Tháng 4 / Xác nhận = 2637\nTổng / Quý 2/2026 / Tháng 5 / Tổng = 36770\nTổng / Quý 2/2026 / Tháng 5 / Xác nhận = 3472\nTổng / Quý 2/2026 / Tháng 6 / Tổng = 45996\nTổng / Quý 2/2026 / Tháng 6 / Xác nhận = 5589\nTổng / Tỷ lệ xác nhận (%) = 10.3"
+    }
+   ],
+   "citations": [
+    {
+     "sid": "S1",
+     "file": "NhatKy_VanHanh_SIEM_Tuan46_2026.txt",
+     "page": null,
+     "elementId": "d821f734d94_l9_tbl1",
+     "quote": "Firewall / Trung bình = 184.8"
+    }
+   ],
+   "retrieved": [
+    {
+     "file": "NhatKy_VanHanh_SIEM_Tuan46_2026.txt",
+     "pages": [
+      null,
+      null
+     ],
+     "type": "table"
+    },
+    {
+     "file": "NhatKy_VanHanh_SIEM_Tuan44_2026.txt",
+     "pages": [
+      null,
+      null
+     ],
+     "type": "table"
+    },
+    {
+     "file": "NhatKy_VanHanh_SIEM_Tuan47_2026.txt",
+     "pages": [
+      null,
+      null
+     ],
+     "type": "table"
+    },
+    {
+     "file": "NhatKy_VanHanh_SIEM_Tuan43_2026.txt",
+     "pages": [
+      null,
+      null
+     ],
+     "type": "table"
+    },
+    {
+     "file": "ThongKe_CanhBao_Q1_2026.docx",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "table"
+    },
+    {
+     "file": "ThongKe_CanhBao_Q2_2026.pdf",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "table"
+    },
+    {
+     "file": "ThongKe_CanhBao_Q3_2026.pdf",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "table"
+    },
+    {
+     "file": "NhatKy_VanHanh_SIEM_Tuan46_2026.txt",
+     "pages": [
+      null,
+      null
+     ],
+     "type": "paragraph"
+    }
+   ],
+   "numsTotal": 2,
+   "numsBad": 0,
+   "contextHasAnswer": true,
+   "rank": 1,
+   "recall5": true,
+   "rr": 1.0,
+   "correct": true,
+   "allSourcesCited": true,
+   "falseRefusal": false,
+   "citeTotal": 1,
+   "citeGood": 1,
+   "citePaged": 0,
+   "citeGoodDoc": 1
+  },
+  {
+   "id": "q091",
+   "type": "table",
+   "skill": "tableCalc",
+   "split": "heldOut",
+   "question": "Tuần 47/2026, lượng nhật ký trung bình mỗi ngày từ WAF là bao nhiêu GB?",
+   "goldFile": "NhatKy_VanHanh_SIEM_Tuan47_2026.txt",
+   "goldPage": null,
+   "status": "answered",
+   "answer": "**Tuần 47/2026**, lượng nhật ký trung bình mỗi ngày từ **WAF** là **155.9** GB [S1].",
+   "seconds": 234.44,
+   "case": null,
+   "weight": 1,
+   "rewritten": null,
+   "jsonErrors": 0,
+   "jsonFailed": false,
+   "rechecked": false,
+   "think": "plan",
+   "calc": null,
+   "checks": [
+    [
+     "L1",
+     true
+    ],
+    [
+     "L2",
+     true
+    ],
+    [
+     "L3",
+     true
+    ],
+    [
+     "L4",
+     true
+    ]
+   ],
+   "sources": [
+    {
+     "sid": "S1",
+     "file": "NhatKy_VanHanh_SIEM_Tuan47_2026.txt",
+     "text": "[S1] NhatKy_VanHanh_SIEM_Tuan47_2026.txt | dòng 9–17 | Mục: 1. LƯU LƯỢNG NHẬT KÝ\nBảng\nWAF / Trung bình = 155.9\nWAF / Cao nhất = 179.2\nEDR / Trung bình = 88.2\nEDR / Cao nhất = 105.6\nFirewall / Trung bình = 89.2\nFirewall / Cao nhất = 103.9\nEmail gateway / Trung bình = 34.6\nEmail gateway / Cao nhất = 43.9\nProxy web / Trung bình = 114.7\nProxy web / Cao nhất = 137.3"
+    },
+    {
+     "sid": "S2",
+     "file": "NhatKy_VanHanh_SIEM_Tuan46_2026.txt",
+     "text": "[S2] NhatKy_VanHanh_SIEM_Tuan46_2026.txt | dòng 9–17 | Mục: 1. LƯU LƯỢNG NHẬT KÝ\nBảng\nWAF / Trung bình = 47.6\nWAF / Cao nhất = 55\nFirewall / Trung bình = 184.8\nFirewall / Cao nhất = 198.5\nActive Directory / Trung bình = 213.1\nActive Directory / Cao nhất = 249.6\nProxy web / Trung bình = 124.8\nProxy web / Cao nhất = 158.8\nEDR / Trung bình = 52.1\nEDR / Cao nhất = 60.6"
+    },
+    {
+     "sid": "S3",
+     "file": "NhatKy_VanHanh_SIEM_Tuan43_2026.txt",
+     "text": "[S3] NhatKy_VanHanh_SIEM_Tuan43_2026.txt | dòng 9–17 | Mục: 1. LƯU LƯỢNG NHẬT KÝ\nBảng\nWAF / Trung bình = 107\nWAF / Cao nhất = 123\nEDR / Trung bình = 200.4\nEDR / Cao nhất = 235.8\nActive Directory / Trung bình = 136.4\nActive Directory / Cao nhất = 171.2\nProxy web / Trung bình = 66.2\nProxy web / Cao nhất = 79\nFirewall / Trung bình = 86.5\nFirewall / Cao nhất = 99.8"
+    },
+    {
+     "sid": "S4",
+     "file": "NhatKy_VanHanh_SIEM_Tuan45_2026.txt",
+     "text": "[S4] NhatKy_VanHanh_SIEM_Tuan45_2026.txt | dòng 9–17 | Mục: 1. LƯU LƯỢNG NHẬT KÝ\nBảng\nWAF / Trung bình = 98.2\nWAF / Cao nhất = 104.5\nActive Directory / Trung bình = 33.7\nActive Directory / Cao nhất = 43.3\nProxy web / Trung bình = 10.8\nProxy web / Cao nhất = 12.9\nEmail gateway / Trung bình = 204.3\nEmail gateway / Cao nhất = 254.9\nEDR / Trung bình = 24.7\nEDR / Cao nhất = 26.6"
+    },
+    {
+     "sid": "S5",
+     "file": "NhatKy_VanHanh_SIEM_Tuan44_2026.txt",
+     "text": "[S5] NhatKy_VanHanh_SIEM_Tuan44_2026.txt | dòng 9–17 | Mục: 1. LƯU LƯỢNG NHẬT KÝ\nBảng\nWAF / Trung bình = 126.7\nWAF / Cao nhất = 136.5\nFirewall / Trung bình = 89.5\nFirewall / Cao nhất = 112.7\nEmail gateway / Trung bình = 18\nEmail gateway / Cao nhất = 19.9\nActive Directory / Trung bình = 213.9\nActive Directory / Cao nhất = 257.7\nEDR / Trung bình = 22.1\nEDR / Cao nhất = 26.2"
+    },
+    {
+     "sid": "S6",
+     "file": "ThongKe_CanhBao_Q1_2026.docx",
+     "text": "[S6] ThongKe_CanhBao_Q1_2026.docx | Tài liệu: THỐNG KÊ CẢNH BÁO SIEM QUÝ 1/2026 | tr. 1 | Mục: 1. Khối lượng cảnh báo theo nguồn\nBảng 1. Số cảnh báo theo nguồn và tháng, quý 1/2026.\nWAF / Quý 1/2026 / Tháng 1 / Tổng = 10646\nWAF / Quý 1/2026 / Tháng 1 / Xác nhận = 1667\nWAF / Quý 1/2026 / Tháng 2 / Tổng = 5316\nWAF / Quý 1/2026 / Tháng 2 / Xác nhận = 422\nWAF / Quý 1/2026 / Tháng 3 / Tổng = 15526\nWAF / Quý 1/2026 / Tháng 3 / Xác nhận = 362\nWAF / Tỷ lệ xác nhận (%) = 7.8\nEDR / Quý 1/2026 / Tháng 1 / Tổng = 1966\nEDR / Quý 1/2026 / Tháng 1 / Xác nhận = 353\nEDR / Quý 1/2026 / Tháng 2 / Tổng = 13784\nEDR / Quý 1/2026 / Tháng 2 / Xác nhận = 1843\nEDR / Quý 1/2026 / Tháng 3 / Tổng = 1822\nEDR / Quý 1/2026 / Tháng 3 / Xác nhận = 198\nEDR / Tỷ lệ xác nhận (%) = 13.6\nEmail gateway / Quý 1/2026 / Tháng 1 / Tổng = 16416\nEmail gateway / Quý 1/2026 / Tháng 1 / Xác nhận = 2084\nEmail gateway / Quý 1/2026 / Tháng 2 / Tổng = 5516\nEmail gateway / Quý 1/2026 / Tháng 2 / Xác nhận = 526\nEmail gateway / Quý 1/2026 / Tháng 3 / Tổng = 1712\nEmail gateway / Quý 1/2026 / Tháng 3 / Xác nhận = 158\nEmail gateway / Tỷ lệ xác nhận (%) = 11.7\nFirewall / Quý 1/2026 / Tháng 1 / Tổng = 3040\nFirewall / Quý 1/2026 / Tháng 1 / Xác nhận = 341\nFirewall / Quý 1/2026 / Tháng 2 / Tổng = 16380\nFirewall / Quý 1/2026 / Tháng 2 / Xác nhận = 2875\nFirewall / Quý 1/2026 / Tháng 3 / Tổng = 14425\nFirewall / Quý 1/2026 / Tháng 3 / Xác nhận = 1427\nFirewall / Tỷ lệ xác nhận (%) = 13.7\nProxy web / Quý 1/2026 / Tháng 1 / Tổng = 3974\nProxy web / Quý 1/2026 / Tháng 1 / Xác nhận = 420\nProxy web / Quý 1/2026 / Tháng 2 / Tổng = 15318\nProxy web / Quý 1/2026 / Tháng 2 / Xác nhận = 1526\nProxy web / Quý 1/2026 / Tháng 3 / Tổng = 11753\nProxy web / Quý 1/2026 / Tháng 3 / Xác nhận = 1646\nProxy web / Tỷ lệ xác nhận (%) = 11.6\nTổng / Quý 1/2026 / Tháng 1 / Tổng = 36042\nTổng / Quý 1/2026 / Tháng 1 / Xác nhận = 4865\nTổng / Quý 1/2026 / Tháng 2 / Tổng = 56314\nTổng / Quý 1/2026 / Tháng 2 / Xác nhận = 7192\nTổng / Quý 1/2026 / Tháng 3 / Tổng = 45238\nTổng / Quý 1/2026 / Tháng 3 / Xác nhận = 3791\nTổng / Tỷ lệ xác nhận (%) = 11.5"
+    }
+   ],
+   "citations": [
+    {
+     "sid": "S1",
+     "file": "NhatKy_VanHanh_SIEM_Tuan47_2026.txt",
+     "page": null,
+     "elementId": "dd19d356dcb_l9_tbl1",
+     "quote": "WAF / Trung bình = 155.9"
+    }
+   ],
+   "retrieved": [
+    {
+     "file": "NhatKy_VanHanh_SIEM_Tuan47_2026.txt",
+     "pages": [
+      null,
+      null
+     ],
+     "type": "table"
+    },
+    {
+     "file": "NhatKy_VanHanh_SIEM_Tuan46_2026.txt",
+     "pages": [
+      null,
+      null
+     ],
+     "type": "table"
+    },
+    {
+     "file": "NhatKy_VanHanh_SIEM_Tuan43_2026.txt",
+     "pages": [
+      null,
+      null
+     ],
+     "type": "table"
+    },
+    {
+     "file": "NhatKy_VanHanh_SIEM_Tuan45_2026.txt",
+     "pages": [
+      null,
+      null
+     ],
+     "type": "table"
+    },
+    {
+     "file": "NhatKy_VanHanh_SIEM_Tuan44_2026.txt",
+     "pages": [
+      null,
+      null
+     ],
+     "type": "table"
+    },
+    {
+     "file": "ThongKe_CanhBao_Q1_2026.docx",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "table"
+    },
+    {
+     "file": "ThongKe_CanhBao_Q2_2026.pdf",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "table"
+    },
+    {
+     "file": "NhatKy_VanHanh_SIEM_Tuan47_2026.txt",
+     "pages": [
+      null,
+      null
+     ],
+     "type": "paragraph"
+    }
+   ],
+   "numsTotal": 1,
+   "numsBad": 0,
+   "contextHasAnswer": true,
+   "rank": 1,
+   "recall5": true,
+   "rr": 1.0,
+   "correct": true,
+   "allSourcesCited": true,
+   "falseRefusal": false,
+   "citeTotal": 1,
+   "citeGood": 1,
+   "citePaged": 0,
+   "citeGoodDoc": 1
+  },
+  {
+   "id": "q103",
+   "type": "table",
+   "skill": "tableCalc",
+   "split": "dev",
+   "question": "Theo biên bản đối soát quý 3/2026, tổng số sự cố tháng 8 được báo cáo là bao nhiêu?",
+   "goldFile": "DoiSoat_SoLieu_SuCo_Q3_2026.pdf",
+   "goldPage": 1,
+   "status": "answered",
+   "answer": "**Tổng số sự cố** trong tháng 8/2026 là **120**, theo dữ liệu từ biên bản đối soát [S1].\n\nCụ thể:\n- Tổng / Tháng 8 = 120 [S1]",
+   "seconds": 107.15,
+   "case": null,
+   "weight": 1,
+   "rewritten": null,
+   "jsonErrors": 0,
+   "jsonFailed": false,
+   "rechecked": false,
+   "think": "plan",
+   "calc": {
+    "value": 115.0,
+    "formula": "23 + 24 + 37 + 31",
+    "desc": "tổng Tháng 8, 4 hàng",
+    "sourceId": "S1",
+    "spec": {
+     "needCalc": true,
+     "sourceId": "S1",
+     "a": {
+      "column": "Tháng 8",
+      "agg": "sum",
+      "where": []
+     },
+     "b": {
+      "column": "Tháng 8",
+      "agg": "sum",
+      "where": []
+     },
+     "combine": "none"
+    },
+    "planMs": 84379
+   },
+   "checks": [
+    [
+     "L1",
+     true
+    ],
+    [
+     "L2",
+     true
+    ],
+    [
+     "L3",
+     true
+    ],
+    [
+     "L4",
+     true
+    ]
+   ],
+   "sources": [
+    {
+     "sid": "S1",
+     "file": "DoiSoat_SoLieu_SuCo_Q3_2026.pdf",
+     "text": "[S1] DoiSoat_SoLieu_SuCo_Q3_2026.pdf | tr. 1 | Mục: BIÊN BẢN ĐỐI SOÁT SỐ LIỆU SỰ CỐ QUÝ 3/2026\nBảng\nTổng / Tháng 7 = 109\nTổng / Tháng 8 = 120\nTổng / Tháng 9 = 66\nTổng / Tổng quý = 293\nChi nhánh Hà Nội / Tháng 7 = 35\nChi nhánh Hà Nội / Tháng 8 = 23\nChi nhánh Hà Nội / Tháng 9 = 17\nChi nhánh Hà Nội / Tổng quý = 75\nChi nhánh Đà Nẵng / Tháng 7 = 24\nChi nhánh Đà Nẵng / Tháng 8 = 24\nChi nhánh Đà Nẵng / Tháng 9 = 25\nChi nhánh Đà Nẵng / Tổng quý = 76\nChi nhánh Cần Thơ / Tháng 7 = 17\nChi nhánh Cần Thơ / Tháng 8 = 37\nChi nhánh Cần Thơ / Tháng 9 = 15\nChi nhánh Cần Thơ / Tổng quý = 69\nChi nhánh Hải Phòng / Tháng 7 = 33\nChi nhánh Hải Phòng / Tháng 8 = 31\nChi nhánh Hải Phòng / Tháng 9 = 9\nChi nhánh Hải Phòng / Tổng quý = 73\n(Lưu ý: hàng Tổng không khớp tổng các hàng, cần soát lại.)"
+    },
+    {
+     "sid": "S2",
+     "file": "BaoCao_SuCo_T08_2026.pdf",
+     "text": "[S2] BaoCao_SuCo_T08_2026.pdf | tr. 1 | Mục: 1. Tổng quan\nTrong tháng 8/2026, Trung tâm giám sát an ninh ghi nhận 2.063 cảnh báo, trong đó 280 cảnh báo được xác nhận là sự cố. Tỷ lệ cảnh báo giả là 86,4%. Thời gian xử lý trung bình một sự cố trong tháng là 35 phút."
+    },
+    {
+     "sid": "S3",
+     "file": "BaoCao_SuCo_T08_2026.pdf",
+     "text": "[S3] BaoCao_SuCo_T08_2026.pdf | tr. 1 | Mục: 2. Thống kê sự cố theo loại và mức độ\nBảng 1. Số vụ phát hiện và đã xử lý theo loại sự cố và mức độ, tháng 8/2026.\nTổng / Mức Cao / Phát hiện = 101\nTổng / Mức Cao / Đã xử lý = 95\nTổng / Mức Trung bình / Phát hiện = 66\nTổng / Mức Trung bình / Đã xử lý = 55\nTổng / Mức Thấp / Phát hiện = 113\nTổng / Mức Thấp / Đã xử lý = 103\nTổng / Tổng phát hiện = 280\nLừa đảo phishing / Mức Cao / Phát hiện = 6\nLừa đảo phishing / Mức Cao / Đã xử lý = 5\nLừa đảo phishing / Mức Trung bình / Phát hiện = 15\nLừa đảo phishing / Mức Trung bình / Đã xử lý = 13\nLừa đảo phishing / Mức Thấp / Phát hiện = 24\nLừa đảo phishing / Mức Thấp / Đã xử lý = 21\nLừa đảo phishing / Tổng phát hiện = 45\nKhai thác lỗ hổng web / Mức Cao / Phát hiện = 28\nKhai thác lỗ hổng web / Mức Cao / Đã xử lý = 25\nKhai thác lỗ hổng web / Mức Trung bình / Phát hiện = 2\nKhai thác lỗ hổng web / Mức Trung bình / Đã xử lý = 1\nKhai thác lỗ hổng web / Mức Thấp / Phát hiện = 30\nKhai thác lỗ hổng web / Mức Thấp / Đã xử lý = 28\nKhai thác lỗ hổng web / Tổng phát hiện = 60\nDò quét cổng / Mức Cao / Phát hiện = 19\nDò quét cổng / Mức Cao / Đã xử lý = 18\nDò quét cổng / Mức Trung bình / Phát hiện = 30\nDò quét cổng / Mức Trung bình / Đã xử lý = 27\nDò quét cổng / Mức Thấp / Phát hiện = 10\nDò quét cổng / Mức Thấp / Đã xử lý = 8\nDò quét cổng / Tổng phát hiện = 59\nRò rỉ dữ liệu / Mức Cao / Phát hiện = 25\nRò rỉ dữ liệu / Mức Cao / Đã xử lý = 24\nRò rỉ dữ liệu / Mức Trung bình / Phát hiện = 14\nRò rỉ dữ liệu / Mức Trung bình / Đã xử lý = 12\nRò rỉ dữ liệu / Mức Thấp / Phát hiện = 26\nRò rỉ dữ liệu / Mức Thấp / Đã xử lý = 24\nRò rỉ dữ liệu / Tổng phát hiện = 65\nMã độc / Mức Cao / Phát hiện = 23\nMã độc / Mức Cao / Đã xử lý = 23\nMã độc / Mức Trung bình / Phát hiện = 5\nMã độc / Mức Trung bình / Đã xử lý = 2\nMã độc / Mức Thấp / Phát hiện = 23\nMã độc / Mức Thấp / Đã xử lý = 22\nMã độc / Tổng phát hiện = 51"
+    },
+    {
+     "sid": "S4",
+     "file": "BaoCao_HieuQua_SOC_Q3_2026.pdf",
+     "text": "[S4] BaoCao_HieuQua_SOC_Q3_2026.pdf | tr. 1 | Mục: 1. Chỉ số vận hành\nBảng 1. Chỉ số vận hành theo tháng, quý 3/2026.\nTỷ lệ sự cố xử lý đúng hạn (%) / Mục tiêu = 95\nTỷ lệ sự cố xử lý đúng hạn (%) / Tháng 7 = 97.2\nTỷ lệ sự cố xử lý đúng hạn (%) / Tháng 8 = 91.9\nTỷ lệ sự cố xử lý đúng hạn (%) / Tháng 9 = 96.8\nTỷ lệ sự cố xử lý đúng hạn (%) / Đánh giá = Đạt\nMTTD (phút) / Mục tiêu = 15\nMTTD (phút) / Tháng 7 = 26\nMTTD (phút) / Tháng 8 = 8\nMTTD (phút) / Tháng 9 = 25\nMTTD (phút) / Đánh giá = Chưa đạt\nMTTR (phút) / Mục tiêu = 60\nMTTR (phút) / Tháng 7 = 110\nMTTR (phút) / Tháng 8 = 83\nMTTR (phút) / Tháng 9 = 89\nMTTR (phút) / Đánh giá = Chưa đạt\nSố ca vi phạm SLA / Mục tiêu = 5\nSố ca vi phạm SLA / Tháng 7 = 6\nSố ca vi phạm SLA / Tháng 8 = 6\nSố ca vi phạm SLA / Tháng 9 = 8\nSố ca vi phạm SLA / Đánh giá = Chưa đạt\nĐộ phủ giám sát (%) / Mục tiêu = 98\nĐộ phủ giám sát (%) / Tháng 7 = 96.6\nĐộ phủ giám sát (%) / Tháng 8 = 93.6\nĐộ phủ giám sát (%) / Tháng 9 = 94.2\nĐộ phủ giám sát (%) / Đánh giá = Chưa đạt"
+    },
+    {
+     "sid": "S5",
+     "file": "BaoCao_SuCo_T08_2026.pdf",
+     "text": "[S5] BaoCao_SuCo_T08_2026.pdf | tr. 2 | Mục: 3. Biểu đồ\nHình 1. Số vụ phát hiện theo loại sự cố, tháng 8/2026.\nTiêu đề: Số vụ phát hiện theo loại sự cố\nSố vụ phát hiện theo loại sự cố / Lừa đảo phishing = 45.1327 (ước lượng)\nSố vụ phát hiện theo loại sự cố / Khai thác lỗ hổng web = 60.1294 (ước lượng)\nSố vụ phát hiện theo loại sự cố / Dò quét cổng = 59.1385 (ước lượng)\nSố vụ phát hiện theo loại sự cố / Rò rỉ dữ liệu = 65.1104 (ước lượng)\nSố vụ phát hiện theo loại sự cố / Mã độc = 51.1314 (ước lượng)\n(Nguồn số liệu: trích từ ảnh biểu đồ, có giá trị ước lượng.)"
+    },
+    {
+     "sid": "S6",
+     "file": "ThongKe_CanhBao_Q3_2026.pdf",
+     "text": "[S6] ThongKe_CanhBao_Q3_2026.pdf | tr. 1 | Mục: 1. Khối lượng cảnh báo theo nguồn\nBảng 1. Số cảnh báo theo nguồn và tháng, quý 3/2026.\nTổng / Quý 3/2026 / Tháng 7 / Tổng = 41051\nTổng / Quý 3/2026 / Tháng 7 / Xác nhận = 5399\nTổng / Quý 3/2026 / Tháng 8 / Tổng = 48847\nTổng / Quý 3/2026 / Tháng 8 / Xác nhận = 4687\nTổng / Quý 3/2026 / Tháng 9 / Tổng = 48223\nTổng / Quý 3/2026 / Tháng 9 / Xác nhận = 4479\nTổng / Tỷ lệ xác nhận (%) = 10.5\nFirewall / Quý 3/2026 / Tháng 7 / Tổng = 10489\nFirewall / Quý 3/2026 / Tháng 7 / Xác nhận = 961\nFirewall / Quý 3/2026 / Tháng 8 / Tổng = 2970\nFirewall / Quý 3/2026 / Tháng 8 / Xác nhận = 120\nFirewall / Quý 3/2026 / Tháng 9 / Tổng = 9316\nFirewall / Quý 3/2026 / Tháng 9 / Xác nhận = 792\nFirewall / Tỷ lệ xác nhận (%) = 8.2\nEmail gateway / Quý 3/2026 / Tháng 7 / Tổng = 2544\nEmail gateway / Quý 3/2026 / Tháng 7 / Xác nhận = 434\nEmail gateway / Quý 3/2026 / Tháng 8 / Tổng = 4507\nEmail gateway / Quý 3/2026 / Tháng 8 / Xác nhận = 334\nEmail gateway / Quý 3/2026 / Tháng 9 / Tổng = 11554\nEmail gateway / Quý 3/2026 / Tháng 9 / Xác nhận = 1085\nEmail gateway / Tỷ lệ xác nhận (%) = 10\nEDR / Quý 3/2026 / Tháng 7 / Tổng = 2172\nEDR / Quý 3/2026 / Tháng 7 / Xác nhận = 47\nEDR / Quý 3/2026 / Tháng 8 / Tổng = 17360\nEDR / Quý 3/2026 / Tháng 8 / Xác nhận = 459\nEDR / Quý 3/2026 / Tháng 9 / Tổng = 8337\nEDR / Quý 3/2026 / Tháng 9 / Xác nhận = 976\nEDR / Tỷ lệ xác nhận (%) = 5.3\nActive Directory / Quý 3/2026 / Tháng 7 / Tổng = 11151\nActive Directory / Quý 3/2026 / Tháng 7 / Xác nhận = 1922\nActive Directory / Quý 3/2026 / Tháng 8 / Tổng = 12830\nActive Directory / Quý 3/2026 / Tháng 8 / Xác nhận = 1988\nActive Directory / Quý 3/2026 / Tháng 9 / Tổng = 17657\nActive Directory / Quý 3/2026 / Tháng 9 / Xác nhận = 1455\nActive Directory / Tỷ lệ xác nhận (%) = 12.9\nProxy web / Quý 3/2026 / Tháng 7 / Tổng = 14695\nProxy web / Quý 3/2026 / Tháng 7 / Xác nhận = 2035\nProxy web / Quý 3/2026 / Tháng 8 / Tổng = 11180\nProxy web / Quý 3/2026 / Tháng 8 / Xác nhận = 1786\nProxy web / Quý 3/2026 / Tháng 9 / Tổng = 1359\nProxy web / Quý 3/2026 / Tháng 9 / Xác nhận = 171\nProxy web / Tỷ lệ xác nhận (%) = 14.7"
+    }
+   ],
+   "citations": [
+    {
+     "sid": "S1",
+     "file": "DoiSoat_SoLieu_SuCo_Q3_2026.pdf",
+     "page": 1,
+     "elementId": "d1d3f594e86_p1_tbl1",
+     "quote": "Tổng / Tháng 8 = 120"
+    }
+   ],
+   "retrieved": [
+    {
+     "file": "DoiSoat_SoLieu_SuCo_Q3_2026.pdf",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "table"
+    },
+    {
+     "file": "BaoCao_SuCo_T08_2026.pdf",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "paragraph"
+    },
+    {
+     "file": "BaoCao_SuCo_T08_2026.pdf",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "table"
+    },
+    {
+     "file": "BaoCao_HieuQua_SOC_Q3_2026.pdf",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "table"
+    },
+    {
+     "file": "BaoCao_SuCo_T08_2026.pdf",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "chart"
+    },
+    {
+     "file": "ThongKe_CanhBao_Q3_2026.pdf",
+     "pages": [
+      1,
+      1
+     ],
+     "type": "table"
+    },
+    {
+     "file": "BaoCao_SuCo_T08_2026.pdf",
+     "pages": [
+      2,
+      2
+     ],
+     "type": "chart"
+    },
+    {
+     "file": "BaoCao_HieuQua_SOC_Q3_2026.pdf",
+     "pages": [
+      2,
+      3
+     ],
+     "type": "table"
+    }
+   ],
+   "numsTotal": 2,
+   "numsBad": 0,
+   "contextHasAnswer": true,
+   "rank": 1,
+   "recall5": true,
+   "rr": 1.0,
+   "correct": true,
+   "allSourcesCited": true,
+   "falseRefusal": false,
+   "citeTotal": 1,
+   "citeGood": 1,
+   "citePaged": 1,
+   "citeGoodDoc": 1
+  }
+ ]
+}

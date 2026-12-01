@@ -1,0 +1,17 @@
+﻿id,loai,cau_hoi,tai_lieu_chuan,trang_chuan,hang_truy_hoi,dung,tu_choi,so_trich_dan,trich_dan_dung,giay,cau_tra_loi
+q037,table,"Tháng 11 quý 4/2025, nguồn WAF sinh ra tổng cộng bao nhiêu cảnh báo?",ThongKe_CanhBao_Q4_2025.pdf,1,1,True,False,1,1,138.93,"**Tháng 11 quý 4/2025**, nguồn **WAF** sinh ra tổng cộng **1338** cảnh báo [S1]."
+q040,table,"Tháng 2 quý 1/2026, nguồn Email gateway sinh ra tổng cộng bao nhiêu cảnh báo?",ThongKe_CanhBao_Q1_2026.docx,1,1,True,False,1,1,204.06,"**Tháng 2 quý 1/2026**, nguồn **Email gateway** sinh ra tổng cộng **5.516** cảnh báo [S1]."
+q043,table,"Tháng 5 quý 2/2026, nguồn WAF sinh ra tổng cộng bao nhiêu cảnh báo?",ThongKe_CanhBao_Q2_2026.pdf,1,1,True,False,1,1,155.09,"**Tháng 5 quý 2/2026**, nguồn **WAF** sinh ra tổng cộng **3.350** cảnh báo [S1]."
+q046,table,"Tháng 8 quý 3/2026, nguồn Email gateway sinh ra tổng cộng bao nhiêu cảnh báo?",ThongKe_CanhBao_Q3_2026.pdf,1,1,True,False,1,1,172.08,**Email gateway** sinh ra **4.507** cảnh báo trong tháng 8/2026.
+q083,table,"Tuần 43/2026, lượng nhật ký trung bình mỗi ngày từ EDR là bao nhiêu GB?",NhatKy_VanHanh_SIEM_Tuan43_2026.txt,,1,True,False,1,1,336.05,"**Tuần 43/2026**, lượng nhật ký trung bình mỗi ngày từ **EDR** là **200.4 GB**."
+q085,table,"Tuần 44/2026, lượng nhật ký trung bình mỗi ngày từ WAF là bao nhiêu GB?",NhatKy_VanHanh_SIEM_Tuan44_2026.txt,,1,True,False,1,1,318.7,"**Tuần 44/2026**, lượng nhật ký trung bình mỗi ngày từ **WAF** là **126.7** GB [S1]."
+q087,table,"Tuần 45/2026, lượng nhật ký trung bình mỗi ngày từ Active Directory là bao nhiêu GB?",NhatKy_VanHanh_SIEM_Tuan45_2026.txt,,1,True,False,1,1,320.01,"**Tuần 45/2026**, lượng nhật ký trung bình mỗi ngày từ **Active Directory** là **33.7 GB/ngày**."
+q089,table,"Tuần 46/2026, lượng nhật ký trung bình mỗi ngày từ Firewall là bao nhiêu GB?",NhatKy_VanHanh_SIEM_Tuan46_2026.txt,,1,True,False,1,1,309.23,"**Tuần 46/2026**, lượng nhật ký trung bình mỗi ngày từ **Firewall** là **184.8** GB.
+
+Dữ liệu này được trích xuất từ bảng thống kê lưu lượng nhật ký:
+*   Firewall / Trung bình = 184.8 [S1]"
+q091,table,"Tuần 47/2026, lượng nhật ký trung bình mỗi ngày từ WAF là bao nhiêu GB?",NhatKy_VanHanh_SIEM_Tuan47_2026.txt,,1,True,False,1,1,234.44,"**Tuần 47/2026**, lượng nhật ký trung bình mỗi ngày từ **WAF** là **155.9** GB [S1]."
+q103,table,"Theo biên bản đối soát quý 3/2026, tổng số sự cố tháng 8 được báo cáo là bao nhiêu?",DoiSoat_SoLieu_SuCo_Q3_2026.pdf,1,1,True,False,1,1,107.15,"**Tổng số sự cố** trong tháng 8/2026 là **120**, theo dữ liệu từ biên bản đối soát [S1].
+
+Cụ thể:
+- Tổng / Tháng 8 = 120 [S1]"

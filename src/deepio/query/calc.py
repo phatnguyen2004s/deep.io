@@ -1,8 +1,11 @@
 from __future__ import annotations
 
+import inspect
 import json
 import re
+import time
 import unicodedata
+from collections.abc import Callable
 
 from ..ingest.enrich.numbers import fmtMachine, parseNumber
 from ..schema import Table
@@ -161,16 +164,18 @@ def _preview(s: Source, t: Table, rows: int = 4) -> str:
         "\n".join(json.dumps(r, ensure_ascii=False)[:300] for r in head)
 
 
-def planAndRun(llm, question: str, sources: list[Source]) -> dict | None:
+def planAndRun(llm, question: str, sources: list[Source], onThinking: Callable[[str], None] | None = None) -> dict | None:
     pairs = tableSources(sources)
     if not pairs or not isCalcQuestion(question):
         return None
     prompt = PROMPT.format(question=question, tables="\n\n".join(_preview(s, t) for s, t in pairs))
     spec = None
+    extra = {"onThinking": onThinking} if onThinking and "onThinking" in inspect.signature(llm.chat).parameters else {}
+    t0 = time.perf_counter()
     for _ in range(2):
         try:
             resp = llm.chat([{"role": "user", "content": prompt}], jsonSchema=specSchema([s.sid for s, _ in pairs]),
-                            temperature=0.0, maxTokens=400)
+                            temperature=0.0, maxTokens=400, **extra)
             spec = json.loads(re.sub(r"<think>.*?</think>", "", resp.text, flags=re.DOTALL).strip())
             break
         except Exception as e:
@@ -185,6 +190,7 @@ def planAndRun(llm, question: str, sources: list[Source]) -> dict | None:
     if res is None:
         return None
     res["spec"] = spec
+    res["planMs"] = round((time.perf_counter() - t0) * 1000)
     return res
 
 

@@ -1,0 +1,151 @@
+[
+ {
+  "id": "q037",
+  "type": "table",
+  "question": "Tháng 11 quý 4/2025, nguồn WAF sinh ra tổng cộng bao nhiêu cảnh báo?",
+  "file": "ThongKe_CanhBao_Q4_2025.pdf",
+  "page": 1,
+  "mustContain": [
+   [
+    "1.338",
+    "1338"
+   ]
+  ],
+  "split": "heldOut",
+  "skill": "tableCalc"
+ },
+ {
+  "id": "q040",
+  "type": "table",
+  "question": "Tháng 2 quý 1/2026, nguồn Email gateway sinh ra tổng cộng bao nhiêu cảnh báo?",
+  "file": "ThongKe_CanhBao_Q1_2026.docx",
+  "page": 1,
+  "mustContain": [
+   [
+    "5.516",
+    "5516"
+   ]
+  ],
+  "split": "heldOut",
+  "skill": "tableCalc"
+ },
+ {
+  "id": "q043",
+  "type": "table",
+  "question": "Tháng 5 quý 2/2026, nguồn WAF sinh ra tổng cộng bao nhiêu cảnh báo?",
+  "file": "ThongKe_CanhBao_Q2_2026.pdf",
+  "page": 1,
+  "mustContain": [
+   [
+    "3.350",
+    "3350"
+   ]
+  ],
+  "split": "heldOut",
+  "skill": "tableCalc"
+ },
+ {
+  "id": "q046",
+  "type": "table",
+  "question": "Tháng 8 quý 3/2026, nguồn Email gateway sinh ra tổng cộng bao nhiêu cảnh báo?",
+  "file": "ThongKe_CanhBao_Q3_2026.pdf",
+  "page": 1,
+  "mustContain": [
+   [
+    "4.507",
+    "4507"
+   ]
+  ],
+  "split": "dev",
+  "skill": "tableCalc"
+ },
+ {
+  "id": "q083",
+  "type": "table",
+  "question": "Tuần 43/2026, lượng nhật ký trung bình mỗi ngày từ EDR là bao nhiêu GB?",
+  "file": "NhatKy_VanHanh_SIEM_Tuan43_2026.txt",
+  "page": null,
+  "mustContain": [
+   [
+    "200,4",
+    "200.4"
+   ]
+  ],
+  "split": "heldOut",
+  "skill": "tableCalc"
+ },
+ {
+  "id": "q085",
+  "type": "table",
+  "question": "Tuần 44/2026, lượng nhật ký trung bình mỗi ngày từ WAF là bao nhiêu GB?",
+  "file": "NhatKy_VanHanh_SIEM_Tuan44_2026.txt",
+  "page": null,
+  "mustContain": [
+   [
+    "126,7",
+    "126.7"
+   ]
+  ],
+  "split": "dev",
+  "skill": "tableCalc"
+ },
+ {
+  "id": "q087",
+  "type": "table",
+  "question": "Tuần 45/2026, lượng nhật ký trung bình mỗi ngày từ Active Directory là bao nhiêu GB?",
+  "file": "NhatKy_VanHanh_SIEM_Tuan45_2026.txt",
+  "page": null,
+  "mustContain": [
+   [
+    "33,7",
+    "33.7"
+   ]
+  ],
+  "split": "dev",
+  "skill": "tableCalc"
+ },
+ {
+  "id": "q089",
+  "type": "table",
+  "question": "Tuần 46/2026, lượng nhật ký trung bình mỗi ngày từ Firewall là bao nhiêu GB?",
+  "file": "NhatKy_VanHanh_SIEM_Tuan46_2026.txt",
+  "page": null,
+  "mustContain": [
+   [
+    "184,8",
+    "184.8"
+   ]
+  ],
+  "split": "heldOut",
+  "skill": "tableCalc"
+ },
+ {
+  "id": "q091",
+  "type": "table",
+  "question": "Tuần 47/2026, lượng nhật ký trung bình mỗi ngày từ WAF là bao nhiêu GB?",
+  "file": "NhatKy_VanHanh_SIEM_Tuan47_2026.txt",
+  "page": null,
+  "mustContain": [
+   [
+    "155,9",
+    "155.9"
+   ]
+  ],
+  "split": "heldOut",
+  "skill": "tableCalc"
+ },
+ {
+  "id": "q103",
+  "type": "table",
+  "question": "Theo biên bản đối soát quý 3/2026, tổng số sự cố tháng 8 được báo cáo là bao nhiêu?",
+  "file": "DoiSoat_SoLieu_SuCo_Q3_2026.pdf",
+  "page": 1,
+  "mustContain": [
+   [
+    "120"
+   ]
+  ],
+  "split": "dev",
+  "skill": "tableCalc"
+ }
+]

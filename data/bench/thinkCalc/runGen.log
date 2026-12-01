@@ -1,0 +1,9 @@
+== generate alpha 05:28:34
+a081 table đúng=True hạng=1 284.4s
+a086 table đúng=True hạng=1 316.6s
+a087 table đúng=True hạng=3 394.5s
+a088 table đúng=False hạng=2 642.8s
+a089 table đúng=True hạng=4 767.2s
+a090 table đúng=True hạng=1 359.3s
+a107 table đúng=False hạng=2 730.0s
+== generate beta 06:27:19

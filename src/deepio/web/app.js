@@ -555,10 +555,16 @@ function streamMessage(idx, onDone) {
       }
     }
   })(body);
-  const dot = document.createElement("span");
-  dot.className = "streamDot"; dot.setAttribute("aria-hidden", "true");
+  const tpl = document.createElement("template");
+  tpl.innerHTML = orbSvg("streamDot");
+  const dot = tpl.content.firstChild;
+  const fades = [];
   let unit = 0, shown = 0, last = performance.now(), budget = 0;
   const place = node => node.parentNode.insertBefore(dot, node.nextSibling);
+  function settle() {
+    fades.forEach(({ node, full, spans }) => { spans.forEach(sp => sp.remove()); node.textContent = full.join(""); });
+    dot.remove(); onDone();
+  }
   function step(now) {
     if (!root.isConnected) { onDone(); return; }
     budget += (now - last) / 1000 * charsPerSecond; last = now;
@@ -566,15 +572,19 @@ function streamMessage(idx, onDone) {
       const u = units[unit];
       if (u.kind === "block") { u.node.hidden = false; unit++; continue; }
       if (u.kind === "atom") { u.node.classList.remove("pending"); place(u.node); unit++; budget -= u.cost; continue; }
+      if (!u.spans) { u.spans = []; u.tail = u.node; fades.push(u); }
       const take = Math.min(u.full.length - shown, Math.floor(budget));
+      const sp = document.createElement("span");
+      sp.className = "sFade"; sp.textContent = u.full.slice(shown, shown + take).join("");
+      u.tail.parentNode.insertBefore(sp, u.tail.nextSibling);
+      u.spans.push(sp); u.tail = sp;
       shown += take; budget -= take;
-      u.node.textContent = u.full.slice(0, shown).join("");
-      place(u.node);
+      place(sp);
       if (shown >= u.full.length) { unit++; shown = 0; }
     }
     threadFollow.kick();
     if (unit < units.length) requestAnimationFrame(step);
-    else { dot.remove(); onDone(); }
+    else { dot.classList.add("out"); setTimeout(settle, 340); }
   }
   requestAnimationFrame(step);
 }
@@ -589,8 +599,8 @@ function syncThink() {
   b.setAttribute("aria-disabled", String(lock));
   b.classList.toggle("auto", lock);
   b.title = lock ? "Đang nạp tài liệu: Qwen luôn suy luận, tự tắt khi nạp xong"
-    : on ? "Suy luận đang bật: Qwen suy nghĩ trước khi trả lời (chậm hơn). Bấm để tắt"
-    : "Bật suy luận: Qwen suy nghĩ trước khi trả lời";
+    : on ? "Tính toán đang bật: với câu cần tính trên bảng, Qwen cân nhắc kỹ cách tính trước khi pandas chạy (chậm hơn); câu tra cứu vẫn trả lời nhanh. Bấm để tắt"
+    : "Bật tính toán: với câu cần tính trên bảng (tổng, chênh lệch, lớn nhất…), Qwen cân nhắc kỹ cách tính trước khi pandas chạy; câu tra cứu không bị chậm";
 }
 $("thinkBtn").addEventListener("click", () => {
   if (thinkLocked()) return;

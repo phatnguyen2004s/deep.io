@@ -1,0 +1,127 @@
+W1201 05:28:37.163000 5327 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+Fetching 30 files:   0%|          | 0/30 [00:00<?, ?it/s]Fetching 30 files: 100%|██████████| 30/30 [00:00<00:00, 3892.02it/s]
+Loading weights:   0%|          | 0/391 [00:00<?, ?it/s]Loading weights:   1%|▏         | 5/391 [00:01<02:26,  2.64it/s]Loading weights: 100%|██████████| 391/391 [00:01<00:00, 205.33it/s]
+Loading weights:   0%|          | 0/393 [00:00<?, ?it/s]Loading weights: 100%|██████████| 393/393 [00:00<00:00, 10240.50it/s]
+05:28:55 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+05:29:02 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+05:29:07 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+05:29:15 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+a081 table đúng=True hạng=1 284.4s
+05:33:47 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+05:33:55 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+05:34:21 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+a086 table đúng=True hạng=1 316.6s
+05:39:03 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+05:39:15 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+05:39:45 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+05:45:24 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+a087 table đúng=True hạng=3 394.5s
+05:45:38 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+05:45:52 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+05:46:23 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+05:51:03 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+05:51:47 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+05:56:11 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+a088 table đúng=False hạng=2 642.8s
+05:56:21 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+05:56:39 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+05:56:54 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+06:02:12 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+06:02:59 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+06:08:27 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+a089 table đúng=True hạng=4 767.2s
+06:09:08 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+06:09:23 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+06:09:43 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+06:14:53 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+a090 table đúng=True hạng=1 359.3s
+06:15:07 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+06:15:22 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+06:15:34 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+06:20:59 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+06:21:27 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+06:26:54 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+a107 table đúng=False hạng=2 730.0s
+{
+ "questions": 7,
+ "recallAt5": 1.0,
+ "mrr": 0.655,
+ "answerAccuracy": 0.714,
+ "citationPrecision": 0.75,
+ "citationPrecisionDoc": 1.0,
+ "citationsWithPage": 1.0,
+ "answersWithCitation": 1.0,
+ "falseRefusal": 0.0,
+ "correctRefusal": null,
+ "latencyP50": 394.5,
+ "latencyP95": 767.2,
+ "jsonValidFirst": 1.0,
+ "jsonValidFinal": 1.0,
+ "unsupportedNumberRate": 0.044,
+ "numbersInAnswers": 45,
+ "contextRecall": null,
+ "recheckUsed": 1,
+ "calcUsed": 3,
+ "byType": {
+  "text": {
+   "n": 0,
+   "recallAt5": null,
+   "answerAccuracy": null,
+   "citationPrecision": 0.0
+  },
+  "table": {
+   "n": 7,
+   "recallAt5": 1.0,
+   "answerAccuracy": 0.714,
+   "citationPrecision": 0.75
+  },
+  "chart": {
+   "n": 0,
+   "recallAt5": null,
+   "answerAccuracy": null,
+   "citationPrecision": 0.0
+  },
+  "none": {
+   "n": 0,
+   "correctRefusal": null
+  }
+ },
+ "byFormat": {
+  "pdf": {
+   "n": 7,
+   "recallAt5": 1.0,
+   "answerAccuracy": 0.714,
+   "citationPrecision": 0.75,
+   "citationsWithPage": 1.0
+  },
+  "docx": {
+   "n": 0,
+   "recallAt5": null,
+   "answerAccuracy": null,
+   "citationPrecision": 0.0,
+   "citationsWithPage": 0.0
+  },
+  "txt": {
+   "n": 0,
+   "recallAt5": null,
+   "answerAccuracy": null,
+   "citationPrecision": 0.0,
+   "citationsWithPage": 0.0
+  }
+ },
+ "bySkill": {
+  "tableCalc": {
+   "n": 7,
+   "accuracy": 0.714,
+   "recallAt5": 1.0,
+   "citationPrecision": 0.75
+  }
+ },
+ "multiDocAllSourcesCited": null,
+ "byCase": {
+  "realTable": {
+   "n": 1,
+   "accuracy": 0.0
+  }
+ }
+}

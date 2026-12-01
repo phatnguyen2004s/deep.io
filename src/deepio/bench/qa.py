@@ -131,7 +131,7 @@ def summarize(rows: list[dict]) -> dict:
     return summary
 
 
-def runQa(questionsPath: Path, outDir: Path, onRow=None) -> dict:
+def runQa(questionsPath: Path, outDir: Path, onRow=None, think: bool = False) -> dict:
     from ..query.orchestrator import Orchestrator
 
     gold = json.loads(questionsPath.read_text(encoding="utf-8"))
@@ -143,7 +143,7 @@ def runQa(questionsPath: Path, outDir: Path, onRow=None) -> dict:
     for g in gold:
         t0 = time.perf_counter()
         try:
-            ans, trace = orc.ask(g["question"], history=g.get("history"))
+            ans, trace = orc.ask(g["question"], history=g.get("history"), think=think)
         except Exception as e:
             rec = {"id": g["id"], "type": g["type"], "skill": g.get("skill"), "split": g.get("split"), "case": g.get("case"),
                    "weight": g.get("weight", 1),
@@ -170,7 +170,7 @@ def runQa(questionsPath: Path, outDir: Path, onRow=None) -> dict:
                "rewritten": getattr(orc, "lastRewritten", None),
                "jsonErrors": getattr(orc, "lastJsonErrors", 0), "jsonFailed": any("JSON" in w or "định dạng" in w
                                                                                for w in ans.warnings) and refused,
-               "rechecked": getattr(orc, "lastRechecked", False),
+               "rechecked": getattr(orc, "lastRechecked", False), "think": getattr(orc, "lastThink", None),
                "calc": {k: v for k, v in (orc.lastCalc or {}).items() if k != "operands"} if getattr(orc, "lastCalc", None) else None,
                "checks": [[c.level, c.passed] for c in ans.checks],
                "sources": [{"sid": x.sid, "file": x.fileName, "text": x.text[:2500]} for x in srcs],

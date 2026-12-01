@@ -1,0 +1,47 @@
+﻿id,loai,cau_hoi,tai_lieu_chuan,trang_chuan,hang_truy_hoi,dung,tu_choi,so_trich_dan,trich_dan_dung,giay,cau_tra_loi
+a081,table,"Theo Phụ lục 3 của báo cáo kỹ thuật ATTT tháng 01/2022 ngành BHXH, BHXH Bắc Kạn có ""tổng số bản quyền"" là bao nhiêu?",BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf,11,1,True,False,1,1,215.97,"**Tổng số bản quyền** của BHXH **Bắc Kạn** là **213** [S1],
+
+| Mã tỉnh | Tên đơn vị | Tổng số bản quyền |
+|---|---|---|
+| G24.006 | Bắc Kạn | 213 |
+"
+a086,table,"Theo Phụ lục 1 của báo cáo kỹ thuật ATTT tháng 01/2022 ngành BHXH, tổng số lượt kết nối CnC của BHXH Hà Nội và BHXH Quảng Ninh là bao nhiêu?",BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf,7,1,False,False,2,2,292.7,"**BHXH Hà Nội**: 19.417 lượt kết nối CnC [S1].
+**BHXH Quảng Ninh**: 31.587 lượt kết nối CnC [S1]."
+a087,table,"Theo Phụ lục 4 của báo cáo kỹ thuật ATTT tháng 01/2022 ngành BHXH, số máy tính bị mất kết nối của BHXH Hà Nội nhiều hơn BHXH TP. Hồ Chí Minh bao nhiêu máy?",BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf,14,3,True,False,2,0,311.16,"**Số lượng máy tính bị mất kết nối** của BHXH Hà Nội là **91** máy [S2], trong khi của BHXH TP. Hồ Chí Minh là **70** máy [S2].
+
+Chênh lệch số máy tính bị mất kết nối giữa hai đơn vị:
+$$91 - 70 = 21$$"
+a088,table,"Theo Phụ lục 3 của báo cáo kỹ thuật ATTT tháng 01/2022 ngành BHXH, đơn vị nào có tổng số bản quyền ít nhất và là bao nhiêu?",BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf,11,2,False,False,1,0,336.5,**Đơn vị có tổng số bản quyền ít nhất** là **Cà Mau** với **204** bản quyền [S63].
+a089,table,"Theo Phụ lục II báo cáo tháng 8/2024 của Đồng Nai, tổng số máy bị ảnh hưởng bởi 10 lỗ hổng được liệt kê là bao nhiêu?",DongNai_SCT_BC08_2024.pdf,14,4,False,False,6,6,372.61,"Theo **Phụ lục II** trong báo cáo tháng 8/2024 của tỉnh **Đồng Nai**, tổng số máy bị ảnh hưởng bởi 10 lỗ hổng được liệt kê là **32.716** máy.
+
+Các con số cụ thể cho từng lỗ hổng như sau:
+- CVE-2022-26809: 15468 máy [S4]
+- CVE-2023-21716: 6697 máy [S4]
+- CVE-2024-8035: 5324 máy [S4]
+- CVE-2024-8198: 2334 máy [S4]
+- CVE-2024-7256: 1844 máy [S4]
+- CVE-2024-7550: 1631 máy [S4]
+- CVE-2024-7531: 1595 máy [S4]
+- CVE-2021-40444: 992 máy [S4]
+- CVE-2021-28310: 781 máy [S4]
+- CVE-2024-38223: 2050 máy [S4]
+
+Tổng số máy bị ảnh hưởng được tính bằng công thức: $15468 + 6697 + 5324 + 2334 + 1844 + 1631 + 1595 + 992 + 781 + 2050 = 32716$."
+a090,table,"Theo Phụ lục II báo cáo tháng 8/2024 của Đồng Nai, lỗ hổng CVE-2022-26809 ảnh hưởng nhiều hơn CVE-2023-21716 bao nhiêu máy?",DongNai_SCT_BC08_2024.pdf,14,1,True,False,2,2,305.42,"**CVE-2022-26809** ảnh hưởng nhiều hơn **CVE-2023-21716** khoảng **8.771** máy.
+
+Số máy bị ảnh hưởng của từng lỗ hổng:
+- CVE-2022-26809: 15468 máy [S1]
+- CVE-2023-21716: 6697 máy [S1]
+
+Chênh lệch: $15468 - 6697 = 8771$."
+a107,table,"Trong bảng tóm tắt yếu tố rủi ro của OWASP Top 10 2017, rủi ro nào có điểm thấp nhất và là bao nhiêu?",OWASP_Top10_2017.pdf,23,2,False,False,2,1,347.98,"Trong bảng tóm tắt yếu tố rủi ro (Top 10 Risk Factor Summary) của OWASP Top 10 2017, **không có con số điểm cụ thể** được ghi nhận cho từng rủi ro; tài liệu chỉ liệt kê các **yếu tố rủi ro** (risk factors) và mô tả định tính mức độ ảnh hưởng.
+
+Cụ thể, bảng này trình bày các yếu tố như:
+- **Weakness Prevalence** (Sự phổ biến của điểm yếu): từ *Uncommon* (1) đến *Widespread* (3).
+- **Weakness Detectability** (Khả năng phát hiện): từ *Difficult* (1) đến *Easy* (3).
+- **Technical Impacts** (Tác động kỹ thuật): từ *Minor* (1) đến *Severe* (3).
+- **Business Impacts** (Tác động kinh doanh): mô tả là *Business Specific*.
+
+Tài liệu giải thích rằng các yếu tố này được gán dựa trên thống kê và kinh nghiệm, nhưng **không cung cấp một bảng điểm tổng hợp với giá trị số cụ thể** cho từng rủi ro A1–A10 để so sánh mức độ thấp nhất bằng con số [S2].
+
+Do đó, không thể xác định rủi ro nào có ""điểm thấp nhất"" dưới dạng một con số cụ thể từ tài liệu này."

@@ -1,0 +1,42 @@
+W1201 06:27:22.543000 5741 torch/distributed/elastic/multiprocessing/redirects.py:35] NOTE: Redirects are currently not supported in MacOs.
+Fetching 30 files:   0%|          | 0/30 [00:00<?, ?it/s]Fetching 30 files: 100%|██████████| 30/30 [00:00<00:00, 3678.68it/s]
+Loading weights:   0%|          | 0/391 [00:00<?, ?it/s]Loading weights:   1%|▏         | 5/391 [00:01<02:16,  2.83it/s]Loading weights: 100%|██████████| 391/391 [00:01<00:00, 220.00it/s]
+Loading weights:   0%|          | 0/393 [00:00<?, ?it/s]Loading weights: 100%|██████████| 393/393 [00:00<00:00, 10510.83it/s]
+06:27:48 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+06:27:51 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+06:28:03 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+06:28:23 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+06:34:21 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q037 table đúng=True hạng=1 397.6s
+06:34:28 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+06:34:43 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+06:35:04 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q040 table đúng=True hạng=1 358.2s
+06:40:26 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+06:40:43 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+06:41:03 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q043 table đúng=True hạng=1 323.0s
+06:45:50 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+06:46:09 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+06:46:31 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q046 table đúng=True hạng=1 263.5s
+06:50:13 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+06:50:28 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+06:50:44 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+06:56:17 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q083 table đúng=True hạng=1 369.6s
+06:56:23 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+06:56:37 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+06:56:52 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+07:02:24 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q085 table đúng=True hạng=1 366.9s
+07:02:29 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+07:02:44 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+07:02:58 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+07:08:37 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+q087 table đúng=True hạng=1 373.9s
+07:08:43 INFO httpx: HTTP Request: GET http://localhost:11434/api/ps "HTTP/1.1 200 OK"
+07:08:59 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+07:09:18 INFO httpx: HTTP Request: POST http://localhost:11434/api/chat "HTTP/1.1 200 OK"
+/Users/macintosh/.local/share/uv/python/cpython-3.11-macos-aarch64-none/lib/python3.11/multiprocessing/resource_tracker.py:254: UserWarning: resource_tracker: There appear to be 1 leaked semaphore objects to clean up at shutdown
+  warnings.warn('resource_tracker: There appear to be %d '
