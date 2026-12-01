@@ -377,7 +377,12 @@ class Orchestrator:
 
                 res = planAndRun(llm.withThink(True) if planThink else llm, q.text, sources,
                                  onThinking=onPlanThink if planThink and onEvent else None, scope=scope)
-                stage("calc", t1, ok=res is not None, think=planThink)
+                skipped = bool(res and res.get("skipped"))
+                stage("calc", t1, ok=res is not None and not skipped, think=planThink, skipped=skipped)
+                if skipped:
+                    step("calc", "Không cần tính: câu hỏi đọc một giá trị có sẵn")
+                    res = None
+                    calcQ = False
                 if res:
                     self.lastCalc = res
                     smap[res["sourceId"]].numbers += res["operands"] + [res["value"]]

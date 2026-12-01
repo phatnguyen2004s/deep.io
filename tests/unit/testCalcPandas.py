@@ -67,3 +67,27 @@ def testChartFrameForCalc():
     spec = {"needCalc": True, "sourceId": "S1", "combine": "none", "a": _part("Số IP", "max"), "b": _part("Số IP", "max")}
     res = execute(spec, {"S1": ch})
     assert len(chartRecords(ch)) == 2 and res["value"] == 81 and "TP. Hồ Chí Minh" in res["desc"]
+
+
+def testShareOfTwoParts():
+    t = _table([{"Nhãn": "Địa phương", "Đã phê duyệt": 1543.0, "Chưa phê duyệt": 807.0}])
+    spec = {"needCalc": True, "sourceId": "S1", "combine": "share",
+            "a": _part("Đã phê duyệt", "value", [], "S1"), "b": _part("Chưa phê duyệt", "value", [], "S1")}
+    res = execute(spec, {"S1": t})
+    from deepio.query.calc import contextNote
+    assert round(res["value"], 2) == 65.66 and "= 65.7" in contextNote(res)
+
+
+def testPlannerSaysNoCalc():
+    import json as _json
+
+    from deepio.query.calc import planAndRun
+
+    class Llm:
+        def chat(self, messages, jsonSchema=None, temperature=0.0, maxTokens=400):
+            return SimpleNamespace(text=_json.dumps({"needCalc": False, "sourceId": "S1", "a": _part("x", "value"),
+                                                     "b": _part("x", "value"), "combine": "none"}))
+
+    t = _table([{"Tỉnh": "An Giang", "Tỷ lệ": 88.18}])
+    src = SimpleNamespace(sid="S1", elements=[t], body="An Giang 88,18")
+    assert planAndRun(Llm(), "Tỷ lệ của An Giang là bao nhiêu?", [src], scope="tinhToan") == {"skipped": True, "spec": _json.loads(Llm().chat([]).text)}

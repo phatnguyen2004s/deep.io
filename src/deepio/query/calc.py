@@ -21,7 +21,8 @@ CALC_Q = re.compile(r"tổng|cộng lại|chênh lệch|trung bình|nhiều nh�
                     re.IGNORECASE)
 TOTAL_ROW = re.compile(r"^\s*(tổng|cộng|total)\b", re.IGNORECASE)
 AGGS = ["sum", "mean", "max", "min", "count", "value"]
-COMBINE = ["none", "sum", "diff", "ratio", "pctChange"]
+COMBINE = ["none", "sum", "diff", "ratio", "pctOf", "share", "pctChange"]
+PCT = ("pctOf", "share", "pctChange")
 CALC_SCOPES = ("tinhToan", "soSanh")
 _PART = {"type": "object", "properties": {
     "sourceId": {"type": "string"}, "quote": {"type": "string"},
@@ -42,7 +43,7 @@ PROMPT = """Bạn lập phiếu yêu cầu tính toán trên bảng để trả 
 - needCalc = false nếu câu hỏi chỉ cần đọc một giá trị có sẵn, không cần cộng, trừ, chia, tìm lớn nhất, nhỏ nhất.
 - sourceId: mã bảng cần tính. a: phép trên một cột: column là tên cột chứa số; agg là sum (tổng), mean (trung bình),
   max, min, count (đếm hàng), value (lấy một giá trị); where lọc hàng: cột nào chứa chữ gì (để trống nếu lấy mọi hàng).
-- combine: none nếu chỉ cần a; sum = a + b (cộng giá trị của hai hàng, hai đơn vị khác nhau); diff = a - b; ratio = a / b; pctChange = (a - b) / b * 100. Khi combine = none, điền b giống a.
+- combine: none nếu chỉ cần a; sum = a + b (cộng giá trị của hai hàng, hai đơn vị khác nhau); diff = a - b; ratio = a / b; pctOf = a / b * 100 (a chiếm bao nhiêu phần trăm của tổng b); share = a / (a + b) * 100 (a chiếm bao nhiêu phần trăm khi tổng là a + b, ví dụ đã phê duyệt và chưa phê duyệt); pctChange = (a - b) / b * 100. Khi combine = none, điền b giống a.
 - Mỗi phần a, b có sourceId riêng: hai số có thể nằm ở hai bảng hoặc hai nguồn khác nhau.
 - Nếu số cần dùng nằm trong đoạn văn chứ không ở bảng: điền sourceId của đoạn đó, quote là cụm chép nguyên văn ngắn chứa đúng một số cần dùng, column để trống, agg = value.
 - Dùng đúng tên cột và chữ trong bảng.
@@ -202,18 +203,19 @@ def execute(spec: dict, tables: dict[str, Table], texts: dict[str, Source] | Non
     if comb == "none":
         return {**a, "sourceId": sa, "sourceIds": [sa]}
     b, sb = _run(spec.get("b") or {}, spec.get("sourceId", ""), tables, texts)
-    if b is None or (comb in ("ratio", "pctChange") and not b["value"]):
+    if b is None or (comb in ("ratio", "pctOf", "pctChange") and not b["value"]) or (comb == "share" and not a["value"] + b["value"]):
         return {**a, "sourceId": sa, "sourceIds": [sa]}
     fa, fb = f"({a['formula']})" if "+" in a["formula"] else a["formula"], \
         f"({b['formula']})" if "+" in b["formula"] else b["formula"]
     ma, mb = fmtMachine(a["value"]), fmtMachine(b["value"])
     expr = {"sum": f"{ma} + {mb}", "diff": f"{ma} - {mb}", "ratio": f"{ma} / {mb}",
-            "pctChange": f"({ma} - {mb}) / {mb} * 100"}[comb]
-    f = {"sum": f"{fa} + {fb}", "diff": f"{fa} - {fb}", "ratio": f"{fa} / {fb}", "pctChange": f"({fa} - {fb}) / {fb} * 100"}[comb]
+            "pctOf": f"{ma} / {mb} * 100", "share": f"{ma} / ({ma} + {mb}) * 100", "pctChange": f"({ma} - {mb}) / {mb} * 100"}[comb]
+    f = {"sum": f"{fa} + {fb}", "diff": f"{fa} - {fb}", "ratio": f"{fa} / {fb}", "pctOf": f"{fa} / {fb} * 100",
+         "share": f"{fa} / ({fa} + {fb}) * 100", "pctChange": f"({fa} - {fb}) / {fb} * 100"}[comb]
     val = pandasEval(expr)
-    return {"value": val, "formula": f, "operands": a["operands"] + b["operands"], "sourceId": sa,
+    return {"value": val, "formula": f, "operands": a["operands"] + b["operands"], "sourceId": sa, "combine": comb,
             "sourceIds": list(dict.fromkeys([sa, sb])),
-            "desc": f"{ {'sum': 'tổng', 'diff': 'chênh lệch', 'ratio': 'tỷ số', 'pctChange': '% thay đổi'}[comb]} giữa "
+            "desc": f"{ {'sum': 'tổng', 'diff': 'chênh lệch', 'ratio': 'tỷ số', 'pctOf': 'phần trăm', 'share': 'tỷ trọng %', 'pctChange': '% thay đổi'}[comb]} giữa "
                     f"{a['desc']} và {b['desc']}"}
 
 
@@ -248,6 +250,8 @@ def planAndRun(llm, question: str, sources: list[Source], onThinking: Callable[[
             continue
     if spec is None:
         return None
+    if not spec.get("needCalc"):
+        return {"skipped": True, "spec": spec}
     try:
         res = execute(spec, {s.sid: t for s, t in pairs}, texts)
     except Exception:
@@ -259,11 +263,15 @@ def planAndRun(llm, question: str, sources: list[Source], onThinking: Callable[[
     return res
 
 
+def shown(res: dict) -> float:
+    return round(res["value"], 1) if res.get("combine") in PCT else round(res["value"], 4)
+
+
 def contextNote(res: dict) -> str:
     ids = res.get("sourceIds") or [res["sourceId"]]
     return (f"\n\nKẾT QUẢ TÍNH SẴN BẰNG PANDAS từ nguồn {', '.join(f'[{i}]' for i in ids)} (đã kiểm tra, dùng nếu câu hỏi cần):\n"
-            f"- {res['desc']}: {res['formula']} = {fmtMachine(round(res['value'], 4))}\n"
-            f"Nếu dùng kết quả này, khai báo trong \"numbers\": value {fmtMachine(round(res['value'], 4))}, "
+            f"- {res['desc']}: {res['formula']} = {fmtMachine(shown(res))}\n"
+            f"Nếu dùng kết quả này, khai báo trong \"numbers\": value {fmtMachine(shown(res))}, "
             f"formula \"{res['formula']}\", operands là {ids}. Không tự tính lại số khác.")
 
 
