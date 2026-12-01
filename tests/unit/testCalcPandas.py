@@ -103,3 +103,16 @@ def testLabelPrefersNameColumnAndShareForDoneNotDone():
     res2 = execute({"needCalc": True, "sourceId": "S1", "combine": "ratio", "a": _part("Đã phê duyệt", "value"),
                     "b": _part("Chưa phê duyệt", "value")}, {"S1": t2})
     assert round(res2["value"], 1) == 65.7
+
+
+def testMatchedRowsAddsNamedRow():
+    from deepio.query.context import _fold, _matchedRows
+    from deepio.schema import Cell
+
+    cells = [Cell(cellId=f"c{r}{c}", row=r, col=c, text=t, isHeader=r == 0)
+             for r, row in enumerate([["Tên đơn vị", "Lượt"], ["Hà Nội", "19.417"], ["Lạng Sơn", "134.941"]]) for c, t in enumerate(row)]
+    t = Table(elementId="t", docId="d", cells=cells, nRows=3, nCols=2, caption="Phụ lục 1",
+              provenance=Provenance(docId="d", fileName="a.pdf", sourceFormat="pdf", locations=[Location(page=1)]))
+    out, got = _matchedRows([t], _fold("BHXH tỉnh Lạng Sơn có bao nhiêu lượt?"), "")
+    assert "| Lạng Sơn | 134.941 |" in out and "Hà Nội" not in out and got
+    assert _matchedRows([t], _fold("BHXH tỉnh Lạng Sơn?"), "| Lạng Sơn | 134.941 |")[0] == ""

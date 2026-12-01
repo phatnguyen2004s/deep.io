@@ -348,6 +348,7 @@ class Orchestrator:
         elIds = list({e for c in top for e in c.elementIds})
         elements = self.store.getElements(elIds)
         sources = buildSources(top, chunkMap, elements, question=q.text, tableFormat=self.s.get("generation.tableFormat", "cells"),
+                               rowExpand=self.s.get("generation.rowExpand", False),
                                **({"maxSources": WIDE_SOURCES, "maxChars": WIDE_CHARS} if wide else {}))
         self.lastSources = sources
         smap = {s.sid: s for s in sources}

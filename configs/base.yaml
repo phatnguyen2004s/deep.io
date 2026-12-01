@@ -44,5 +44,6 @@ generation:
   answerPrompt: answer.v3.j2
   tableFormat: markdown
   dropBadQuotes: true
+  rowExpand: true
 qdrant:
   collection: deepioChunks

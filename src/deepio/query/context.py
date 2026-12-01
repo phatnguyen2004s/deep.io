@@ -82,8 +82,38 @@ def _tableMarkdown(t: Table, sel: list[Cell]) -> str:
     return toMarkdown(cells, len(rows), t.nCols)
 
 
+def _rowKeys(t: Table, row: int) -> list[str]:
+    return [_fold(c.text) for c in t.cells if c.row == row and not c.isHeader and c.text
+            and len(_fold(c.text)) >= 4 and not any(ch.isdigit() for ch in c.text)]
+
+
+def _matchedRows(els: list[Element], fq: str, body: str, limit: int = 4) -> tuple[str, dict[str, Cell]]:
+    if not fq:
+        return "", {}
+    fb = _fold(body)
+    parts, cells = [], {}
+    for t in els:
+        if not isinstance(t, Table):
+            continue
+        rows = sorted({c.row for c in t.cells if not c.isHeader})
+        hits = []
+        for r in rows:
+            keys = [k for k in _rowKeys(t, r) if re.search(rf"(?<!\w){re.escape(k)}(?!\w)", fq)]
+            if keys:
+                hits.append((max(len(k) for k in keys), r, keys))
+        hits.sort(key=lambda x: -x[0])
+        pick = [r for _, r, keys in hits[:limit] if not all(f"| {k} |" in fb.replace("  ", " ") for k in keys)]
+        if not pick:
+            continue
+        sel = [c for c in t.cells if c.row in pick and not c.isHeader and c.text]
+        parts.append(f"(Hàng của {t.caption or 'bảng'} khớp câu hỏi)\n{_tableMarkdown(t, sel)}")
+        cells.update({cellLine(c): c for c in sel})
+    return "\n".join(parts), cells
+
+
 def buildSources(cands: list[Candidate], chunks: dict[str, Chunk], elements: dict[str, Element],
-                  maxSources: int = 6, maxChars: int = 7000, question: str = "", tableFormat: str = "cells") -> list[Source]:
+                  maxSources: int = 6, maxChars: int = 7000, question: str = "", tableFormat: str = "cells",
+                  rowExpand: bool = False) -> list[Source]:
     fq = _fold(question)
     sources: list[Source] = []
     byKey: dict[str, Source] = {}
@@ -100,6 +130,11 @@ def buildSources(cands: list[Candidate], chunks: dict[str, Chunk], elements: dic
         main = els[0]
         if span:
             body, cells = ch.displayText, {}
+            if rowExpand:
+                extra, extraCells = _matchedRows(els, fq, body)
+                if extra:
+                    body += "\n" + extra
+                    cells.update(extraCells)
             est = any(p.isEstimate for e in els if isinstance(e, Chart) for s_ in e.series for p in s_.points)
         elif isinstance(main, Table):
             rows = (ch.payload.rowStart, ch.payload.rowEnd)
