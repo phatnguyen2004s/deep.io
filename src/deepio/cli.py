@@ -33,6 +33,13 @@ def rechunk(out: Path | None = None):
 
 
 @app.command()
+def docinfo():
+    from .ingest.pipeline import addDocInfo
+
+    print(addDocInfo(), "đoạn thông tin văn bản")
+
+
+@app.command()
 def ask(question: str, debug: bool = False):
     from .query.orchestrator import Orchestrator
 

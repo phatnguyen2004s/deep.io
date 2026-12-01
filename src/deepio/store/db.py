@@ -80,6 +80,14 @@ class Store:
             self.conn.commit()
 
 
+    def saveChunks(self, chunks: list[Chunk]) -> None:
+        with _lock:
+            self.conn.executemany(
+                "INSERT OR REPLACE INTO chunks VALUES (?,?,?)",
+                [(c.chunkId, c.payload.docId, json.dumps(c.toJsonDict(), ensure_ascii=False)) for c in chunks],
+            )
+            self.conn.commit()
+
     def getElement(self, elementId: str) -> Element | None:
         row = self.conn.execute("SELECT json FROM elements WHERE element_id = ?", (elementId,)).fetchone()
         return _ELEMENT.validate_python(json.loads(row[0])) if row else None

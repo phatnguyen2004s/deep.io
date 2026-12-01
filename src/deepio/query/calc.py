@@ -16,7 +16,7 @@ from .context import Source
 
 log = getLogger("calc")
 
-CALC_Q = re.compile(r"tổng|cộng lại|chênh lệch|trung bình|nhiều nhất|ít nhất|cao nhất|thấp nhất|lớn nhất|nhỏ nhất|"
+CALC_Q = re.compile(r"tổng|cộng lại|chênh lệch|trung bình|(?:nhiều|ít|cao|thấp|lớn|nhỏ)(?:\s+\S+){0,6}?\s+nhất|"
                     r"tăng bao nhiêu|giảm bao nhiêu|gấp bao nhiêu|nhiều hơn|ít hơn|cao hơn|thấp hơn|so với",
                     re.IGNORECASE)
 TOTAL_ROW = re.compile(r"^\s*(tổng|cộng|total)\b", re.IGNORECASE)
@@ -43,7 +43,7 @@ PROMPT = """Bạn lập phiếu yêu cầu tính toán trên bảng để trả 
 - needCalc = false nếu câu hỏi chỉ cần đọc một giá trị có sẵn, không cần cộng, trừ, chia, tìm lớn nhất, nhỏ nhất.
 - sourceId: mã bảng cần tính. a: phép trên một cột: column là tên cột chứa số; agg là sum (tổng), mean (trung bình),
   max, min, count (đếm hàng), value (lấy một giá trị); where lọc hàng: cột nào chứa chữ gì (để trống nếu lấy mọi hàng).
-- combine: none nếu chỉ cần a; sum = a + b (cộng giá trị của hai hàng, hai đơn vị khác nhau); diff = a - b; ratio = a / b; pctOf = a / b * 100 (a chiếm bao nhiêu phần trăm của tổng b); share = a / (a + b) * 100 (a chiếm bao nhiêu phần trăm khi tổng là a + b, ví dụ đã phê duyệt và chưa phê duyệt); pctChange = (a - b) / b * 100. Khi combine = none, điền b giống a.
+- combine: none nếu chỉ cần a; sum = a + b (cộng giá trị của hai hàng, hai đơn vị khác nhau); diff = a - b; ratio = a / b; pctOf = a / b * 100 (a chiếm bao nhiêu phần trăm của tổng b); share = a / (a + b) * 100 (a chiếm bao nhiêu phần trăm khi tổng là a + b: hỏi “tỷ lệ đã …” mà bảng có cột “đã …” và “chưa …” thì dùng share, không dùng ratio); pctChange = (a - b) / b * 100. Khi combine = none, điền b giống a.
 - Mỗi phần a, b có sourceId riêng: hai số có thể nằm ở hai bảng hoặc hai nguồn khác nhau.
 - Nếu số cần dùng nằm trong đoạn văn chứ không ở bảng: điền sourceId của đoạn đó, quote là cụm chép nguyên văn ngắn chứa đúng một số cần dùng, column để trống, agg = value.
 - Dùng đúng tên cột và chữ trong bảng.

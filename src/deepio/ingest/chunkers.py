@@ -282,7 +282,19 @@ def spanChunks(doc: Document, st: Stream, spans: list[tuple[int, int]], method: 
     return out
 
 
-def chunkWith(doc: Document, method: str = "docBased", embedder=None, llm=None, minChars: int = 0) -> tuple[list[Chunk], int]:
+def chunkWith(doc: Document, method: str = "docBased", embedder=None, llm=None, minChars: int = 0,
+              docInfo: bool = False) -> tuple[list[Chunk], int]:
+    chunks, calls = _chunkWith(doc, method, embedder, llm, minChars)
+    if docInfo:
+        from .docInfo import docInfoChunk
+
+        info = docInfoChunk(doc)
+        if info is not None:
+            chunks.append(info)
+    return chunks, calls
+
+
+def _chunkWith(doc: Document, method: str, embedder, llm, minChars: int) -> tuple[list[Chunk], int]:
     if method == "docBased":
         return chunkDocument(doc, minChars), 0
     st = Stream(doc)

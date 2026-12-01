@@ -118,7 +118,7 @@ def ingestPaths(paths: list[Path], reset: bool = False, onProgress=None, onStage
                   kind="summary")
         doc.cacheFiles += summarizeTables(tables, llm)
         ev = stage("Chia đoạn và gắn ngữ cảnh (đề mục, trang, mốc thời gian)", kind="chunk")
-        chunks, _ = chunkWith(doc, method, embedder, chunkLlm, s.get("ingest.minChunkChars", 0))
+        chunks, _ = chunkWith(doc, method, embedder, chunkLlm, s.get("ingest.minChunkChars", 0), s.get("ingest.docInfo", False))
         avg = round(sum(len(c.displayText) for c in chunks) / len(chunks)) if chunks else 0
         ev["detail"] = f"{len(chunks)} đoạn, trung bình {avg} ký tự"
         keys = sorted({k for c in chunks for k in c.payload.entityKeys})
@@ -187,7 +187,7 @@ def rechunkAll(onDoc=None) -> dict:
     for meta in store.listDocuments():
         d0 = time.perf_counter()
         doc = store.loadDocument(meta["docId"])
-        chunks, calls = chunkWith(doc, method, emb, llm, s.get("ingest.minChunkChars", 0))
+        chunks, calls = chunkWith(doc, method, emb, llm, s.get("ingest.minChunkChars", 0), s.get("ingest.docInfo", False))
         secs = time.perf_counter() - d0
         texts = [c.embedText for c in chunks]
         dense, sparse = emb.embedDense(texts), emb.embedSparse(texts)
@@ -206,3 +206,19 @@ def rechunkAll(onDoc=None) -> dict:
             onDoc(doc, chunks)
     stats["seconds"] = round(time.perf_counter() - t0, 1)
     return stats
+
+
+def addDocInfo() -> int:
+    from .docInfo import docInfoChunk
+
+    s = loadSettings()
+    store, vs = Store(), VectorStore(s)
+    emb = getEmbedder(s)
+    chunks = [c for d in store.listDocuments() if (c := docInfoChunk(store.loadDocument(d["docId"]))) is not None]
+    if not chunks:
+        return 0
+    texts = [c.embedText for c in chunks]
+    vs.upsert(chunks, emb.embedDense(texts), emb.embedSparse(texts))
+    store.saveChunks(chunks)
+    log.info("Thêm %d đoạn thông tin văn bản", len(chunks))
+    return len(chunks)
