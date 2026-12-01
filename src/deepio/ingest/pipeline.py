@@ -118,7 +118,7 @@ def ingestPaths(paths: list[Path], reset: bool = False, onProgress=None, onStage
                   kind="summary")
         doc.cacheFiles += summarizeTables(tables, llm)
         ev = stage("Chia đoạn và gắn ngữ cảnh (đề mục, trang, mốc thời gian)", kind="chunk")
-        chunks, _ = chunkWith(doc, method, embedder, chunkLlm)
+        chunks, _ = chunkWith(doc, method, embedder, chunkLlm, s.get("ingest.minChunkChars", 0))
         avg = round(sum(len(c.displayText) for c in chunks) / len(chunks)) if chunks else 0
         ev["detail"] = f"{len(chunks)} đoạn, trung bình {avg} ký tự"
         keys = sorted({k for c in chunks for k in c.payload.entityKeys})
@@ -187,7 +187,7 @@ def rechunkAll(onDoc=None) -> dict:
     for meta in store.listDocuments():
         d0 = time.perf_counter()
         doc = store.loadDocument(meta["docId"])
-        chunks, calls = chunkWith(doc, method, emb, llm)
+        chunks, calls = chunkWith(doc, method, emb, llm, s.get("ingest.minChunkChars", 0))
         secs = time.perf_counter() - d0
         texts = [c.embedText for c in chunks]
         dense, sparse = emb.embedDense(texts), emb.embedSparse(texts)

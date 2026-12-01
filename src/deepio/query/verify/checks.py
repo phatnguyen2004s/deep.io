@@ -267,7 +267,10 @@ def safeEval(formula: str) -> tuple[float, list[float]]:
         return repr(v)
 
     expr = NUM_RE.sub(repl, f).replace("%", "").strip()
-    return _eval(ast.parse(expr, mode="eval").body), operands
+    _eval(ast.parse(expr, mode="eval").body)
+    import pandas as pd
+
+    return float(pd.eval(expr, engine="python")), operands
 
 
 def l4Formula(ans: dict, sources: dict[str, Source]) -> CheckResult:

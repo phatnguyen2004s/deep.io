@@ -11,7 +11,7 @@ from functools import lru_cache
 
 from ..ingest.enrich.periods import findPeriods
 from ..models.registry import getEmbedder, getLlm, getReranker
-from ..schema import Answer, AnswerStatus, CheckResult, Computation, RetrievedItem, StageTiming, Table, Trace
+from ..schema import Answer, AnswerStatus, CheckResult, Computation, RetrievedItem, StageTiming, Trace
 from ..settings import loadSettings
 from ..store.db import Store
 from ..store.vector.qdrantStore import VectorStore
@@ -347,7 +347,7 @@ class Orchestrator:
         t0 = time.perf_counter()
         elIds = list({e for c in top for e in c.elementIds})
         elements = self.store.getElements(elIds)
-        sources = buildSources(top, chunkMap, elements, question=q.text,
+        sources = buildSources(top, chunkMap, elements, question=q.text, tableFormat=self.s.get("generation.tableFormat", "cells"),
                                **({"maxSources": WIDE_SOURCES, "maxChars": WIDE_CHARS} if wide else {}))
         self.lastSources = sources
         smap = {s.sid: s for s in sources}
@@ -361,9 +361,10 @@ class Orchestrator:
         self.lastCalc = None
         planThink = False
         if g.get("pandasTool", True):
-            from .calc import contextNote, isCalcQuestion, planAndRun
+            from .calc import NO_CALC_NOTE, contextNote, isCalcQuestion, planAndRun, tableSources, textSources
 
-            if isCalcQuestion(q.text) and any(isinstance(x.elements[0], Table) for x in sources):
+            calcQ = isCalcQuestion(q.text, scope)
+            if calcQ and (tableSources(sources) or textSources(sources)):
                 t1 = time.perf_counter()
                 planThink = think and hasattr(llm, "withThink")
                 planLive = {"think": None}
@@ -375,14 +376,16 @@ class Orchestrator:
                     emit({"type": "think", "text": t})
 
                 res = planAndRun(llm.withThink(True) if planThink else llm, q.text, sources,
-                                 onThinking=onPlanThink if planThink and onEvent else None)
+                                 onThinking=onPlanThink if planThink and onEvent else None, scope=scope)
                 stage("calc", t1, ok=res is not None, think=planThink)
                 if res:
                     self.lastCalc = res
                     smap[res["sourceId"]].numbers += res["operands"] + [res["value"]]
                     context += contextNote(res)
-                    step("calc", "Tính sẵn bằng pandas trên bảng " + res["sourceId"],
+                    step("calc", "Tính sẵn bằng pandas trên " + ", ".join(res.get("sourceIds") or [res["sourceId"]]),
                          detail=f"{res['desc']}: {res['formula'][:160]} = {_vn(res['value'])}")
+            if calcQ and self.lastCalc is None:
+                context += NO_CALC_NOTE
         bm = self.bm25()
         flat = re.sub(r"\s+", "", " ".join(x.text for x in sources)).lower()
         missing = [k for k in q.entityKeys if k.split(":")[0] in ("cve", "ipv4", "ipv6", "md5", "sha1", "sha256")
@@ -494,6 +497,12 @@ class Orchestrator:
                     continue
                 break
             t0 = time.perf_counter()
+            if g.get("pandasTool", True):
+                from .calc import fixNumbers
+
+                fixed = fixNumbers(raw)
+                if fixed:
+                    step("calc", "Tính lại bằng pandas và thay số mô hình ghi sai", detail="; ".join(fixed))
             checks = runChecks(raw, smap, q.text)
             injected = [x for s in sources for x in s.injected]
             if injected:

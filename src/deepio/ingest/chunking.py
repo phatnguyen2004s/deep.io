@@ -40,7 +40,7 @@ def _payload(doc: Document, el, ents: Entities, docPeriods, **extra) -> ChunkPay
     )
 
 
-def chunkDocument(doc: Document) -> list[Chunk]:
+def chunkDocument(doc: Document, minChars: int = 0) -> list[Chunk]:
     docEnts = extractEntities(f"{doc.title or ''} {doc.fileName.replace('_', ' ')}")
     docPeriods = docEnts.periods
     periodLabel = ", ".join(p.label for p in docPeriods)
@@ -98,7 +98,46 @@ def chunkDocument(doc: Document) -> list[Chunk]:
             flushText()
         buf.append(el)
     flushText()
-    return chunks
+    return mergeSmall(chunks, minChars) if minChars else chunks
+
+
+def _textMain(c: Chunk) -> bool:
+    return c.payload.representation == "main" and c.payload.elementType.value in ("paragraph", "listItem")
+
+
+def _near(a: Chunk, b: Chunk) -> bool:
+    pa, pb = a.payload.pageEnd or a.payload.pageStart, b.payload.pageStart
+    return pa is None or pb is None or abs(pb - pa) <= 1
+
+
+def _join(group: list[Chunk]) -> Chunk:
+    if len(group) == 1:
+        return group[0]
+    head = group[0]
+    body = "\n".join(c.embedText.split("\n", 1)[1] if "\n" in c.embedText else c.embedText for c in group[1:])
+    payload = head.payload.model_copy(update={
+        "pageEnd": max((c.payload.pageEnd or c.payload.pageStart or 0) for c in group) or head.payload.pageEnd,
+        "entityKeys": list(dict.fromkeys(k for c in group for k in c.payload.entityKeys))})
+    return Chunk(chunkId=head.chunkId, elementIds=[e for c in group for e in c.elementIds],
+                 embedText=head.embedText + "\n" + body, displayText="\n".join(c.displayText for c in group),
+                 payload=payload, entities=_mergeEntities([c.entities for c in group]))
+
+
+def mergeSmall(chunks: list[Chunk], minChars: int) -> list[Chunk]:
+    groups: list[list[Chunk]] = []
+    for c in chunks:
+        last = groups[-1] if groups else None
+        if (last and _textMain(c) and _textMain(last[-1]) and _near(last[-1], c)
+                and sum(len(x.displayText) for x in last) < minChars):
+            last.append(c)
+        else:
+            groups.append([c])
+    if len(groups) > 1:
+        tail, prev = groups[-1], groups[-2]
+        if (all(_textMain(c) for c in tail + prev[-1:]) and sum(len(x.displayText) for x in tail) < minChars
+                and _near(prev[-1], tail[0])):
+            groups[-2] = prev + groups.pop()
+    return [_join(g) for g in groups]
 
 
 def _tableChunks(doc: Document, t: Table, newId, periodLabel: str, docPeriods) -> list[Chunk]:

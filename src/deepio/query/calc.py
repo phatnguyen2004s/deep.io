@@ -7,8 +7,10 @@ import time
 import unicodedata
 from collections.abc import Callable
 
-from ..ingest.enrich.numbers import fmtMachine, parseNumber
-from ..schema import Table
+import pandas as pd
+
+from ..ingest.enrich.numbers import fmtMachine, numbersInText, parseNumber
+from ..schema import Chart, Table
 from ..utils.logging import getLogger
 from .context import Source
 
@@ -20,7 +22,9 @@ CALC_Q = re.compile(r"tổng|cộng lại|chênh lệch|trung bình|nhiều nh�
 TOTAL_ROW = re.compile(r"^\s*(tổng|cộng|total)\b", re.IGNORECASE)
 AGGS = ["sum", "mean", "max", "min", "count", "value"]
 COMBINE = ["none", "sum", "diff", "ratio", "pctChange"]
+CALC_SCOPES = ("tinhToan", "soSanh")
 _PART = {"type": "object", "properties": {
+    "sourceId": {"type": "string"}, "quote": {"type": "string"},
     "column": {"type": "string"}, "agg": {"type": "string", "enum": AGGS},
     "where": {"type": "array", "items": {"type": "object", "properties": {
         "column": {"type": "string"}, "contains": {"type": "string"}}, "required": ["column", "contains"]}}},
@@ -39,30 +43,78 @@ PROMPT = """Bạn lập phiếu yêu cầu tính toán trên bảng để trả 
 - sourceId: mã bảng cần tính. a: phép trên một cột: column là tên cột chứa số; agg là sum (tổng), mean (trung bình),
   max, min, count (đếm hàng), value (lấy một giá trị); where lọc hàng: cột nào chứa chữ gì (để trống nếu lấy mọi hàng).
 - combine: none nếu chỉ cần a; sum = a + b (cộng giá trị của hai hàng, hai đơn vị khác nhau); diff = a - b; ratio = a / b; pctChange = (a - b) / b * 100. Khi combine = none, điền b giống a.
+- Mỗi phần a, b có sourceId riêng: hai số có thể nằm ở hai bảng hoặc hai nguồn khác nhau.
+- Nếu số cần dùng nằm trong đoạn văn chứ không ở bảng: điền sourceId của đoạn đó, quote là cụm chép nguyên văn ngắn chứa đúng một số cần dùng, column để trống, agg = value.
 - Dùng đúng tên cột và chữ trong bảng.
 
 CÂU HỎI: {question}
 
 CÁC BẢNG (tên cột và vài hàng đầu):
-{tables}"""
+{tables}
+
+CÁC ĐOẠN VĂN CÓ SỐ:
+{texts}"""
 
 
 def _n(s) -> str:
     return re.sub(r"\s+", " ", unicodedata.normalize("NFC", str(s or "")).lower()).strip()
 
 
-def isCalcQuestion(text: str) -> bool:
-    return bool(CALC_Q.search(text or ""))
+def isCalcQuestion(text: str, scope: str | None = None) -> bool:
+    return scope in CALC_SCOPES or bool(CALC_Q.search(text or ""))
 
 
-def tableSources(sources: list[Source]) -> list[tuple[Source, Table]]:
-    return [(s, s.elements[0]) for s in sources if isinstance(s.elements[0], Table) and s.elements[0].contentRecords]
+def tableSources(sources: list[Source]) -> list[tuple[Source, Table | Chart]]:
+    out = []
+    for s in sources:
+        t = next((e for e in s.elements if (isinstance(e, Table) and e.contentRecords)
+                  or (isinstance(e, Chart) and len(chartRecords(e)) > 1)), None)
+        if t is not None:
+            out.append((s, t))
+    return out
 
 
-def frame(t: Table):
-    import pandas as pd
+def textSources(sources: list[Source]) -> dict[str, Source]:
+    return {s.sid: s for s in sources if numbersInText(getattr(s, "body", ""))}
 
-    return pd.DataFrame(t.contentRecords)
+
+def _textPreview(s: Source, limit: int = 700) -> str:
+    lines = [ln.strip() for ln in s.body.splitlines() if any(ch.isdigit() for ch in ln)]
+    return f"[{s.sid}] " + " | ".join(lines)[:limit]
+
+
+def _textPart(src: Source, p: dict) -> dict | None:
+    quote = _n(p.get("quote"))
+    if not quote:
+        return None
+    body = _n(src.body)
+    if quote not in body:
+        words = quote.split()
+        if not words or sum(w in body for w in words) / len(words) < 0.8:
+            return None
+    nums = numbersInText(p.get("quote") or "")
+    nums = [v for v in nums if any(abs(v - x) < 1e-9 for x in numbersInText(src.body))]
+    if len(nums) != 1:
+        return None
+    return {"value": nums[0], "formula": fmtMachine(nums[0]), "operands": nums, "desc": f"số trong {src.sid}: “{p.get('quote')}”"}
+
+
+def pandasEval(expr: str) -> float:
+    return float(pd.eval(expr, engine="python"))
+
+
+def chartRecords(ch: Chart) -> list[dict]:
+    rows: dict[str, dict] = {}
+    for sr in ch.series:
+        for pt in sr.points:
+            if pt.value is None:
+                continue
+            rows.setdefault(pt.category, {"Nhãn": pt.category})[sr.name or ch.yAxis or "Giá trị"] = pt.value
+    return list(rows.values())
+
+
+def frame(t: Table | Chart):
+    return pd.DataFrame(chartRecords(t) if isinstance(t, Chart) else t.contentRecords)
 
 
 def _num(v) -> float | None:
@@ -117,10 +169,10 @@ def _part(df, p: dict) -> dict | None:
     if agg in ("value",) or len(nums) == 1:
         return {"value": nums[0], "formula": fmtMachine(nums[0]), "operands": nums[:1], "desc": f"{col}{where}"}
     if agg == "sum":
-        return {"value": sum(nums), "formula": " + ".join(fmtMachine(v) for v in nums), "operands": nums,
+        return {"value": float(pd.Series(nums).sum()), "formula": " + ".join(fmtMachine(v) for v in nums), "operands": nums,
                 "desc": f"tổng {col}{where}, {len(nums)} hàng"}
     if agg == "mean":
-        return {"value": sum(nums) / len(nums), "formula": f"({' + '.join(fmtMachine(v) for v in nums)}) / {len(nums)}",
+        return {"value": float(pd.Series(nums).mean()), "formula": f"({' + '.join(fmtMachine(v) for v in nums)}) / {len(nums)}",
                 "operands": nums, "desc": f"trung bình {col}{where}, {len(nums)} hàng"}
     pick = max(vals, key=lambda x: x[1]) if agg == "max" else min(vals, key=lambda x: x[1])
     who = f" tại {df.loc[pick[0], lab]}" if lab is not None else ""
@@ -128,33 +180,39 @@ def _part(df, p: dict) -> dict | None:
             "desc": f"{'lớn' if agg == 'max' else 'nhỏ'} nhất của {col}{where}{who}"}
 
 
-def execute(spec: dict, tables: dict[str, Table]) -> dict | None:
+def _run(p: dict, default: str, tables: dict[str, Table], texts: dict[str, Source]) -> tuple[dict | None, str]:
+    sid = p.get("sourceId") or default
+    if p.get("quote") and sid in texts:
+        return _textPart(texts[sid], p), sid
+    if sid not in tables and default in tables:
+        sid = default
+    if sid in tables:
+        return _part(frame(tables[sid]), p), sid
+    return None, sid
+
+
+def execute(spec: dict, tables: dict[str, Table], texts: dict[str, Source] | None = None) -> dict | None:
     if not spec.get("needCalc"):
         return None
-    t = tables.get(spec.get("sourceId", ""))
-    if t is None:
-        return None
-    df = frame(t)
-    a = _part(df, spec.get("a") or {})
+    texts = texts or {}
+    a, sa = _run(spec.get("a") or {}, spec.get("sourceId", ""), tables, texts)
     if a is None:
         return None
     comb = spec.get("combine", "none")
     if comb == "none":
-        return {**a, "sourceId": spec["sourceId"]}
-    b = _part(df, spec.get("b") or {})
+        return {**a, "sourceId": sa, "sourceIds": [sa]}
+    b, sb = _run(spec.get("b") or {}, spec.get("sourceId", ""), tables, texts)
     if b is None or (comb in ("ratio", "pctChange") and not b["value"]):
-        return {**a, "sourceId": spec["sourceId"]}
+        return {**a, "sourceId": sa, "sourceIds": [sa]}
     fa, fb = f"({a['formula']})" if "+" in a["formula"] else a["formula"], \
         f"({b['formula']})" if "+" in b["formula"] else b["formula"]
-    if comb == "sum":
-        val, f = a["value"] + b["value"], f"{fa} + {fb}"
-    elif comb == "diff":
-        val, f = a["value"] - b["value"], f"{fa} - {fb}"
-    elif comb == "ratio":
-        val, f = a["value"] / b["value"], f"{fa} / {fb}"
-    else:
-        val, f = (a["value"] - b["value"]) / b["value"] * 100, f"({fa} - {fb}) / {fb} * 100"
-    return {"value": val, "formula": f, "operands": a["operands"] + b["operands"], "sourceId": spec["sourceId"],
+    ma, mb = fmtMachine(a["value"]), fmtMachine(b["value"])
+    expr = {"sum": f"{ma} + {mb}", "diff": f"{ma} - {mb}", "ratio": f"{ma} / {mb}",
+            "pctChange": f"({ma} - {mb}) / {mb} * 100"}[comb]
+    f = {"sum": f"{fa} + {fb}", "diff": f"{fa} - {fb}", "ratio": f"{fa} / {fb}", "pctChange": f"({fa} - {fb}) / {fb} * 100"}[comb]
+    val = pandasEval(expr)
+    return {"value": val, "formula": f, "operands": a["operands"] + b["operands"], "sourceId": sa,
+            "sourceIds": list(dict.fromkeys([sa, sb])),
             "desc": f"{ {'sum': 'tổng', 'diff': 'chênh lệch', 'ratio': 'tỷ số', 'pctChange': '% thay đổi'}[comb]} giữa "
                     f"{a['desc']} và {b['desc']}"}
 
@@ -162,21 +220,26 @@ def execute(spec: dict, tables: dict[str, Table]) -> dict | None:
 def _preview(s: Source, t: Table, rows: int = 4) -> str:
     df = frame(t)
     head = df.head(rows).to_dict("records")
-    return f"[{s.sid}] {t.caption or 'Bảng'} | {len(df)} hàng | cột: {list(df.columns)}\n" + \
+    name = t.caption or getattr(t, "title", None) or ("Biểu đồ" if isinstance(t, Chart) else "Bảng")
+    return f"[{s.sid}] {name} | {len(df)} hàng | cột: {list(df.columns)}\n" + \
         "\n".join(json.dumps(r, ensure_ascii=False)[:300] for r in head)
 
 
-def planAndRun(llm, question: str, sources: list[Source], onThinking: Callable[[str], None] | None = None) -> dict | None:
+def planAndRun(llm, question: str, sources: list[Source], onThinking: Callable[[str], None] | None = None,
+               scope: str | None = None) -> dict | None:
     pairs = tableSources(sources)
-    if not pairs or not isCalcQuestion(question):
+    tableIds = {s.sid for s, _ in pairs}
+    texts = {k: v for k, v in textSources(sources).items() if k not in tableIds}
+    if not (pairs or texts) or not isCalcQuestion(question, scope):
         return None
-    prompt = PROMPT.format(question=question, tables="\n\n".join(_preview(s, t) for s, t in pairs))
+    prompt = PROMPT.format(question=question, tables="\n\n".join(_preview(s, t) for s, t in pairs) or "(không có)",
+                           texts="\n".join(_textPreview(s) for s in texts.values()) or "(không có)")
     spec = None
     extra = {"onThinking": onThinking} if onThinking and "onThinking" in inspect.signature(llm.chat).parameters else {}
     t0 = time.perf_counter()
     for _ in range(2):
         try:
-            resp = llm.chat([{"role": "user", "content": prompt}], jsonSchema=specSchema([s.sid for s, _ in pairs]),
+            resp = llm.chat([{"role": "user", "content": prompt}], jsonSchema=specSchema([s.sid for s in sources]),
                             temperature=0.0, maxTokens=400, **extra)
             spec = json.loads(re.sub(r"<think>.*?</think>", "", resp.text, flags=re.DOTALL).strip())
             break
@@ -186,7 +249,7 @@ def planAndRun(llm, question: str, sources: list[Source], onThinking: Callable[[
     if spec is None:
         return None
     try:
-        res = execute(spec, {s.sid: t for s, t in pairs})
+        res = execute(spec, {s.sid: t for s, t in pairs}, texts)
     except Exception:
         return None
     if res is None:
@@ -197,7 +260,48 @@ def planAndRun(llm, question: str, sources: list[Source], onThinking: Callable[[
 
 
 def contextNote(res: dict) -> str:
-    return (f"\n\nKẾT QUẢ TÍNH SẴN BẰNG PANDAS từ bảng [{res['sourceId']}] (đã kiểm tra, dùng nếu câu hỏi cần):\n"
+    ids = res.get("sourceIds") or [res["sourceId"]]
+    return (f"\n\nKẾT QUẢ TÍNH SẴN BẰNG PANDAS từ nguồn {', '.join(f'[{i}]' for i in ids)} (đã kiểm tra, dùng nếu câu hỏi cần):\n"
             f"- {res['desc']}: {res['formula']} = {fmtMachine(round(res['value'], 4))}\n"
             f"Nếu dùng kết quả này, khai báo trong \"numbers\": value {fmtMachine(round(res['value'], 4))}, "
-            f"formula \"{res['formula']}\", operands là [{res['sourceId']}].")
+            f"formula \"{res['formula']}\", operands là {ids}. Không tự tính lại số khác.")
+
+
+NO_CALC_NOTE = ("\n\nCÂU HỎI CẦN TÍNH NHƯNG CHƯA CÓ KẾT QUẢ PANDAS: chỉ nêu các số chép từ nguồn. Nếu buộc phải tính, "
+                "khai báo đủ công thức trong \"numbers\"; hệ thống tính lại mọi công thức bằng pandas và thay số sai.")
+
+
+def _vnNum(v: float) -> str:
+    if abs(v - round(v)) < 1e-9:
+        return f"{round(v):,}".replace(",", ".")
+    return f"{v:,.2f}".replace(",", "X").replace(".", ",").replace("X", ".").rstrip("0").rstrip(",")
+
+
+def fixNumbers(ans: dict) -> list[str]:
+    from ..ingest.enrich.numbers import NUM_RE, parseNumber
+    from .verify.checks import _calcClose, safeEval
+
+    fixes = []
+    text = ans.get("answer") or ""
+    for n in ans.get("numbers") or []:
+        if not isinstance(n, dict):
+            continue
+        try:
+            got = safeEval(n.get("formula", ""))[0]
+            old = float(n.get("value"))
+        except Exception as e:
+            log.debug("Bỏ qua công thức %s: %s", n.get("formula"), e)
+            continue
+        if _calcClose(old, got) or _calcClose(old, got * 100):
+            continue
+        new = round(got, 2)
+
+        def repl(m, old=old, new=new):
+            v = parseNumber(m.group("num"))
+            return _vnNum(new) + (m.group(0)[len(m.group("num")):]) if v is not None and abs(v - old) < 1e-6 * max(1.0, abs(old)) else m.group(0)
+
+        text = NUM_RE.sub(repl, text)
+        n["value"] = new
+        fixes.append(f"{n.get('formula')} = {_vnNum(new)} (mô hình ghi {_vnNum(old)})")
+    ans["answer"] = text
+    return fixes

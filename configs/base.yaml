@@ -13,6 +13,7 @@ ingest:
   llmTableSummary: false
   think: true
   chunking: docBased
+  minChunkChars: 0
 query:
   understand: true
   prefetch: true
@@ -40,5 +41,6 @@ generation:
   pandasTool: true
   refusalRecheck: 0.9
   answerPrompt: answer.v3.j2
+  tableFormat: cells
 qdrant:
   collection: deepioChunks

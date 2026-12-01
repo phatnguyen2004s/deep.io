@@ -7,7 +7,7 @@ from dataclasses import dataclass, field
 from ..ingest.enrich.entities import joinSplitHex
 from ..ingest.enrich.numbers import numbersInText
 from ..ingest.imageQuality import LOWRES_NOTE, UNREADABLE_NOTE
-from ..ingest.tables.build import cellLine
+from ..ingest.tables.build import cellLine, toMarkdown
 from ..schema import Cell, Chart, Chunk, Element, Figure, Table
 from .guard import INJECTION_NOTE, stripInjection
 from .retrieve.hybrid import Candidate
@@ -72,8 +72,18 @@ def _rowMatch(rowPath: list[str], q: str) -> int:
     return sum(1 for p in rowPath if p and len(_fold(p)) > 1 and _fold(p) in q)
 
 
+def _tableMarkdown(t: Table, sel: list[Cell]) -> str:
+    order = list(dict.fromkeys(x.row for x in sel))
+    head = sorted({c.row for c in t.cells if c.isHeader and c.row not in order})
+    rows = head + order
+    remap = {r: i for i, r in enumerate(rows)}
+    picked = [c for c in t.cells if c.row in remap]
+    cells = [c.model_copy(update={"row": remap[c.row], "rowSpan": 1}) for c in picked]
+    return toMarkdown(cells, len(rows), t.nCols)
+
+
 def buildSources(cands: list[Candidate], chunks: dict[str, Chunk], elements: dict[str, Element],
-                  maxSources: int = 6, maxChars: int = 7000, question: str = "") -> list[Source]:
+                  maxSources: int = 6, maxChars: int = 7000, question: str = "", tableFormat: str = "cells") -> list[Source]:
     fq = _fold(question)
     sources: list[Source] = []
     byKey: dict[str, Source] = {}
@@ -99,9 +109,12 @@ def buildSources(cands: list[Candidate], chunks: dict[str, Chunk], elements: dic
             hit = {x.row: _rowMatch(x.rowPath, fq) for x in sel} if fq else {}
             if focus or any(hit.values()):
                 sel = sorted(sel, key=lambda x: (-hit.get(x.row, 0), x.row not in focus, x.row, x.col))
-            lines = [cellLine(x) for x in sel if not (x.col < len(x.rowPath) and x.text in x.rowPath)]
             cells = {cellLine(x): x for x in sel}
-            body = "\n".join([main.caption or "Bảng"] + lines)
+            if tableFormat == "markdown":
+                body = "\n".join([main.caption or "Bảng", _tableMarkdown(main, sel)])
+            else:
+                lines = [cellLine(x) for x in sel if not (x.col < len(x.rowPath) and x.text in x.rowPath)]
+                body = "\n".join([main.caption or "Bảng"] + lines)
             if any(f.startswith("totalMismatch") for f in main.flags):
                 body += "\n(Lưu ý: hàng Tổng không khớp tổng các hàng, cần soát lại.)"
             est = False
