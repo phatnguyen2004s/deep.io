@@ -1,3 +1,5 @@
+from types import SimpleNamespace
+
 from deepio.query.context import Source
 from deepio.query.verify.checks import (
     answerNumbersText,
@@ -116,3 +118,11 @@ def testPeriodNoteOnlyWhenNoPeriodAndManyFiles():
     assert periodNote(SimpleNamespace(periods=[]), one) is None
     words = SimpleNamespace(citations=[cit("a.pdf"), cit("b.pdf")], answer="Cả hai đều yêu cầu báo cáo [S1][S2].")
     assert periodNote(SimpleNamespace(periods=[]), words) is None
+
+
+def testL4ExactForIntegerSums():
+    src = {"S1": SimpleNamespace(numbers=[19417.0, 31587.0], text="19.417 31.587")}
+    bad = {"answer": "50.964 [S1]", "citations": [{"sourceId": "S1", "quote": "x"}],
+           "numbers": [{"value": 50964, "formula": "19417 + 31587", "operands": ["S1", "S1"]}]}
+    good = {**bad, "numbers": [{"value": 51004, "formula": "19417 + 31587", "operands": ["S1", "S1"]}]}
+    assert not l4Formula(bad, src).passed and l4Formula(good, src).passed

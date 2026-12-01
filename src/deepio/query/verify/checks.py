@@ -23,6 +23,12 @@ def _close(a: float, b: float) -> bool:
     return abs(a - b) <= max(1e-6, 1e-3 * abs(b)) or (abs(b) >= 1 and abs(a - b) <= 0.051)
 
 
+def _calcClose(a: float, b: float) -> bool:
+    if float(b).is_integer() and float(a).is_integer():
+        return a == b
+    return _close(a, b)
+
+
 def isRefusal(answer: dict) -> bool:
     return answer.get("status") == "refused" or REFUSAL in (answer.get("answer") or "").lower()
 
@@ -274,8 +280,8 @@ def l4Formula(ans: dict, sources: dict[str, Source]) -> CheckResult:
             errors.append(f"không tính được công thức '{n.get('formula')}'")
             continue
         val = n.get("value")
-        if (not isinstance(val, (int, float)) or not _close(float(val), got)) and not (
-                isinstance(val, (int, float)) and _close(float(val), got * 100)):
+        if (not isinstance(val, (int, float)) or not _calcClose(float(val), got)) and not (
+                isinstance(val, (int, float)) and _calcClose(float(val), got * 100)):
             errors.append(f"'{n.get('formula')}' = {got:g}, không phải {val}")
         pct = _PCT_MUL.search(str(n.get("formula", "")))
         miss = [o for o in ops if not any(_close(o, p) for p in pool) and not (pct and o == 100)]
