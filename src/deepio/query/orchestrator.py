@@ -573,7 +573,8 @@ class Orchestrator:
                            if any(s.isEstimate for s in sources
                                   if s.sid in {c.get("sourceId") for c in raw.get("citations", [])}) else [])),
             )
-            note = periodNote(q, ans)
+            judged = any(st.name == "clarifyJudge" for st in trace.stages)
+            note = None if judged or (u and (u.document or u.period)) else periodNote(q, ans)
             if note:
                 ans.warnings.append(note)
                 step("scope", "Câu hỏi chưa nêu kỳ: câu trả lời gom số liệu nhiều tài liệu")
