@@ -109,7 +109,7 @@ class Orchestrator:
 
         emit = onEvent or (lambda ev: None)
         self._drain()
-        if not history and self.s.get("query.prefetch", True):
+        if self.s.get("query.prefetch", True):
             self._pending = _POOL.submit(self._prefetch, question.strip())
         u = understand(self.llm, question, history, llmLabel(self.s))
         rows = [{"t": t, "q": v} for t, v in (("Câu tìm", u.question), ("Đối tượng", u.target), ("Kỳ", u.period),
