@@ -19,7 +19,7 @@ CALC_Q = re.compile(r"tổng|cộng lại|chênh lệch|trung bình|nhiều nh�
                     re.IGNORECASE)
 TOTAL_ROW = re.compile(r"^\s*(tổng|cộng|total)\b", re.IGNORECASE)
 AGGS = ["sum", "mean", "max", "min", "count", "value"]
-COMBINE = ["none", "diff", "ratio", "pctChange"]
+COMBINE = ["none", "sum", "diff", "ratio", "pctChange"]
 _PART = {"type": "object", "properties": {
     "column": {"type": "string"}, "agg": {"type": "string", "enum": AGGS},
     "where": {"type": "array", "items": {"type": "object", "properties": {
@@ -38,7 +38,7 @@ PROMPT = """Bạn lập phiếu yêu cầu tính toán trên bảng để trả 
 - needCalc = false nếu câu hỏi chỉ cần đọc một giá trị có sẵn, không cần cộng, trừ, chia, tìm lớn nhất, nhỏ nhất.
 - sourceId: mã bảng cần tính. a: phép trên một cột: column là tên cột chứa số; agg là sum (tổng), mean (trung bình),
   max, min, count (đếm hàng), value (lấy một giá trị); where lọc hàng: cột nào chứa chữ gì (để trống nếu lấy mọi hàng).
-- combine: none nếu chỉ cần a; diff = a - b; ratio = a / b; pctChange = (a - b) / b * 100. Khi combine = none, điền b giống a.
+- combine: none nếu chỉ cần a; sum = a + b (cộng giá trị của hai hàng, hai đơn vị khác nhau); diff = a - b; ratio = a / b; pctChange = (a - b) / b * 100. Khi combine = none, điền b giống a.
 - Dùng đúng tên cột và chữ trong bảng.
 
 CÂU HỎI: {question}
@@ -146,14 +146,16 @@ def execute(spec: dict, tables: dict[str, Table]) -> dict | None:
         return {**a, "sourceId": spec["sourceId"]}
     fa, fb = f"({a['formula']})" if "+" in a["formula"] else a["formula"], \
         f"({b['formula']})" if "+" in b["formula"] else b["formula"]
-    if comb == "diff":
+    if comb == "sum":
+        val, f = a["value"] + b["value"], f"{fa} + {fb}"
+    elif comb == "diff":
         val, f = a["value"] - b["value"], f"{fa} - {fb}"
     elif comb == "ratio":
         val, f = a["value"] / b["value"], f"{fa} / {fb}"
     else:
         val, f = (a["value"] - b["value"]) / b["value"] * 100, f"({fa} - {fb}) / {fb} * 100"
     return {"value": val, "formula": f, "operands": a["operands"] + b["operands"], "sourceId": spec["sourceId"],
-            "desc": f"{ {'diff': 'chênh lệch', 'ratio': 'tỷ số', 'pctChange': '% thay đổi'}[comb]} giữa "
+            "desc": f"{ {'sum': 'tổng', 'diff': 'chênh lệch', 'ratio': 'tỷ số', 'pctChange': '% thay đổi'}[comb]} giữa "
                     f"{a['desc']} và {b['desc']}"}
 
 

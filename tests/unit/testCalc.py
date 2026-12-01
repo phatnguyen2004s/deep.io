@@ -30,3 +30,10 @@ def testDiffAndMax():
 def testTrigger():
     assert isCalcQuestion("Long An có nhiều hơn Hà Nội bao nhiêu máy?")
     assert not isCalcQuestion("SIEM phát hiện bao nhiêu phần trăm số sự cố?")
+
+
+def testSumOfTwoRows():
+    spec = {"needCalc": True, "sourceId": "S1", "a": _part("Cảnh báo", "value", [{"column": "Nguồn", "contains": "EDR"}]),
+            "b": _part("Cảnh báo", "value", [{"column": "Nguồn", "contains": "Firewall"}]), "combine": "sum"}
+    res = execute(spec, {"S1": _table()})
+    assert res["value"] == 1264 and res["formula"] == "739 + 525" and res["desc"].startswith("tổng")
