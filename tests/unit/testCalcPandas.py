@@ -115,7 +115,8 @@ def testMatchedRowsAddsNamedRow():
               provenance=Provenance(docId="d", fileName="a.pdf", sourceFormat="pdf", locations=[Location(page=1)]))
     out, got = _matchedRows([t], _fold("BHXH tỉnh Lạng Sơn có bao nhiêu lượt?"), "")
     assert "| Lạng Sơn | 134.941 |" in out and "Hà Nội" not in out and got
-    assert _matchedRows([t], _fold("BHXH tỉnh Lạng Sơn?"), "| Lạng Sơn | 134.941 |")[0] == ""
+    assert _matchedRows([t], _fold("BHXH tỉnh Lạng Sơn?"), "| Tên đơn vị | Lượt |\n| Lạng Sơn | 134.941 |")[0] == ""
+    assert "Tên đơn vị" in _matchedRows([t], _fold("BHXH tỉnh Lạng Sơn?"), "| Lạng Sơn | 134.941 |")[0]
 
 
 def testCitationFindsMarkdownRowPage():

@@ -83,8 +83,8 @@ def _tableMarkdown(t: Table, sel: list[Cell]) -> str:
 
 
 def _rowKeys(t: Table, row: int) -> list[str]:
-    return [_fold(c.text) for c in t.cells if c.row == row and not c.isHeader and c.text
-            and len(_fold(c.text)) >= 4 and not any(ch.isdigit() for ch in c.text)]
+    return [_fold(c.text) for c in t.cells if c.row == row and not c.isHeader and c.text and len(_fold(c.text)) >= 4
+            and any(ch.isalpha() for ch in c.text) and (not any(ch.isdigit() for ch in c.text) or len(c.text) >= 8)]
 
 
 def _matchedRows(els: list[Element], fq: str, body: str, limit: int = 4) -> tuple[str, dict[str, Cell]]:
@@ -102,7 +102,9 @@ def _matchedRows(els: list[Element], fq: str, body: str, limit: int = 4) -> tupl
             if keys:
                 hits.append((max(len(k) for k in keys), r, keys))
         hits.sort(key=lambda x: -x[0])
-        pick = [r for _, r, keys in hits[:limit] if not all(f"| {k} |" in fb.replace("  ", " ") for k in keys)]
+        heads = [_fold(c.text) for c in t.cells if c.isHeader and c.text]
+        headed = bool(heads) and all(h in fb for h in heads)
+        pick = [r for _, r, keys in hits[:limit] if not headed or not all(f"| {k} |" in fb for k in keys)]
         if not pick:
             continue
         sel = [c for c in t.cells if c.row in pick and not c.isHeader and c.text]
