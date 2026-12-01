@@ -217,7 +217,6 @@ def _answer(q: str, history: list[dict] | None = None, onEvent=None, think: bool
     with _askLock:
         o = orchestrator()
         _ensureLlm(o.llm, emit)
-        emit({"type": "phase", "text": "Đang đọc câu hỏi"})
         asked = q
         if clarify and clarify.get("question"):
             from ..query.understand import composeClarified
