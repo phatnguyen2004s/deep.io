@@ -10,10 +10,12 @@ from jinja2 import Template
 from ..models.base import LlmClient
 from ..settings import loadSettings
 
+DIMENSIONS = ("ky", "donVi", "vanBan", "ma")
 
-def answerSchema(sids: list[str] | None = None) -> dict:
+
+def answerSchema(sids: list[str] | None = None, allowClarify: bool = False) -> dict:
     sid = {"type": "string", "enum": sids} if sids else {"type": "string"}
-    return {
+    out = {
         "type": "object",
         "properties": {
             "answer": {"type": "string"},
@@ -30,6 +32,15 @@ def answerSchema(sids: list[str] | None = None) -> dict:
         },
         "required": ["answer", "citations", "numbers", "status"],
     }
+    if allowClarify:
+        out["properties"]["status"]["enum"] = ["answered", "refused", "clarify"]
+        out["properties"]["clarify"] = {"type": "object", "properties": {
+            "dimension": {"type": "string", "enum": list(DIMENSIONS)},
+            "options": {"type": "array", "maxItems": 4, "items": {
+                "type": "object", "properties": {"label": {"type": "string"}, "sourceId": sid},
+                "required": ["label", "sourceId"]}}},
+            "required": ["dimension", "options"]}
+    return out
 
 
 def _template() -> Template:
@@ -53,12 +64,13 @@ def looksCut(answer: str) -> bool:
 
 def generate(llm: LlmClient, question: str, context: str, feedback: str | None = None,
              maxTokens: int | None = None, onThinking: Callable[[str], None] | None = None,
-             onContent: Callable[[str], None] | None = None, sids: list[str] | None = None) -> tuple[dict, float]:
-    prompt = _template().render(question=question, context=context, feedback=feedback)
+             onContent: Callable[[str], None] | None = None, sids: list[str] | None = None,
+             allowClarify: bool = False) -> tuple[dict, float]:
+    prompt = _template().render(question=question, context=context, feedback=feedback, allowClarify=allowClarify)
     s = loadSettings()
     params = inspect.signature(llm.chat).parameters
     extra = {k: f for k, f in (("onThinking", onThinking), ("onContent", onContent)) if f and k in params}
-    resp = llm.chat([{"role": "user", "content": prompt}], jsonSchema=answerSchema(sids),
+    resp = llm.chat([{"role": "user", "content": prompt}], jsonSchema=answerSchema(sids, allowClarify),
                     temperature=s.get("generation.temperature", 0.0), maxTokens=maxTokens or s.get("generation.maxTokens", 1024),
                     **extra)
     text = re.sub(r"<think>.*?</think>", "", resp.text, flags=re.DOTALL).strip()

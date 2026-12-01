@@ -1,0 +1,213 @@
+[
+ {
+  "id": "m01",
+  "type": "text",
+  "skill": "clarify",
+  "question": "Có bao nhiêu website giả mạo được ghi nhận?",
+  "choice": "Tháng 3/2024, báo cáo NCSC",
+  "intended": "Trong tháng 3/2024, NCSC ghi nhận bao nhiêu địa chỉ website giả mạo cơ quan, tổ chức?",
+  "from": "a001",
+  "dimension": "ky",
+  "file": "NCSC_BCT_03_2024.pdf",
+  "page": 2,
+  "pages": [
+   2
+  ],
+  "mustContain": [
+   [
+    "124.579",
+    "124579"
+   ]
+  ]
+ },
+ {
+  "id": "m02",
+  "type": "text",
+  "skill": "clarify",
+  "question": "Kế hoạch ứng phó sự cố an toàn thông tin mạng được ban hành ngày nào?",
+  "choice": "Kế hoạch của xã Thạch Quảng",
+  "intended": "Kế hoạch ứng phó sự cố ATTT mạng của xã Thạch Quảng được ban hành ngày nào?",
+  "from": "a049",
+  "dimension": "donVi",
+  "file": "ThachQuang_KH_UngCuu_ATTT_2025.pdf",
+  "page": 1,
+  "pages": [
+   1
+  ],
+  "mustContain": [
+   [
+    "03 tháng 12 năm 2025",
+    "03/12/2025",
+    "3/12/2025"
+   ]
+  ]
+ },
+ {
+  "id": "m03",
+  "type": "text",
+  "skill": "clarify",
+  "question": "Ai ký kế hoạch ứng phó sự cố?",
+  "choice": "Kế hoạch năm 2025 của Sở Công Thương Khánh Hòa",
+  "intended": "Ai ký kế hoạch ứng phó sự cố năm 2025 của Sở Công Thương Khánh Hòa?",
+  "from": "a042",
+  "dimension": "vanBan",
+  "file": "KhanhHoa_SCT_KH39_2025.pdf",
+  "page": 5,
+  "pages": [
+   5
+  ],
+  "mustContain": [
+   [
+    "Huỳnh Tấn Hải"
+   ]
+  ]
+ },
+ {
+  "id": "m04",
+  "type": "chart",
+  "skill": "clarify",
+  "question": "Việt Nam xếp hạng bao nhiêu trong Chỉ số an toàn thông tin mạng toàn cầu GCI?",
+  "choice": "Năm 2018",
+  "intended": "Năm 2018 Việt Nam xếp hạng bao nhiêu trong Chỉ số an toàn thông tin mạng toàn cầu GCI?",
+  "from": "a105",
+  "dimension": "ky",
+  "file": "ATTT_BoTNMT_2024.pdf",
+  "page": 3,
+  "pages": [
+   3
+  ],
+  "mustContain": [
+   [
+    "50"
+   ]
+  ]
+ },
+ {
+  "id": "m05",
+  "type": "text",
+  "skill": "clarify",
+  "question": "Tỷ lệ phê duyệt hồ sơ đề xuất cấp độ là bao nhiêu?",
+  "choice": "Bộ Tài nguyên và Môi trường",
+  "intended": "Tỷ lệ phê duyệt hồ sơ đề xuất cấp độ của các hệ thống thông tin Bộ Tài nguyên và Môi trường là bao nhiêu?",
+  "from": "a016",
+  "dimension": "donVi",
+  "file": "ATTT_BoTNMT_2024.pdf",
+  "page": 7,
+  "pages": [
+   7
+  ],
+  "mustContain": [
+   [
+    "39%",
+    "39 %"
+   ]
+  ]
+ },
+ {
+  "id": "m06",
+  "type": "table",
+  "skill": "clarify",
+  "question": "Diễn tập ứng phó sự cố an ninh mạng tổ chức tối thiểu bao lâu một lần?",
+  "choice": "Theo kế hoạch của Bộ GD&ĐT",
+  "intended": "Theo kế hoạch của Bộ GD&ĐT, diễn tập ứng phó, ứng cứu sự cố an toàn, an ninh mạng tổ chức tối thiểu bao lâu một lần?",
+  "from": "a020",
+  "dimension": "vanBan",
+  "file": "BGDDT_KH_AnNinhMang_2025.pdf",
+  "page": 5,
+  "pages": [
+   5
+  ],
+  "mustContain": [
+   [
+    "1 năm",
+    "một năm",
+    "hằng năm",
+    "hàng năm"
+   ]
+  ]
+ },
+ {
+  "id": "m07",
+  "type": "table",
+  "skill": "clarify",
+  "question": "BHXH tỉnh có bao nhiêu lượt kết nối tới máy chủ CnC?",
+  "choice": "BHXH tỉnh Lạng Sơn",
+  "intended": "Theo phụ lục 1, BHXH tỉnh Lạng Sơn có bao nhiêu lượt kết nối tới máy chủ CnC?",
+  "from": "a013",
+  "dimension": "donVi",
+  "file": "BHXH_QN_BC_KyThuat_ATTT_T01_2022.pdf",
+  "page": 7,
+  "pages": [
+   7
+  ],
+  "mustContain": [
+   [
+    "134.941",
+    "134941"
+   ]
+  ]
+ },
+ {
+  "id": "m08",
+  "type": "text",
+  "skill": "clarify",
+  "question": "Hệ thống giám sát ghi nhận bao nhiêu điểm yếu, lỗ hổng?",
+  "choice": "Tháng 3/2024, NCSC",
+  "intended": "Tháng 3/2024, hệ thống giám sát kỹ thuật của NCSC ghi nhận bao nhiêu điểm yếu, lỗ hổng tại các hệ thống của cơ quan nhà nước?",
+  "from": "a002",
+  "dimension": "ky",
+  "file": "NCSC_BCT_03_2024.pdf",
+  "page": 3,
+  "pages": [
+   3
+  ],
+  "mustContain": [
+   [
+    "88.990",
+    "88990"
+   ]
+  ]
+ },
+ {
+  "id": "m09",
+  "type": "text",
+  "skill": "clarify",
+  "question": "Kế hoạch ứng phó sự cố được ban hành theo đề xuất tại tờ trình số mấy?",
+  "choice": "Kế hoạch năm 2026 của tỉnh Khánh Hòa",
+  "intended": "Kế hoạch ứng phó sự cố ATTT tỉnh Khánh Hòa năm 2026 được ban hành theo đề xuất tại tờ trình số mấy của Công an tỉnh?",
+  "from": "a039",
+  "dimension": "vanBan",
+  "file": "KhanhHoa_KH_UngPho_ATTT_2026.pdf",
+  "page": 1,
+  "pages": [
+   1
+  ],
+  "mustContain": [
+   [
+    "3095"
+   ]
+  ]
+ },
+ {
+  "id": "m10",
+  "type": "text",
+  "skill": "clarify",
+  "question": "Việc kiểm tra, đánh giá hệ thống thông tin thực hiện tối thiểu bao lâu một lần?",
+  "choice": "Theo kế hoạch ứng cứu sự cố của Thanh Hóa",
+  "intended": "Theo kế hoạch ứng cứu sự cố của Thanh Hóa, việc kiểm tra, đánh giá hệ thống thông tin thực hiện tối thiểu bao lâu một lần?",
+  "from": "a051",
+  "dimension": "vanBan",
+  "file": "ThanhHoa_DT_VBDTPT_2026.pdf",
+  "page": 5,
+  "pages": [
+   5,
+   6
+  ],
+  "mustContain": [
+   [
+    "06 tháng",
+    "6 tháng"
+   ]
+  ]
+ }
+]

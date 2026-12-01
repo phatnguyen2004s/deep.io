@@ -46,3 +46,4 @@ class AnswerStatus(StrEnum):
     ANSWERED = "answered"
     PARTIAL = "partial"
     REFUSED = "refused"
+    CLARIFY = "clarify"

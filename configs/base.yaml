@@ -15,6 +15,7 @@ ingest:
 query:
   understand: true
   prefetch: true
+  clarify: true
 retrieval:
   denseTopK: 50
   sparseTopK: 50
@@ -37,6 +38,6 @@ generation:
   retries: 1
   pandasTool: true
   refusalRecheck: 0.9
-  answerPrompt: answer.v2.j2
+  answerPrompt: answer.v3.j2
 qdrant:
   collection: deepioChunks

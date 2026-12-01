@@ -10,7 +10,7 @@ from ..store.assets import assetUrl
 from ..store.db import Store
 
 STATUS_LABEL = {"verified": "Đã kiểm chứng", "estimate": "Có giá trị ước lượng", "partial": "Kiểm chứng một phần",
-                "refused": "Từ chối trả lời"}
+                "refused": "Từ chối trả lời", "clarify": "Cần làm rõ"}
 PAIR = re.compile(r"\s*([^=\n]+?)\s*(?:=|≈)\s*([^\s]+)")
 _WS = re.compile(r"\s+")
 
@@ -28,6 +28,8 @@ def vi(v: float | None) -> str:
 
 
 def statusOf(ans: Answer, sources) -> str:
+    if ans.status.value == "clarify":
+        return "clarify"
     if ans.status.value == "refused":
         return "refused"
     if ans.status.value == "partial":
@@ -305,6 +307,8 @@ def sourceView(src, citations, store: Store) -> dict:
 
 def checksView(ans: Answer, attempts: int, sources) -> list[list[str]]:
     out: list[list[str]] = []
+    if ans.status.value == "clarify":
+        return [["info", "Các nguồn cho ra nhiều đáp án khác nhau mà câu hỏi chưa nêu rõ: hỏi lại trước khi trả lời."]]
     if ans.status.value == "refused":
         out.append(["ok", "Không đưa ra con số nào: các nguồn truy hồi được không chứa thông tin trả lời câu hỏi."])
         for w in ans.warnings:
@@ -348,7 +352,8 @@ def buildAnswerView(o, ans: Answer, trace: Trace) -> dict:
     st = statusOf(ans, sources)
     return {
         "status": st, "statusLabel": STATUS_LABEL[st],
-        "answerHtml": answerHtml(ans.answer, cited if st != "refused" else None),
+        "answerHtml": answerHtml(ans.answer, cited if st not in ("refused", "clarify") else None),
+        "clarify": ans.clarify,
         "sources": srcViews, "checks": checksView(ans, o.lastAttempts, sources),
         "warnings": [w for w in ans.warnings if not w.startswith(("L1", "L2", "L3", "L4", "Có giá trị ước lượng"))],
         "numbers": [n.toJsonDict() for n in ans.numbers],

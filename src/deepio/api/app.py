@@ -58,6 +58,7 @@ class AskRequest(BaseModel):
     question: str
     history: list[dict] | None = None
     think: bool = False
+    clarify: dict | None = None
 
 
 @app.get("/health")
@@ -206,7 +207,8 @@ def ingestRunning() -> bool:
     return any(j["status"] in ("queued", "running") for j in _jobs.values())
 
 
-def _answer(q: str, history: list[dict] | None = None, onEvent=None, think: bool = False) -> dict:
+def _answer(q: str, history: list[dict] | None = None, onEvent=None, think: bool = False,
+            clarify: dict | None = None) -> dict:
     from ..models.registry import llmLabel
     from .view import answerHtml, buildAnswerView
 
@@ -216,7 +218,15 @@ def _answer(q: str, history: list[dict] | None = None, onEvent=None, think: bool
         o = orchestrator()
         _ensureLlm(o.llm, emit)
         emit({"type": "phase", "text": "Đang đọc câu hỏi"})
-        u = o.understand(q, history, onEvent)
+        asked = q
+        if clarify and clarify.get("question"):
+            from ..query.understand import composeClarified
+
+            asked = composeClarified(str(clarify["question"]), q, [str(x) for x in clarify.get("options") or []])
+            u = o.understand(asked, None, onEvent)
+            u.kind, u.reply = "task", ""
+        else:
+            u = o.understand(q, history, onEvent)
         info = {"kind": u.kind, "text": u.reply, "task": u.question, "ms": u.ms}
         if u.kind == "social":
             return {"status": "greeting", "statusLabel": "", "answerHtml": answerHtml(u.reply), "sources": [],
@@ -225,11 +235,13 @@ def _answer(q: str, history: list[dict] | None = None, onEvent=None, think: bool
         if u.kind == "mixed":
             emit({"type": "greeting", "text": u.reply, "task": u.question, "ms": u.ms})
         _warmUp(emit)
-        ans, trace = o.ask(q, onEvent=onEvent, history=history, think=think, understood=u)
+        ans, trace = o.ask(asked, onEvent=onEvent, history=None if clarify else history, think=think, understood=u,
+                           allowClarify=not clarify)
         view = buildAnswerView(o, ans, trace)
         view["model"] = label
         view["think"] = think
         view["understanding"] = u.toDict()
+        view["asked"] = u.question or asked
         if u.kind == "mixed":
             view["greeting"] = info
         view["elapsedMs"] = round((view.get("elapsedMs") or 0) + u.ms)
@@ -238,7 +250,7 @@ def _answer(q: str, history: list[dict] | None = None, onEvent=None, think: bool
 
 @app.post("/api/ask")
 def apiAsk(req: AskRequest):
-    return _answer(*_checkAsk(req), think=req.think)
+    return _answer(*_checkAsk(req), think=req.think, clarify=req.clarify)
 
 
 @app.post("/api/ask/stream")
@@ -250,7 +262,7 @@ def apiAskStream(req: AskRequest):
         if _askLock.locked():
             events.put({"type": "step", "kind": "wait", "text": "Đang chờ câu hỏi trước xử lý xong"})
         try:
-            events.put({"type": "done", "data": _answer(q, history, onEvent=events.put, think=req.think)})
+            events.put({"type": "done", "data": _answer(q, history, onEvent=events.put, think=req.think, clarify=req.clarify)})
         except Exception as e:
             events.put({"type": "error", "message": f"{e.__class__.__name__}: {e}"})
         events.put(None)

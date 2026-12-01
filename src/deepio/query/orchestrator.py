@@ -28,7 +28,7 @@ from .retrieve.gate import passesGate
 from .retrieve.hybrid import LISTS, hybridSearch
 from .retrieve.rerank import DocContext, RerankOptions, neededIds, rerank
 from .trail import candidateRows, interleave, mergeRows, readRows, rerankRows, sourceRows
-from .understand import Understanding, understand
+from .understand import SCOPE_LABEL, Understanding, understand
 from .verify.checks import answerNumbersText, checkLines, isRefusal, runChecks
 
 _BULLET = re.compile(r"^\s*(?:[-*•+]|\d+[.)])\s+", re.MULTILINE)
@@ -71,6 +71,41 @@ def withPeriods(q, extra):
     return replace(q, periods=q.periods + add) if add else q
 
 
+WIDE_TOP_K, WIDE_SOURCES, WIDE_CHARS = 12, 10, 11000
+DIM_LABEL = {"ky": "chọn kỳ", "donVi": "chọn đơn vị", "vanBan": "chọn văn bản", "ma": "chọn mã"}
+
+
+def _fold(t: str) -> str:
+    import unicodedata
+
+    t = unicodedata.normalize("NFD", (t or "").lower().replace("đ", "d"))
+    return " ".join("".join(c for c in t if unicodedata.category(c) != "Mn").split())
+
+
+def checkClarify(raw: dict, smap: dict, q, u: Understanding | None, allowed: bool) -> tuple[dict | None, str]:
+    if not allowed:
+        return None, "câu hỏi đã được làm rõ một lần"
+    c = raw.get("clarify") or {}
+    dim = c.get("dimension")
+    if dim not in DIM_LABEL:
+        return None, "không rõ cần chọn theo chiều nào"
+    opts, seen = [], set()
+    for o in c.get("options") or []:
+        label = re.sub(r"\s+", " ", str(o.get("label") or "")).strip()
+        label = re.sub(r"\s*[·(]?\s*\bS\d+\b\)?\s*$", "", re.sub(r"\.(pdf|docx|txt)\b", "", label, flags=re.IGNORECASE)).strip(" ·")
+        sid = re.search(r"S\d+", str(o.get("sourceId") or ""))
+        sid = sid.group() if sid else ""
+        if label and sid in smap and _fold(label) not in seen:
+            seen.add(_fold(label))
+            opts.append({"label": label[:80], "sourceId": sid, "fileName": smap[sid].fileName})
+    if len(opts) < 2:
+        return None, "cần ít nhất 2 lựa chọn, mỗi lựa chọn gắn với một nguồn"
+    stated = {"ky": bool(q.periods) or bool(u and u.period), "ma": bool(q.entityKeys), "vanBan": bool(u and u.document),
+              "donVi": False}[dim]
+    fq = _fold(q.text)
+    if stated or any(len(k) > 3 and k in fq for k in (_fold(o["label"].split("·")[0]) for o in opts)):
+        return None, "câu hỏi đã nêu " + DIM_LABEL[dim].replace("chọn ", "")
+    return {"dimension": dim, "options": opts[:4], "question": q.text}, ""
 _POOL = ThreadPoolExecutor(max_workers=1, thread_name_prefix="prefetch")
 
 
@@ -94,6 +129,7 @@ class Orchestrator:
         self.lastUnderstanding: Understanding | None = None
         self._pending = None
         self.lastPrefetchUsed = False
+        self.lastClarify = None
 
     def bm25(self):
         r = self.s.get("retrieval")
@@ -116,7 +152,7 @@ class Orchestrator:
                                               ("Văn bản", u.document), ("Cần tìm", u.need)) if v]
         rows += [{"t": f"Ý {i + 1}", "q": p} for i, p in enumerate(u.parts)]
         kinds = {"social": "chỉ có lời xã giao", "mixed": "lời xã giao kèm câu hỏi", "task": "câu hỏi tra cứu"}
-        detail = f"{kinds[u.kind]} · {_secs(u.ms)}" + ("" if u.ok else " · không đọc được kết quả, dùng nguyên câu hỏi")
+        detail = f"{kinds[u.kind]}" + (f" · {SCOPE_LABEL.get(u.scope, u.scope)}" if u.kind != "social" else "") + f" · {_secs(u.ms)}" + ("" if u.ok else " · không đọc được kết quả, dùng nguyên câu hỏi")
         emit({"type": "step", "kind": "analyze", "text": "LLM đọc hiểu câu hỏi", "detail": detail, "rows": rows})
         self.lastUnderstanding = u
         return u
@@ -147,9 +183,10 @@ class Orchestrator:
     def ask(self, question: str,
             onEvent: Callable[[dict], None] | None = None,
             history: list[dict] | None = None, think: bool = False,
-            understood: Understanding | None = None) -> tuple[Answer, Trace]:
+            understood: Understanding | None = None, allowClarify: bool = True) -> tuple[Answer, Trace]:
         emit = onEvent or (lambda ev: None)
         self.lastThink = None
+        self.lastClarify = None
 
         def step(kind: str, text: str, **extra):
             emit({"type": "step", "kind": kind, "text": text, **extra})
@@ -207,7 +244,15 @@ class Orchestrator:
              detail=("Nhận ra: " + ", ".join(hints)) if hints else "Không có mã định danh hay mốc thời gian: tìm theo nội dung")
 
         plan = llmPlan(u) or (decompose(q) if r.get("decompose", False) else None)
-        if plan and plan.kind == "llm":
+        scope = u.scope if u is not None else "traCuu"
+        wide = scope in ("lietKe", "tomTat")
+        if wide:
+            r = {**r, "finalTopK": WIDE_TOP_K}
+        if scope == "tomTat" and not plan:
+            plan = Plan("scope", [analyze(f"Phạm vi điều chỉnh, đối tượng áp dụng và nội dung chính của {u.document or question}")],
+                        "tìm thêm phần mở đầu và nội dung chính của văn bản")
+            step("decompose", "Yêu cầu tóm tắt: tìm thêm phần mở đầu và nội dung chính", detail=plan.parts[0].text)
+        elif plan and plan.kind == "llm":
             q = withPeriods(q, [p for x in plan.parts for p in x.periods])
             self.lastQuery = q
             step("decompose", f"LLM tách câu hỏi thành {len(plan.parts)} ý", detail="Tìm riêng từng ý rồi ghép",
@@ -221,7 +266,7 @@ class Orchestrator:
         chunkMap: dict = {}
         lists = []
         pre = self._drain()
-        if pre and not plan and pre["q"].text == q.text and pre["q"].periods == q.periods:
+        if pre and not plan and not wide and pre["q"].text == q.text and pre["q"].periods == q.periods:
             for ev in pre["events"]:
                 emit(ev)
             trace.stages += pre["stages"]
@@ -260,7 +305,8 @@ class Orchestrator:
         t0 = time.perf_counter()
         elIds = list({e for c in top for e in c.elementIds})
         elements = self.store.getElements(elIds)
-        sources = buildSources(top, chunkMap, elements, question=q.text)
+        sources = buildSources(top, chunkMap, elements, question=q.text,
+                               **({"maxSources": WIDE_SOURCES, "maxChars": WIDE_CHARS} if wide else {}))
         self.lastSources = sources
         smap = {s.sid: s for s in sources}
         context = renderContext(sources)
@@ -307,7 +353,7 @@ class Orchestrator:
                  detail=", ".join(k.split(":", 1)[1] for k in missing))
         if u is not None:
             context += u.focusNote()
-        if plan:
+        if plan and plan.kind != "scope":
             context += ("\n\nCÂU HỎI GỒM CÁC Ý:\n" + "\n".join(f"- {p.text}" for p in plan.parts) +
                         "\nTrả lời đủ từng ý. Mỗi ý chỉ dùng nguồn đúng mốc thời gian hoặc mã của ý đó; ý nào không có "
                         "nguồn thì nói rõ ý đó không có thông tin trong tài liệu.")
@@ -323,6 +369,8 @@ class Orchestrator:
         self.lastJsonErrors, self.lastRechecked = 0, False
         recheck = g.get("refusalRecheck")
         attempts = 1 + g.get("retries", 1)
+        canClarify = allowClarify and self.s.get("query.clarify", True)
+        clarified = None
         attempt = -1
         while attempt + 1 < attempts:
             attempt += 1
@@ -350,12 +398,25 @@ class Orchestrator:
 
             raw, _ = generate(genLlm, q.text, context, feedback, maxTokens=maxTokens,
                               onThinking=onThink if onEvent else None, onContent=onContent if onEvent else None,
-                              sids=list(smap))
+                              sids=list(smap), allowClarify=canClarify)
             self.lastRaw, self.lastAttempts = raw, attempt + 1
             stage("generate", t0, attempt=attempt + 1)
             if "_thinkFallback" in raw:
                 step("think", "Suy nghĩ vượt ngân sách token, viết câu trả lời không suy luận",
                      detail=f"Đã suy nghĩ {_secs(raw.pop('_thinkFallback'))}")
+            if not raw.get("_error") and raw.get("status") == "clarify":
+                clarified, why = checkClarify(raw, smap, q, u, canClarify)
+                if clarified:
+                    step("clarify", "Câu hỏi chưa rõ: hỏi lại người dùng",
+                         detail=f"{DIM_LABEL[clarified['dimension']]} · {len(clarified['options'])} lựa chọn",
+                         rows=[{"t": o["sourceId"], "q": o["label"]} for o in clarified["options"]])
+                    break
+                canClarify = False
+                attempts += 1
+                feedback = (f"- Không được hỏi lại ở câu này: {why}. Chỉ chọn \"answered\" (trả lời kèm trích dẫn) hoặc "
+                            "\"refused\" (đúng câu từ chối).")
+                step("clarify", "Không hỏi lại: viết lại câu trả lời", detail=why)
+                continue
             if not raw.get("_error") and not isRefusal(raw):
                 cites, nums = raw.get("citations", []), [n for n in raw.get("numbers", []) if isinstance(n, dict)]
                 nSrc = len({c.get("sourceId") for c in cites})
@@ -408,6 +469,28 @@ class Orchestrator:
                 break
             feedback = "\n".join(f"- {c.level}: {c.detail}" for c in checks if not c.passed)
 
+        if (canClarify and not clarified and not plan and raw and not raw.get("_error") and not isRefusal(raw)
+                and len({c.get("sourceId") for c in raw.get("citations", [])}) >= 2
+                and not (q.periods or q.entityKeys or (u and (u.period or u.document)))):
+            from .clarify import judge
+
+            t0 = time.perf_counter()
+            cand = judge(genLlm, q.text, raw, smap)
+            stage("clarifyJudge", t0, ambiguous=cand is not None)
+            if cand:
+                clarified, why = checkClarify(cand, smap, q, u, True)
+                if clarified:
+                    raw = cand
+                    step("clarify", "Câu trả lời có nhiều đáp án khác nhau: hỏi lại người dùng",
+                         detail=f"{DIM_LABEL[clarified['dimension']]} · {len(clarified['options'])} lựa chọn",
+                         rows=[{"t": o["sourceId"], "q": o["label"]} for o in clarified["options"]])
+                else:
+                    step("clarify", "Không hỏi lại", detail=why)
+        if clarified:
+            ans = Answer(status=AnswerStatus.CLARIFY, answer=(raw.get("answer") or "Bạn muốn xem trường hợp nào?").strip(),
+                         traceId=trace.traceId, clarify=clarified)
+            self.lastClarify = clarified
+            return self._finish(ans, trace)
         if raw.get("_error"):
             ans = Answer(status=AnswerStatus.REFUSED, traceId=trace.traceId,
                          answer="Mô hình chưa tạo được câu trả lời hợp lệ (đầu ra bị cắt ngang hoặc sai định dạng). "

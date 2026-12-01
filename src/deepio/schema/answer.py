@@ -40,5 +40,6 @@ class Answer(SchemaModel):
     checks: list[CheckResult] = Field(default_factory=list)
     warnings: list[str] = Field(default_factory=list)
     traceId: str | None = None
+    clarify: dict | None = None
 
     REFUSAL_TEXT: ClassVar[str] = "Không tìm thấy thông tin trong tài liệu."

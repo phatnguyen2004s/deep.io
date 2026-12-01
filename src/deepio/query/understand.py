@@ -10,6 +10,8 @@ from ..models.base import LlmClient
 MAX_PARTS = 4
 MAX_REPLY = 400
 FIELDS = ("target", "period", "document", "need")
+SCOPES = ("traCuu", "soSanh", "tinhToan", "lietKe", "tomTat")
+SCOPE_LABEL = {"traCuu": "tra cứu", "soSanh": "so sánh", "tinhToan": "tính toán", "lietKe": "liệt kê", "tomTat": "tóm tắt"}
 _SID = re.compile(r"\[S\d+\]")
 _MANY = re.compile(r",|;| và | với | hoặc ")
 
@@ -19,13 +21,14 @@ SCHEMA = {
         "social": {"type": "string"},
         "reply": {"type": "string"},
         "question": {"type": "string"},
+        "scope": {"type": "string", "enum": list(SCOPES)},
         "parts": {"type": "array", "items": {"type": "string"}},
         "target": {"type": "string"},
         "period": {"type": "string"},
         "document": {"type": "string"},
         "need": {"type": "string"},
     },
-    "required": ["social", "reply", "question", "parts", "target", "period", "document", "need"],
+    "required": ["social", "reply", "question", "scope", "parts", "target", "period", "document", "need"],
 }
 
 SCHEMA_NOQ = {"type": "object", "properties": {k: v for k, v in SCHEMA["properties"].items() if k != "question"},
@@ -35,6 +38,7 @@ PROMPT = """Bạn là deep.io, trợ lý tra cứu tài liệu an ninh mạng, c
 - social: chép nguyên văn lời xã giao (chào, hello, hé lu, alo, cảm ơn, tạm biệt, hỏi bạn là ai hay dùng mô hình gì). Lời dẫn "cho mình hỏi", "xin hỏi" không phải xã giao. Chữ "chào", "mô hình"... nằm trong nội dung cần tra cứu (như "chào hàng", "mô hình tham chiếu") không phải xã giao. Không có thì "".
 - reply: nếu có social, câu đáp ngắn tiếng Việt (tối đa 2 câu) đúng loại xã giao; hỏi về bạn thì nói bạn là deep.io dùng mô hình {label}; nếu còn câu hỏi thì thêm ý sẽ tra cứu ngay, không trả lời nội dung. Không có social thì "".
 - question: câu hỏi tra cứu độc lập sau khi bỏ xã giao và lời dẫn. Có hội thoại trước thì thay từ chỉ trỏ ("đó", "này", "cùng báo cáo", "tháng đó") bằng tên đối tượng, văn bản, báo cáo, kỳ cụ thể; hội thoại không nêu tên thì mô tả bằng nội dung đã hỏi (ví dụ "báo cáo nêu CVE-2024-1709"). Giữ nguyên cách gọi, không thêm, không trả lời. Để "" nếu câu hỏi giống hệt tin nhắn hoặc không có câu hỏi.
+- scope: loại yêu cầu: "traCuu" (hỏi một thông tin), "soSanh" (so sánh hai hay nhiều đối tượng, kỳ), "tinhToan" (tổng, chênh lệch, lớn nhất, tỷ lệ), "lietKe" (liệt kê nhiều mục), "tomTat" (tóm tắt, giải thích nội dung một văn bản). Chỉ xã giao thì "traCuu".
 - parts: tách thành câu hỏi con tự đủ nghĩa (tối đa 4) chỉ khi các ý thuộc ĐỐI TƯỢNG KHÁC NHAU (khác kỳ, đơn vị, văn bản, mã CVE/IP/hash), kể cả khi cần cộng hay so sánh chúng. Hỏi nhiều thông tin của CÙNG một đối tượng thì không tách. Còn lại [].
 - target, period, document, need: đối tượng chính, kỳ như người dùng nêu, văn bản được nhắc, thông tin cần tìm; ngắn gọn, chỉ lấy từ tin nhắn và hội thoại; không có thì "".
 Ví dụ:
@@ -42,7 +46,9 @@ Ví dụ:
 "Chào bạn, CVE-2024-3400 ảnh hưởng thiết bị nào?" -> social "Chào bạn", reply "Chào bạn! Mình tra cứu ngay đây.", question "CVE-2024-3400 ảnh hưởng thiết bị nào?", target "CVE-2024-3400", need "thiết bị bị ảnh hưởng"
 "Cho mình hỏi Quyết định 742 do ai ký?" -> social "", question "Quyết định 742 do ai ký?", document "Quyết định 742", need "người ký"
 "Số cảnh báo tháng 3 và tháng 4/2024?" -> question "", parts ["Số cảnh báo tháng 3/2024?","Số cảnh báo tháng 4/2024?"], period "tháng 3 và tháng 4/2024", need "số cảnh báo"
-"Rủi ro A8 có mức khai thác nào và điểm tổng bao nhiêu?" -> question "", parts [], target "A8", need "mức khai thác, điểm tổng"
+"Rủi ro A8 có mức khai thác nào và điểm tổng bao nhiêu?" -> question "", scope "traCuu", parts [], target "A8", need "mức khai thác, điểm tổng"
+"Tổng kết nối CnC của BHXH Hà Nội và BHXH Quảng Ninh?" -> scope "tinhToan", parts ["Số kết nối CnC của BHXH Hà Nội?","Số kết nối CnC của BHXH Quảng Ninh?"], target "BHXH Hà Nội, BHXH Quảng Ninh", need "tổng số kết nối CnC"
+"Thông tư 12/2022 quy định những gì?" -> scope "tomTat", document "Thông tư 12/2022", need "nội dung chính"
 {history}
 TIN NHẮN: {text}"""
 
@@ -53,6 +59,7 @@ class Understanding:
     reply: str
     question: str
     parts: list[str] = field(default_factory=list)
+    scope: str = "traCuu"
     target: str = ""
     period: str = ""
     document: str = ""
@@ -125,7 +132,8 @@ def fromData(data: dict | None, text: str, ms: float = 0.0) -> Understanding:
     if len(question) < 4:
         question = original
     kind = "mixed" if social and reply else "task"
-    return Understanding(kind, reply if kind == "mixed" else "", question, parts, ms=ms, **extra)
+    scope = data.get("scope") if data.get("scope") in SCOPES else "traCuu"
+    return Understanding(kind, reply if kind == "mixed" else "", question, parts, scope, ms=ms, **extra)
 
 
 def needSplit(u: Understanding) -> bool:
@@ -153,3 +161,11 @@ def understand(llm: LlmClient, text: str, history: list[dict] | None = None, lab
     if u.parts and not needSplit(u):
         u.parts = []
     return u
+
+
+def composeClarified(question: str, choice: str, options: list[str] | None = None) -> str:
+    q = question.strip()
+    c = _clean(choice)
+    if c.lower() in ("tất cả", "tat ca", "all") and options:
+        return f"{q} (trả lời đủ cho từng trường hợp: {'; '.join(_clean(o) for o in options)})"
+    return f"{q} ({c})" if c else q

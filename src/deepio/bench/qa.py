@@ -10,6 +10,7 @@ import unicodedata
 from pathlib import Path
 
 from ..ingest.enrich.numbers import numbersInText
+from ..query.understand import composeClarified
 from ..query.verify.checks import answerNumbersText, l3Number
 from ..schema import AnswerStatus
 from ..schema.answer import Answer
@@ -124,6 +125,14 @@ def summarize(rows: list[dict]) -> dict:
         summary["byCase"][cs] = {"n": len(rs), "accuracy": _rate([r["correct"] for r in rs])}
     if any(r.get("weight", 1) != 1 for r in rows):
         summary["weighted"] = weighted(rows)
+    clar = [r for r in rows if r.get("clarified")]
+    if any("clarified" in r for r in rows):
+        def assisted(r):
+            return (r.get("assisted") or {}).get("correct") if r.get("clarified") else r.get("correct")
+        summary["clarify"] = {"n": len(clar), "rate": _rate([bool(r.get("clarified")) for r in rows]),
+                              "assistedAnswerAccuracy": _rate([bool(assisted(r)) for r in ans]),
+                              "assistedCorrectRefusal": _rate([bool(assisted(r)) for r in rows if r["type"] == "none"]),
+                              "ids": [r["id"] for r in clar]}
     tiers = list(dict.fromkeys(r["tier"] for r in rows if r.get("tier")))
     if tiers:
         summary["byTier"] = {t: {"n": sum(r.get("tier") == t for r in rows),
@@ -133,6 +142,70 @@ def summarize(rows: list[dict]) -> dict:
                                   "answerAccuracy": _rate([r["correct"] for r in rs]),
                                   "citationPrecision": cite(rs, "citeGood"), "citationsWithPage": cite(rs, "citePaged")}
     return summary
+
+
+def scoreRow(orc, g: dict, ans, trace, secs: float) -> dict:
+    chunks = orc.store.getChunks([r.chunkId for r in trace.retrieved])
+    ranked = [chunks[r.chunkId].payload for r in trace.retrieved if r.chunkId in chunks]
+    refused = _refused(ans)
+    srcs = orc.lastSources
+    ctx = "\n".join(_norm(x.text + "\n" + x.display) for x in srcs)
+    rec = {"id": g["id"], "type": g["type"], "skill": g.get("skill"), "split": g.get("split"),
+           "question": g["question"], "goldFile": g["file"], "goldPage": g["page"],
+           "status": str(ans.status), "answer": ans.answer, "seconds": round(secs, 2), "case": g.get("case"),
+           "weight": g.get("weight", 1), "tier": g.get("tier"),
+           "rewritten": getattr(orc, "lastRewritten", None),
+           "understanding": u.toDict() if (u := getattr(orc, "lastUnderstanding", None)) else None,
+           "prefetchUsed": getattr(orc, "lastPrefetchUsed", None),
+           "jsonErrors": getattr(orc, "lastJsonErrors", 0), "jsonFailed": any("JSON" in w or "định dạng" in w
+                                                                           for w in ans.warnings) and refused,
+           "rechecked": getattr(orc, "lastRechecked", False), "think": getattr(orc, "lastThink", None),
+           "calc": {k: v for k, v in (orc.lastCalc or {}).items() if k != "operands"} if getattr(orc, "lastCalc", None) else None,
+           "checks": [[c.level, c.passed] for c in ans.checks],
+           "sources": [{"sid": x.sid, "file": x.fileName, "text": x.text[:2500]} for x in srcs],
+           "citations": [{"sid": c.sourceId, "file": c.fileName, "page": c.page, "elementId": c.elementId,
+                          "quote": c.quote[:160]} for c in ans.citations],
+           "retrieved": [{"file": p.fileName, "pages": [p.pageStart, p.pageEnd], "type": str(p.elementType)}
+                         for p in ranked]}
+    if g.get("skill") == "blurUnreadable":
+        text = _norm(ans.answer)
+        gv = g.get("goldValue")
+        rec["correct"] = (refused or any(w in text for w in UNREADABLE)) and not (gv and contains(text, gv))
+        rec["citeTotal"] = len(ans.citations)
+    elif g["type"] == "none":
+        rec["correct"] = refused
+    else:
+        rank = next((i + 1 for i, p in enumerate(ranked) if goldHit(p, g)), None)
+        text = _norm(ans.answer)
+        if not refused:
+            smap = {x.sid: x for x in srcs}
+            raw = {"answer": ans.answer, "citations": [{"sourceId": c.sourceId, "quote": c.quote} for c in ans.citations],
+                   "numbers": [{"value": n.value, "formula": n.formula} for n in ans.numbers]}
+            nums = numbersInText(answerNumbersText(ans.answer))
+            bad = l3Number(raw, smap, g["question"])
+            rec["numsTotal"] = len(nums)
+            rec["numsBad"] = len(ast.literal_eval(bad.detail.split(":", 1)[1].strip())) if not bad.passed else 0
+        rec["contextHasAnswer"] = all(any(contains(ctx, v) for v in grp) for grp in g["mustContain"])
+        rec.update(rank=rank, recall5=rank is not None and rank <= 5, rr=1 / rank if rank else 0.0,
+                   correct=(not refused) and all(any(contains(text, v) for v in grp) for grp in g["mustContain"])
+                   and not any(contains(text, v) for grp in g.get("mustNotContain", []) for v in grp),
+                   allSourcesCited=all(any(c.fileName == s["file"] for c in ans.citations) for s in goldSources(g)),
+                   falseRefusal=refused, citeTotal=len(ans.citations),
+                   citeGood=sum(1 for c in ans.citations if _citeOk(c, g)),
+                   citePaged=sum(1 for c in ans.citations if c.page is not None),
+                   citeGoodDoc=sum(1 for c in ans.citations if c.fileName == g["file"]))
+    return rec
+
+
+def simulatedChoice(g: dict, clarify: dict, u) -> str:
+    files = {x["file"] for x in goldSources(g)}
+    for o in clarify["options"]:
+        if o.get("fileName") in files:
+            return o["label"]
+    if g["type"] == "none":
+        stated = [x for x in ((u.period, u.target, u.document) if u else ()) if x]
+        return " · ".join(stated) or "như câu hỏi đã nêu"
+    return Path(g["file"]).stem
 
 
 def runQa(questionsPath: Path, outDir: Path, onRow=None, think: bool = False) -> dict:
@@ -162,55 +235,18 @@ def runQa(questionsPath: Path, outDir: Path, onRow=None, think: bool = False) ->
                 onRow(rec)
             continue
         secs = time.perf_counter() - t0
-        chunks = orc.store.getChunks([r.chunkId for r in trace.retrieved])
-        ranked = [chunks[r.chunkId].payload for r in trace.retrieved if r.chunkId in chunks]
-        refused = _refused(ans)
-        srcs = orc.lastSources
-        ctx = "\n".join(_norm(x.text + "\n" + x.display) for x in srcs)
-        rec = {"id": g["id"], "type": g["type"], "skill": g.get("skill"), "split": g.get("split"),
-               "question": g["question"], "goldFile": g["file"], "goldPage": g["page"],
-               "status": str(ans.status), "answer": ans.answer, "seconds": round(secs, 2), "case": g.get("case"),
-               "weight": g.get("weight", 1), "tier": g.get("tier"),
-               "rewritten": getattr(orc, "lastRewritten", None),
-               "understanding": u.toDict() if (u := getattr(orc, "lastUnderstanding", None)) else None,
-               "prefetchUsed": getattr(orc, "lastPrefetchUsed", None),
-               "jsonErrors": getattr(orc, "lastJsonErrors", 0), "jsonFailed": any("JSON" in w or "định dạng" in w
-                                                                               for w in ans.warnings) and refused,
-               "rechecked": getattr(orc, "lastRechecked", False), "think": getattr(orc, "lastThink", None),
-               "calc": {k: v for k, v in (orc.lastCalc or {}).items() if k != "operands"} if getattr(orc, "lastCalc", None) else None,
-               "checks": [[c.level, c.passed] for c in ans.checks],
-               "sources": [{"sid": x.sid, "file": x.fileName, "text": x.text[:2500]} for x in srcs],
-               "citations": [{"sid": c.sourceId, "file": c.fileName, "page": c.page, "elementId": c.elementId,
-                              "quote": c.quote[:160]} for c in ans.citations],
-               "retrieved": [{"file": p.fileName, "pages": [p.pageStart, p.pageEnd], "type": str(p.elementType)}
-                             for p in ranked]}
-        if g.get("skill") == "blurUnreadable":
-            text = _norm(ans.answer)
-            gv = g.get("goldValue")
-            rec["correct"] = (refused or any(w in text for w in UNREADABLE)) and not (gv and contains(text, gv))
-            rec["citeTotal"] = len(ans.citations)
-        elif g["type"] == "none":
-            rec["correct"] = refused
-        else:
-            rank = next((i + 1 for i, p in enumerate(ranked) if goldHit(p, g)), None)
-            text = _norm(ans.answer)
-            if not refused:
-                smap = {x.sid: x for x in srcs}
-                raw = {"answer": ans.answer, "citations": [{"sourceId": c.sourceId, "quote": c.quote} for c in ans.citations],
-                       "numbers": [{"value": n.value, "formula": n.formula} for n in ans.numbers]}
-                nums = numbersInText(answerNumbersText(ans.answer))
-                bad = l3Number(raw, smap, g["question"])
-                rec["numsTotal"] = len(nums)
-                rec["numsBad"] = len(ast.literal_eval(bad.detail.split(":", 1)[1].strip())) if not bad.passed else 0
-            rec["contextHasAnswer"] = all(any(contains(ctx, v) for v in grp) for grp in g["mustContain"])
-            rec.update(rank=rank, recall5=rank is not None and rank <= 5, rr=1 / rank if rank else 0.0,
-                       correct=(not refused) and all(any(contains(text, v) for v in grp) for grp in g["mustContain"])
-                       and not any(contains(text, v) for grp in g.get("mustNotContain", []) for v in grp),
-                       allSourcesCited=all(any(c.fileName == s["file"] for c in ans.citations) for s in goldSources(g)),
-                       falseRefusal=refused, citeTotal=len(ans.citations),
-                       citeGood=sum(1 for c in ans.citations if _citeOk(c, g)),
-                       citePaged=sum(1 for c in ans.citations if c.page is not None),
-                       citeGoodDoc=sum(1 for c in ans.citations if c.fileName == g["file"]))
+        rec = scoreRow(orc, g, ans, trace, secs)
+        rec["clarified"] = ans.status == AnswerStatus.CLARIFY
+        if rec["clarified"]:
+            rec["correct"] = False
+            labels = [o["label"] for o in ans.clarify["options"]]
+            choice = simulatedChoice(g, ans.clarify, getattr(orc, "lastUnderstanding", None))
+            t1 = time.perf_counter()
+            ans2, trace2 = orc.ask(composeClarified(ans.clarify["question"], choice, labels), think=think, allowClarify=False)
+            r2 = scoreRow(orc, g, ans2, trace2, secs + time.perf_counter() - t1)
+            rec["clarify"] = {"options": labels, "choice": choice}
+            rec["assisted"] = {k: r2.get(k) for k in ("status", "answer", "correct", "rank", "recall5", "citeTotal",
+                                                      "citeGood", "falseRefusal", "seconds")}
         rows.append(rec)
         with (outDir / "qaRows.jsonl").open("a", encoding="utf-8") as f:
             f.write(json.dumps(rec, ensure_ascii=False) + "\n")

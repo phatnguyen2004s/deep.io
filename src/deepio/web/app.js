@@ -335,12 +335,29 @@ function botHtml(m, i) {
     <div class="botBody">
       ${d.statusLabel ? `<p class="status st-${d.status}">${esc(d.statusLabel)}</p>` : ""}
       <div class="ansBody">${citeHtml(d.answerHtml, i)}</div>
+      ${clarifyHtml(m, i)}
       ${answerChart(d)}
       ${srcCards ? `<div class="srcCards">${srcCards}</div>` : ""}
       ${warns}
       <p class="muted small ansMeta">${(d.elapsedMs / 1000).toFixed(1)} giây${d.model ? " · " + esc(d.model) : ""}${m.loadMs ? ` · chưa tính ${fmtSecs(m.loadMs)} nạp mô hình lần đầu` : ""}</p>
     </div>
   </div>`;
+}
+function clarifyHtml(m, i) {
+  const c = m.data && m.data.status === "clarify" ? m.data.clarify : null;
+  if (!c) return "";
+  const done = m.clarifyChoice != null;
+  const opts = c.options.map((o, k) => `<button type="button" class="clarOpt${m.clarifyChoice === o.label ? " on" : ""}" data-msg="${i}" data-k="${k}"${done ? " disabled" : ""}><span>${esc(o.label)}</span></button>`).join("");
+  const all = `<button type="button" class="clarOpt clarAll${m.clarifyChoice === "Tất cả" ? " on" : ""}" data-msg="${i}" data-all="1"${done ? " disabled" : ""}><span>Tất cả</span></button>`;
+  const form = done ? "" : `<form class="clarForm" data-msg="${i}"><input class="clarIn" type="text" placeholder="Hoặc nhập câu trả lời khác…" aria-label="Câu trả lời khác"><button type="submit" class="clarSend" aria-label="Gửi">${svgIc('<path d="M3 8h10M9 4l4 4-4 4"/>')}</button></form>`;
+  return `<div class="clarBox${done ? " done" : ""}">${opts}${all}${form}</div>`;
+}
+function answerClarify(i, choice) {
+  const m = messages[i];
+  if (busy || !m || !m.data || m.clarifyChoice != null || !choice) return;
+  m.clarifyChoice = choice;
+  const c = m.data.clarify;
+  send(choice, null, { question: c.question, options: c.options.map(o => o.label) });
 }
 function renderThread(scrollToEnd) {
 
@@ -362,6 +379,12 @@ $("thread").addEventListener("toggle", e => {
   if (dt.matches?.("details.reason") && messages[+dt.dataset.msg]) messages[+dt.dataset.msg].reasonOpen = dt.open;
 }, true);
 $("thread").addEventListener("click", e => {
+  const opt = e.target.closest(".clarOpt");
+  if (opt && !opt.disabled) {
+    const i = Number(opt.dataset.msg), c = messages[i]?.data?.clarify;
+    if (c) answerClarify(i, opt.dataset.all ? "Tất cả" : c.options[Number(opt.dataset.k)].label);
+    return;
+  }
   const b = e.target.closest(".cite, .srcCard");
   if (b) openSource(+b.dataset.msg, b.dataset.sid);
 });
@@ -469,6 +492,13 @@ function stepSource(dir) {
   const list = messages[active.msg].data.sources, k = list.findIndex(x => x.sid === active.sid) + dir;
   if (k >= 0 && k < list.length) showSource(active.msg, list[k].sid);
 }
+$("thread").addEventListener("submit", e => {
+  const f = e.target.closest(".clarForm");
+  if (!f) return;
+  e.preventDefault();
+  const v = f.querySelector(".clarIn").value.trim();
+  if (v) answerClarify(Number(f.dataset.msg), v);
+});
 $("panelClose").addEventListener("click", closePanel);
 
 $("colorBtn").addEventListener("click", e => {
@@ -890,14 +920,14 @@ function chatHistory(limit = 3) {
   const out = [];
   for (let i = 0; i < messages.length - 1; i++) {
     const u = messages[i], b = messages[i + 1];
-    if (u.role !== "user" || b.role !== "bot" || !b.data || b.cmd || b.data.status === "greeting") continue;
+    if (u.role !== "user" || b.role !== "bot" || !b.data || b.cmd || b.data.status === "greeting" || b.data.status === "clarify") continue;
     const d = document.createElement("div");
     d.innerHTML = b.data.answerHtml || "";
-    out.push({ question: u.text, answer: d.textContent.trim().slice(0, 600) });
+    out.push({ question: b.data.asked || u.text, answer: d.textContent.trim().slice(0, 600) });
   }
   return out.slice(-limit);
 }
-async function send(text, md) {
+async function send(text, md, clarify) {
   if (busy || !text) return;
   const history = chatHistory();
   messages.push({ role: "user", text, md });
@@ -908,7 +938,7 @@ async function send(text, md) {
   bot.reason = { t0: Date.now(), items: [] };
   const live = liveReason(idx);
   try {
-    const r = await fetch("/api/ask/stream", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ question: text, history, think: thinkWanted() }) });
+    const r = await fetch("/api/ask/stream", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ question: text, history, think: thinkWanted(), ...(clarify ? { clarify } : {}) }) });
     if (!r.ok) throw new Error((await r.json().catch(() => ({}))).detail || `Lỗi máy chủ (${r.status})`);
     const reader = r.body.getReader(), dec = new TextDecoder();
     let buf = "";

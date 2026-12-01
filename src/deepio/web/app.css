@@ -563,3 +563,18 @@ body.bootOut .composerWrap { transition: opacity .6s ease .5s, transform .95s cu
 .bootParts [data-state="ready"] i { background: var(--red); border-color: var(--red); }
 .bootParts [data-state="error"] i { background: transparent; border-color: var(--red); }
 @media (max-width: 520px) { .bootStatus { font-size: 14px; } .bootParts { gap: 4px 14px; font-size: 12px; } }
+
+.st-clarify { color: var(--red); }
+.clarBox { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
+.clarOpt { display: inline-flex; align-items: center; min-height: 38px; padding: 7px 14px; border: 1px solid var(--hair); border-radius: 999px; background: var(--sheet); color: var(--ink); font-size: 15px; line-height: 1.35; text-align: left; cursor: pointer; transition: border-color .15s ease, background-color .15s ease, box-shadow .15s ease; }
+.clarOpt:hover:not(:disabled) { border-color: var(--ink); box-shadow: 0 1px 0 var(--hair); }
+.clarOpt.clarAll { color: var(--grey); }
+.clarOpt.on { border-color: var(--red); background: var(--hlFill); color: var(--ink); }
+.clarOpt:disabled { cursor: default; opacity: .55; }
+.clarOpt.on:disabled { opacity: 1; }
+.clarForm { display: flex; align-items: center; gap: 6px; flex: 1 1 100%; margin-top: 2px; padding: 4px 4px 4px 16px; border: 1px solid var(--hair); border-radius: 999px; background: var(--sheet); }
+.clarForm:focus-within { border-color: var(--ink); }
+.clarIn { flex: 1; min-width: 0; border: 0; outline: 0; background: transparent; font-size: 15px; padding: 6px 0; }
+.clarSend { display: inline-grid; place-items: center; width: 32px; height: 32px; border: 0; border-radius: 50%; background: var(--red); color: var(--onRed); cursor: pointer; }
+.clarSend svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+.clarBox.done .clarOpt:not(.on) { display: none; }
