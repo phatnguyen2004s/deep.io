@@ -2270,7 +2270,8 @@
    [
     "shutdown",
     "tắt máy",
-    "shut down"
+    "shut down",
+    "tắt hệ thống"
    ]
   ],
   "split": "v2",

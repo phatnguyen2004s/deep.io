@@ -53,8 +53,21 @@ def _citeOk(c, g: dict) -> bool:
     return any(c.fileName == s["file"] and (not s["pages"] or c.page in s["pages"]) for s in goldSources(g))
 
 
+DATE_WORDS = re.compile(r"(?<!\d)(\d{1,2})\s+tháng\s+(\d{1,2}),?\s+năm\s+(\d{4})(?!\d)")
+DATE_DIGITS = re.compile(r"(?<![\d.,/-])(\d{1,2})([./-])(\d{1,2})\2(\d{4})(?![\d])")
+
+
+def _date(d: str, m: str, y: str, raw: str) -> str:
+    return f"{int(d)}/{int(m)}/{y}" if 1 <= int(d) <= 31 and 1 <= int(m) <= 12 else raw
+
+
+def normDates(text: str) -> str:
+    text = DATE_WORDS.sub(lambda x: _date(x.group(1), x.group(2), x.group(3), x.group(0)), text)
+    return DATE_DIGITS.sub(lambda x: _date(x.group(1), x.group(3), x.group(4), x.group(0)), text)
+
+
 def contains(text: str, value: str) -> bool:
-    v = _norm(value)
+    text, v = normDates(text), normDates(_norm(value))
     if re.fullmatch(r"[\d.,%/:-]+", v):
         return re.search(rf"(?<![\d.,]){re.escape(v)}(?![\d]|[.,]\d)", text) is not None
     return v in text
