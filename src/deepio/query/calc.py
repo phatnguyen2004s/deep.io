@@ -409,8 +409,10 @@ def contextNote(res: dict) -> str:
     if res.get("list"):
         lines = "\n".join(f"- {p['column']} · {q['c']}: {fmtMachine(q['v'])}" for p in res["parts"] for q in p["points"][:80])
         return (f"\n\nCÁC GIÁ TRỊ ĐỌC BẰNG PANDAS từ nguồn {', '.join(f'[{i}]' for i in ids)} (đã kiểm tra):\n{lines}\n"
-                "Hệ thống vẽ biểu đồ so sánh từ đúng các giá trị này ngay dưới câu trả lời. Câu trả lời nêu ngắn gọn nhận xét "
-                "(hàng lớn nhất, nhỏ nhất, chênh lệch) bằng đúng các số trên, không tự tính số khác.")
+                "Hệ thống tự vẽ biểu đồ so sánh từ đúng các giá trị này ngay dưới câu trả lời, nên KHÔNG chép lại bảng hay "
+                "danh sách từng hàng, không đánh số thứ tự. Câu trả lời chỉ gồm 2–3 câu nhận xét: hàng lớn nhất, hàng nhỏ nhất "
+                "(kèm số), nhóm nổi bật nếu có; chỉ dùng đúng các số trên, không tự tính số khác. Trích dẫn (quote) chép một hàng "
+                "của bảng nguồn chứa số được nêu.")
     asIs = f" (nguồn ghi “{res['raw']}”, giữ đúng cách viết này)" if res.get("raw") and not res.get("combine") else ""
     return (f"\n\nKẾT QUẢ TÍNH SẴN BẰNG PANDAS từ nguồn {', '.join(f'[{i}]' for i in ids)} (đã kiểm tra, dùng nếu câu hỏi cần):\n"
             f"- {res['desc']}: {res['formula']} = {fmtMachine(shown(res))}{asIs}\n"
