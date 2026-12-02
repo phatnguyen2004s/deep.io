@@ -140,6 +140,14 @@ def checkClarify(raw: dict, smap: dict, q, u: Understanding | None, allowed: boo
     if stated or any(len(k) > 3 and k in fq for k in (_fold(o["label"].split("·")[0]) for o in opts)):
         return None, "câu hỏi đã nêu " + DIM_LABEL[dim].replace("chọn ", "")
     return {"dimension": dim, "options": opts[:4], "question": q.text}, ""
+DOC_NOUN = re.compile(r"\b(ke hoach|bao cao|tham luan|thong tu|quyet dinh|nghi dinh|chi thi|cong van|so tay|ban tin|"
+                      r"tai lieu gioi thieu|huong dan|rfc \d+)\b")
+
+
+def namesSeveralDocs(text: str) -> bool:
+    return len(DOC_NOUN.findall(_fold(text))) >= 2
+
+
 _POOL = ThreadPoolExecutor(max_workers=1, thread_name_prefix="prefetch")
 
 
@@ -350,6 +358,22 @@ class Orchestrator:
         sources = buildSources(top, chunkMap, elements, question=q.text, tableFormat=self.s.get("generation.tableFormat", "cells"),
                                rowExpand=self.s.get("generation.rowExpand", False),
                                **({"maxSources": WIDE_SOURCES, "maxChars": WIDE_CHARS} if wide else {}))
+        self.lastLookup = None
+        if self.s.get("generation.tableLookup", False) and sources:
+            from .calc import isCalcQuestion
+            from .tableLookup import TableIndex, lookupSource, withLookup
+
+            t1 = time.perf_counter()
+            self.__dict__.setdefault("_tableIndex", TableIndex(self.store))
+            got = lookupSource(self._tableIndex, q.text, sources, isCalcQuestion(q.text, scope))
+            stage("tableLookup", t1, found=got is not None)
+            if got:
+                src, info = got
+                sources = withLookup(src, sources)
+                self.lastLookup = info
+                step("lookup", f"Tra thẳng trong bảng được nêu tên: {info['label'][:80]}",
+                     detail=(f"{len(info['rows'])} hàng khớp câu hỏi" if info["rows"] else "không có hàng khớp tên, đưa bảng cho bước tính")
+                            + (f" · {len(info['facts'])} ô hàng × cột" if info["facts"] else ""))
         self.lastSources = sources
         smap = {s.sid: s for s in sources}
         context = renderContext(sources)
@@ -420,7 +444,8 @@ class Orchestrator:
         self.lastJsonErrors, self.lastRechecked = 0, False
         recheck = g.get("refusalRecheck")
         attempts = 1 + g.get("retries", 1)
-        canClarify = allowClarify and self.s.get("query.clarify", True)
+        canClarify = allowClarify and self.s.get("query.clarify", True) and not (
+            self.s.get("query.multiSourceNoClarify", False) and namesSeveralDocs(q.text))
         clarified = None
         attempt = -1
         while attempt + 1 < attempts:

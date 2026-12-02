@@ -19,6 +19,7 @@ query:
   understand: true
   prefetch: true
   clarify: true
+  multiSourceNoClarify: true
 retrieval:
   denseTopK: 50
   sparseTopK: 50
@@ -45,5 +46,6 @@ generation:
   tableFormat: markdown
   dropBadQuotes: true
   rowExpand: true
+  tableLookup: true
 qdrant:
   collection: deepioChunks

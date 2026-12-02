@@ -176,7 +176,8 @@ def _part(df, p: dict) -> dict | None:
     lab = _labelCol(df)
     where = f" ({', '.join(conds)})" if conds else ""
     if agg in ("value",) or len(nums) == 1:
-        return {"value": nums[0], "formula": fmtMachine(nums[0]), "operands": nums[:1], "desc": f"{col}{where}"}
+        return {"value": nums[0], "formula": fmtMachine(nums[0]), "operands": nums[:1], "desc": f"{col}{where}",
+                "raw": _raw(rows.loc[vals[0][0], col], nums[0])}
     if agg == "sum":
         return {"value": float(pd.Series(nums).sum()), "formula": " + ".join(fmtMachine(v) for v in nums), "operands": nums,
                 "desc": f"tổng {col}{where}, {len(nums)} hàng"}
@@ -186,7 +187,13 @@ def _part(df, p: dict) -> dict | None:
     pick = max(vals, key=lambda x: x[1]) if agg == "max" else min(vals, key=lambda x: x[1])
     who = f" tại {df.loc[pick[0], lab]}" if lab is not None else ""
     return {"value": pick[1], "formula": fmtMachine(pick[1]), "operands": [pick[1]],
-            "desc": f"{'lớn' if agg == 'max' else 'nhỏ'} nhất của {col}{where}{who}"}
+            "desc": f"{'lớn' if agg == 'max' else 'nhỏ'} nhất của {col}{where}{who}", "raw": _raw(rows.loc[pick[0], col], pick[1])}
+
+
+def _raw(cell, value: float) -> str | None:
+    txt = str(cell).strip()
+    got = parseNumber(txt)
+    return txt if got is not None and abs(got - value) < 1e-9 and txt != fmtMachine(value) else None
 
 
 def _run(p: dict, default: str, tables: dict[str, Table], texts: dict[str, Source]) -> tuple[dict | None, str]:
@@ -287,8 +294,9 @@ def shown(res: dict) -> float:
 
 def contextNote(res: dict) -> str:
     ids = res.get("sourceIds") or [res["sourceId"]]
+    asIs = f" (nguồn ghi “{res['raw']}”, giữ đúng cách viết này)" if res.get("raw") and not res.get("combine") else ""
     return (f"\n\nKẾT QUẢ TÍNH SẴN BẰNG PANDAS từ nguồn {', '.join(f'[{i}]' for i in ids)} (đã kiểm tra, dùng nếu câu hỏi cần):\n"
-            f"- {res['desc']}: {res['formula']} = {fmtMachine(shown(res))}\n"
+            f"- {res['desc']}: {res['formula']} = {fmtMachine(shown(res))}{asIs}\n"
             f"Nếu dùng kết quả này, khai báo trong \"numbers\": value {fmtMachine(shown(res))}, "
             f"formula \"{res['formula']}\", operands là {ids}. Không tự tính lại số khác.")
 
