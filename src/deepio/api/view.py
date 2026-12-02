@@ -361,7 +361,12 @@ def _calcChart(o, status: str) -> dict | None:
                 continue
             el = next((e for e in src.elements if isinstance(e, (Table, Chart))), None)
             name = (getattr(el, "caption", None) or getattr(el, "title", None) or "") if el is not None else ""
-            ch["from"].append({"sid": sid, "label": name.strip(), "file": src.fileName})
+            name = re.sub(r"\s+", " ", name).strip()
+            if sum(c.isupper() for c in name) > 0.6 * sum(c.isalpha() for c in name):
+                name = name[:1] + name[1:].lower()
+            m = re.match(r"(?i)(phụ lục|bảng|biểu đồ|hình)\s+[\w.]+", name)
+            short = m.group(0) if m else name
+            ch["from"].append({"sid": sid, "label": short if len(short) <= 48 else short[:47] + "…", "file": src.fileName})
     return ch
 
 

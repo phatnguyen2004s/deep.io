@@ -328,9 +328,11 @@ def planAndRun(llm, question: str, sources: list[Source], onThinking: Callable[[
         return {"skipped": True, "spec": spec}
     try:
         res = execute(spec, {s.sid: t for s, t in pairs}, texts)
-    except Exception:
+    except Exception as e:
+        log.warning("Chạy phiếu tính lỗi: %s · %s", e, json.dumps(spec, ensure_ascii=False)[:600])
         return None
     if res is None:
+        log.warning("Phiếu tính không ra kết quả: %s", json.dumps(spec, ensure_ascii=False)[:600])
         return None
     res["spec"] = spec
     res["planMs"] = round((time.perf_counter() - t0) * 1000)
