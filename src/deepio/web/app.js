@@ -184,8 +184,10 @@ function answerChart(d) {
   if (d.status === "refused" || d.status === "clarify") return "";
   const cc = d.calcChart;
   if (cc && cc.series?.length) {
-    const ids = (cc.sourceIds || []).map(x => `<b>${esc(x)}</b>`).join(", ");
-    return chartHtml({ ...cc, yAxis: "" }, `<span>Biểu đồ so sánh vẽ từ phép tính pandas trên ${ids}</span><span class="chSub">${esc(cc.title || "")}</span>`, cc.note, "calc");
+    const shown = new Set(d.sources.map(x => x.sid));
+    const from = (cc.from || []).map(f => `<b>${esc(f.label || f.file)}</b>${f.label && f.file ? ` <span class="chSub">${esc(f.file)}</span>` : ""}${shown.has(f.sid) ? ` (${esc(f.sid)})` : ""}`).join(", ")
+      || (cc.sourceIds || []).map(x => `<b>${esc(x)}</b>`).join(", ");
+    return chartHtml({ ...cc, yAxis: "" }, `<span>Biểu đồ so sánh vẽ từ phép tính pandas trên ${from}</span><span class="chSub">${esc(cc.title || "")}</span>`, cc.note, "calc");
   }
   const used = new Set([...(d.answerHtml || "").matchAll(/\[(S\d+)\]/g)].map(m => m[1]));
   const src = d.sources.find(x => x.extract?.chart && (!used.size || used.has(x.sid)));

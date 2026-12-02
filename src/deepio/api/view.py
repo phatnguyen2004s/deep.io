@@ -349,9 +349,20 @@ def _calcChart(o, status: str) -> dict | None:
     from ..query.calc import chartOf
 
     try:
-        return chartOf(o.lastCalc)
+        ch = chartOf(o.lastCalc)
     except Exception:
         return None
+    if ch:
+        smap = {x.sid: x for x in o.lastSources or []}
+        ch["from"] = []
+        for sid in ch.get("sourceIds") or []:
+            src = smap.get(sid)
+            if src is None:
+                continue
+            el = next((e for e in src.elements if isinstance(e, (Table, Chart))), None)
+            name = (getattr(el, "caption", None) or getattr(el, "title", None) or "") if el is not None else ""
+            ch["from"].append({"sid": sid, "label": name.strip(), "file": src.fileName})
+    return ch
 
 
 def buildAnswerView(o, ans: Answer, trace: Trace) -> dict:
