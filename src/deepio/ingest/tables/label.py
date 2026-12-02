@@ -48,7 +48,7 @@ def tableLabels(elements: list[Element]) -> dict[str, str]:
                 txt = (prev.text or "").strip()
                 if isinstance(prev, Table) or len(txt) > 160:
                     break
-                if labelKeys(txt[:40]):
+                if LABEL_RE.match(fold(txt)):
                     parts.insert(0, txt)
                     break
         if el.headingPath and fold(el.headingPath[-1]) not in fold(" ".join(parts)):

@@ -9,7 +9,7 @@ from itertools import pairwise
 import numpy as np
 
 from ..schema import Chart, Chunk, ChunkPayload, Document, Figure, Heading, ListItem, Table
-from .chunking import _prefix, chunkDocument
+from .chunking import TABLE_CHARS, _prefix, chunkDocument
 from .enrich.entities import entityKeys, extractEntities
 from .tables.build import toMarkdown
 
@@ -251,11 +251,18 @@ def llmSpans(st: Stream, llm) -> tuple[list[tuple[int, int]], int]:
     return _cap(spans, us), calls
 
 
+def _tableHead(t: Table) -> str:
+    lines = toMarkdown(t.cells, t.nRows, t.nCols).split("\n")[:max(1, t.nHeaderRows) + 1] if t.nHeaderRows else []
+    cap = (t.caption or "").strip()
+    return "\n".join(([cap + " (tiếp)"] if cap else []) + lines)
+
+
 def spanChunks(doc: Document, st: Stream, spans: list[tuple[int, int]], method: str) -> list[Chunk]:
     docEnts = extractEntities(f"{doc.title or ''} {doc.fileName.replace('_', ' ')}")
     docPeriods = docEnts.periods
     head = _prefix(doc, [], ", ".join(p.label for p in docPeriods))
     els = {e.elementId: e for e in doc.elements}
+    heads: dict[str, str] = {}
     out = []
     for s, e in spans:
         s, e = st.trim(s, e)
@@ -263,6 +270,16 @@ def spanChunks(doc: Document, st: Stream, spans: list[tuple[int, int]], method: 
             continue
         text = st.text[s:e]
         segs = st.covered(s, e)
+        lead = []
+        for tid in dict.fromkeys(g.elementId for g in segs if g.kind == "table" and g.row):
+            if any(g.elementId == tid and g.row == 0 for g in segs):
+                continue
+            if tid not in heads:
+                heads[tid] = _tableHead(els[tid])
+            if heads[tid]:
+                lead.append(heads[tid])
+        if lead:
+            text = "\n".join(lead) + "\n" + text
         ids = list(dict.fromkeys(g.elementId for g in segs))
         first = els[ids[0]]
         pages = sorted({p for g in segs for p in g.pages})
@@ -283,8 +300,12 @@ def spanChunks(doc: Document, st: Stream, spans: list[tuple[int, int]], method: 
 
 
 def chunkWith(doc: Document, method: str = "docBased", embedder=None, llm=None, minChars: int = 0,
-              docInfo: bool = False) -> tuple[list[Chunk], int]:
-    chunks, calls = _chunkWith(doc, method, embedder, llm, minChars)
+              docInfo: bool = False, restitch: bool = False, tableChars: int = TABLE_CHARS) -> tuple[list[Chunk], int]:
+    if restitch:
+        from .tables.restitch import prepareTables
+
+        prepareTables(doc)
+    chunks, calls = _chunkWith(doc, method, embedder, llm, minChars, tableChars)
     if docInfo:
         from .docInfo import docInfoChunk
 
@@ -294,9 +315,9 @@ def chunkWith(doc: Document, method: str = "docBased", embedder=None, llm=None, 
     return chunks, calls
 
 
-def _chunkWith(doc: Document, method: str, embedder, llm, minChars: int) -> tuple[list[Chunk], int]:
+def _chunkWith(doc: Document, method: str, embedder, llm, minChars: int, tableChars: int = TABLE_CHARS) -> tuple[list[Chunk], int]:
     if method == "docBased":
-        return chunkDocument(doc, minChars), 0
+        return chunkDocument(doc, minChars, tableChars), 0
     st = Stream(doc)
     calls = 0
     if method == "fixed":

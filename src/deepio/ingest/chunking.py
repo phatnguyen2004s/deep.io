@@ -6,7 +6,7 @@ from .imageQuality import UNREADABLE_NOTE
 from .tables.build import cellLine, toMarkdown
 
 MAX_CHARS = 900
-ROWS_PER_CHUNK = 20
+TABLE_CHARS = 1500
 
 
 def _prefix(doc: Document, headingPath: list[str], periods: str) -> str:
@@ -40,7 +40,28 @@ def _payload(doc: Document, el, ents: Entities, docPeriods, **extra) -> ChunkPay
     )
 
 
-def chunkDocument(doc: Document, minChars: int = 0) -> list[Chunk]:
+def rowGroups(t: Table, dataRows: list[int], budget: int = TABLE_CHARS) -> list[list[int]]:
+    width: dict[int, int] = {}
+    head = 4 * t.nCols
+    for c in t.cells:
+        if c.isHeader:
+            head += len(c.text) + 3
+        else:
+            width[c.row] = width.get(c.row, 2) + len(c.text) + 3
+    groups, cur, size = [], [], head
+    for r in dataRows:
+        w = width.get(r, 2)
+        if cur and size + w > budget:
+            groups.append(cur)
+            cur, size = [], head
+        cur.append(r)
+        size += w
+    if cur:
+        groups.append(cur)
+    return groups or [[]]
+
+
+def chunkDocument(doc: Document, minChars: int = 0, tableChars: int = TABLE_CHARS) -> list[Chunk]:
     docEnts = extractEntities(f"{doc.title or ''} {doc.fileName.replace('_', ' ')}")
     docPeriods = docEnts.periods
     periodLabel = ", ".join(p.label for p in docPeriods)
@@ -76,7 +97,7 @@ def chunkDocument(doc: Document, minChars: int = 0) -> list[Chunk]:
         if isinstance(el, (Table, Chart, Figure)):
             flushText()
         if isinstance(el, Table):
-            chunks.extend(_tableChunks(doc, el, newId, periodLabel, docPeriods))
+            chunks.extend(_tableChunks(doc, el, newId, periodLabel, docPeriods, tableChars))
             continue
         if isinstance(el, Chart):
             ents = el.entities
@@ -141,9 +162,9 @@ def mergeSmall(chunks: list[Chunk], minChars: int) -> list[Chunk]:
     return [_join(g) for g in groups]
 
 
-def _tableChunks(doc: Document, t: Table, newId, periodLabel: str, docPeriods) -> list[Chunk]:
+def _tableChunks(doc: Document, t: Table, newId, periodLabel: str, docPeriods, tableChars: int = TABLE_CHARS) -> list[Chunk]:
     dataRows = sorted({c.row for c in t.cells if not c.isHeader})
-    groups = [dataRows[i : i + ROWS_PER_CHUNK] for i in range(0, len(dataRows), ROWS_PER_CHUNK)] or [[]]
+    groups = rowGroups(t, dataRows, tableChars)
     headerCells = [c for c in t.cells if c.isHeader]
     out = []
     for gi, rows in enumerate(groups):
