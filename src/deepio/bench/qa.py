@@ -173,7 +173,7 @@ def scoreRow(orc, g: dict, ans, trace, secs: float) -> dict:
            "jsonErrors": getattr(orc, "lastJsonErrors", 0), "jsonFailed": any("JSON" in w or "định dạng" in w
                                                                            for w in ans.warnings) and refused,
            "rechecked": getattr(orc, "lastRechecked", False), "think": getattr(orc, "lastThink", None),
-           "calc": {k: v for k, v in (orc.lastCalc or {}).items() if k != "operands"} if getattr(orc, "lastCalc", None) else None,
+           "calc": {k: v for k, v in (orc.lastCalc or {}).items() if k not in ("operands", "parts", "points")} if getattr(orc, "lastCalc", None) else None,
            "checks": [[c.level, c.passed] for c in ans.checks],
            "sources": [{"sid": x.sid, "file": x.fileName, "text": x.text[:2500]} for x in srcs],
            "citations": [{"sid": c.sourceId, "file": c.fileName, "page": c.page, "elementId": c.elementId,

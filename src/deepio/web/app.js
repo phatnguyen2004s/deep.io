@@ -121,7 +121,8 @@ function barChart(ch, stacked) {
         if (!p) return `<span class="chTrack"></span><span class="chVal"></span>`;
         const color = one ? (p.hit ? "var(--red)" : "var(--chInk)") : SERIES_COLORS[k];
         const w = Math.max(0, p.v) / max * 100;
-        return `<span class="chTrack"><span class="chBar${p.est ? " est" : ""}" style="width:${w}%;background:${color}" title="${esc(one ? c : `${x.name} · ${c}`)}: ${esc((p.est ? "≈ " : "") + withUnit(p.v, ch.unit))}"></span></span><span class="chVal${p.hit ? " hit" : ""}">${esc((p.est ? "≈ " : "") + withUnit(p.v, ch.unit))}</span>`;
+        const gap = p.gap > 0 ? `<span class="chGap" style="width:${p.gap / max * 100}%" title="Chênh lệch: ${esc(withUnit(p.gap, ch.unit))}"><em>${esc("+" + withUnit(p.gap, ch.unit))}</em></span>` : "";
+        return `<span class="chTrack${gap ? " withGap" : ""}"><span class="chBar${p.est ? " est" : ""}" style="width:${w}%;background:${color}" title="${esc(one ? c : `${x.name} · ${c}`)}: ${esc((p.est ? "≈ " : "") + withUnit(p.v, ch.unit))}"></span>${gap}</span><span class="chVal${p.hit ? " hit" : ""}">${esc((p.est ? "≈ " : "") + withUnit(p.v, ch.unit))}</span>`;
       }).join("");
     }
     return `<div class="chRow${stacked || one ? "" : " multi"}" style="--n:${stacked ? 1 : series.length}"><span class="chCat" title="${esc(c)}">${esc(c)}</span><span class="chBars">${bars}</span></div>`;
@@ -167,7 +168,7 @@ function pieChart(ch) {
   const legend = `<ul class="chPieLegend">${pts.map((p, k) => `<li${p.hit ? ' class="hit"' : ""}><i style="background:${SERIES_COLORS[k]}"></i><span>${esc(p.c)}</span><b>${esc((p.est ? "≈ " : "") + withUnit(p.v, ch.unit))}</b></li>`).join("")}</ul>`;
   return `<div class="chPie"><svg viewBox="0 0 160 160" role="img" aria-label="Biểu đồ tròn">${arcs}</svg>${legend}</div>`;
 }
-function chartHtml(ch, label) {
+function chartHtml(ch, label, note, cls) {
   if (!ch || !ch.series?.length) return "";
   let body;
   try {
@@ -176,10 +177,16 @@ function chartHtml(ch, label) {
       : barChart(ch, ch.type === "stackedBar" && ch.series.length > 1);
   } catch (e) { return ""; }
   const axis = [ch.yAxis, ch.unit && ch.unit !== "%" ? ch.unit : ""].filter(Boolean).join(" · ");
-  return `<figure class="chFig">${label ? `<figcaption>${label}</figcaption>` : ""}${body}${axis ? `<p class="chNote">${esc(axis)}</p>` : ""}</figure>`;
+  const foot = [note, axis].filter(Boolean).join(" · ");
+  return `<figure class="chFig${cls ? " " + cls : ""}">${label ? `<figcaption>${label}</figcaption>` : ""}${body}${foot ? `<p class="chNote">${esc(foot)}</p>` : ""}</figure>`;
 }
 function answerChart(d) {
-  if (d.status === "refused") return "";
+  if (d.status === "refused" || d.status === "clarify") return "";
+  const cc = d.calcChart;
+  if (cc && cc.series?.length) {
+    const ids = (cc.sourceIds || []).map(x => `<b>${esc(x)}</b>`).join(", ");
+    return chartHtml({ ...cc, yAxis: "" }, `<span>Biểu đồ so sánh vẽ từ phép tính pandas trên ${ids}</span><span class="chSub">${esc(cc.title || "")}</span>`, cc.note, "calc");
+  }
   const used = new Set([...(d.answerHtml || "").matchAll(/\[(S\d+)\]/g)].map(m => m[1]));
   const src = d.sources.find(x => x.extract?.chart && (!used.size || used.has(x.sid)));
   if (!src) return "";

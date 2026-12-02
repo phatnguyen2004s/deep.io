@@ -285,6 +285,16 @@ details.reason[open]::details-content { height: auto; opacity: 1; }
 .chVal { font-size: 13px; color: var(--ink); white-space: nowrap; font-variant-numeric: tabular-nums; text-align: right; }
 .chRow.multi .chVal { font-size: 12px; color: var(--grey); }
 .chVal.hit { color: var(--red); font-weight: 700; }
+.chTrack.withGap { display: flex; }
+.chGap { position: relative; display: block; height: 100%; min-width: 2px; box-sizing: border-box; border: 1.5px dashed var(--red);
+  border-left: 0; border-radius: 0 3px 3px 0; background: repeating-linear-gradient(135deg, transparent 0 4px, rgba(200, 53, 56, .16) 4px 7px); }
+.chGap em { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); padding: 0 5px; border-radius: 4px;
+  background: var(--sheet); color: var(--red); font: 700 11.5px/1.25 var(--font); font-style: normal; white-space: nowrap; }
+.chFig.calc { border-color: rgba(200, 53, 56, .28); }
+.chFig.calc .chNote { color: var(--ink); font-weight: 600; }
+.msg.justDone .chFig.calc .chBar, .msg.justDone .chFig.calc .chGap { transform-origin: left center; animation: chGrow .8s cubic-bezier(.2, .7, .2, 1) .25s both; }
+.msg.justDone .chFig.calc .chGap { animation-delay: 1s; }
+@keyframes chGrow { from { transform: scaleX(0); } to { transform: scaleX(1); } }
 .chLegend { display: flex; flex-wrap: wrap; gap: 4px 14px; margin: 10px 0 0; padding: 0; list-style: none; font-size: 13px; color: var(--grey); }
 .chLegend li, .chPieLegend li { display: flex; align-items: center; gap: 6px; }
 .chLegend i, .chPieLegend i { width: 10px; height: 10px; border-radius: 2px; flex: none; }

@@ -413,7 +413,7 @@ class Orchestrator:
                     smap[res["sourceId"]].numbers += res["operands"] + [res["value"]]
                     context += contextNote(res)
                     step("calc", "Tính sẵn bằng pandas trên " + ", ".join(res.get("sourceIds") or [res["sourceId"]]),
-                         detail=f"{res['desc']}: {res['formula'][:160]} = {_vn(res['value'])}")
+                         detail=f"{res['desc']}: {res['formula'][:160]}" + ("" if res.get("list") else f" = {_vn(res['value'])}"))
             if calcQ and self.lastCalc is None:
                 context += NO_CALC_NOTE
         bm = self.bm25()
@@ -535,7 +535,7 @@ class Orchestrator:
                 if fixed:
                     step("calc", "Tính lại bằng pandas và thay số mô hình ghi sai", detail="; ".join(fixed))
             checks = runChecks(raw, smap, q.text)
-            if self.lastCalc and not isRefusal(raw):
+            if self.lastCalc and not self.lastCalc.get("list") and not isRefusal(raw):
                 from .calc import shown, usesResult
 
                 if not usesResult(raw.get("answer", ""), self.lastCalc):

@@ -343,6 +343,17 @@ def debugView(trace: Trace, query, sources, raw: dict | None, store: Store) -> d
             "llm": raw or {}, "traceId": trace.traceId}
 
 
+def _calcChart(o, status: str) -> dict | None:
+    if status in ("refused", "clarify") or not getattr(o, "lastCalc", None):
+        return None
+    from ..query.calc import chartOf
+
+    try:
+        return chartOf(o.lastCalc)
+    except Exception:
+        return None
+
+
 def buildAnswerView(o, ans: Answer, trace: Trace) -> dict:
     sources = o.lastSources
     cited = sorted(dict.fromkeys(c.sourceId for c in ans.citations),
@@ -357,6 +368,7 @@ def buildAnswerView(o, ans: Answer, trace: Trace) -> dict:
         "sources": srcViews, "checks": checksView(ans, o.lastAttempts, sources),
         "warnings": [w for w in ans.warnings if not w.startswith(("L1", "L2", "L3", "L4", "Có giá trị ước lượng"))],
         "numbers": [n.toJsonDict() for n in ans.numbers],
+        "calcChart": _calcChart(o, st),
         "debug": debugView(trace, o.lastQuery, sources, o.lastRaw, o.store),
         "elapsedMs": round(sum(s.ms for s in trace.stages if not s.name.startswith("load"))),
     }

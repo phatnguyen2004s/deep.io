@@ -20,24 +20,39 @@ CALC_Q = re.compile(r"tổng|cộng lại|chênh lệch|trung bình|(?:nhiều|�
                     r"tăng bao nhiêu|giảm bao nhiêu|gấp bao nhiêu|nhiều hơn|ít hơn|cao hơn|thấp hơn|so với",
                     re.IGNORECASE)
 SUPER = re.compile(r"(?:nhiều|ít|cao|thấp|lớn|nhỏ)(?:\s+\S+){0,6}?\s+nhất", re.IGNORECASE)
+CHART_Q = re.compile(r"(?<!\w)(?:vẽ|biểu đồ|đồ thị|trực quan hóa|trực quan hoá)(?!\w)", re.IGNORECASE)
 TOTAL_ROW = re.compile(r"^\s*(tổng|cộng|total)\b", re.IGNORECASE)
 AGGS = ["sum", "mean", "max", "min", "count", "value"]
+LIST_AGG = "list"
+CHART_ROWS = 25
+EXTREME_ROWS = 10
 COMBINE = ["none", "sum", "diff", "ratio", "pctOf", "share", "pctChange"]
 PCT = ("pctOf", "share", "pctChange")
 CALC_SCOPES = ("tinhToan", "soSanh")
-_PART = {"type": "object", "properties": {
-    "sourceId": {"type": "string"}, "quote": {"type": "string"},
-    "column": {"type": "string"}, "agg": {"type": "string", "enum": AGGS},
-    "where": {"type": "array", "items": {"type": "object", "properties": {
-        "column": {"type": "string"}, "contains": {"type": "string"}}, "required": ["column", "contains"]}}},
-    "required": ["column", "agg", "where"]}
 
 
-def specSchema(sids: list[str]) -> dict:
+def _partSchema(aggs: list[str]) -> dict:
+    return {"type": "object", "properties": {
+        "sourceId": {"type": "string"}, "quote": {"type": "string"},
+        "column": {"type": "string"}, "agg": {"type": "string", "enum": aggs},
+        "where": {"type": "array", "items": {"type": "object", "properties": {
+            "column": {"type": "string"}, "contains": {"type": "string"}}, "required": ["column", "contains"]}}},
+        "required": ["column", "agg", "where"]}
+
+
+def specSchema(sids: list[str], chart: bool = False) -> dict:
+    part = _partSchema(AGGS + [LIST_AGG] if chart else AGGS)
     return {"type": "object", "properties": {
         "needCalc": {"type": "boolean"}, "sourceId": {"type": "string", "enum": sids or ["S1"]},
-        "a": _PART, "b": _PART, "combine": {"type": "string", "enum": COMBINE}},
+        "a": part, "b": part, "combine": {"type": "string", "enum": COMBINE}},
         "required": ["needCalc", "sourceId", "a", "b", "combine"]}
+
+
+CHART_PROMPT = """
+
+CÂU HỎI YÊU CẦU VẼ BIỂU ĐỒ: needCalc = true. Muốn so sánh nhiều hàng của một cột thì agg = list (lấy giá trị từng hàng,
+lọc bằng where nếu câu hỏi chỉ nêu vài hàng) và combine = none; muốn đặt hai cột cạnh nhau trên cùng các hàng thì a và b
+đều là list trên hai cột đó. Hai giá trị riêng lẻ thì vẫn dùng value cho a, b và combine như thường."""
 
 
 PROMPT = """Bạn lập phiếu yêu cầu tính toán trên bảng để trả lời câu hỏi. Không tự tính, chỉ điền phiếu JSON.
@@ -62,8 +77,12 @@ def _n(s) -> str:
     return re.sub(r"\s+", " ", unicodedata.normalize("NFC", str(s or "")).lower()).strip()
 
 
+def wantsChart(text: str) -> bool:
+    return bool(CHART_Q.search(text or ""))
+
+
 def isCalcQuestion(text: str, scope: str | None = None) -> bool:
-    return scope in CALC_SCOPES or bool(CALC_Q.search(text or ""))
+    return scope in CALC_SCOPES or bool(CALC_Q.search(text or "")) or wantsChart(text)
 
 
 def tableSources(sources: list[Source]) -> list[tuple[Source, Table | Chart]]:
@@ -98,7 +117,9 @@ def _textPart(src: Source, p: dict) -> dict | None:
     nums = [v for v in nums if any(abs(v - x) < 1e-9 for x in numbersInText(src.body))]
     if len(nums) != 1:
         return None
-    return {"value": nums[0], "formula": fmtMachine(nums[0]), "operands": nums, "desc": f"số trong {src.sid}: “{p.get('quote')}”"}
+    q = re.sub(r"\s+", " ", str(p.get("quote"))).strip()
+    return {"value": nums[0], "formula": fmtMachine(nums[0]), "operands": nums, "desc": f"số trong {src.sid}: “{p.get('quote')}”",
+            "label": q if len(q) <= 40 else q[:39] + "…", "column": "", "points": []}
 
 
 def pandasEval(expr: str) -> float:
@@ -169,25 +190,37 @@ def _part(df, p: dict) -> dict | None:
     agg = p.get("agg", "value")
     if agg == "count":
         return {"value": float(len(rows)), "formula": str(len(rows)), "operands": [],
-                "desc": f"số hàng{(' có ' + ', '.join(conds)) if conds else ''}"}
+                "desc": f"số hàng{(' có ' + ', '.join(conds)) if conds else ''}", "column": str(col), "points": []}
     if not vals:
         return None
     nums = [v for _, v in vals]
     lab = _labelCol(df)
     where = f" ({', '.join(conds)})" if conds else ""
+    hint = next((str(w.get("contains")) for w in p.get("where") or [] if w.get("contains")), "")
+
+    def name(i) -> str:
+        v = str(df.loc[i, lab]).strip() if lab is not None else ""
+        return re.sub(r"\s+", " ", v) or hint or f"Hàng {i + 1}"
+
+    points = [{"c": name(i), "v": v} for i, v in vals]
+    base = {"column": str(col), "points": points}
+    if agg == LIST_AGG:
+        return {**base, "value": max(nums), "formula": ", ".join(fmtMachine(v) for v in nums), "operands": nums, "list": True,
+                "desc": f"{col}{where} của {len(nums)} hàng"}
     if agg in ("value",) or len(nums) == 1:
-        return {"value": nums[0], "formula": fmtMachine(nums[0]), "operands": nums[:1], "desc": f"{col}{where}",
-                "raw": _raw(rows.loc[vals[0][0], col], nums[0])}
+        return {**base, "value": nums[0], "formula": fmtMachine(nums[0]), "operands": nums[:1], "desc": f"{col}{where}",
+                "raw": _raw(rows.loc[vals[0][0], col], nums[0]), "label": name(vals[0][0])}
     if agg == "sum":
-        return {"value": float(pd.Series(nums).sum()), "formula": " + ".join(fmtMachine(v) for v in nums), "operands": nums,
-                "desc": f"tổng {col}{where}, {len(nums)} hàng"}
+        return {**base, "value": float(pd.Series(nums).sum()), "formula": " + ".join(fmtMachine(v) for v in nums), "operands": nums,
+                "desc": f"tổng {col}{where}, {len(nums)} hàng", "label": f"Tổng {col}"}
     if agg == "mean":
-        return {"value": float(pd.Series(nums).mean()), "formula": f"({' + '.join(fmtMachine(v) for v in nums)}) / {len(nums)}",
-                "operands": nums, "desc": f"trung bình {col}{where}, {len(nums)} hàng"}
+        return {**base, "value": float(pd.Series(nums).mean()), "formula": f"({' + '.join(fmtMachine(v) for v in nums)}) / {len(nums)}",
+                "operands": nums, "desc": f"trung bình {col}{where}, {len(nums)} hàng", "label": f"Trung bình {col}"}
     pick = max(vals, key=lambda x: x[1]) if agg == "max" else min(vals, key=lambda x: x[1])
     who = f" tại {df.loc[pick[0], lab]}" if lab is not None else ""
-    return {"value": pick[1], "formula": fmtMachine(pick[1]), "operands": [pick[1]],
-            "desc": f"{'lớn' if agg == 'max' else 'nhỏ'} nhất của {col}{where}{who}", "raw": _raw(rows.loc[pick[0], col], pick[1])}
+    return {**base, "value": pick[1], "formula": fmtMachine(pick[1]), "operands": [pick[1]], "pick": name(pick[0]), "agg": agg,
+            "desc": f"{'lớn' if agg == 'max' else 'nhỏ'} nhất của {col}{where}{who}", "raw": _raw(rows.loc[pick[0], col], pick[1]),
+            "label": name(pick[0])}
 
 
 def _raw(cell, value: float) -> str | None:
@@ -224,9 +257,16 @@ def execute(spec: dict, tables: dict[str, Table], texts: dict[str, Source] | Non
     if comb in ("ratio", "pctOf") and _n((spec.get("a") or {}).get("column")).startswith("đã") \
             and _n((spec.get("b") or {}).get("column")).startswith("chưa"):
         comb = "share"
+    if a.get("list"):
+        b, sb = _run(spec.get("b") or {}, spec.get("sourceId", ""), tables, texts)
+        extra = [b] if b is not None and b.get("list") and sb == sa and b["column"] != a["column"] else []
+        return {**a, "sourceId": sa, "sourceIds": [sa], "parts": [a] + extra,
+                "operands": a["operands"] + [x for p in extra for x in p["operands"]]}
     if comb == "none":
-        return {**a, "sourceId": sa, "sourceIds": [sa]}
+        return {**a, "sourceId": sa, "sourceIds": [sa], "parts": [a]}
     b, sb = _run(spec.get("b") or {}, spec.get("sourceId", ""), tables, texts)
+    if b is not None and b.get("list"):
+        b = None
     if b is not None and _doubleCount(spec, comb, sa, sb):
         b = None
     if b is None or (comb in ("ratio", "pctOf", "pctChange") and not b["value"]) or (comb == "share" and not a["value"] + b["value"]):
@@ -240,7 +280,7 @@ def execute(spec: dict, tables: dict[str, Table], texts: dict[str, Source] | Non
          "share": f"{fa} / ({fa} + {fb}) * 100", "pctChange": f"({fa} - {fb}) / {fb} * 100"}[comb]
     val = pandasEval(expr)
     return {"value": val, "formula": f, "operands": a["operands"] + b["operands"], "sourceId": sa, "combine": comb,
-            "sourceIds": list(dict.fromkeys([sa, sb])),
+            "sourceIds": list(dict.fromkeys([sa, sb])), "parts": [a, b],
             "desc": f"{ {'sum': 'tổng', 'diff': 'chênh lệch', 'ratio': 'tỷ số', 'pctOf': 'phần trăm', 'share': 'tỷ trọng %', 'pctChange': '% thay đổi'}[comb]} giữa "
                     f"{a['desc']} và {b['desc']}"}
 
@@ -260,14 +300,15 @@ def planAndRun(llm, question: str, sources: list[Source], onThinking: Callable[[
     texts = {k: v for k, v in textSources(sources).items() if k not in tableIds}
     if not (pairs or texts) or not isCalcQuestion(question, scope):
         return None
+    chart = wantsChart(question)
     prompt = PROMPT.format(question=question, tables="\n\n".join(_preview(s, t) for s, t in pairs) or "(không có)",
-                           texts="\n".join(_textPreview(s) for s in texts.values()) or "(không có)")
+                           texts="\n".join(_textPreview(s) for s in texts.values()) or "(không có)") + (CHART_PROMPT if chart else "")
     spec = None
     extra = {"onThinking": onThinking} if onThinking and "onThinking" in inspect.signature(llm.chat).parameters else {}
     t0 = time.perf_counter()
     for _ in range(2):
         try:
-            resp = llm.chat([{"role": "user", "content": prompt}], jsonSchema=specSchema([s.sid for s in sources]),
+            resp = llm.chat([{"role": "user", "content": prompt}], jsonSchema=specSchema([s.sid for s in sources], chart),
                             temperature=0.0, maxTokens=400, **extra)
             spec = json.loads(re.sub(r"<think>.*?</think>", "", resp.text, flags=re.DOTALL).strip())
             break
@@ -279,7 +320,7 @@ def planAndRun(llm, question: str, sources: list[Source], onThinking: Callable[[
     if not spec.get("needCalc") and SUPER.search(question or ""):
         try:
             resp = llm.chat([{"role": "user", "content": prompt + "\n\nLƯU Ý: câu hỏi tìm giá trị lớn nhất hoặc nhỏ nhất nên needCalc = true, agg = max hoặc min."}],
-                            jsonSchema=specSchema([s.sid for s in sources]), temperature=0.0, maxTokens=400, **extra)
+                            jsonSchema=specSchema([s.sid for s in sources], chart), temperature=0.0, maxTokens=400, **extra)
             spec = json.loads(re.sub(r"<think>.*?</think>", "", resp.text, flags=re.DOTALL).strip())
         except Exception as e:
             log.warning("Lập lại phiếu tính lỗi: %s", e)
@@ -296,12 +337,80 @@ def planAndRun(llm, question: str, sources: list[Source], onThinking: Callable[[
     return res
 
 
+def _shortVal(v: float) -> str:
+    return _vnNum(round(v, 2))
+
+
+def chartOf(res: dict | None) -> dict | None:
+    """Biểu đồ so sánh dựng thẳng từ kết quả pandas: hai giá trị của một phép so sánh, hoặc các hàng của một cột."""
+    if not res or not res.get("parts"):
+        return None
+    parts, comb = res["parts"], res.get("combine")
+    src = ", ".join(res.get("sourceIds") or [res["sourceId"]])
+    if res.get("list"):
+        rows = [p["c"] for p in parts[0]["points"]]
+        note = ""
+        if len(rows) > CHART_ROWS:
+            top = sorted(parts[0]["points"], key=lambda p: -p["v"])[:CHART_ROWS]
+            rows = [p["c"] for p in top]
+            note = f"{CHART_ROWS}/{len(parts[0]['points'])} hàng có {parts[0]['column']} lớn nhất"
+        series = []
+        for p in parts:
+            got = {q["c"]: q["v"] for q in p["points"]}
+            series.append({"name": p["column"], "points": [{"c": c, "v": got[c]} for c in rows if c in got]})
+        if len(series) == 1:
+            vs = [q["v"] for q in series[0]["points"]]
+            hi, lo = max(vs), min(vs)
+            for q in series[0]["points"]:
+                q["hit"] = q["v"] == hi
+            note = note or (f"Lớn nhất {_shortVal(hi)}, nhỏ nhất {_shortVal(lo)}, chênh {_shortVal(hi - lo)}" if len(vs) > 1 else "")
+        return {"type": "bar", "series": series, "unit": "", "yAxis": "", "title": "So sánh " + " và ".join(p["column"] for p in parts),
+                "note": note, "sourceIds": res.get("sourceIds") or [res["sourceId"]], "src": src}
+    if comb and len(parts) == 2:
+        a, b = parts
+        la, lb = a.get("label") or a["desc"], b.get("label") or b["desc"]
+        if la == lb:
+            la, lb = a["desc"], b["desc"]
+        pa, pb = {"c": la, "v": a["value"]}, {"c": lb, "v": b["value"]}
+        word = {"sum": "Tổng", "diff": "Chênh lệch", "ratio": "Tỷ số", "pctOf": "Tỷ lệ", "share": "Tỷ trọng",
+                "pctChange": "Thay đổi"}[comb]
+        val = _shortVal(res["value"]) + ("%" if comb in PCT else "")
+        if comb in ("diff", "pctChange", "ratio"):
+            big, small = (pa, pb) if a["value"] >= b["value"] else (pb, pa)
+            big["hit"] = True
+            small["gap"] = big["v"] - small["v"]
+        col = a.get("column") or b.get("column") or ""
+        return {"type": "bar", "series": [{"name": col or "Giá trị", "points": [pa, pb]}], "unit": "", "yAxis": col,
+                "title": f"So sánh {la} và {lb}", "note": f"{word}: {val}", "sourceIds": res.get("sourceIds"), "src": src}
+    a = parts[0]
+    pts = a.get("points") or []
+    if len(pts) < 2:
+        return None
+    if a.get("agg") in ("max", "min"):
+        order = sorted(pts, key=lambda p: -p["v"] if a["agg"] == "max" else p["v"])[:EXTREME_ROWS]
+        pts = [{**p, "hit": p["c"] == a.get("pick") and p["v"] == a["value"]} for p in order]
+        title = f"{len(pts)} hàng {'lớn' if a['agg'] == 'max' else 'nhỏ'} nhất · {a['column']}"
+        note = f"{'Lớn' if a['agg'] == 'max' else 'Nhỏ'} nhất: {a.get('pick')} ({_shortVal(a['value'])}) trên {len(a['points'])} hàng"
+    elif len(pts) <= CHART_ROWS:
+        title = f"Các hàng của {a['column']}"
+        note = f"{a.get('label') or a['desc']}: {_shortVal(a['value'])}"
+    else:
+        return None
+    return {"type": "bar", "series": [{"name": a["column"], "points": pts}], "unit": "", "yAxis": a["column"],
+            "title": title, "note": note, "sourceIds": res.get("sourceIds"), "src": src}
+
+
 def shown(res: dict) -> float:
     return round(res["value"], 1) if res.get("combine") in PCT else round(res["value"], 4)
 
 
 def contextNote(res: dict) -> str:
     ids = res.get("sourceIds") or [res["sourceId"]]
+    if res.get("list"):
+        lines = "\n".join(f"- {p['column']} · {q['c']}: {fmtMachine(q['v'])}" for p in res["parts"] for q in p["points"][:80])
+        return (f"\n\nCÁC GIÁ TRỊ ĐỌC BẰNG PANDAS từ nguồn {', '.join(f'[{i}]' for i in ids)} (đã kiểm tra):\n{lines}\n"
+                "Hệ thống vẽ biểu đồ so sánh từ đúng các giá trị này ngay dưới câu trả lời. Câu trả lời nêu ngắn gọn nhận xét "
+                "(hàng lớn nhất, nhỏ nhất, chênh lệch) bằng đúng các số trên, không tự tính số khác.")
     asIs = f" (nguồn ghi “{res['raw']}”, giữ đúng cách viết này)" if res.get("raw") and not res.get("combine") else ""
     return (f"\n\nKẾT QUẢ TÍNH SẴN BẰNG PANDAS từ nguồn {', '.join(f'[{i}]' for i in ids)} (đã kiểm tra, dùng nếu câu hỏi cần):\n"
             f"- {res['desc']}: {res['formula']} = {fmtMachine(shown(res))}{asIs}\n"
