@@ -130,3 +130,11 @@ def testCitationFindsMarkdownRowPage():
               provenance=Provenance(docId="d", fileName="a.pdf", sourceFormat="pdf", locations=[Location(page=6)]))
     row = _rowByMarkdown("| 13 | Lạng Sơn | 134.941 |", t)
     assert row and {c.page for c in row} == {8}
+
+
+def testWholeColumnTotalIsNotAddedTwice():
+    t = _table([{"CVE": "A", "SL": 15468.0}, {"CVE": "B", "SL": 781.0}])
+    spec = {"needCalc": True, "sourceId": "S1", "combine": "sum",
+            "a": _part("SL", "sum", [], "S1"), "b": _part("SL", "value", [{"column": "CVE", "contains": "B"}], "S1")}
+    res = execute(spec, {"S1": t})
+    assert res["value"] == 16249 and "combine" not in res

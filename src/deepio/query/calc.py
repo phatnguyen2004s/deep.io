@@ -207,6 +207,12 @@ def _run(p: dict, default: str, tables: dict[str, Table], texts: dict[str, Sourc
     return None, sid
 
 
+def _doubleCount(spec: dict, comb: str, sa: str, sb: str) -> bool:
+    a, b = spec.get("a") or {}, spec.get("b") or {}
+    return (comb in ("sum", "diff") and sa == sb and a.get("agg") in ("sum", "mean", "count", "max", "min")
+            and _n(a.get("column")) == _n(b.get("column")) and not a.get("where"))
+
+
 def execute(spec: dict, tables: dict[str, Table], texts: dict[str, Source] | None = None) -> dict | None:
     if not spec.get("needCalc"):
         return None
@@ -221,6 +227,8 @@ def execute(spec: dict, tables: dict[str, Table], texts: dict[str, Source] | Non
     if comb == "none":
         return {**a, "sourceId": sa, "sourceIds": [sa]}
     b, sb = _run(spec.get("b") or {}, spec.get("sourceId", ""), tables, texts)
+    if b is not None and _doubleCount(spec, comb, sa, sb):
+        b = None
     if b is None or (comb in ("ratio", "pctOf", "pctChange") and not b["value"]) or (comb == "share" and not a["value"] + b["value"]):
         return {**a, "sourceId": sa, "sourceIds": [sa]}
     fa, fb = f"({a['formula']})" if "+" in a["formula"] else a["formula"], \
