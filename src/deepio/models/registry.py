@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+import os
 from functools import lru_cache
 
 from ..settings import Settings, loadSettings
@@ -17,6 +18,22 @@ def _http(s: Settings) -> OllamaHttp:
                    s.get("ollama.numCtx", 8192))
 
 
+@lru_cache(maxsize=4)
+def _litellmApi(baseUrl: str, keyEnv: str, tokenFile: str | None, jsonMode: str, timeout: float):
+    from ._litellm import LitellmHttp
+
+    return LitellmHttp(baseUrl, keyEnv=keyEnv, tokenFile=tokenFile, jsonMode=jsonMode, timeout=timeout)
+
+
+def _litellm(s: Settings):
+    urlEnv = s.get("litellm.urlEnv", "LITELLM_URL")
+    baseUrl = os.environ.get(urlEnv, "").strip() or s.get("litellm.baseUrl")
+    if not baseUrl:
+        raise RuntimeError(f"Chưa có địa chỉ LiteLLM: đặt biến môi trường {urlEnv}")
+    return _litellmApi(baseUrl, s.get("litellm.keyEnv", "LITELLM_KEY"), s.get("litellm.tokenFile"),
+                       s.get("litellm.jsonMode", "schema"), float(s.get("litellm.timeout", 600)))
+
+
 def getLlm(s: Settings | None = None, model: str | None = None, think: bool | None = None) -> LlmClient:
     s = s or loadSettings()
     cfg = s.get("models.llm")
@@ -29,6 +46,11 @@ def getLlm(s: Settings | None = None, model: str | None = None, think: bool | No
         from .llm.vllm import VllmLlm
 
         return VllmLlm(s.get("vllm.baseUrl"), name)
+    if cfg["provider"] == "litellm":
+        from .llm.litellm import LitellmLlm
+
+        return LitellmLlm(_litellm(s), name, think=cfg.get("think", False) if think is None else think,
+                          thinkParams=cfg.get("thinkParams"))
     raise ValueError(f"LLM provider không hỗ trợ: {cfg['provider']}")
 
 
@@ -36,6 +58,11 @@ def llmLabel(s: Settings | None = None) -> str:
     s = s or loadSettings()
     cfg = s.get("models.llm")
     return cfg.get("label") or cfg["model"]
+
+
+def llmHost(s: Settings | None = None) -> str:
+    s = s or loadSettings()
+    return {"ollama": "Ollama", "vllm": "vLLM", "litellm": "LiteLLM"}.get(s.get("models.llm.provider"), "")
 
 
 def getVlm(s: Settings | None = None, model: str | None = None, think: bool | None = None) -> VlmClient:
@@ -50,6 +77,11 @@ def getVlm(s: Settings | None = None, model: str | None = None, think: bool | No
         from .vlm.vllm import VllmVlm
 
         return VllmVlm(s.get("vllm.baseUrl"), name)
+    if cfg["provider"] == "litellm":
+        from .vlm.litellm import LitellmVlm
+
+        return LitellmVlm(_litellm(s), name, think=cfg.get("think", False) if think is None else think,
+                          thinkParams=cfg.get("thinkParams"))
     raise ValueError(f"VLM provider không hỗ trợ: {cfg['provider']}")
 
 
@@ -85,4 +117,8 @@ def getReranker(s: Settings | None = None) -> Reranker:
 
         return _cached(("reranker", cfg["model"], cfg.get("device", "mps")),
                        lambda: BgeReranker(cfg["model"], device=cfg.get("device", "mps")))
+    if cfg["provider"] == "litellm":
+        from .reranker.litellmRerank import LitellmReranker
+
+        return LitellmReranker(_litellm(s), cfg["model"])
     raise ValueError(f"Reranker provider không hỗ trợ: {cfg['provider']}")

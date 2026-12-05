@@ -9,6 +9,7 @@
   const stageEl = document.getElementById("bootStage");
   const pctEl = document.getElementById("bootPct");
   const llmEl = document.getElementById("bootLlm");
+  const hostEl = document.getElementById("bootHost");
   const partEls = Object.fromEntries([...boot.querySelectorAll("[data-part]")].map(e => [e.dataset.part, e]));
   const still = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
@@ -75,6 +76,7 @@
     stageEl.style.opacity = String(0.35 + 0.65 * smooth((T - stageAt) / 320));
     pctEl.textContent = `${Math.round(prog * 100)}%`;
     if (st?.label) llmEl.textContent = st.label;
+    if (st?.host && hostEl) hostEl.textContent = `(${st.host})`;
     const parts = st?.parts || {};
     for (const [k, el] of Object.entries(partEls)) {
       const s = st?.status === "ready" ? "ready" : (parts[k] || "idle");

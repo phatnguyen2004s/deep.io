@@ -1,0 +1,31 @@
+profile: vinsoc
+litellm:
+  urlEnv: LITELLM_URL
+  keyEnv: LITELLM_KEY
+  baseUrl: https://dev-api-onprem.vinsoc.ai
+  tokenFile: null
+  jsonMode: schema
+  timeout: 600
+models:
+  llm:
+    provider: litellm
+    model: v-llm-v1-medium-moe-aide-cmc
+    label: V-LLM medium
+    think: false
+    thinkParams: {}
+  vlm:
+    provider: litellm
+    model: v-llm-v1-medium-moe-aide-cmc
+    think: false
+    thinkParams: {}
+  embedder:
+    provider: flag
+    model: BAAI/bge-m3
+    device: mps
+  reranker:
+    provider: flag
+    model: BAAI/bge-reranker-v2-m3
+    device: mps
+qdrant:
+  mode: local
+  path: data/qdrant

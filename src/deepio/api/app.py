@@ -98,7 +98,7 @@ def _warmUp(emit) -> None:
 
 
 WARM_PARTS = ("store", "search", "llm")
-_warmup: dict = {"status": "idle", "stage": None, "step": 0, "steps": 3, "label": None,
+_warmup: dict = {"status": "idle", "stage": None, "step": 0, "steps": 3, "label": None, "host": None,
                  "error": None, "startedAt": None, "ms": None, "parts": dict.fromkeys(WARM_PARTS, "idle")}
 _warmupGuard = threading.Lock()
 
@@ -135,6 +135,9 @@ def _runWarmup() -> None:
     def loadLlm() -> None:
         try:
             llm = getLlm()
+            if hasattr(llm, "ping"):
+                setPart("llm", "loading")
+                llm.ping()
             http = getattr(llm, "http", None)
             if http is not None and hasattr(http, "ensureServer") and not http.isUp():
                 setPart("llm", "starting")
@@ -169,12 +172,12 @@ def _runWarmup() -> None:
 
 
 def startWarmup() -> dict:
-    from ..models.registry import llmLabel
+    from ..models.registry import llmHost, llmLabel
 
     with _warmupGuard:
         if _warmup["status"] in ("loading", "ready"):
             return dict(_warmup)
-        _warmup.update(status="loading", label=llmLabel(), error=None, startedAt=time.time(), ms=None,
+        _warmup.update(status="loading", label=llmLabel(), host=llmHost(), error=None, startedAt=time.time(), ms=None,
                        parts={"store": "ready" if _warm else "loading", "search": "ready" if _warm else "loading",
                               "llm": "loading"})
         _syncStage()
@@ -286,6 +289,7 @@ def uiConfig():
 
 def _runIngest(jobId: str, paths: list[Path]) -> None:
     from ..ingest.pipeline import ingestPaths
+    from ..models.registry import llmLabel
     from ..schema import Chart, Table
     from ..store.db import Store
     from ..utils.hashing import sha256File
@@ -315,7 +319,7 @@ def _runIngest(jobId: str, paths: list[Path]) -> None:
     store = Store()
     think = bool(loadSettings().get("ingest.think", True))
     if think:
-        emit("think", "Bật chế độ suy luận của Qwen", "Qwen suy nghĩ trước khi đọc trang quét, bảng và biểu đồ")
+        emit("think", f"Bật chế độ suy luận của {llmLabel()}", "Mô hình suy nghĩ trước khi đọc trang quét, bảng và biểu đồ")
     for k, p in enumerate(paths, 1):
         emit("file", f"Tệp {k}/{len(paths)}: {p.name}", file=p.name)
         same = next((d for d in store.listDocuments() if d["fileHash"] == sha256File(p)), None)
@@ -350,7 +354,7 @@ def _runIngest(jobId: str, paths: list[Path]) -> None:
                             "seconds": sec, "replaced": replaced})
     job["current"] = None
     if think:
-        emit("think", "Tắt chế độ suy luận của Qwen", "Nạp xong, trở lại chế độ trả lời nhanh")
+        emit("think", f"Tắt chế độ suy luận của {llmLabel()}", "Nạp xong, trở lại chế độ trả lời nhanh")
     job.update(status="done", storeCount=len(store.listDocuments()), finishedAt=time.time())
 
 

@@ -635,8 +635,8 @@ function syncThink() {
   b.setAttribute("aria-pressed", String(on));
   b.setAttribute("aria-disabled", "false");
   b.classList.remove("auto");
-  b.title = on ? "Tính toán đang bật: với câu cần tính trên bảng, Qwen cân nhắc kỹ cách tính trước khi pandas chạy (chậm hơn); câu tra cứu vẫn trả lời nhanh. Bấm để tắt"
-    : "Bật tính toán: với câu cần tính trên bảng (tổng, chênh lệch, lớn nhất…), Qwen cân nhắc kỹ cách tính trước khi pandas chạy; câu tra cứu không bị chậm";
+  b.title = on ? "Tính toán đang bật: với câu cần tính trên bảng, mô hình cân nhắc kỹ cách tính trước khi pandas chạy (chậm hơn); câu tra cứu vẫn trả lời nhanh. Bấm để tắt"
+    : "Bật tính toán: với câu cần tính trên bảng (tổng, chênh lệch, lớn nhất…), mô hình cân nhắc kỹ cách tính trước khi pandas chạy; câu tra cứu không bị chậm";
 }
 $("thinkBtn").addEventListener("click", () => {
   thinkOn = !thinkOn;
